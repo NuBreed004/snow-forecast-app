@@ -7,7 +7,7 @@ A mobile-first ski forecast that answers one question: when should I go skiing? 
 - **Verdict first:** the next powder day (15 cm or more of fresh snow at mid-mountain), or the best bet when there is none, with a snow stake that fills to the fresh snow.
 - **When to go:** a swipeable strip of up to 16 days, each rated Powder, Bluebird powder, Fresh snow, Fresh & sunny, Sunny, Average, Soft snow, Rain or Wind hold. A tile fills with blue by its fresh snow.
 - **Hour by hour:** AM / PM / Night blocks at the top, middle or base of the lifts: snow, weather, rain, freezing level, temperature, feels-like, wind and gusts, cloud.
-- **Choose a resort:** 36 French resorts (24 Alps, 12 Pyrenees) and 8 elsewhere, search for any town, or a map where you tap a dot or any spot.
+- **Choose a resort:** 36 French resorts (24 Alps, 12 Pyrenees), 3 in Georgia (Gudauri, Bakuriani, Goderdzi) and 7 elsewhere, search for any town, or a map where you tap a dot or any spot.
 - **Always fresh:** the forecast is fetched live on every open. When you come back to the app (home-screen app, background tab, phone unlock) or keep it open, it reloads by itself once the data is older than 30 minutes or the date has changed.
 - **Phone friendly:** controls sit in a bottom dock within thumb reach, 44 px touch targets, light and dark themes, and it installs to the home screen (Add to Home Screen) as "Powder watch".
 

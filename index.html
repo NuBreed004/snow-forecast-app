@@ -203,8 +203,8 @@ footer a{display:inline-block;padding-block:8px}
     </div>
     <div class="col mapcol">
       <div class="maptop">
-        <div class="legend"><span><i style="background:#1f6fe0"></i>French Alps</span><span><i style="background:#d0532f"></i>Pyrenees</span><span><i style="background:#7a8a99"></i>Elsewhere</span></div>
-        <div class="seg" id="zoom" role="group" aria-label="Map area"><button data-z="alps">Alps</button><button data-z="pyr">Pyrenees</button><button data-z="all">All</button></div>
+        <div class="legend"><span><i style="background:#1f6fe0"></i>French Alps</span><span><i style="background:#d0532f"></i>Pyrenees</span><span><i style="background:#0b7d72"></i>Georgia</span><span><i style="background:#7a8a99"></i>Elsewhere</span></div>
+        <div class="seg" id="zoom" role="group" aria-label="Map area"><button data-z="alps">Alps</button><button data-z="pyr">Pyrenees</button><button data-z="geo">Georgia</button><button data-z="all">All</button></div>
       </div>
       <div id="map" aria-label="Map of ski resorts: tap a dot to choose it"></div>
       <p class="note" style="margin:0">Tap a dot to choose a resort. Tap anywhere else and press “Forecast here” to look up the lifts at that spot.</p>
@@ -271,17 +271,20 @@ const RESORTS=[
   {n:"Ax 3 Domaines",r:"French Pyrenees",lat:42.7000,lon:1.8200,bot:1400,top:2400},
   {n:"Les Angles",r:"French Pyrenees",lat:42.5770,lon:2.0700,bot:1600,top:2400},
   {n:"Font-Romeu Pyrénées 2000",r:"French Pyrenees",lat:42.5100,lon:2.0400,bot:1750,top:2213},
+  // Georgia
+  {n:"Gudauri",r:"Georgia",lat:42.4769,lon:44.4786,bot:1990,top:3279},
+  {n:"Bakuriani",r:"Georgia",lat:41.7530,lon:43.5291,bot:1700,top:2700},
+  {n:"Goderdzi",r:"Georgia",lat:41.6270,lon:42.5153,bot:2000,top:2390},
   // Elsewhere
   {n:"Zermatt",r:"Elsewhere",lat:46.0207,lon:7.7491,bot:1620,top:3883},
   {n:"St. Anton am Arlberg",r:"Elsewhere",lat:47.1297,lon:10.2683,bot:1304,top:2811},
   {n:"Sierra Nevada (Spain)",r:"Elsewhere",lat:37.0960,lon:-3.3980,bot:2100,top:3300},
-  {n:"Gudauri",r:"Elsewhere",lat:42.4769,lon:44.4786,bot:1990,top:3279},
   {n:"Rosa Khutor",r:"Elsewhere",lat:43.6466,lon:40.2988,bot:940,top:2320},
   {n:"Sheregesh",r:"Elsewhere",lat:52.9214,lon:87.9876,bot:560,top:1270},
   {n:"Niseko",r:"Elsewhere",lat:42.8625,lon:140.6987,bot:240,top:1308},
   {n:"Whistler Blackcomb",r:"Elsewhere",lat:50.1163,lon:-122.9574,bot:675,top:2284}
 ];
-const REGION_COLOR={"French Alps":"#2f7fd8","French Pyrenees":"#d0532f","Elsewhere":"#7a8a99"};
+const REGION_COLOR={"French Alps":"#2f7fd8","French Pyrenees":"#d0532f","Georgia":"#0b7d72","Elsewhere":"#7a8a99"};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const VARS="temperature_2m,apparent_temperature,snowfall,rain,freezing_level_height,wind_speed_10m,wind_gusts_10m,wind_direction_10m,cloud_cover,weather_code";
@@ -562,7 +565,7 @@ $("q").addEventListener("input",()=>{clearTimeout(tmr);const q=$("q").value.trim
 
 // map, created the first time the picker opens
 let map=null;const marks=[];
-const VIEWS={alps:[[43.9,5.6],[46.4,7.4]],pyr:[[42.4,-1.0],[43.1,2.3]],all:[[42.3,-1.2],[46.5,7.6]]};
+const VIEWS={alps:[[43.9,5.6],[46.4,7.4]],pyr:[[42.4,-1.0],[43.1,2.3]],geo:[[41.45,42.3],[42.65,44.7]],all:[[37.5,-3.5],[47.5,45]]};
 function initMap(){
   if(map||!window.L)return;
   map=L.map("map",{scrollWheelZoom:false,worldCopyJump:true,tap:true});
@@ -580,8 +583,8 @@ function initMap(){
     div.querySelector("button").onclick=()=>{map.closePopup();pickPlace(`Point ${lat.toFixed(3)}, ${lon.toFixed(3)}`,+lat.toFixed(4),+lon.toFixed(4))};
     L.popup().setLatLng(ev.latlng).setContent(div).openOn(map);
   });
-  const inPyr=place.lat<43.3&&place.lon<3;
-  map.fitBounds(VIEWS[inPyr?"pyr":"alps"]);
+  const r=RESORTS.find(x=>x.n===place.n&&x.lat===place.lat);
+  map.fitBounds(VIEWS[r?.r==="Georgia"||place.lon>40&&place.lon<47&&place.lat<44?"geo":place.lat<43.3&&place.lon<3?"pyr":"alps"]);
 }
 function markSelected(pan){
   if(!map)return;
