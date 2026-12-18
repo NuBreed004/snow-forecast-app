@@ -83,7 +83,11 @@ h1{font-size:2.75rem}
 body.camview main{display:none}
 
 /* hero */
-.hero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:end;padding-block:18px 36px}
+.hero{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:20px;align-items:end;padding-block:18px 36px}
+.alt{width:290px;height:auto;display:block;overflow:visible}
+.alt .lv{cursor:pointer}
+.alt text{paint-order:stroke;stroke:#0b1826;stroke-width:3px;stroke-linejoin:round}
+.alt .lv:focus-visible{outline:none}.alt .lv:focus-visible rect{stroke:#7fb6ff;stroke-width:2}
 .stake{width:88px;height:auto;display:block}
 .stake .snowfill{transform-box:view-box;transform-origin:0 220px;animation:rise 1.1s var(--ease) both}
 @keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
@@ -168,6 +172,8 @@ footer a{display:inline-block;padding-block:8px}
   .verdict .title{font-size:2.5rem}
   .hero{gap:14px;padding-block:14px 32px}
   .stake{width:64px}
+  .hero{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"s a" "v v";row-gap:10px}
+  .stake{grid-area:s}.alt{grid-area:a;width:100%;max-width:230px;justify-self:start}.verdict{grid-area:v}
   .bar{position:fixed;z-index:20;left:0;right:0;bottom:0;margin:0;background:var(--night);border-top:1px solid #22394c;
        padding:8px max(12px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
   .bar .brand{display:none}
@@ -216,6 +222,7 @@ footer a{display:inline-block;padding-block:8px}
     </div>
     <div class="hero">
       <svg class="stake" id="stake" viewBox="0 0 90 220" role="img" aria-label="Snow stake showing fresh snow"></svg>
+      <svg class="alt" id="alt" viewBox="0 0 300 220" role="img" aria-label="Resort elevations"></svg>
       <div class="verdict" id="verdict" aria-live="polite"><span class="lead">Reading the forecast…</span><div class="title">&nbsp;</div><p>&nbsp;</p></div>
     </div>
   </div>
@@ -514,6 +521,49 @@ function drawStake(v,kind){
     <path d="M0 ${H-h+6} Q22 ${H-h-4} 40 ${H-h} T90 ${H-h+4}" fill="none" stroke="#9cc3ea" stroke-width="2"/></g>`;
 }
 
+// ---------- elevation diagram ----------
+function freezeNow(){
+  const d=data&&data.mid;if(!d||!d.hourly||!d.hourly.freezing_level_height)return null;
+  const key=new Date(Date.now()+(d.utc_offset_seconds||0)*1000).toISOString().slice(0,13);
+  const i=d.hourly.time.findIndex(t=>t.slice(0,13)===key);const v=i>=0?d.hourly.freezing_level_height[i]:null;
+  return v==null?null:Math.round(v/50)*50;
+}
+function drawAlt(){
+  const p=place,e=elevs(p);
+  const ref=RESORTS.filter(r=>r.n!==p.n).reduce((a,b)=>b.top>a.top?b:a);
+  const fz=freezeNow();
+  const MAX=Math.max(4000,Math.ceil(Math.max(e.top,ref.top,fz||0)/1000)*1000),G=206,T=14;
+  const y=h=>G-Math.max(0,h)/MAX*(G-T);
+  const ticks=[];for(let h=0;h<=MAX;h+=1000)ticks.push(`<line x1="34" x2="300" y1="${y(h)}" y2="${y(h)}" stroke="#22394c" stroke-width="1"/><text x="30" y="${y(h)+4}" text-anchor="end" font-size="11" fill="#a6bccd">${h?h/1000+"k":"0"}</text>`);
+  // reference: a ghost outline of the highest other resort
+  const rx=257,rw=42,rt=y(ref.top),rb=y(ref.bot);
+  const refSvg=`<path d="M${rx-rw} ${G} L${rx-10} ${rt+18} L${rx} ${rt} L${rx+12} ${rt+14} L${rx+rw} ${G}" fill="#a6bccd" fill-opacity=".08" stroke="#a6bccd" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <line x1="${rx-rw*.7}" x2="${rx+rw*.7}" y1="${rb}" y2="${rb}" stroke="#a6bccd" stroke-width="1" stroke-dasharray="2 3"/>
+    <text x="${rx}" y="${rt-14}" text-anchor="middle" font-size="11" fill="#a6bccd">${esc(ref.n.replace(/\s*\(.*\)/,"").split(" ")[0])}</text><text x="${rx}" y="${rt-3}" text-anchor="middle" font-size="11" fill="#a6bccd" font-weight="600">${ref.top}</text>`;
+  // the resort: rock below the lowest lift, snow from there to the top
+  const cx=95,cw=58,ct=y(e.top),cb=y(e.bot);
+  const shape=`M${cx-cw} ${G} L${cx-22} ${ct+22} L${cx} ${ct} L${cx+18} ${ct+16} L${cx+cw} ${G}Z`;
+  const res=`<defs><clipPath id="mclip"><path d="${shape}"/></clipPath></defs>
+    <path d="${shape}" fill="#2b4a66"/>
+    <rect x="0" y="${ct-2}" width="300" height="${cb-ct+2}" fill="#e8f1f8" clip-path="url(#mclip)"/>`;
+  // level marks, labels pushed apart so they never overlap
+  const ks=["top","mid","bot"],ly=ks.map(k=>y(e[k]));
+  for(let i=1;i<3;i++)if(ly[i]-ly[i-1]<15)ly[i]=ly[i-1]+15;
+  const marks=ks.map((k,i)=>{const on=k===level,yy=y(e[k]),c=on?"#7fb6ff":"#a6bccd";
+    return `<g class="lv" data-l="${k}" role="button" tabindex="0" aria-label="${LV[k]} ${e[k]} m${on?", shown":""}">
+      <rect x="34" y="${Math.min(yy,ly[i])-9}" width="${cx+cw-30}" height="${Math.abs(ly[i]-yy)+18}" fill="transparent"/>
+      <line x1="40" x2="${cx+22}" y1="${yy}" y2="${yy}" stroke="${c}" stroke-width="${on?2.5:1.2}" ${on?"":'stroke-dasharray="3 3"'}/>
+      <circle cx="${cx+22}" cy="${yy}" r="${on?4.5:3}" fill="${on?"#1f6fe0":"#0b1826"}" stroke="${c}" stroke-width="2"/>
+      <text x="${cx+32}" y="${ly[i]+4}" font-size="12" fill="${on?"#fff":"#a6bccd"}" font-weight="${on?700:500}">${LV[k]} ${e[k]}</text></g>`}).join("");
+  const fzSvg=fz!=null?`<line x1="34" x2="300" y1="${y(fz)}" y2="${y(fz)}" stroke="#e7a614" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="298" y="${y(fz)+(y(fz)>G-14?-5:14)}" text-anchor="end" font-size="11" fill="#e7a614" font-weight="600">0°C ${fz}</text>`:"";
+  $("alt").innerHTML=ticks.join("")+refSvg+res+fzSvg+marks+`<line x1="34" x2="300" y1="${G}" y2="${G}" stroke="#31506b"/>`;
+  $("alt").setAttribute("aria-label",`${p.n}: base ${e.bot} m, mid ${e.mid} m, top ${e.top} m. For scale, ${ref.n} tops out at ${ref.top} m.${fz!=null?` Freezing level now ${fz} m.`:""}`);
+}
+const pickLevel=el=>{const g=el.closest(".lv");if(g)document.querySelector(`#lvl [data-l=${g.dataset.l}]`).click()};
+$("alt").addEventListener("click",ev=>pickLevel(ev.target));
+$("alt").addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();pickLevel(ev.target)}});
+
 // ---------- render ----------
 function render(){
   if(!data)return;
@@ -590,13 +640,13 @@ async function load(){
   $("pname").textContent=p.n;
   $("pelev").innerHTML=["top","mid","bot"].map(k=>`<span>${LV[k]} <b>${e[k]} m</b></span>`).join("")+`<span>${esc(p.note||"resort lift range")}</span>`;
   if(!data)$("days").innerHTML='<div class="day skel"></div>'.repeat(6);
-  setCamButton(p);showView();
+  setCamButton(p);showView();drawAlt();
   try{
     const res=await Promise.all(["top","mid","bot"].map(k=>getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${p.lat}&longitude=${p.lon}&elevation=${e[k]}&hourly=${VARS}&models=${model}&forecast_days=${days}&past_days=1&timezone=auto`)));
     if(id!==reqId)return;
     data={top:res[0],mid:res[1],bot:res[2]};loadedAt=Date.now();
     $("status").textContent=`Updated ${new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"})} · ${$("model").selectedOptions[0].text} · ${res[0].timezone}`;
-    render();scrollToNow();
+    render();scrollToNow();drawAlt();
   }catch(err){
     if(id!==reqId)return;
     $("status").className="err";$("status").textContent="Could not load the forecast: "+err.message;
@@ -743,7 +793,7 @@ $("zoom").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b
 
 // ---------- interactions ----------
 $("lvl").addEventListener("click",ev=>{const btn=ev.target.closest("button");if(!btn)return;level=btn.dataset.l;store.level=level;save();
-  $("lvl").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===btn));render();selDay&&scrollToDay(selDay,false)});
+  $("lvl").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===btn));render();drawAlt();selDay&&scrollToDay(selDay,false)});
 $("lvl").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.l===level));
 $("days").addEventListener("click",ev=>{const b=ev.target.closest(".day");if(!b)return;selDay=b.dataset.d;render();scrollToDay(selDay);
   $("tblwrap").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"nearest"})});
