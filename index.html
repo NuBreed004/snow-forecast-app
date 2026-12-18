@@ -84,7 +84,10 @@ body.camview main{display:none}
 
 /* hero */
 .hero{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:20px;align-items:end;padding-block:18px 36px}
-.alt{width:290px;height:auto;display:block;overflow:visible}
+.altbox{display:flex;flex-direction:column;gap:6px;width:290px}
+.alt{width:100%;height:auto;display:block;overflow:visible}
+.refpick{display:flex;align-items:center;gap:8px;font-size:.8125rem;color:var(--nmute);padding-left:34px}
+.refpick select{flex:1;min-height:40px;background:#0f2438;color:#e8f1f8;border:1px solid #31506b;padding:0 8px;font-size:.875rem}
 .alt .lv{cursor:pointer}
 .alt text{paint-order:stroke;stroke:#0b1826;stroke-width:3px;stroke-linejoin:round}
 .alt .lv:focus-visible{outline:none}.alt .lv:focus-visible rect{stroke:#7fb6ff;stroke-width:2}
@@ -173,7 +176,7 @@ footer a{display:inline-block;padding-block:8px}
   .hero{gap:14px;padding-block:14px 32px}
   .stake{width:64px}
   .hero{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"s a" "v v";row-gap:10px}
-  .stake{grid-area:s}.alt{grid-area:a;width:100%;max-width:230px;justify-self:start}.verdict{grid-area:v}
+  .stake{grid-area:s}.altbox{grid-area:a;width:100%;max-width:240px;justify-self:start}.refpick{padding-left:0;flex-direction:column;align-items:stretch;gap:2px}.refpick select{width:100%}.verdict{grid-area:v}
   .bar{position:fixed;z-index:20;left:0;right:0;bottom:0;margin:0;background:var(--night);border-top:1px solid #22394c;
        padding:8px max(12px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
   .bar .brand{display:none}
@@ -222,7 +225,10 @@ footer a{display:inline-block;padding-block:8px}
     </div>
     <div class="hero">
       <svg class="stake" id="stake" viewBox="0 0 90 220" role="img" aria-label="Snow stake showing fresh snow"></svg>
-      <svg class="alt" id="alt" viewBox="0 0 300 220" role="img" aria-label="Resort elevations"></svg>
+      <div class="altbox">
+        <svg class="alt" id="alt" viewBox="0 0 300 220" role="img" aria-label="Resort elevations"></svg>
+        <label class="refpick">Compare with <select id="ref"></select></label>
+      </div>
       <div class="verdict" id="verdict" aria-live="polite"><span class="lead">Reading the forecast…</span><div class="title">&nbsp;</div><p>&nbsp;</p></div>
     </div>
   </div>
@@ -293,7 +299,7 @@ footer a{display:inline-block;padding-block:8px}
 {
 const RESORTS=[
   // French Alps
-  {n:"Chamonix",r:"French Alps",lat:45.9237,lon:6.8694,bot:1035,top:3842,cam:"https://www.skiresort.com/en/ski-resort/brevent-flegere-chamonix/webcams/"},
+  {n:"Chamonix",r:"French Alps",lat:45.9237,lon:6.8694,bot:1035,top:3275,note:"top: Grands Montets",cam:"https://www.skiresort.com/en/ski-resort/brevent-flegere-chamonix/webcams/"},
   {n:"Megève",r:"French Alps",lat:45.8567,lon:6.6175,bot:1113,top:2353,cam:"https://www.skiresort.com/en/ski-resort/megeve-saint-gervais/webcams/"},
   {n:"La Clusaz",r:"French Alps",lat:45.9047,lon:6.4236,bot:1100,top:2600,cam:"https://www.skiresort.com/en/ski-resort/la-clusaz-manigod/webcams/"},
   {n:"Flaine",r:"French Alps",lat:46.0058,lon:6.6900,bot:700,top:2500,cam:"https://www.skiresort.com/en/ski-resort/le-grand-massif-flaine-les-carroz-morillon-samoens-sixt/webcams/"},
@@ -522,24 +528,51 @@ function drawStake(v,kind){
 }
 
 // ---------- elevation diagram ----------
+const shortName=n=>{const s=n.replace(/\s*\(.*\)/,"");return s.length>14?s.split(/[ -]/)[0]:s};
 function freezeNow(){
   const d=data&&data.mid;if(!d||!d.hourly||!d.hourly.freezing_level_height)return null;
   const key=new Date(Date.now()+(d.utc_offset_seconds||0)*1000).toISOString().slice(0,13);
   const i=d.hourly.time.findIndex(t=>t.slice(0,13)===key);const v=i>=0?d.hourly.freezing_level_height[i]:null;
   return v==null?null:Math.round(v/50)*50;
 }
+// well-known summits to compare a resort with (metres)
+const PEAKS=[
+  ["Alps",[["Mont Blanc",4806],["Matterhorn",4478],["Eiger",3967],["Grossglockner",3798],["Zugspitze",2962],["Triglav",2864]]],
+  ["Pyrenees",[["Aneto",3404],["Vignemale",3298],["Pic du Midi de Bigorre",2877]]],
+  ["Caucasus",[["Elbrus",5642],["Shkhara",5193],["Kazbek",5054],["Ushba",4710]]],
+  ["World",[["Everest",8849],["Aconcagua",6961],["Denali",6190],["Kilimanjaro",5895],["Fuji",3776],["Yotei (Niseko)",1898]]]];
+// default reference: the highest other resort in the same region; for "Elsewhere" (a mixed group) and custom places, the highest anywhere
+function autoRef(p){
+  const others=RESORTS.filter(r=>r.n!==p.n),same=p.r&&p.r!=="Elsewhere"?others.filter(r=>r.r===p.r):[];
+  return (same.length?same:others).reduce((a,b)=>b.top>a.top?b:a);
+}
+function refFor(p){
+  const v=store.ref||"auto";
+  if(v.startsWith("peak:")){for(const [,l] of PEAKS)for(const [n,h] of l)if(n===v.slice(5))return {n,top:h,peak:true}}
+  if(v.startsWith("resort:")){const r=RESORTS.find(r=>r.n===v.slice(7));if(r&&r.n!==p.n)return r}
+  return autoRef(p);
+}
+function fillRefPick(){
+  const a=autoRef(place),cur=store.ref||"auto";
+  $("ref").innerHTML=`<option value="auto">Auto: ${esc(a.n)} (${a.top} m)</option>`+
+    PEAKS.map(([g,l])=>`<optgroup label="Peaks: ${g}">${l.map(([n,h])=>`<option value="peak:${esc(n)}">${esc(n)} (${h} m)</option>`).join("")}</optgroup>`).join("")+
+    Object.keys(REGION_COLOR).map(g=>`<optgroup label="Resorts: ${g}">${RESORTS.filter(r=>r.r===g&&r.n!==place.n).sort((x,y)=>y.top-x.top).map(r=>`<option value="resort:${esc(r.n)}">${esc(r.n)} (${r.top} m)</option>`).join("")}</optgroup>`).join("");
+  $("ref").value=[...$("ref").options].some(o=>o.value===cur)?cur:"auto";
+}
+$("ref").addEventListener("change",()=>{store.ref=$("ref").value;save();drawAlt()});
 function drawAlt(){
   const p=place,e=elevs(p);
-  const ref=RESORTS.filter(r=>r.n!==p.n).reduce((a,b)=>b.top>a.top?b:a);
+  fillRefPick();
+  const ref=refFor(p);
   const fz=freezeNow();
   const MAX=Math.max(4000,Math.ceil(Math.max(e.top,ref.top,fz||0)/1000)*1000),G=206,T=14;
   const y=h=>G-Math.max(0,h)/MAX*(G-T);
   const ticks=[];for(let h=0;h<=MAX;h+=1000)ticks.push(`<line x1="34" x2="300" y1="${y(h)}" y2="${y(h)}" stroke="#22394c" stroke-width="1"/><text x="30" y="${y(h)+4}" text-anchor="end" font-size="11" fill="#a6bccd">${h?h/1000+"k":"0"}</text>`);
   // reference: a ghost outline of the highest other resort
-  const rx=257,rw=42,rt=y(ref.top),rb=y(ref.bot);
+  const rx=257,rw=42,rt=y(ref.top),rb=ref.peak?G:y(ref.bot);
   const refSvg=`<path d="M${rx-rw} ${G} L${rx-10} ${rt+18} L${rx} ${rt} L${rx+12} ${rt+14} L${rx+rw} ${G}" fill="#a6bccd" fill-opacity=".08" stroke="#a6bccd" stroke-width="1.5" stroke-dasharray="4 3"/>
-    <line x1="${rx-rw*.7}" x2="${rx+rw*.7}" y1="${rb}" y2="${rb}" stroke="#a6bccd" stroke-width="1" stroke-dasharray="2 3"/>
-    <text x="${rx}" y="${rt-14}" text-anchor="middle" font-size="11" fill="#a6bccd">${esc(ref.n.replace(/\s*\(.*\)/,"").split(" ")[0])}</text><text x="${rx}" y="${rt-3}" text-anchor="middle" font-size="11" fill="#a6bccd" font-weight="600">${ref.top}</text>`;
+    ${ref.peak?"":`<line x1="${rx-rw*.7}" x2="${rx+rw*.7}" y1="${rb}" y2="${rb}" stroke="#a6bccd" stroke-width="1" stroke-dasharray="2 3"/>`}
+    <text x="${rx}" y="${rt-14}" text-anchor="middle" font-size="11" fill="#a6bccd">${esc(shortName(ref.n))}</text><text x="${rx}" y="${rt-3}" text-anchor="middle" font-size="11" fill="#a6bccd" font-weight="600">${ref.top}</text>`;
   // the resort: rock below the lowest lift, snow from there to the top
   const cx=95,cw=58,ct=y(e.top),cb=y(e.bot);
   const shape=`M${cx-cw} ${G} L${cx-22} ${ct+22} L${cx} ${ct} L${cx+18} ${ct+16} L${cx+cw} ${G}Z`;
@@ -558,7 +591,7 @@ function drawAlt(){
   const fzSvg=fz!=null?`<line x1="34" x2="300" y1="${y(fz)}" y2="${y(fz)}" stroke="#e7a614" stroke-width="1.5" stroke-dasharray="6 4"/>
     <text x="298" y="${y(fz)+(y(fz)>G-14?-5:14)}" text-anchor="end" font-size="11" fill="#e7a614" font-weight="600">0°C ${fz}</text>`:"";
   $("alt").innerHTML=ticks.join("")+refSvg+res+fzSvg+marks+`<line x1="34" x2="300" y1="${G}" y2="${G}" stroke="#31506b"/>`;
-  $("alt").setAttribute("aria-label",`${p.n}: base ${e.bot} m, mid ${e.mid} m, top ${e.top} m. For scale, ${ref.n} tops out at ${ref.top} m.${fz!=null?` Freezing level now ${fz} m.`:""}`);
+  $("alt").setAttribute("aria-label",`${p.n}: base ${e.bot} m, mid ${e.mid} m, top ${e.top} m. For scale, ${ref.n}${ref.peak?" summit":" tops out at"} ${ref.top} m.${fz!=null?` Freezing level now ${fz} m.`:""}`);
 }
 const pickLevel=el=>{const g=el.closest(".lv");if(g)document.querySelector(`#lvl [data-l=${g.dataset.l}]`).click()};
 $("alt").addEventListener("click",ev=>pickLevel(ev.target));
