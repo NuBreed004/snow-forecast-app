@@ -105,7 +105,12 @@ h1{font-size:2.75rem}
 .thumb .k{position:absolute;left:8px;top:8px;background:rgba(11,24,38,.78);color:#e8f1f8;font-size:.75rem;font-weight:600;padding:2px 8px;border-radius:999px;display:inline-flex;align-items:center;gap:5px}
 .thumb .k i{width:7px;height:7px;border-radius:50%;background:#ff5a4f;display:inline-block}
 .tile .t{padding:8px 10px 10px;font-size:.875rem;font-weight:600;line-height:1.3}
-body.camview main,body.aboutview main{display:none}
+body.camview main,body.aboutview main,body.guideview main{display:none}
+body.guideview .place,body.guideview .hero{display:none}
+.vtabs{display:flex;margin-top:18px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel);max-width:420px}
+.vtabs button{flex:1;border:0;border-radius:0;background:transparent;color:var(--ink);font-weight:600;padding:0 10px;white-space:nowrap}
+.vtabs button[aria-pressed=true]{background:var(--snow);color:#fff}
+.vtabs+.sechead{margin-top:14px}
 body.aboutview .place,body.aboutview .hero{display:none}
 .btn.icon{padding:0;width:44px;min-width:44px;justify-content:center}
 .fav[aria-pressed=true]{color:#f5c542;border-color:#f5c542}.fav[aria-pressed=true] .ico{fill:currentColor}
@@ -224,7 +229,7 @@ tr.dh th:not(.rh) span{position:sticky;left:calc(var(--rhw,100px) + 10px);displa
 footer{display:none;padding-block:28px calc(28px + var(--dock,0px))}
 footer a{padding-block:12px}
 
-/* phone: controls move to a bottom dock within thumb reach */
+/* phone: controls stay pinned at the top (iOS Safari does not hold a bottom-fixed bar while its toolbar collapses) */
 @media(max-width:640px){
   h1{font-size:2.25rem}
   .verdict .title{font-size:2.5rem}
@@ -241,11 +246,15 @@ footer a{padding-block:12px}
   #zoom{width:100%}#zoom button{flex:1;padding:0 4px;min-width:0}
   .cs-pop{left:8px!important;width:calc(100vw - 16px)!important}
   .stake{grid-area:s}.alt{grid-area:a;width:100%;max-width:300px;justify-self:start}.refpick{padding-left:0}.verdict{grid-area:v}
-  .bar{position:fixed;z-index:20;left:0;right:0;bottom:0;margin:0;background:var(--night);border-top:1px solid #22394c;
-       padding:8px max(12px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+  .bar{position:fixed;z-index:20;left:0;right:0;top:0;margin:0;gap:8px;background:var(--night);border-bottom:1px solid #22394c;box-shadow:0 6px 16px -10px #0006;
+       padding:max(8px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 8px max(12px,env(safe-area-inset-left))}
   .bar .brand{display:none}
   .bar .seg{flex:1}.bar .seg button{flex:1;min-width:0;padding:0 6px}
-  :root{--dock:64px}
+  .bar .btn{padding:0 12px;gap:6px}
+  :root{--dock:calc(61px + env(safe-area-inset-top))}
+  header.top{padding-top:calc(var(--dock) + 4px)}
+  @media(max-width:379px){#info span{display:none}#info{width:44px;padding:0;justify-content:center}}
+  html{scroll-padding-top:calc(var(--dock) + 8px)}
   #pick .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"a" "m" "o"}
   #map{height:min(52dvh,380px)}
   th.rh{width:76px;font-size:.75rem;padding-inline:6px}
@@ -272,6 +281,7 @@ footer a{padding-block:12px}
   <symbol id="i-cam" viewBox="0 0 24 24"><rect x="3" y="6.5" width="13" height="11" rx="2"/><path d="m16 10.5 5-3v9l-5-3"/></symbol>
   <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 8h7M9 11.5h5"/></symbol>
   <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.2 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8Z"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
@@ -286,7 +296,7 @@ footer a{padding-block:12px}
         <button data-l="top" aria-pressed="true">Top</button><button data-l="mid" aria-pressed="false">Mid</button><button data-l="bot" aria-pressed="false">Base</button>
       </div>
       <button class="btn" id="open" aria-expanded="false" aria-controls="pick"><svg class="ico"><use href="#i-pin"/></svg><span>Resort</span></button>
-      <button class="btn icon" id="info" aria-label="About and data sources" title="About and data sources"><svg class="ico"><use href="#i-info"/></svg></button>
+      <button class="btn" id="info" aria-label="Mountain guide and about" title="Mountain guide and about"><svg class="ico"><use href="#i-book"/></svg><span>Guide</span></button>
     </div>
     <div class="place">
       <h1 id="pname">Val Thorens</h1>
@@ -363,7 +373,16 @@ footer a{padding-block:12px}
   <p id="status" role="status"></p>
 </main>
 
+<section id="guide" class="wrap" hidden aria-labelledby="guideh">
+  <div class="vtabs seg2" role="group" aria-label="Guide or about"><button data-v="guide" aria-pressed="true">Mountain guide</button><button data-v="about" aria-pressed="false">About the app</button></div>
+  <div class="sechead">
+    <div><h2 id="guideh">Mountain guide</h2></div>
+    <button class="ghost viewback"><svg class="ico"><use href="#i-left"/></svg>Forecast</button>
+  </div>
+  <div id="guidebody"><p class="note">Loading the guide…</p></div>
+</section>
 <section id="about" class="wrap" hidden aria-labelledby="abouth">
+  <div class="vtabs seg2" role="group" aria-label="Guide or about"><button data-v="guide" aria-pressed="false">Mountain guide</button><button data-v="about" aria-pressed="true">About the app</button></div>
   <div class="sechead">
     <div><h2 id="abouth">About Powder watch</h2><p>How to read the forecast, and where the data comes from.</p></div>
     <button class="ghost viewback"><svg class="ico"><use href="#i-left"/></svg>Forecast</button>
@@ -811,10 +830,11 @@ function setCamButton(p){
   }
 }
 function showView(){
-  const on=location.hash==="#cams"&&camsFor(place).length>0,about=location.hash==="#about";
+  const on=location.hash==="#cams"&&camsFor(place).length>0,about=location.hash==="#about",guide=location.hash==="#guide";
   if(location.hash==="#cams"&&!on)history.replaceState(null,"",location.pathname+location.search);
   $("cams").hidden=!on;document.body.classList.toggle("camview",on);
   $("about").hidden=!about;document.body.classList.toggle("aboutview",about);
+  $("guide").hidden=!guide;document.body.classList.toggle("guideview",guide);if(guide)loadGuide();
   if(on)renderCams();else if($("camframe").getAttribute("src")){const f=document.createElement("iframe");f.id="camframe";f.title="Webcam";$("camframe").replaceWith(f)}
 }
 const host=u=>new URL(u).hostname.replace(/^www\./,"");
@@ -843,12 +863,41 @@ $("tiles").addEventListener("click",ev=>{const b=ev.target.closest(".tile");if(!
 $("cam").addEventListener("click",ev=>{if(!camsFor(place).length)return;ev.preventDefault();
   openView("cams")});
 // in-app views (#cams, #about): Back, the browser's or ours, returns to the forecast
-function openView(v){if(location.hash!=="#"+v)history.pushState({view:1},"","#"+v);showView();
+function openView(v){if(!$("pick").hidden)closePick();if(location.hash!=="#"+v)history.pushState({view:1},"","#"+v);showView();
   v==="about"?scrollTo({top:0}):$(v).scrollIntoView({block:"start"})}
 function closeView(){if(history.state&&history.state.view)history.back();else{history.replaceState(null,"",location.pathname+location.search);showView()}scrollTo({top:0})}
 $("camback").addEventListener("click",closeView);
 document.querySelectorAll(".viewback").forEach(b=>b.addEventListener("click",closeView));
-$("info").addEventListener("click",()=>location.hash==="#about"?closeView():openView("about"));
+$("info").addEventListener("click",()=>location.hash==="#about"||location.hash==="#guide"?closeView():openView("guide"));
+document.querySelectorAll(".vtabs button").forEach(b=>b.addEventListener("click",()=>{const v=b.dataset.v;if(location.hash!=="#"+v){history.replaceState({view:1},"","#"+v);showView()}scrollTo({top:0})}));
+const GUIDE_V="1";let guideState=0;
+async function loadGuide(){
+  if(guideState)return;guideState=1;
+  try{const r=await fetch("guide.html?v="+GUIDE_V);if(!r.ok)throw new Error(r.status);$("guidebody").innerHTML=await r.text();wireGuide();guideState=2}
+  catch(e){guideState=0;$("guidebody").innerHTML='<p class="note">Could not load the guide. Check the connection and open it again.</p>'}
+}
+function wireGuide(){
+  const body=$("guidebody"),norm=t=>t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+  body.addEventListener("click",e=>{
+    const a=e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();
+    const el=document.getElementById(a.getAttribute("href").slice(1));if(!el)return;
+    if(body.classList.contains("filtering")){$("gq").value="";filter()}
+    el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
+    if(el.classList.contains("term")){body.querySelectorAll(".term.hit").forEach(t=>t.classList.remove("hit"));el.classList.add("hit");setTimeout(()=>el.classList.remove("hit"),2600)}
+  });
+  const terms=[...body.querySelectorAll(".term")].map(t=>[t,norm(t.dataset.k+" "+t.textContent)]);
+  function filter(){
+    const q=norm($("gq").value.trim());body.classList.toggle("filtering",!!q);let n=0;
+    for(const [t,k] of terms){const on=!q||k.includes(q);t.hidden=!on;if(on)n++}
+    body.querySelectorAll(".gsec").forEach(s=>s.hidden=!!q&&!s.querySelector(".term:not([hidden])"));
+    body.querySelectorAll(".terms").forEach(g=>g.hidden=!!q&&!g.querySelector(".term:not([hidden])"));
+    $("gempty").hidden=!q||n>0;
+  }
+  $("gq").addEventListener("input",filter);
+  const nav=[...body.querySelectorAll(".gnav a")];
+  const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){nav.forEach(a=>a.setAttribute("aria-current",a.dataset.s===x.target.id.slice(2)));const c=nav.find(a=>a.dataset.s===x.target.id.slice(2));if(c){const n=c.parentElement;n.scrollTo({left:c.offsetLeft-n.clientWidth/2+c.offsetWidth/2})}}},{rootMargin:"-30% 0px -60% 0px"});
+  body.querySelectorAll(".gsec").forEach(s=>io.observe(s));
+}
 addEventListener("popstate",showView);addEventListener("hashchange",showView);
 
 // ---------- picker ----------
@@ -1040,15 +1089,15 @@ function enhanceSelect(sel){
       else if(t<list.scrollTop)list.scrollTop=t-4;else if(b>list.scrollTop+list.clientHeight)list.scrollTop=b-list.clientHeight+4};
     const choose=i=>{const o=opts[i];if(!o)return;const changed=!o.selected;sel.value=o.value;closeSelect();btn.focus({preventScroll:true});
       if(changed)sel.dispatchEvent(new Event("change",{bubbles:true}))};
-    // position: below the button, or above when there is more room there (the phone dock covers the bottom)
+    // position: below the button, or above when there is more room there (the phone bar covers the top)
     const vv=window.visualViewport;
     const place=()=>{
       if(sheet){// pinned to the part of the screen the keyboard leaves visible
         const top=vv?vv.offsetTop:0,h=vv?vv.height:innerHeight,w=vv?vv.width:document.documentElement.clientWidth;
         pop.style.left="8px";pop.style.width=(w-16)+"px";pop.style.bottom="";pop.style.top=(top+8)+"px";
         pop.style.height=pop.style.maxHeight=Math.max(200,h-16)+"px";return}
-      const r=btn.getBoundingClientRect(),dock=parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--dock"))||0;
-      const vw=document.documentElement.clientWidth,below=innerHeight-dock-r.bottom-8,above=r.top-8;
+      const r=btn.getBoundingClientRect(),bar=$("bar").getBoundingClientRect(),dock=getComputedStyle($("bar")).position==="fixed"?bar.bottom:0;
+      const vw=document.documentElement.clientWidth,below=innerHeight-r.bottom-8,above=r.top-dock-8;
       const up=below<280&&above>below,h=Math.min(440,Math.max(160,up?above:below));
       const w=Math.min(vw-16,Math.max(r.width,260));
       pop.style.width=w+"px";pop.style.left=Math.max(8,Math.min(r.left,vw-w-8))+"px";pop.style.maxHeight=h+"px";
