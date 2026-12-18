@@ -56,6 +56,31 @@ h1{font-size:2.75rem}
 .elev b{color:#fff;font-weight:600}
 .cam{color:#e8f1f8;text-decoration:none;min-height:44px;border-radius:10px}
 .cam:hover{background:#1a3854}
+.cam .n{font-size:.8125rem;color:var(--nmute);font-weight:600}
+
+/* webcams view */
+#cams{padding-bottom:8px}
+.ghost{background:var(--panel);color:var(--ink);border:1px solid var(--line);padding:0 14px;display:inline-flex;align-items:center;gap:6px}
+.ghost:hover{border-color:var(--mute)}
+.viewer{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel)}
+.screen{position:relative;aspect-ratio:16/9;max-height:72dvh;width:100%;background:#0b1826}
+.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.screen .wait{position:absolute;inset:0;display:grid;place-items:center;color:var(--nmute);font-size:.875rem}
+.viewer figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 14px;padding:8px 12px;font-size:.875rem}
+.viewer figcaption b{font-weight:600}
+.viewer figcaption span{color:var(--mute)}
+.viewer figcaption a{color:var(--snow);display:inline-flex;align-items:center;gap:4px;min-height:44px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:10px;margin-top:12px}
+.tile{display:flex;flex-direction:column;text-align:left;padding:0;overflow:hidden;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:12px}
+.tile:hover{border-color:var(--mute)}
+.tile[aria-pressed=true]{border-color:var(--snow);box-shadow:0 0 0 2px var(--snow)}
+.thumb{aspect-ratio:16/9;width:100%;background:linear-gradient(180deg,#2b5278 0%,#9fc2df 62%,#e8f1f8 100%);position:relative;overflow:hidden;display:block}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb svg.m{position:absolute;inset:auto 0 0 0;width:100%;height:62%}
+.thumb .k{position:absolute;left:8px;top:8px;background:rgba(11,24,38,.78);color:#e8f1f8;font-size:.75rem;font-weight:600;padding:2px 8px;border-radius:999px;display:inline-flex;align-items:center;gap:5px}
+.thumb .k i{width:7px;height:7px;border-radius:50%;background:#ff5a4f;display:inline-block}
+.tile .t{padding:8px 10px 10px;font-size:.875rem;font-weight:600;line-height:1.3}
+body.camview main{display:none}
 
 /* hero */
 .hero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:end;padding-block:18px 36px}
@@ -153,6 +178,8 @@ footer a{display:inline-block;padding-block:8px}
   th.rh{width:76px;font-size:.75rem;padding-inline:6px}
   :root{--rhw:76px}
   th,td{padding:7px 6px}
+  .tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .screen{aspect-ratio:4/3}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -222,6 +249,19 @@ footer a{display:inline-block;padding-block:8px}
       <p class="note" style="margin:0">Tap a dot to choose a resort. Tap anywhere else and press “Forecast here” to look up the lifts at that spot.</p>
     </div>
   </div>
+</section>
+
+<section id="cams" class="wrap" hidden aria-labelledby="camh">
+  <div class="sechead">
+    <div><h2 id="camh">Webcams</h2><p id="camsub"></p></div>
+    <button class="ghost" id="camback"><svg class="ico"><use href="#i-left"/></svg>Forecast</button>
+  </div>
+  <figure class="viewer">
+    <div class="screen"><span class="wait">Loading camera…</span><iframe id="camframe" title="Webcam"></iframe></div>
+    <figcaption><div><b id="camcap"></b> <span id="camby"></span></div><a id="camsrc" target="_blank" rel="noopener"></a></figcaption>
+  </figure>
+  <div class="tiles" id="tiles" role="group" aria-label="Cameras"></div>
+  <p class="note" id="camnote"></p>
 </section>
 
 <main class="wrap">
@@ -301,6 +341,43 @@ const RESORTS=[
   {n:"Niseko",r:"Elsewhere",lat:42.8625,lon:140.6987,bot:240,top:1308,cam:"https://www.skiresort.com/en/ski-resort/niseko-united-annupuri-grand-hirafu-hanazono-niseko-village/webcams/"},
   {n:"Whistler Blackcomb",r:"Elsewhere",lat:50.1163,lon:-122.9574,bot:675,top:2284,cam:"https://www.skiresort.com/en/ski-resort/whistler-blackcomb/webcams/"}
 ];
+const CAMS={
+"Chamonix":[{"t":"Aiguille du Midi 3842 m","src":"https://www.skaping.com/chamonix/aiguille-du-midi","k":"skaping"},{"t":"Brévent 2525 m","src":"https://www.skaping.com/chamonix/brevent","k":"skaping"},{"t":"Flégère Index 2396 m","src":"https://www.skaping.com/chamonix/flegere","k":"skaping"},{"t":"Balme – Charamillon","src":"https://www.skaping.com/chamonix/balme/charamillon","k":"skaping"},{"t":"Montenvers – Mer de Glace","src":"https://www.skaping.com/chamonix/montenvers","k":"skaping"},{"t":"Chamonix town 1050 m","src":"https://www.skaping.com/chamonix-mont-blanc","k":"skaping"}],
+"Megève":[{"t":"Côte 2000","src":"https://www.skaping.com/megeve/cote-2000","k":"skaping"},{"t":"Mont d'Arbois","src":"https://www.skaping.com/megeve/mont-d-arbois","k":"skaping"},{"t":"Jaillet summit","src":"https://www.skaping.com/jaillet/sommet","k":"skaping"},{"t":"Rochebrune","src":"https://www.skaping.com/megeve/rochebrune","k":"skaping"},{"t":"Alpette","src":"https://www.skaping.com/megeve/alpette","k":"skaping"},{"t":"Village square","src":"https://www.skaping.com/megeve/village","k":"skaping"}],
+"La Clusaz":[{"t":"Col de Balme","src":"https://app.webcam-hd.com/la-clusaz/col-de-balme","k":"other","page":"https://www.laclusaz.com/webcams/"},{"t":"Massif de l'Etale","src":"https://app.webcam-hd.com/la-clusaz/massif-etale","k":"other","page":"https://www.laclusaz.com/webcams/"},{"t":"Beauregard","src":"https://app.webcam-hd.com/la-clusaz/beauregard","k":"other","page":"https://www.laclusaz.com/webcams/"},{"t":"Crêt du Loup","src":"https://app.webcam-hd.com/la-clusaz/cret-du-loup","k":"other","page":"https://www.laclusaz.com/webcams/"},{"t":"Snow park","src":"https://app.webcam-hd.com/la-clusaz/snow-park","k":"other","page":"https://www.laclusaz.com/webcams/"},{"t":"Village square","src":"https://app.webcam-hd.com/la-clusaz/place-du-village","k":"other","page":"https://www.laclusaz.com/webcams/"}],
+"Flaine":[{"t":"Grandes Platières 2480 m","src":"https://app.webcam-hd.com/grand-massif/grand-massif_flaine-grandes-platieres","k":"other","page":"https://www.flaine.com/webcams/"},{"t":"Tête des Saix","src":"https://www.skaping.com/tete-des-saix","k":"skaping"},{"t":"Désert Blanc chairlift","src":"https://app.webcam-hd.com/grand-massif/flaine-tsd6-desert-blanc-g2","k":"other","page":"https://www.flaine.com/webcams/"},{"t":"Le Véret","src":"https://www.skaping.com/flaine/veret","k":"skaping"},{"t":"Aup de Véran","src":"https://app.webcam-hd.com/grand-massif/aup-de-veran","k":"other","page":"https://www.flaine.com/webcams/"},{"t":"Flaine 1600","src":"https://app.webcam-hd.com/grand-massif/grand-massif_flaine-1600","k":"other","page":"https://www.flaine.com/webcams/"}],
+"Les Gets":[{"t":"Portes du Soleil panorama","src":"https://portesdusoleil.roundshot.com/","k":"roundshot"},{"t":"Mont Chéry summit","src":"https://app.webcam-hd.com/lesgets/les_gets_sommet-chery","k":"other","page":"https://www.lesgets.com/webcams/"},{"t":"Les Gets (Skaping)","src":"https://www.skaping.com/portes-du-soleil/les-gets","k":"skaping"},{"t":"Chavannes plateau","src":"https://app.webcam-hd.com/lesgets/plateau-des-chavannes","k":"other","page":"https://www.lesgets.com/webcams/"},{"t":"Snow front panorama","src":"https://app.webcam-hd.com/lesgets/front-de-neige-panoramique","k":"other","page":"https://www.lesgets.com/webcams/"}],
+"Morzine":[{"t":"Portes du Soleil panorama 2133 m","src":"https://portesdusoleil.roundshot.com/","k":"roundshot"},{"t":"Chamossière 2000 m","src":"https://www.skaping.com/morzine/chamossiere","k":"skaping"},{"t":"Super-Morzine 1740 m","src":"https://app.webcam-hd.com/avoriaz/zore","k":"other","page":"https://en.morzine-avoriaz.com/your-stay/practice/webcams/"},{"t":"Pléney summit 1550 m","src":"https://www.skaping.com/morzine/pleney","k":"skaping"},{"t":"Morzine village 1000 m","src":"https://www.skaping.com/morzine/office-de-tourisme","k":"skaping"}],
+"Avoriaz":[{"t":"Portes du Soleil panorama 2133 m","src":"https://portesdusoleil.roundshot.com/","k":"roundshot"},{"t":"Le Fornet 2297 m","src":"https://www.skaping.com/avoriaz/fornet","k":"skaping"},{"t":"Arare","src":"https://www.skaping.com/portes-du-soleil/avoriaz/arare","k":"skaping"},{"t":"Avoriaz pistes","src":"https://www.skaping.com/avoriaz/pistes","k":"skaping"},{"t":"Avoriaz resort","src":"https://www.skaping.com/avoriaz/station","k":"skaping"},{"t":"Zore (Super-Morzine)","src":"https://app.webcam-hd.com/avoriaz/zore","k":"other","page":"https://en.morzine-avoriaz.com/webcam/fornet-2297m/"}],
+"Val d'Isère":[{"t":"Bellevarde 2688 m (panorama)","src":"https://valdisere.roundshot.com/bellevarde/","k":"roundshot"},{"t":"Solaise","src":"https://www.skaping.com/valdisere/solaise","k":"skaping"},{"t":"Le Fornet","src":"https://www.skaping.com/valdisere/fornet","k":"skaping"},{"t":"Borsat","src":"https://www.skaping.com/valdisere/borsat","k":"skaping"},{"t":"La Daille","src":"https://www.skaping.com/valdisere/la-daille","k":"skaping"},{"t":"Snow front (panorama)","src":"https://valdisere.roundshot.com/","k":"roundshot"}],
+"Tignes":[{"t":"Grande Motte glacier (panorama)","src":"https://tignes.roundshot.com/grande-motte/","k":"roundshot"},{"t":"Tovière (panorama)","src":"https://tignes.roundshot.com/toviere/","k":"roundshot"},{"t":"Tignes Le Lac (panorama)","src":"https://tignes.roundshot.com/lac/","k":"roundshot"},{"t":"Val Claret (panorama)","src":"https://tignes.roundshot.com/val-claret/","k":"roundshot"},{"t":"Tignes 1800 (panorama)","src":"https://tignes.roundshot.com/1800/","k":"roundshot"},{"t":"Snowpark (panorama)","src":"https://tignes.roundshot.com/snowpark/","k":"roundshot"}],
+"Les Arcs":[{"t":"Aiguille Rouge 3226 m","src":"https://app.webcam-hd.com/lesarcs/aiguille-rouge","k":"other","page":"https://www.lesarcs.com/en/webcams"},{"t":"Varet 2730 m","src":"https://app.webcam-hd.com/lesarcs/varet","k":"other","page":"https://www.lesarcs.com/en/webcams"}],
+"La Plagne":[{"t":"Roche de Mio 2700 m","src":"https://app.webcam-hd.com/webcam-station-la-plagne/roche-de-mio","k":"other","page":"https://en.la-plagne.com/discover/ski-area/webcams/roche-de-mio"},{"t":"Grande Rochette 2500 m","src":"https://app.webcam-hd.com/webcam-station-la-plagne/grande-rochette","k":"other","page":"https://en.la-plagne.com/discover/ski-area/webcams/roche-de-mio"},{"t":"Montalbert – Fornelet","src":"https://app.webcam-hd.com/webcam-station-la-plagne/webcam-montalbert-fornelet","k":"other","page":"https://en.la-plagne.com/discover/ski-area/webcams/roche-de-mio"},{"t":"Champagny – La Rossa","src":"https://app.webcam-hd.com/webcam-station-la-plagne/champagny-la-rossa","k":"other","page":"https://en.la-plagne.com/discover/ski-area/webcams/roche-de-mio"},{"t":"Plagne Colorado","src":"https://app.webcam-hd.com/webcam-station-la-plagne/colorado","k":"other","page":"https://en.la-plagne.com/discover/ski-area/webcams/roche-de-mio"}],
+"La Rosière":[{"t":"Mont Valaisan","src":"https://app.webcam-hd.com/la-rosiere/mont-valaisan","k":"other","page":"https://www.larosiere.net/webcams/"},{"t":"Traversette","src":"https://app.webcam-hd.com/la-rosiere/traversette","k":"other","page":"https://www.larosiere.net/webcams/"},{"t":"Plan du Repos","src":"https://app.webcam-hd.com/la-rosiere/plan-du-repos","k":"other","page":"https://www.larosiere.net/webcams/"},{"t":"Maison du ski","src":"https://app.webcam-hd.com/la-rosiere/maison-du-ski","k":"other","page":"https://www.larosiere.net/webcams/"},{"t":"Golf","src":"https://app.webcam-hd.com/la-rosiere/golf","k":"other","page":"https://www.larosiere.net/webcams/"}],
+"Sainte-Foy-Tarentaise":[{"t":"Aiguille summit","src":"https://app.webcam-hd.com/ste-foy-tarentaise/sommet-aiguille","k":"other","page":"https://www.saintefoy-tarentaise.com/webcams"},{"t":"Marquise chairlift","src":"https://app.webcam-hd.com/ste-foy-tarentaise/ts-de-la-marquise","k":"other","page":"https://www.saintefoy-tarentaise.com/webcams"},{"t":"Plan Bois","src":"https://app.webcam-hd.com/ste-foy-tarentaise/plan-bois","k":"other","page":"https://www.saintefoy-tarentaise.com/webcams"},{"t":"Snow front","src":"https://app.webcam-hd.com/ste-foy-tarentaise/front-de-neige","k":"other","page":"https://www.saintefoy-tarentaise.com/webcams"}],
+"Courchevel":[{"t":"Saulire 2700 m","src":"https://www.skaping.com/courchevel/saulire","k":"skaping"},{"t":"Col de la Loze 2304 m","src":"https://app.webcam-hd.com/courchevel-meribel/courchevel-meribel_col-de-la-loze","k":"other","page":"https://www.courchevel.com/fr/livecams/webcam/"},{"t":"Le Signal","src":"https://www.skaping.com/courchevel/le-signal","k":"skaping"},{"t":"Les Chenus","src":"https://www.skaping.com/courchevel/chenus","k":"skaping"},{"t":"La Croisette (Courchevel 1850)","src":"https://www.skaping.com/courchevel/la-croisette","k":"skaping"},{"t":"La Tania – Bouc Blanc","src":"https://www.skaping.com/courchevel/bouc-blanc","k":"skaping"}],
+"Méribel":[{"t":"Mont Vallon 2952 m","src":"https://www.skaping.com/meribel/mont-vallon","k":"skaping"},{"t":"Tougnète summit 2434 m","src":"https://app.webcam-hd.com/meribel/meribel_tougnete","k":"other","page":"https://www.meribel.net/informations-pratiques/webcams/"},{"t":"Roc de Fer 2290 m","src":"https://www.skaping.com/meribel/roc-de-fer","k":"skaping"},{"t":"Saulire side 2117 m","src":"https://app.webcam-hd.com/meribel/meribel_versant-saulire","k":"other","page":"https://www.meribel.net/informations-pratiques/webcams/"},{"t":"Méribel-Mottaret 1750 m","src":"https://app.webcam-hd.com/meribel/meribel-mottaret_front-de-neige","k":"other","page":"https://www.meribel.net/informations-pratiques/webcams/"},{"t":"Chaudanne – Méribel centre 1450 m","src":"https://app.webcam-hd.com/meribel/meribel_chaudanne","k":"other","page":"https://www.meribel.net/informations-pratiques/webcams/"}],
+"Les Menuires":[{"t":"Roc des 3 Marches (panorama)","src":"https://lesmenuires.roundshot.com/","k":"roundshot"},{"t":"Mont de la Chambre (panorama)","src":"https://lesmenuires.roundshot.com/montdelachambre/","k":"roundshot"},{"t":"La Masse","src":"https://www.skaping.com/les-menuires/la-masse","k":"skaping"},{"t":"La Croisette","src":"https://www.skaping.com/lesmenuires/croisette","k":"skaping"},{"t":"Les Bruyères","src":"https://www.skaping.com/les-menuires/bruyeres/photo","k":"skaping"},{"t":"Saint-Martin-de-Belleville","src":"https://www.skaping.com/saintmartindebelleville/village","k":"skaping"}],
+"Val Thorens":[{"t":"Cime Caron 3200 m","src":"https://www.skaping.com/val-thorens/cime-caron","k":"skaping"},{"t":"3 Vallées viewpoint","src":"https://www.skaping.com/valthorens/3vallees","k":"skaping"},{"t":"Orelle summit (Plan Bouchet)","src":"https://app.webcam-hd.com/orelle/sommet-orelle","k":"other","page":"https://www.valthorens.com/webcams/"},{"t":"Funitel Thorens","src":"https://www.skaping.com/valthorens/funitelthorens","k":"skaping"},{"t":"Resort (Rond-point des pistes)","src":"https://www.skaping.com/valthorens/station","k":"skaping"}],
+"Valmorel":[{"t":"Col du Mottet","src":"https://www.skaping.com/valmorel/col-du-mottet","k":"skaping"},{"t":"Lanchettes summit","src":"https://app.webcam-hd.com/valmorel/lanchettes","k":"other","page":"https://www.valmorel.com/webcams/"},{"t":"Combelouvière summit","src":"https://app.webcam-hd.com/valmorel/sommet-combelouviere","k":"other","page":"https://www.valmorel.com/webcams/"},{"t":"Planchamp","src":"https://www.skaping.com/valmorel/planchamp","k":"skaping"},{"t":"Valmorel village","src":"https://app.webcam-hd.com/valmorel/village","k":"other","page":"https://www.valmorel.com/webcams/"}],
+"Alpe d'Huez":[{"t":"Pic Blanc 3330 m","src":"https://www.skaping.com/alpedhuez/pic-blanc","k":"skaping"},{"t":"3060 m","src":"https://www.skaping.com/alpedhuez/3060m","k":"skaping"},{"t":"2700 m","src":"https://www.skaping.com/alpedhuez/2700m","k":"skaping"},{"t":"2100 m","src":"https://www.skaping.com/alpedhuez/2100m","k":"skaping"},{"t":"Le Signal","src":"https://www.skaping.com/alpedhuez/lesignal","k":"skaping"}],
+"Les Deux Alpes":[{"t":"Glacier 3400 m","src":"https://www.skaping.com/les2alpes/3400m","k":"skaping"},{"t":"3200 m","src":"https://www.skaping.com/les2alpes/3200m","k":"skaping"},{"t":"2600 m","src":"https://www.skaping.com/les2alpes/2600m","k":"skaping"},{"t":"La Fée","src":"https://www.skaping.com/les2alpes/la-fee","k":"skaping"},{"t":"Super Diable","src":"https://www.skaping.com/les2alpes/super-diable","k":"skaping"},{"t":"Bellecombe","src":"https://www.skaping.com/les2alpes/bellecombe","k":"skaping"}],
+"Serre Chevalier":[{"t":"Ratier (panorama)","src":"https://serrechevalier.roundshot.com/ratier/","k":"roundshot"},{"t":"Prorel","src":"https://www.skaping.com/serre-chevalier/prorel","k":"skaping"},{"t":"Cucumelle","src":"https://www.skaping.com/serre-chevalier/cucumelle","k":"skaping"},{"t":"Le Monêtier","src":"https://www.skaping.com/serrechevalier/monetier","k":"skaping"},{"t":"Saint-Chaffrey","src":"https://www.skaping.com/serre-chevalier/saint-chaffrey","k":"skaping"},{"t":"Briançon","src":"https://www.skaping.com/serre-chevalier/briancon","k":"skaping"}],
+"Montgenèvre":[{"t":"Gondrans summit","src":"https://app.webcam-hd.com/montgenevre/sommet-des-gondrans","k":"other","page":"https://montgenevre.com/hiver/en-direct/webcams-montgenevre"},{"t":"Serre Thibaud","src":"https://app.webcam-hd.com/montgenevre/serre-thibaud","k":"other","page":"https://montgenevre.com/hiver/en-direct/webcams-montgenevre"},{"t":"Aigle chairlift","src":"https://app.webcam-hd.com/montgenevre/ts-aigle","k":"other","page":"https://montgenevre.com/hiver/en-direct/webcams-montgenevre"},{"t":"Brousset chairlift","src":"https://app.webcam-hd.com/montgenevre/ts-brousset","k":"other","page":"https://montgenevre.com/hiver/en-direct/webcams-montgenevre"},{"t":"Snow front","src":"https://app.webcam-hd.com/montgenevre/front-de-neige","k":"other","page":"https://montgenevre.com/hiver/en-direct/webcams-montgenevre"},{"t":"Church / village","src":"https://app.webcam-hd.com/montgenevre/eglise","k":"other","page":"https://montgenevre.com/hiver/en-direct/webcams-montgenevre"}],
+"La Pierre Saint-Martin":[{"t":"Pic d'Arlas","src":"https://www.vision-environnement.com/live/player/psm-p0.php","k":"other","page":"https://www.lapierrestmartin.com/en-live/webcam/"},{"t":"Snow front","src":"https://www.vision-environnement.com/live/player/psm-fn0.php","k":"other","page":"https://www.lapierrestmartin.com/en-live/webcam/"},{"t":"Palombière","src":"https://www.vision-environnement.com/live/player/psm-palombiere0.php","k":"other","page":"https://www.lapierrestmartin.com/en-live/webcam/"},{"t":"Camera 1","src":"https://www.vision-environnement.com/live/player/psm-ha0.php","k":"other","page":"https://www.lapierrestmartin.com/en-live/webcam/"},{"t":"Camera 2","src":"https://www.vision-environnement.com/live/player/psm-en0.php","k":"other","page":"https://www.lapierrestmartin.com/en-live/webcam/"},{"t":"Airbag","src":"https://www.vision-environnement.com/live/player/lpsm-airbag0.php","k":"other","page":"https://www.lapierrestmartin.com/en-live/webcam/"}],
+"Gourette":[{"t":"Cirque de Gourette","src":"https://www.vision-environnement.com/live/player/gourette-cirque0.php","k":"other","page":"https://www.gourette.com/en/infos-pratiques/nos-webcams/"},{"t":"Camera 1","src":"https://www.vision-environnement.com/live/player/gourette30.php","k":"other","page":"https://www.gourette.com/en/infos-pratiques/nos-webcams/"},{"t":"Camera 2","src":"https://www.vision-environnement.com/live/player/gourette40.php","k":"other","page":"https://www.gourette.com/en/infos-pratiques/nos-webcams/"},{"t":"Camera 3","src":"https://www.vision-environnement.com/live/player/gourette50.php","k":"other","page":"https://www.gourette.com/en/infos-pratiques/nos-webcams/"}],
+"Cauterets":[{"t":"Cirque du Lys panorama","src":"https://www.skaping.com/cauterets/cirque-du-lys/panorama","k":"skaping"},{"t":"Les Crêtes panorama","src":"https://www.skaping.com/cauterets/les-cretes/panoramique","k":"skaping"},{"t":"Puntas","src":"https://www.skaping.com/cauterets/puntas/video","k":"skaping"},{"t":"Pont d'Espagne","src":"https://www.skaping.com/cauterets/pontdespagne/video","k":"skaping"},{"t":"Cauterets village","src":"https://www.skaping.com/cauterets/village/casino","k":"skaping"}],
+"Luz Ardiden":[{"t":"Aulian summit","src":"https://www.skaping.com/luz-ardiden/sommet-aulian","k":"skaping"},{"t":"Caperette","src":"https://www.skaping.com/luz-ardiden/caperette","k":"skaping"},{"t":"Aulian","src":"https://www.skaping.com/luz-ardiden/aulian","k":"skaping"},{"t":"Pourtère","src":"https://www.skaping.com/luz-ardiden/pourtere","k":"skaping"},{"t":"Snowpark","src":"https://www.skaping.com/luz-ardiden/snowpark","k":"skaping"}],
+"Grand Tourmalet (La Mongie)":[{"t":"Col du Tourmalet","src":"https://www.skaping.com/grandtourmalet/coldutourmalet","k":"skaping"},{"t":"La Mongie – Tourmalet","src":"https://www.skaping.com/grandtourmalet/lamongietourmalet","k":"skaping"},{"t":"Barèges – Tourmalet","src":"https://www.skaping.com/grandtourmalet/baregestourmalet","k":"skaping"},{"t":"La Mongie 4 Termes","src":"https://www.skaping.com/grandtourmalet/lamongie4termes","k":"skaping"},{"t":"Liaison","src":"https://www.skaping.com/grandtourmalet/liaison","k":"skaping"},{"t":"La Mongie village","src":"https://www.skaping.com/grandtourmalet/lamongievillage","k":"skaping"}],
+"Piau-Engaly":[{"t":"Piau-Engaly 2200 m","src":"https://pv.viewsurf.com/448/Piau-Engaly-2200m","k":"other","page":"https://www.n-py.com/fr/piau-engaly"}],
+"Saint-Lary-Soulan":[{"t":"Soum de Matte","src":"https://www.vision-environnement.com/live/player/saintlary0.php","k":"other","page":"https://www.saintlary.com/winter/live/webcams/"},{"t":"Haut Tourette","src":"https://www.skaping.com/saint-lary/tourette","k":"skaping"},{"t":"Soumaye","src":"https://www.skaping.com/saint-lary/soumaye","k":"skaping"},{"t":"Bouleaux","src":"https://www.skaping.com/saint-lary/bouleaux/panoramique","k":"skaping"},{"t":"Pla d'Adet","src":"https://www.skaping.com/saint-lary/pla-d-adet","k":"skaping"},{"t":"Saint-Lary village","src":"https://www.skaping.com/saint-lary/village","k":"skaping"}],
+"Peyragudes":[{"t":"Cap de Pales","src":"https://www.skaping.com/peyragudes/cap-de-pales","k":"skaping"},{"t":"Col de la Flamme","src":"https://www.skaping.com/peyragudes/col-de-la-flamme","k":"skaping"},{"t":"Belvédère","src":"https://www.skaping.com/peyragudes/belvedere","k":"skaping"},{"t":"Serre Doumenge","src":"https://www.skaping.com/peyragudes/serre-doumenge","k":"skaping"},{"t":"Les Agudes","src":"https://www.skaping.com/peyragudes/les-agudes","k":"skaping"},{"t":"Peyresourde","src":"https://www.skaping.com/peyragudes/peyresourde","k":"skaping"}],
+"Les Angles":[{"t":"Panoramic view","src":"https://pv.viewsurf.com/668/Les-Angles-vue-panoramique","k":"other","page":"https://lesangles.com/webcam/"},{"t":"Plateau de Bigorre","src":"https://pv.viewsurf.com/2590/Les-Angles-Plateau-de-Bigorre","k":"other","page":"https://lesangles.com/webcam/"},{"t":"Base of resort","src":"https://pv.viewsurf.com/2586/Les-Angles-Bas-de-station","k":"other","page":"https://lesangles.com/webcam/"},{"t":"View from base","src":"https://pv.viewsurf.com/1734/Les-Angles-vue-du-bas-de-la-station","k":"other","page":"https://lesangles.com/webcam/"}],
+"Flachau":[{"t":"Camera 1","src":"https://webtv.feratel.com/webtv/?design=v5&pg=27045292-DE25-4BE7-BB1F-CAF56313A182&cam=5270","k":"feratel"},{"t":"Camera 2","src":"https://webtv.feratel.com/webtv/?design=v5&pg=27045292-DE25-4BE7-BB1F-CAF56313A182&cam=5216","k":"feratel"}],
+"Krvavec":[{"t":"Camera 1","src":"https://www.whatsupcams.com/wgt/si_krvavec7","k":"other","page":"https://www.rtc-krvavec.si/krvavec-live"},{"t":"Camera 2","src":"https://www.whatsupcams.com/wgt/si_krvavec2","k":"other","page":"https://www.rtc-krvavec.si/krvavec-live"},{"t":"Camera 3","src":"https://www.whatsupcams.com/wgt/si_krvavec3","k":"other","page":"https://www.rtc-krvavec.si/krvavec-live"},{"t":"Camera 4","src":"https://www.whatsupcams.com/wgt/si_krvavec6","k":"other","page":"https://www.rtc-krvavec.si/krvavec-live"},{"t":"Camera 5","src":"https://www.whatsupcams.com/wgt/si_krvavec9","k":"other","page":"https://www.rtc-krvavec.si/krvavec-live"}],
+"Zermatt":[{"t":"Matterhorn Glacier Paradise 3883 m (panorama)","src":"https://zermatt.roundshot.com/glacierparadise/","k":"roundshot"},{"t":"Schönegg (panorama)","src":"https://zermatt.roundshot.com/schonegg/","k":"roundshot"},{"t":"Zermatterhof (panorama)","src":"https://zermatt.roundshot.com/zermatterhof/","k":"roundshot"}],
+"St. Anton am Arlberg":[{"t":"St. Anton","src":"https://www.foto-webcam.eu/webcam/st-anton/?frame=1","k":"other","page":"https://www.stantonamarlberg.com/en/webcams"},{"t":"EWA","src":"https://www.foto-webcam.eu/webcam/ewa/?frame=1","k":"other","page":"https://www.stantonamarlberg.com/en/webcams"}],
+};
 const REGION_COLOR={"French Alps":"#2f7fd8","French Pyrenees":"#d0532f","Georgia":"#0b7d72","Austria & Slovenia":"#8a6d1f","Elsewhere":"#7a8a99"};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -513,10 +590,7 @@ async function load(){
   $("pname").textContent=p.n;
   $("pelev").innerHTML=["top","mid","bot"].map(k=>`<span>${LV[k]} <b>${e[k]} m</b></span>`).join("")+`<span>${esc(p.note||"resort lift range")}</span>`;
   if(!data)$("days").innerHTML='<div class="day skel"></div>'.repeat(6);
-  const cam=$("cam"),q=p.n;cam.hidden=!p.cam&&/^Point /.test(p.n);
-  cam.href=p.cam||`https://www.google.com/search?q=${encodeURIComponent(q+" ski webcam live")}`;
-  cam.querySelector("span").textContent=p.cam?"Webcams":"Find webcams";
-  cam.title=p.cam?`Live webcams on ${new URL(p.cam).hostname.replace(/^www\./,"")}`:"No webcam page known for this resort: search the web";
+  setCamButton(p);showView();
   try{
     const res=await Promise.all(["top","mid","bot"].map(k=>getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${p.lat}&longitude=${p.lon}&elevation=${e[k]}&hourly=${VARS}&models=${model}&forecast_days=${days}&past_days=1&timezone=auto`)));
     if(id!==reqId)return;
@@ -534,6 +608,56 @@ async function load(){
   }
 }
 
+// ---------- webcams ----------
+const KIND={skaping:"Skaping",roundshot:"Roundshot",panomax:"Panomax",youtube:"YouTube",camstreamer:"CamStreamer",feratel:"feratel",other:""};
+const camsFor=p=>CAMS[p.n]||[];
+let camSel=0;
+function setCamButton(p){
+  const cam=$("cam"),list=camsFor(p);cam.hidden=!list.length&&!p.cam&&/^Point /.test(p.n);
+  if(list.length){
+    cam.href="#cams";cam.removeAttribute("target");
+    cam.querySelector("span").innerHTML=`Webcams <span class="n">${list.length}</span>`;
+    cam.title=`Watch ${list.length} live webcam${list.length>1?"s":""} here`;
+  }else{
+    cam.target="_blank";cam.href=p.cam||`https://www.google.com/search?q=${encodeURIComponent(p.n+" ski webcam live")}`;
+    cam.querySelector("span").textContent=p.cam?"Webcams":"Find webcams";
+    cam.title=p.cam?`Live webcams on ${new URL(p.cam).hostname.replace(/^www\./,"")} (opens a new tab)`:"No webcam page known for this resort: search the web";
+  }
+}
+function showView(){
+  const on=location.hash==="#cams"&&camsFor(place).length>0;
+  if(location.hash==="#cams"&&!on)history.replaceState(null,"",location.pathname+location.search);
+  $("cams").hidden=!on;document.body.classList.toggle("camview",on);
+  if(on)renderCams();else if($("camframe").getAttribute("src")){const f=document.createElement("iframe");f.id="camframe";f.title="Webcam";$("camframe").replaceWith(f)}
+}
+const host=u=>new URL(u).hostname.replace(/^www\./,"");
+const MTN='<svg class="m" viewBox="0 0 160 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V38l26-20 16 12 30-28 24 22 14-8 50 30v14Z" fill="#f4f8fb"/><path d="M0 60V48l40-14 34 12 40-16 46 22v8Z" fill="#dbe7f1"/></svg>';
+function renderCams(){
+  const list=camsFor(place);if(camSel>=list.length)camSel=0;
+  $("camh").textContent=`Webcams · ${place.n}`;
+  $("camsub").textContent=list.length>1?`${list.length} cameras. Tap one to watch it above.`:"Live camera from the resort.";
+  $("tiles").innerHTML=list.map((c,i)=>`<button class="tile" data-i="${i}" aria-pressed="${i===camSel}"><span class="thumb">${c.th?`<img src="${esc(c.th)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:MTN}<span class="k"><i></i>${esc(KIND[c.k]||host(c.src))}</span></span><span class="t">${esc(c.t)}</span></button>`).join("");
+  $("camnote").innerHTML=`Cameras are run by the resorts and their camera operators and play in the operators' own players; images belong to them.${place.cam?` More cameras for this area: <a href="${esc(place.cam)}" target="_blank" rel="noopener">${esc(host(place.cam))}</a>.`:""}`;
+  selectCam(camSel);
+}
+function selectCam(i){
+  const c=camsFor(place)[i];if(!c)return;camSel=i;
+  // a fresh iframe per camera: changing src would add browser history entries, so Back would step through cameras
+  const old=$("camframe");if(old.getAttribute("src")!==c.src){
+    const f=document.createElement("iframe");f.id="camframe";f.title=`Webcam: ${c.t}`;
+    f.allow="autoplay; fullscreen; encrypted-media; picture-in-picture";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";
+    f.src=c.src;old.replaceWith(f)}
+  $("camcap").textContent=c.t;$("camby").textContent=KIND[c.k]?`· ${KIND[c.k]}`:"";
+  $("camsrc").href=c.page||c.src;$("camsrc").innerHTML=`Open on ${esc(host(c.page||c.src))} <svg class="ico" style="width:16px;height:16px"><use href="#i-right"/></svg>`;
+  for(const b of $("tiles").children)b.setAttribute("aria-pressed",b.dataset.i==i);
+}
+$("tiles").addEventListener("click",ev=>{const b=ev.target.closest(".tile");if(!b)return;selectCam(+b.dataset.i);
+  if(matchMedia("(max-width: 640px)").matches)$("camframe").parentElement.scrollIntoView({block:"start",behavior:"auto"})});
+$("cam").addEventListener("click",ev=>{if(!camsFor(place).length)return;ev.preventDefault();
+  if(location.hash!=="#cams")history.pushState({cams:1},"","#cams");showView();$("cams").scrollIntoView({block:"start"})});
+$("camback").addEventListener("click",()=>{if(history.state&&history.state.cams)history.back();else{history.replaceState(null,"",location.pathname+location.search);showView();scrollTo({top:0})}});
+addEventListener("popstate",showView);addEventListener("hashchange",showView);
+
 // ---------- picker ----------
 $("resort").innerHTML=Object.keys(REGION_COLOR).map(g=>`<optgroup label="${g}">${RESORTS.map((r,i)=>r.r===g?`<option value="${i}">${esc(r.n)}</option>`:"").join("")}</optgroup>`).join("")+`<option value="custom" hidden>Custom place</option>`;
 if(store.model)$("model").value=store.model;
@@ -550,7 +674,7 @@ function setPick(open,jump=true){
 const closePick=()=>setPick(false);
 $("open").addEventListener("click",()=>setPick(pick.hidden));
 addEventListener("keydown",ev=>{if(ev.key==="Escape"&&!pick.hidden){setPick(false);$("open").focus()}});
-const choose=p=>{place=p;store.place=p;save();selDay=null;data=null;closePick();scrollTo({top:0});load()};
+const choose=p=>{place=p;camSel=0;store.place=p;save();selDay=null;data=null;closePick();scrollTo({top:0});load()};
 $("resort").addEventListener("change",()=>{const v=$("resort").value;if(v!=="custom")choose(RESORTS[+v])});
 $("model").addEventListener("change",()=>{store.model=$("model").value;save();load()});
 $("days-n").addEventListener("change",()=>{store.days=$("days-n").value;save();load()});
