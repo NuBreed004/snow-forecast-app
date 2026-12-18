@@ -2,15 +2,27 @@
 
 **Live:** https://nubreed004.github.io/snow-forecast-app/
 
-A single-page mountain snow forecast built on the free [Open-Meteo](https://open-meteo.com/) API.
+A mobile-first ski forecast that answers one question: when should I go skiing? Built on the free [Open-Meteo](https://open-meteo.com/) API.
 
-- A map (Leaflet + OpenStreetMap tiles) to pick a resort, or click any spot for a forecast there
-- 36 French resorts (24 in the Alps, 12 in the Pyrenees) and 8 elsewhere, plus search for any place (Open-Meteo geocoding)
-- Forecast at three elevations (top, mid, bottom) via the API's `elevation` parameter
-- Up to 16 days, each split into AM (06–12), PM (12–18) and Night (18–06) blocks
-- Snow, rain, freezing level, temperature, feels-like, wind and gusts, cloud cover
-- Snow totals for 3 / 7 / all days per elevation, daily snow bars
-- Model choice: Best match, ECMWF IFS, GFS, ICON, Météo-France
+- **Verdict first:** the next powder day (15 cm or more of fresh snow at mid-mountain), or the best bet when there is none, with a snow stake that fills to the fresh snow.
+- **When to go:** a swipeable strip of up to 16 days, each rated Powder, Bluebird powder, Fresh snow, Fresh & sunny, Sunny, Average, Soft snow, Rain or Wind hold. A tile fills with blue by its fresh snow.
+- **Hour by hour:** AM / PM / Night blocks at the top, middle or base of the lifts: snow, weather, rain, freezing level, temperature, feels-like, wind and gusts, cloud.
+- **Choose a resort:** 36 French resorts (24 Alps, 12 Pyrenees) and 8 elsewhere, search for any town, or a map where you tap a dot or any spot.
+- **Phone friendly:** controls sit in a bottom dock within thumb reach, 44 px touch targets, light and dark themes, and it installs to the home screen (Add to Home Screen) as "Powder watch".
+
+### How a day is rated
+
+Fresh snow is what falls at mid-mountain from noon the day before to noon on the day. Gusts are read at the top.
+
+| Rating | Rule |
+|---|---|
+| Wind hold | top gusts of 80 km/h or more (lifts may close) |
+| Powder / Bluebird powder | 15 cm or more fresh; bluebird when the day's cloud cover is under 40% |
+| Rain | 1 mm of rain or more at mid-mountain during the day |
+| Fresh snow / Fresh & sunny | 5 to 15 cm fresh |
+| Soft snow | daytime high above 3 °C at mid-mountain |
+| Sunny | cloud cover under 40% |
+| Average | anything else |
 
 ## Run
 
