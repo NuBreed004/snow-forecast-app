@@ -1,5 +1,7 @@
 # Snow forecast app
 
+**Live:** https://nubreed004.github.io/snow-forecast-app/
+
 A single-page mountain snow forecast built on the free [Open-Meteo](https://open-meteo.com/) API.
 
 - 10 preset resorts plus search for any place (Open-Meteo geocoding)
