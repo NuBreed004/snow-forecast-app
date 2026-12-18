@@ -110,7 +110,7 @@ footer{color:var(--mute);font-size:13px}
     <div class="tot"><div class="bars" id="daily"></div></div>
   </div>
 </main>
-<footer class="band"><div class="wrap">Weather data: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0), free for non-commercial use. Resort elevations are approximate.</div></footer>
+<footer class="band"><div class="wrap">Weather data: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0), free for non-commercial use. Lift data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL); station heights from the Copernicus DEM via Open-Meteo.</div></footer>
 
 <script>
 {
@@ -147,6 +147,48 @@ async function getJSON(url,tries=3){
     catch(e){if(i>=tries-1)throw e;await new Promise(f=>setTimeout(f,700*(i+1)))}
   }
 }
+// Real lift elevations: ski lifts from OpenStreetMap (Overpass), station heights from the Open-Meteo DEM.
+const OVERPASS=["https://overpass-api.de/api/interpreter","https://overpass.private.coffee/api/interpreter","https://maps.mail.ru/osm/tools/overpass/api/interpreter"];
+const LIFTS="cable_car|gondola|mixed_lift|chair_lift|drag_lift|t-bar|j-bar|platter|rope_tow";
+async function withTimeout(url,ms){const c=new AbortController();const t=setTimeout(()=>c.abort(),ms);try{const r=await fetch(url,{signal:c.signal});if(!r.ok)throw new Error("HTTP "+r.status);return await r.json()}finally{clearTimeout(t)}}
+async function demHeights(pts){
+  const out=[];
+  for(let i=0;i<pts.length;i+=100){
+    const ch=pts.slice(i,i+100);
+    const j=await getJSON(`https://api.open-meteo.com/v1/elevation?latitude=${ch.map(p=>p[0].toFixed(5)).join(",")}&longitude=${ch.map(p=>p[1].toFixed(5)).join(",")}`);
+    out.push(...j.elevation);
+  }
+  return out;
+}
+async function osmLifts(lat,lon,radius=7000){
+  const q=`[out:json][timeout:25];way(around:${radius},${lat},${lon})[aerialway~"^(${LIFTS})$"];out geom;`;
+  let lastErr;
+  for(const host of OVERPASS){
+    try{const j=await withTimeout(`${host}?data=${encodeURIComponent(q)}`,30000);if(Array.isArray(j.elements))return j.elements.filter(w=>w.geometry?.length>=2)}
+    catch(e){lastErr=e}
+  }
+  throw lastErr||new Error("Overpass unavailable");
+}
+// Returns {bot,top,src,note}
+async function findElevations(lat,lon,onStep){
+  try{
+    onStep("Looking for ski lifts in OpenStreetMap…");
+    const ways=await osmLifts(lat,lon);
+    if(ways.length>=2){
+      onStep(`Found ${ways.length} lifts, reading station heights…`);
+      const pts=ways.flatMap(w=>[w.geometry[0],w.geometry[w.geometry.length-1]]).map(g=>[g.lat,g.lon]);
+      const h=(await demHeights(pts)).filter(Number.isFinite);
+      if(h.length)return {bot:Math.round(Math.min(...h)),top:Math.round(Math.max(...h)),src:"lifts",note:`${ways.length} lifts in OpenStreetMap`};
+    }
+  }catch(e){console.warn("Lift lookup failed:",e)}
+  // Fallback: terrain within ~4 km. Bottom = the place itself, top = 90th percentile of the grid.
+  onStep("No lift data, estimating from terrain…");
+  const pts=[];const d=0.036,n=6;
+  for(let i=-n;i<=n;i+=2)for(let k=-n;k<=n;k+=2)pts.push([lat+d*i/n,lon+d*k/n/Math.cos(lat*Math.PI/180)]);
+  const h=(await demHeights([[lat,lon],...pts])).filter(Number.isFinite);
+  const here=h[0],s=h.slice(1).sort((a,b)=>a-b),p90=s[Math.floor(s.length*0.9)];
+  return {bot:Math.round(here),top:Math.round(Math.max(here+200,p90)),src:"terrain",note:"estimated from terrain, no lifts found"};
+}
 const elevs=p=>({top:p.top,mid:Math.round((p.top+p.bot)/2),bot:p.bot});
 
 async function load(){
@@ -154,7 +196,7 @@ async function load(){
   $("status").className="";$("status").textContent="Loading forecast…";
   syncResortSelect();
   $("pname").textContent=p.n;
-  $("pelev").innerHTML=[["Top","top"],["Mid","mid"],["Bottom","bot"]].map(([l,k])=>`<span>${l} <b>${e[k]} m</b></span>`).join("");
+  $("pelev").innerHTML=[["Top","top"],["Mid","mid"],["Bottom","bot"]].map(([l,k])=>`<span>${l} <b>${e[k]} m</b></span>`).join("")+`<span>${esc(p.note||"preset lift elevations")}</span>`;
   try{
     const res=await Promise.all(["top","mid","bot"].map(k=>
       getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${p.lat}&longitude=${p.lon}&elevation=${e[k]}&hourly=${VARS}&models=${model}&forecast_days=${days}&timezone=auto`)));
@@ -247,6 +289,21 @@ $("lvl").addEventListener("click",ev=>{const btn=ev.target.closest("button");if(
   $("lvl").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===btn));render()});
 $("lvl").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.l===level));
 
+async function pickPlace(name,lat,lon){
+  const id=++reqId;
+  $("pname").textContent=name;$("pelev").textContent="";
+  const st=m=>{if(id===reqId){$("status").className="";$("status").textContent=m}};
+  const key=`${lat.toFixed(3)},${lon.toFixed(3)}`;
+  store.lifts=store.lifts||{};
+  let el=store.lifts[key];
+  if(!el){
+    try{el=await findElevations(lat,lon,st)}
+    catch(e){if(id===reqId){$("status").className="err";$("status").textContent="Could not get elevations: "+e.message}return}
+    if(el.src==="lifts"){store.lifts[key]=el;save()}
+  }
+  if(id!==reqId)return;
+  place={n:name,lat,lon,...el};store.place=place;save();load();
+}
 let tmr;
 $("q").addEventListener("input",()=>{clearTimeout(tmr);const q=$("q").value.trim();if(q.length<2){$("results").hidden=true;return}
   tmr=setTimeout(async()=>{
@@ -256,9 +313,7 @@ $("q").addEventListener("input",()=>{clearTimeout(tmr);const q=$("q").value.trim
       $("results").innerHTML=r.length?r.map((x,i)=>`<button data-i="${i}">${esc(x.name)}, ${esc(x.admin1||"")} ${esc(x.country||"")} · ${esc(x.elevation??"?")} m</button>`).join(""):`<button disabled>No matches</button>`;
       $("results").hidden=false;
       $("results").onclick=ev=>{const btn=ev.target.closest("button[data-i]");if(!btn)return;const x=r[+btn.dataset.i];
-        const base=Math.round(x.elevation||1000);
-        place={n:x.name,lat:x.latitude,lon:x.longitude,bot:base,top:base+800};
-        store.place=place;save();$("results").hidden=true;$("q").value="";load()};
+        $("results").hidden=true;$("q").value="";pickPlace(x.name,x.latitude,x.longitude)};
     }catch(e){$("results").innerHTML=`<button disabled>Search failed</button>`;$("results").hidden=false}
   },300)});
 document.addEventListener("click",ev=>{if(!ev.target.closest(".searchbox"))$("results").hidden=true});

@@ -19,5 +19,7 @@ python3 -m http.server 8000
 
 ## Notes
 
-- Resorts found through search get `top = village elevation + 800 m`, a guess. For accuracy add the resort to `RESORTS` in `index.html` with real base and top lift elevations.
+- Places found through search get real lift elevations: ski lifts within 7 km are read from OpenStreetMap (Overpass API, three mirrors tried in turn), and the lowest and highest station heights come from the Copernicus DEM via the Open-Meteo Elevation API. Found values are cached in the browser.
+- If no lifts are found or Overpass is down, the bottom is the place's own height and the top is the 90th percentile of the terrain within about 4 km; the page labels this as an estimate.
+- Preset resorts use hand-entered elevations from `RESORTS` in `index.html`.
 - Open-Meteo is free for non-commercial use (CC BY 4.0 data). A public or commercial service needs their paid plan.
