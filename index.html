@@ -120,6 +120,13 @@ tr.dh th{font-size:.875rem}
 th.we{color:var(--poor)}
 td.sn{font-weight:700}
 .past{opacity:.45}
+th.bk{line-height:1.2;padding-block:6px}
+th.bk b{display:block;font-weight:600;font-size:.8125rem}
+th.bk span{display:block;font-weight:400;font-size:.75rem;color:var(--mute)}
+.nt{background:var(--panel2)}
+.d0{border-left:2px solid var(--mute)}
+tr.dh th:not(.rh){border-left:2px solid var(--mute);text-align:left;white-space:normal;line-height:1.2;vertical-align:bottom}
+tr.dh th:not(.rh) span{position:sticky;left:calc(var(--rhw,100px) + 10px);display:inline-block;padding-inline:2px}
 .sel{background:color-mix(in srgb,var(--snow) 9%,transparent)}
 .wx{font-size:.8125rem;color:var(--mute)}
 .hot{color:var(--poor);font-weight:700}
@@ -142,6 +149,7 @@ footer a{display:inline-block;padding-block:8px}
   #pick .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"a" "m" "o"}
   #map{height:min(52dvh,380px)}
   th.rh{width:76px;font-size:.75rem;padding-inline:6px}
+  :root{--rhw:76px}
   th,td{padding:7px 6px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -221,9 +229,9 @@ footer a{display:inline-block;padding-block:8px}
     <div class="day skel"></div><div class="day skel"></div><div class="day skel"></div><div class="day skel"></div><div class="day skel"></div><div class="day skel"></div>
   </div>
 
-  <div class="sechead"><div><h2 id="th">Hour by hour</h2><p id="thsub">Morning, afternoon and night at the elevation chosen above.</p></div></div>
+  <div class="sechead"><div><h2 id="th">Day by day</h2><p id="thsub">Morning, afternoon and night at the elevation chosen.</p></div></div>
   <div class="scroll" id="tblwrap"><table id="grid"></table></div>
-  <p class="note">AM 06–12, PM 12–18, Night 18–06, local time. Snow and rain are block totals; temperature is the block high, the low at night. Wind is the mean speed with the strongest gust; gusts of 70 km/h or more are marked because top lifts may close.</p>
+  <p class="note">Each day has three columns: morning 06–12, afternoon 12–18 and night 18–06 (into the next morning), in the resort's local time. Snow and rain are totals for the column; temperature is its high, or its low at night. Wind is the mean speed with the strongest gust; gusts of 70 km/h or more are marked because top lifts may close.</p>
   <p id="status" role="status"></p>
 </main>
 
@@ -462,15 +470,16 @@ function render(){
       <span class="m"><span><svg class="ico" aria-hidden="true"><use href="#i-${icon(r)}"/></svg> ${fmt(r.tmax)}°</span><span><svg class="ico" aria-hidden="true" style="width:16px"><use href="#i-wind"/></svg> ${fmt(r.gust)}</span></span></button>`}).join("");
 
   // table
-  $("th").textContent=`Hour by hour at ${e[level]} m`;$("thsub").textContent=`${LV[level]} of the lifts. Switch elevation with Top, Mid and Base.`;
-  const b=cur.filter(x=>x.day>=t||x.name==="Night"&&nextDay(x.day)===t);
+  $("th").textContent=`Day by day at ${e[level]} m`;$("thsub").textContent=`${LV[level]} of the lifts, three columns a day. Switch elevation with Top, Mid and Base.`;
+  const b=cur.filter(x=>new Date(x.end).getTime()>=now);
   const days=[...new Set(b.map(x=>x.day))];
   const past=x=>new Date(x.end).getTime()<now;
-  const cls=x=>[past(x)?"past":"",x.day===selDay?"sel":""].join(" ");
+  const cls=x=>[past(x)?"past":"",x.day===selDay?"sel":x.name==="Night"?"nt":"",x===b.find(y=>y.day===x.day)?"d0":""].join(" ");
+  const BL={AM:["Morning","06–12"],PM:["Afternoon","12–18"],Night:["Night","18–06"]};
   const shade=c=>c<0.5?"":`style="background:color-mix(in srgb,var(--snow) ${Math.min(80,14+c*4)}%,transparent);${c>10?"color:#fff":""}"`;
   const row=(label,f,extra="")=>`<tr><th class="rh" scope="row">${label}</th>${b.map(x=>`<td class="${cls(x)} ${extra}" ${extra==="sn"?shade(x.snow):""}>${f(x)}</td>`).join("")}</tr>`;
-  $("grid").innerHTML=`<thead><tr class="dh"><th class="rh"></th>${days.map(d=>`<th colspan="${b.filter(x=>x.day===d).length}" id="col-${d}" class="${isWeekend(d)?"we":""} ${d===selDay?"sel":""}">${esc(dayName(d))} ${esc(dateShort(d))}</th>`).join("")}</tr>
-    <tr><th class="rh">Time</th>${b.map(x=>`<th class="${cls(x)}">${x.name}</th>`).join("")}</tr></thead><tbody>
+  $("grid").innerHTML=`<thead><tr class="dh"><th class="rh"></th>${days.map(d=>`<th colspan="${b.filter(x=>x.day===d).length}" id="col-${d}" class="${isWeekend(d)?"we":""} ${d===selDay?"sel":""}"><span>${esc(dayName(d))} ${esc(dateShort(d))}</span></th>`).join("")}</tr>
+    <tr><th class="rh">Time of day</th>${b.map(x=>`<th class="bk ${cls(x)}"><b>${BL[x.name][0]}</b><span>${BL[x.name][1]}</span></th>`).join("")}</tr></thead><tbody>
     ${row("Snow, cm",x=>x.snow>=0.05?fmt(x.snow,x.snow<10?1:0):"–","sn")}
     ${row("Weather",x=>`<span class="wx">${esc(WX[x.code]||x.code)}</span>`)}
     ${row("Rain, mm",x=>x.rain>=0.1?fmt(x.rain,1):"–")}
