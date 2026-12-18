@@ -105,7 +105,35 @@ h1{font-size:2.75rem}
 .thumb .k{position:absolute;left:8px;top:8px;background:rgba(11,24,38,.78);color:#e8f1f8;font-size:.75rem;font-weight:600;padding:2px 8px;border-radius:999px;display:inline-flex;align-items:center;gap:5px}
 .thumb .k i{width:7px;height:7px;border-radius:50%;background:#ff5a4f;display:inline-block}
 .tile .t{padding:8px 10px 10px;font-size:.875rem;font-weight:600;line-height:1.3}
-body.camview main{display:none}
+body.camview main,body.aboutview main{display:none}
+body.aboutview .place,body.aboutview .hero{display:none}
+.btn.icon{padding:0;width:44px;min-width:44px;justify-content:center}
+.fav[aria-pressed=true]{color:#f5c542;border-color:#f5c542}.fav[aria-pressed=true] .ico{fill:currentColor}
+.about{max-width:70ch;padding-bottom:24px}
+.about h3{font-size:1rem;margin:22px 0 6px}
+.about p,.about li{color:var(--mute);font-size:.9375rem;margin:0 0 6px}
+.about ul{margin:0;padding-left:20px}
+.about b{color:var(--ink);font-weight:600}
+.about a{color:var(--snow)}
+.lbl{display:block;font-size:.8125rem;color:var(--mute);font-weight:600;margin-bottom:4px}
+.favlist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.favlist li{display:flex;gap:6px}
+.favlist .go{flex:1;min-width:0;display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;text-align:left}
+.favlist .go:hover{border-color:var(--mute)}
+.favlist .go .ico{color:#d9a400;fill:currentColor;width:16px;height:16px}
+.favlist .go span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.favlist .go small{color:var(--mute);white-space:nowrap}
+.favlist .go[aria-current=true]{border-color:var(--snow)}
+.favlist .rm{width:44px;flex:none;border:1px solid var(--line);background:var(--bg);color:var(--mute);display:grid;place-items:center;padding:0}
+.favlist .rm:hover{color:var(--poor);border-color:var(--poor)}
+/* long pickers on phones: a sheet that follows the visible viewport, so the keyboard never pushes it away */
+.cs-back{position:fixed;inset:0;z-index:999;background:#0b182680;touch-action:none;animation:csfade .14s}
+@keyframes csfade{from{opacity:0}}
+.cs-head{display:flex;align-items:center;gap:8px;padding:6px 6px 0 14px}
+.cs-head b{flex:1;font-size:.9375rem}
+html.cs-lock,html.cs-lock body{overflow:hidden}
+.cs-pop.sheet{border-radius:14px}
+.cs-x{width:44px;height:44px;border:0;background:transparent;color:var(--mute);display:grid;place-items:center;padding:0}
 
 /* hero */
 .hero{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:20px;align-items:end;padding-block:18px 36px}
@@ -148,6 +176,7 @@ header.top .edge{position:absolute;inset:auto 0 -1px 0;width:100%;height:28px;po
 /* day strip */
 .sechead{display:flex;justify-content:space-between;align-items:end;gap:10px;margin:28px 0 10px}
 .sechead p{margin:2px 0 0;color:var(--mute);font-size:.875rem}
+.sechead>.ghost{flex:none;white-space:nowrap}
 .arrows{display:flex;gap:6px}
 @media(hover:none){.arrows{display:none}}
 .arrows button{width:44px;background:var(--panel);border:1px solid var(--line);color:var(--ink);display:grid;place-items:center}
@@ -192,7 +221,7 @@ tr.dh th:not(.rh) span{position:sticky;left:calc(var(--rhw,100px) + 10px);displa
 .hot{color:var(--poor);font-weight:700}
 .note{color:var(--mute);font-size:.8125rem;margin:8px 0 0;max-width:75ch}
 #status{color:var(--mute);font-size:.875rem;margin:14px 0 0}#status.err{color:var(--poor);font-weight:600}
-footer{color:var(--mute);font-size:.8125rem;line-height:1.8;padding-block:28px calc(28px + var(--dock,0px))}
+footer{display:none;padding-block:28px calc(28px + var(--dock,0px))}
 footer a{padding-block:12px}
 
 /* phone: controls move to a bottom dock within thumb reach */
@@ -243,6 +272,9 @@ footer a{padding-block:12px}
   <symbol id="i-cam" viewBox="0 0 24 24"><rect x="3" y="6.5" width="13" height="11" rx="2"/><path d="m16 10.5 5-3v9l-5-3"/></symbol>
   <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.2 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8Z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 20V5M6.5 10.5 12 5l5.5 5.5"/></symbol>
 </svg>
 
@@ -254,10 +286,12 @@ footer a{padding-block:12px}
         <button data-l="top" aria-pressed="true">Top</button><button data-l="mid" aria-pressed="false">Mid</button><button data-l="bot" aria-pressed="false">Base</button>
       </div>
       <button class="btn" id="open" aria-expanded="false" aria-controls="pick"><svg class="ico"><use href="#i-pin"/></svg><span>Resort</span></button>
+      <button class="btn icon" id="info" aria-label="About and data sources" title="About and data sources"><svg class="ico"><use href="#i-info"/></svg></button>
     </div>
     <div class="place">
       <h1 id="pname">Val Thorens</h1>
       <div class="elev" id="pelev"></div>
+      <button class="btn icon fav" id="fav" aria-pressed="false" aria-label="Add to favorites" title="Add to favorites"><svg class="ico"><use href="#i-star"/></svg></button>
       <a class="btn cam" id="cam" target="_blank" rel="noopener"><svg class="ico"><use href="#i-cam"/></svg><span>Webcams</span></a>
     </div>
     <div class="hero">
@@ -276,6 +310,7 @@ footer a{padding-block:12px}
   <div class="wrap">
     <div class="col">
       <h2>Choose a resort</h2>
+      <div id="favbox" hidden><span class="lbl">Favorites</span><ul class="favlist" id="favlist"></ul></div>
       <label>From the list<select id="resort"></select></label>
       <label>Or search any mountain town<input id="q" type="search" placeholder="Gudauri, Livigno, Hakuba…" autocomplete="off" enterkeyhint="search"></label>
       <div id="results" hidden></div>
@@ -325,11 +360,38 @@ footer a{padding-block:12px}
 
   <div class="sechead"><div><h2 id="th">Day by day</h2><p id="thsub">Morning, afternoon and night at the elevation chosen.</p></div></div>
   <div class="scroll" id="tblwrap"><table id="grid"></table></div>
-  <p class="note">Each day has three columns: morning 06–12, afternoon 12–18 and night 18–06 (into the next morning), in the resort's local time. Snow and rain are totals for the column; temperature is its high, or its low at night. Wind is the mean speed with the strongest gust; gusts of 70 km/h or more are marked because top lifts may close.</p>
   <p id="status" role="status"></p>
 </main>
 
-<footer class="wrap">Weather: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0), free for non-commercial use. Lifts: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> (ODbL). Station heights: Copernicus DEM via Open-Meteo. Preset resort elevations are approximate.</footer>
+<section id="about" class="wrap" hidden aria-labelledby="abouth">
+  <div class="sechead">
+    <div><h2 id="abouth">About Powder watch</h2><p>How to read the forecast, and where the data comes from.</p></div>
+    <button class="ghost viewback"><svg class="ico"><use href="#i-left"/></svg>Forecast</button>
+  </div>
+  <div class="about">
+    <h3>How days are rated</h3>
+    <p>Each day is rated at mid-mountain. Fresh snow counts from noon the day before to noon.</p>
+    <ul>
+      <li><b>Powder</b>: 15&nbsp;cm or more of fresh snow; <b>Bluebird powder</b> when the sky is also clear.</li>
+      <li><b>Fresh</b>: 5&nbsp;cm or more.</li>
+      <li><b>Windy</b>: gusts at the top of 80&nbsp;km/h or more, so top lifts may close.</li>
+      <li><b>Rain</b>: 1&nbsp;mm of rain or more. <b>Soft</b>: warmer than +3&nbsp;°C.</li>
+    </ul>
+    <h3>The table</h3>
+    <p>Each day has three columns: morning 06–12, afternoon 12–18 and night 18–06 (into the next morning), in the resort's local time. Snow and rain are totals for the column; temperature is its high, or its low at night. Wind is the mean speed with the strongest gust; gusts of 70&nbsp;km/h or more are marked because top lifts may close. Top, Mid and Base switch the elevation.</p>
+    <h3>The elevation diagram</h3>
+    <p>The resort drawn to scale from sea level: snow from the lowest lift to the top, the 0&nbsp;°C line for the current hour (above it precipitation is usually snow), and a dashed outline to compare with, set in “Compare with”.</p>
+    <h3>Data sources</h3>
+    <ul>
+      <li>Weather: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0), free for non-commercial use, with the model chosen in the resort panel.</li>
+      <li>Lifts and map: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> (ODbL).</li>
+      <li>Station heights: Copernicus DEM via Open-Meteo. Preset resort elevations are approximate.</li>
+      <li>Webcams: the camera operators' own players (Skaping, Roundshot, feratel, YouTube and others), as the resorts publish them. Other resorts link to skiresort.com or OnTheSnow.</li>
+    </ul>
+    <h3>Your data</h3>
+    <p>Favorites and settings stay in this browser. The app sends only the place you look at to the weather and map services.</p>
+  </div>
+</section>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
@@ -714,7 +776,7 @@ async function load(){
   $("pname").textContent=p.n;
   $("pelev").innerHTML=["top","mid","bot"].map(k=>`<span>${LV[k]} <b>${e[k]} m</b></span>`).join("")+(p.note?`<span class="pnote">${esc(p.note)}</span>`:`<span class="gen">resort lift range</span>`);
   if(!data)$("days").innerHTML='<div class="day skel"></div>'.repeat(6);
-  setCamButton(p);showView();drawAlt();
+  setCamButton(p);showView();drawAlt();renderFavs();
   try{
     const res=await Promise.all(["top","mid","bot"].map(k=>getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${p.lat}&longitude=${p.lon}&elevation=${e[k]}&hourly=${VARS}&models=${model}&forecast_days=${days}&past_days=1&timezone=auto`)));
     if(id!==reqId)return;
@@ -749,9 +811,10 @@ function setCamButton(p){
   }
 }
 function showView(){
-  const on=location.hash==="#cams"&&camsFor(place).length>0;
+  const on=location.hash==="#cams"&&camsFor(place).length>0,about=location.hash==="#about";
   if(location.hash==="#cams"&&!on)history.replaceState(null,"",location.pathname+location.search);
   $("cams").hidden=!on;document.body.classList.toggle("camview",on);
+  $("about").hidden=!about;document.body.classList.toggle("aboutview",about);
   if(on)renderCams();else if($("camframe").getAttribute("src")){const f=document.createElement("iframe");f.id="camframe";f.title="Webcam";$("camframe").replaceWith(f)}
 }
 const host=u=>new URL(u).hostname.replace(/^www\./,"");
@@ -778,8 +841,14 @@ function selectCam(i){
 $("tiles").addEventListener("click",ev=>{const b=ev.target.closest(".tile");if(!b)return;selectCam(+b.dataset.i);
   if(matchMedia("(max-width: 640px)").matches)$("camframe").parentElement.scrollIntoView({block:"start",behavior:"auto"})});
 $("cam").addEventListener("click",ev=>{if(!camsFor(place).length)return;ev.preventDefault();
-  if(location.hash!=="#cams")history.pushState({cams:1},"","#cams");showView();$("cams").scrollIntoView({block:"start"})});
-$("camback").addEventListener("click",()=>{if(history.state&&history.state.cams)history.back();else{history.replaceState(null,"",location.pathname+location.search);showView();scrollTo({top:0})}});
+  openView("cams")});
+// in-app views (#cams, #about): Back, the browser's or ours, returns to the forecast
+function openView(v){if(location.hash!=="#"+v)history.pushState({view:1},"","#"+v);showView();
+  v==="about"?scrollTo({top:0}):$(v).scrollIntoView({block:"start"})}
+function closeView(){if(history.state&&history.state.view)history.back();else{history.replaceState(null,"",location.pathname+location.search);showView()}scrollTo({top:0})}
+$("camback").addEventListener("click",closeView);
+document.querySelectorAll(".viewback").forEach(b=>b.addEventListener("click",closeView));
+$("info").addEventListener("click",()=>location.hash==="#about"?closeView():openView("about"));
 addEventListener("popstate",showView);addEventListener("hashchange",showView);
 
 // ---------- picker ----------
@@ -788,7 +857,10 @@ if(store.model)$("model").value=store.model;
 if(store.days)$("days-n").value=store.days;
 function syncResortSelect(){
   const i=RESORTS.findIndex(r=>r.n===place.n&&r.lat===place.lat),o=$("resort").querySelector("[value=custom]");
-  if(i>=0){$("resort").value=String(i);o.hidden=true}else{o.hidden=false;o.textContent=place.n;$("resort").value="custom"}
+  const fi=typeof favs==="function"?favs().findIndex(f=>favKey(f)===favKey(place)):-1;
+  if(i>=0){$("resort").value=String(i);o.hidden=true}
+  else if(fi>=0){$("resort").value="fav:"+fi;o.hidden=true}
+  else{o.hidden=false;o.textContent=place.n;$("resort").value="custom"}
 }
 const pick=$("pick");
 function setPick(open,jump=true){
@@ -799,7 +871,27 @@ const closePick=()=>setPick(false);
 $("open").addEventListener("click",()=>setPick(pick.hidden));
 addEventListener("keydown",ev=>{if(ev.key==="Escape"&&!pick.hidden){setPick(false);$("open").focus()}});
 const choose=p=>{place=p;camSel=0;store.place=p;save();selDay=null;data=null;closePick();scrollTo({top:0});load()};
-$("resort").addEventListener("change",()=>{const v=$("resort").value;if(v!=="custom")choose(RESORTS[+v])});
+$("resort").addEventListener("change",()=>{const v=$("resort").value;if(v.startsWith("fav:"))choose(favs()[+v.slice(4)]);else if(v!=="custom")choose(RESORTS[+v])});
+
+// ---------- favorites: whole place objects, so places found by search or on the map work too
+const favKey=p=>`${p.n}|${(+p.lat).toFixed(3)}|${(+p.lon).toFixed(3)}`;
+const favs=()=>store.favs||(store.favs=[]);
+const isFav=p=>favs().some(f=>favKey(f)===favKey(p));
+function renderFavs(){
+  const l=favs(),cur=favKey(place);
+  $("fav").setAttribute("aria-pressed",isFav(place));
+  const lab=isFav(place)?`Remove ${place.n} from favorites`:`Add ${place.n} to favorites`;$("fav").setAttribute("aria-label",lab);$("fav").title=lab;
+  $("favbox").hidden=!l.length;
+  $("favlist").innerHTML=l.map((f,i)=>`<li><button class="go" data-i="${i}"${favKey(f)===cur?' aria-current="true"':""}><svg class="ico"><use href="#i-star"/></svg><span>${esc(f.n)}</span>${f.top?`<small>${f.top} m</small>`:""}</button><button class="rm" data-i="${i}" aria-label="Remove ${esc(f.n)} from favorites"><svg class="ico"><use href="#i-x"/></svg></button></li>`).join("");
+  // favorites also head the drop-down list
+  const sel=$("resort"),old=sel.querySelector("optgroup[data-fav]");if(old)old.remove();
+  if(l.length){const g=document.createElement("optgroup");g.label="Favorites";g.dataset.fav="1";
+    g.innerHTML=l.map((f,i)=>`<option value="fav:${i}">${esc(f.n)}</option>`).join("");sel.prepend(g);syncResortSelect()}
+}
+$("fav").addEventListener("click",()=>{const l=favs(),k=favKey(place),i=l.findIndex(f=>favKey(f)===k);
+  if(i>=0)l.splice(i,1);else l.push({...place});save();renderFavs()});
+$("favlist").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;const i=+b.dataset.i;
+  if(b.classList.contains("rm")){favs().splice(i,1);save();renderFavs()}else choose(favs()[i])});
 $("model").addEventListener("change",()=>{store.model=$("model").value;save();load()});
 $("days-n").addEventListener("change",()=>{store.days=$("days-n").value;save();load()});
 
@@ -914,7 +1006,10 @@ function enhanceSelect(sel){
     closeSelect();const all=items(),many=all.filter(x=>x.o).length>12;
     const pop=document.createElement("div");pop.className="cs-pop";
     const id="cs"+Math.random().toString(36).slice(2,8);
-    pop.innerHTML=(many?`<input class="cs-filter" type="search" placeholder="Filter" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="${id}" aria-autocomplete="list">`:"")+`<div class="cs-list" id="${id}" role="listbox" tabindex="-1"></div>`;
+    // long lists on phones open as a sheet over a backdrop
+    const sheet=many&&matchMedia("(max-width: 640px)").matches;
+    let back=null;if(sheet){back=document.createElement("div");back.className="cs-back";document.body.append(back);pop.classList.add("sheet")}
+    pop.innerHTML=(sheet?`<div class="cs-head"><b>${esc(btn.getAttribute("aria-label")||"")}</b><button type="button" class="cs-x" aria-label="Close"><svg class="ico"><use href="#i-x"/></svg></button></div>`:"")+(many?`<input class="cs-filter" type="search" placeholder="Filter" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="${id}" aria-autocomplete="list">`:"")+`<div class="cs-list" id="${id}" role="listbox" tabindex="-1"></div>`;
     document.body.append(pop);
     const list=pop.querySelector(".cs-list"),filter=pop.querySelector(".cs-filter");
     // on touch screens don't focus the filter: that would pop up the keyboard before anyone asked for it
@@ -946,7 +1041,13 @@ function enhanceSelect(sel){
     const choose=i=>{const o=opts[i];if(!o)return;const changed=!o.selected;sel.value=o.value;closeSelect();btn.focus({preventScroll:true});
       if(changed)sel.dispatchEvent(new Event("change",{bubbles:true}))};
     // position: below the button, or above when there is more room there (the phone dock covers the bottom)
-    const place=()=>{const r=btn.getBoundingClientRect(),dock=parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--dock"))||0;
+    const vv=window.visualViewport;
+    const place=()=>{
+      if(sheet){// pinned to the part of the screen the keyboard leaves visible
+        const top=vv?vv.offsetTop:0,h=vv?vv.height:innerHeight,w=vv?vv.width:document.documentElement.clientWidth;
+        pop.style.left="8px";pop.style.width=(w-16)+"px";pop.style.bottom="";pop.style.top=(top+8)+"px";
+        pop.style.height=pop.style.maxHeight=Math.max(200,h-16)+"px";return}
+      const r=btn.getBoundingClientRect(),dock=parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--dock"))||0;
       const vw=document.documentElement.clientWidth,below=innerHeight-dock-r.bottom-8,above=r.top-8;
       const up=below<280&&above>below,h=Math.min(440,Math.max(160,up?above:below));
       const w=Math.min(vw-16,Math.max(r.width,260));
@@ -971,16 +1072,21 @@ function enhanceSelect(sel){
       else if(!filter&&k.length===1){const now=Date.now();typed=(now-typedAt>700?"":typed)+k.toLowerCase();typedAt=now;
         const i=opts.findIndex(o=>o.textContent.toLowerCase().startsWith(typed));if(i>=0)setAct(i)}
     });
-    csOpen={pop,btn,place};
+    if(sheet){pop.querySelector(".cs-x").addEventListener("click",()=>{closeSelect();btn.focus({preventScroll:true})});
+      back.addEventListener("click",()=>closeSelect());
+      if(vv){vv.addEventListener("resize",place);vv.addEventListener("scroll",place)}
+      document.documentElement.classList.add("cs-lock")}
+    csOpen={pop,btn,place,sheet,cleanup:()=>{if(back)back.remove();if(sheet){if(vv){vv.removeEventListener("resize",place);vv.removeEventListener("scroll",place)}document.documentElement.classList.remove("cs-lock")}}};
     focusEl.focus({preventScroll:true});
   };
   btn.addEventListener("click",()=>csOpen&&csOpen.btn===btn?closeSelect():open());
   btn.addEventListener("keydown",ev=>{if(["ArrowDown","ArrowUp"].includes(ev.key)){ev.preventDefault();open()}});
 }
-function closeSelect(){if(!csOpen)return;csOpen.pop.remove();csOpen.btn.setAttribute("aria-expanded","false");csOpen=null}
+function closeSelect(){if(!csOpen)return;csOpen.cleanup();csOpen.pop.remove();csOpen.btn.setAttribute("aria-expanded","false");csOpen=null}
 addEventListener("pointerdown",ev=>{if(csOpen&&!csOpen.pop.contains(ev.target)&&!csOpen.btn.contains(ev.target))closeSelect()},true);
 // a page scroll moves the list with its button; it closes only once the button leaves the screen
 addEventListener("scroll",ev=>{if(!csOpen||csOpen.pop.contains(ev.target))return;
+  if(csOpen.sheet){csOpen.place();return}
   const r=csOpen.btn.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)closeSelect();else csOpen.place()},true);
 addEventListener("resize",()=>{if(csOpen&&!matchMedia("(hover:none)").matches)closeSelect()});
 document.querySelectorAll("select").forEach(enhanceSelect);
