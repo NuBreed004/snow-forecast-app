@@ -61,6 +61,12 @@ td.sn{font-weight:700}
 .wx{font-size:12px;color:var(--mute)}
 .arrow{display:inline-block;transition:none}
 .note{color:var(--mute);font-size:13px;margin-top:10px}
+#map{height:clamp(300px,45vh,460px);border-radius:12px;border:1px solid var(--line);margin-top:6px;z-index:0}
+.maphead{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:end}
+.maphead h2{margin:20px 0 0}
+#zoom{border-color:var(--line)}#zoom button{color:var(--ink)}
+.leaflet-popup-content{font:14px/1.4 Inter,system-ui,sans-serif}
+.leaflet-popup-content button{min-height:36px;margin-top:6px;font-size:14px;color:#fff}
 #status{min-height:1.5em;color:var(--mute)}
 #status.err{color:var(--hot)}
 footer{color:var(--mute);font-size:13px}
@@ -101,6 +107,10 @@ footer{color:var(--mute);font-size:13px}
 
 <main class="band" style="padding-top:8px">
   <div class="wrap">
+    <div class="maphead"><h2>Pick a resort on the map</h2>
+      <div class="seg" id="zoom"><button data-z="alps">Alps</button><button data-z="pyr">Pyrenees</button><button data-z="all">All</button></div></div>
+    <div id="map" role="application" aria-label="Map of ski resorts"></div>
+    <p class="note">Blue: French Alps · red: French Pyrenees · grey: elsewhere. Click a dot for its forecast, or click anywhere else and choose “Forecast here” to look up the lifts at that spot.</p>
     <p id="status">Loading forecast…</p>
     <div class="totals" id="totals"></div>
     <h2 id="th">Forecast</h2>
@@ -112,20 +122,61 @@ footer{color:var(--mute);font-size:13px}
 </main>
 <footer class="band"><div class="wrap">Weather data: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0), free for non-commercial use. Lift data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL); station heights from the Copernicus DEM via Open-Meteo.</div></footer>
 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
 {
+// Elevations are the published lift ranges (bottom of the lowest lift to the top of the highest), approximate.
 const RESORTS=[
-  {n:"Chamonix",lat:45.9237,lon:6.8694,top:3842,bot:1035},
-  {n:"Val Thorens",lat:45.2983,lon:6.5802,top:3230,bot:2300},
-  {n:"Zermatt",lat:46.0207,lon:7.7491,top:3883,bot:1620},
-  {n:"St. Anton am Arlberg",lat:47.1297,lon:10.2683,top:2811,bot:1304},
-  {n:"Gudauri",lat:42.4769,lon:44.4786,top:3279,bot:1990},
-  {n:"Rosa Khutor",lat:43.6466,lon:40.2988,top:2320,bot:940},
-  {n:"Sheregesh",lat:52.9214,lon:87.9876,top:1270,bot:560},
-  {n:"Niseko",lat:42.8625,lon:140.6987,top:1308,bot:240},
-  {n:"Whistler Blackcomb",lat:50.1163,lon:-122.9574,top:2284,bot:675},
-  {n:"Sierra Nevada (Spain)",lat:37.0960,lon:-3.3980,top:3300,bot:2100}
+  // French Alps
+  {n:"Chamonix",r:"French Alps",lat:45.9237,lon:6.8694,bot:1035,top:3842},
+  {n:"Megève",r:"French Alps",lat:45.8567,lon:6.6175,bot:1113,top:2353},
+  {n:"La Clusaz",r:"French Alps",lat:45.9047,lon:6.4236,bot:1100,top:2600},
+  {n:"Flaine",r:"French Alps",lat:46.0058,lon:6.6900,bot:700,top:2500},
+  {n:"Les Gets",r:"French Alps",lat:46.1583,lon:6.6697,bot:1172,top:2002},
+  {n:"Morzine",r:"French Alps",lat:46.1792,lon:6.7089,bot:1000,top:2466},
+  {n:"Avoriaz",r:"French Alps",lat:46.1919,lon:6.7736,bot:1100,top:2466},
+  {n:"Val d'Isère",r:"French Alps",lat:45.4481,lon:6.9806,bot:1785,top:3456},
+  {n:"Tignes",r:"French Alps",lat:45.4690,lon:6.9060,bot:1550,top:3456},
+  {n:"Les Arcs",r:"French Alps",lat:45.5722,lon:6.8292,bot:1200,top:3226},
+  {n:"La Plagne",r:"French Alps",lat:45.5075,lon:6.6775,bot:1250,top:3250},
+  {n:"La Rosière",r:"French Alps",lat:45.6267,lon:6.8519,bot:1176,top:2800},
+  {n:"Sainte-Foy-Tarentaise",r:"French Alps",lat:45.5800,lon:6.8828,bot:1550,top:2620},
+  {n:"Courchevel",r:"French Alps",lat:45.4154,lon:6.6347,bot:1260,top:2738},
+  {n:"Méribel",r:"French Alps",lat:45.3967,lon:6.5656,bot:1400,top:2952},
+  {n:"Les Menuires",r:"French Alps",lat:45.3236,lon:6.5367,bot:1450,top:2850},
+  {n:"Val Thorens",r:"French Alps",lat:45.2983,lon:6.5802,bot:1850,top:3230},
+  {n:"Valmorel",r:"French Alps",lat:45.4614,lon:6.4425,bot:1250,top:2550},
+  {n:"Alpe d'Huez",r:"French Alps",lat:45.0922,lon:6.0697,bot:1250,top:3330},
+  {n:"Les Deux Alpes",r:"French Alps",lat:45.0167,lon:6.1222,bot:1300,top:3600},
+  {n:"Serre Chevalier",r:"French Alps",lat:44.9447,lon:6.5592,bot:1200,top:2800},
+  {n:"Montgenèvre",r:"French Alps",lat:44.9306,lon:6.7247,bot:1860,top:2700},
+  {n:"Vars",r:"French Alps",lat:44.5717,lon:6.6964,bot:1650,top:2750},
+  {n:"Isola 2000",r:"French Alps",lat:44.1872,lon:7.1561,bot:1800,top:2610},
+  // French Pyrenees
+  {n:"La Pierre Saint-Martin",r:"French Pyrenees",lat:42.9800,lon:-0.7500,bot:1500,top:2200},
+  {n:"Gourette",r:"French Pyrenees",lat:42.9580,lon:-0.3330,bot:1350,top:2400},
+  {n:"Cauterets",r:"French Pyrenees",lat:42.8690,lon:-0.1310,bot:1730,top:2415},
+  {n:"Luz Ardiden",r:"French Pyrenees",lat:42.8780,lon:-0.0800,bot:1680,top:2500},
+  {n:"Grand Tourmalet (La Mongie)",r:"French Pyrenees",lat:42.9097,lon:0.1817,bot:1400,top:2500},
+  {n:"Piau-Engaly",r:"French Pyrenees",lat:42.7850,lon:0.1580,bot:1420,top:2600},
+  {n:"Saint-Lary-Soulan",r:"French Pyrenees",lat:42.8170,lon:0.3220,bot:1700,top:2515},
+  {n:"Peyragudes",r:"French Pyrenees",lat:42.7920,lon:0.4500,bot:1600,top:2400},
+  {n:"Superbagnères",r:"French Pyrenees",lat:42.7590,lon:0.5860,bot:1440,top:2260},
+  {n:"Ax 3 Domaines",r:"French Pyrenees",lat:42.7000,lon:1.8200,bot:1400,top:2400},
+  {n:"Les Angles",r:"French Pyrenees",lat:42.5770,lon:2.0700,bot:1600,top:2400},
+  {n:"Font-Romeu Pyrénées 2000",r:"French Pyrenees",lat:42.5100,lon:2.0400,bot:1750,top:2213},
+  // Elsewhere
+  {n:"Zermatt",r:"Elsewhere",lat:46.0207,lon:7.7491,bot:1620,top:3883},
+  {n:"St. Anton am Arlberg",r:"Elsewhere",lat:47.1297,lon:10.2683,bot:1304,top:2811},
+  {n:"Sierra Nevada (Spain)",r:"Elsewhere",lat:37.0960,lon:-3.3980,bot:2100,top:3300},
+  {n:"Gudauri",r:"Elsewhere",lat:42.4769,lon:44.4786,bot:1990,top:3279},
+  {n:"Rosa Khutor",r:"Elsewhere",lat:43.6466,lon:40.2988,bot:940,top:2320},
+  {n:"Sheregesh",r:"Elsewhere",lat:52.9214,lon:87.9876,bot:560,top:1270},
+  {n:"Niseko",r:"Elsewhere",lat:42.8625,lon:140.6987,bot:240,top:1308},
+  {n:"Whistler Blackcomb",r:"Elsewhere",lat:50.1163,lon:-122.9574,bot:675,top:2284}
 ];
+const REGION_COLOR={"French Alps":"#2f7fd8","French Pyrenees":"#e2513a","Elsewhere":"#7a8a99"};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const VARS="temperature_2m,apparent_temperature,snowfall,rain,freezing_level_height,wind_speed_10m,wind_gusts_10m,wind_direction_10m,cloud_cover,weather_code";
@@ -134,9 +185,9 @@ const DIRS=["N","NE","E","SE","S","SW","W","NW"];
 
 let store={};try{store=JSON.parse(localStorage.getItem("snowfc")||"{}")}catch(e){}
 const save=()=>{try{localStorage.setItem("snowfc",JSON.stringify(store))}catch(e){}};
-let place=store.place||RESORTS[1], level=store.level||"top", data=null, reqId=0;
+let place=(store.place&&RESORTS.find(r=>r.n===store.place.n&&r.lat===store.place.lat))||store.place||RESORTS.find(r=>r.n==="Val Thorens"), level=store.level||"top", data=null, reqId=0;
 
-$("resort").innerHTML=RESORTS.map((r,i)=>`<option value="${i}">${esc(r.n)}</option>`).join("")+`<option value="custom" hidden>Custom place</option>`;
+$("resort").innerHTML=Object.keys(REGION_COLOR).map(g=>`<optgroup label="${g}">${RESORTS.map((r,i)=>r.r===g?`<option value="${i}">${esc(r.n)}</option>`:"").join("")}</optgroup>`).join("")+`<option value="custom" hidden>Custom place</option>`;
 if(store.model)$("model").value=store.model;
 if(store.days)$("days").value=store.days;
 
@@ -194,7 +245,7 @@ const elevs=p=>({top:p.top,mid:Math.round((p.top+p.bot)/2),bot:p.bot});
 async function load(){
   const id=++reqId, p=place, e=elevs(p), model=$("model").value, days=$("days").value;
   $("status").className="";$("status").textContent="Loading forecast…";
-  syncResortSelect();
+  syncResortSelect();markSelected();
   $("pname").textContent=p.n;
   $("pelev").innerHTML=[["Top","top"],["Mid","mid"],["Bottom","bot"]].map(([l,k])=>`<span>${l} <b>${e[k]} m</b></span>`).join("")+`<span>${esc(p.note||"preset lift elevations")}</span>`;
   try{
@@ -319,6 +370,37 @@ $("q").addEventListener("input",()=>{clearTimeout(tmr);const q=$("q").value.trim
 document.addEventListener("click",ev=>{if(!ev.target.closest(".searchbox"))$("results").hidden=true});
 
 addEventListener("claude:export",ev=>{if(!data)return;ev.detail.setRows("#grid",blocks(data[level]).map(x=>({Day:x.day,Block:x.name,"Snow cm":fmt(x.snow,1),"Rain mm":fmt(x.rain,1),"Freezing m":Math.round(x.fl),"Temp °C":fmt(x.t),"Wind km/h":fmt(x.wind),"Gust km/h":fmt(x.gust)})))});
+
+// Map
+let map=null;const marks=[];
+function initMap(){
+  if(!window.L)return;
+  map=L.map("map",{scrollWheelZoom:false,worldCopyJump:true});
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:17,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+  RESORTS.forEach((r,i)=>{
+    const m=L.circleMarker([r.lat,r.lon],{radius:7,color:"#fff",weight:2,fillColor:REGION_COLOR[r.r],fillOpacity:1})
+      .addTo(map).bindTooltip(`${r.n} · ${r.bot}–${r.top} m`);
+    m.on("click",()=>{place=RESORTS[i];store.place=place;save();load()});
+    marks.push(m);
+  });
+  map.on("click",ev=>{
+    const {lat,lng}=ev.latlng,lon=((lng+540)%360)-180;
+    const div=document.createElement("div");
+    div.innerHTML=`${lat.toFixed(3)}, ${lon.toFixed(3)}<br><button type="button">Forecast here</button>`;
+    div.querySelector("button").onclick=()=>{map.closePopup();pickPlace(`Point ${lat.toFixed(3)}, ${lon.toFixed(3)}`,+lat.toFixed(4),+lon.toFixed(4))};
+    L.popup().setLatLng(ev.latlng).setContent(div).openOn(map);
+  });
+  zoomTo("alps");
+}
+const VIEWS={alps:[[43.9,5.6],[46.4,7.4]],pyr:[[42.4,-1.0],[43.1,2.3]],all:[[42.3,-1.2],[46.5,7.6]]};
+function zoomTo(k){if(map)map.fitBounds(VIEWS[k])}
+function markSelected(){
+  if(!map)return;
+  marks.forEach((m,i)=>{const on=RESORTS[i].n===place.n&&RESORTS[i].lat===place.lat;m.setRadius(on?11:7);m.setStyle({color:on?"#0b1826":"#fff",weight:on?3:2});if(on)m.bringToFront()});
+  if(!map.getBounds().pad(-0.1).contains([place.lat,place.lon]))map.setView([place.lat,place.lon],Math.max(map.getZoom(),8));
+}
+$("zoom").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b)zoomTo(b.dataset.z)});
+initMap();
 
 load();
 }

@@ -4,7 +4,8 @@
 
 A single-page mountain snow forecast built on the free [Open-Meteo](https://open-meteo.com/) API.
 
-- 10 preset resorts plus search for any place (Open-Meteo geocoding)
+- A map (Leaflet + OpenStreetMap tiles) to pick a resort, or click any spot for a forecast there
+- 36 French resorts (24 in the Alps, 12 in the Pyrenees) and 8 elsewhere, plus search for any place (Open-Meteo geocoding)
 - Forecast at three elevations (top, mid, bottom) via the API's `elevation` parameter
 - Up to 16 days, each split into AM (06–12), PM (12–18) and Night (18–06) blocks
 - Snow, rain, freezing level, temperature, feels-like, wind and gusts, cloud cover
