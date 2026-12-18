@@ -78,7 +78,8 @@ h1{font-size:2.75rem}
 .cs-opt[aria-selected=true]{font-weight:600}
 .cs-opt[aria-selected=true] .ico{visibility:visible}
 .cs-opt.act{background:var(--panel2)}
-.cs-opt b{font-weight:inherit}
+.cs-opt b{font-weight:inherit;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cs-btn small{flex:none;color:inherit;opacity:.7;font-size:.875em;white-space:nowrap}
 .cs-opt small{margin-left:auto;white-space:nowrap;color:var(--mute);font-size:.8125rem;font-weight:500;padding-left:8px}
 .cs-none{padding:12px;color:var(--mute);font-size:.875rem}
 
@@ -173,6 +174,7 @@ header.top .edge{position:absolute;inset:auto 0 -1px 0;width:100%;height:28px;po
 table{border-collapse:separate;border-spacing:0;font-size:.875rem;white-space:nowrap}
 th,td{padding:7px 8px;text-align:center;border-left:1px solid var(--line);border-top:1px solid var(--line)}
 thead tr:first-child th{border-top:0}
+th.rh b{display:block;font-weight:600;white-space:nowrap}th.rh span{display:block;font-weight:400;font-size:.75rem;opacity:.85;white-space:nowrap}
 th.rh{position:sticky;left:0;background:var(--panel);text-align:left;z-index:1;border-left:0;color:var(--mute);font-weight:600;width:100px;white-space:normal;line-height:1.2;font-size:.8125rem;box-shadow:4px 0 8px -6px #0b182640}
 tr.dh th{font-size:.875rem}
 th.we{color:var(--poor)}
@@ -190,8 +192,8 @@ tr.dh th:not(.rh) span{position:sticky;left:calc(var(--rhw,100px) + 10px);displa
 .hot{color:var(--poor);font-weight:700}
 .note{color:var(--mute);font-size:.8125rem;margin:8px 0 0;max-width:75ch}
 #status{color:var(--mute);font-size:.875rem;margin:14px 0 0}#status.err{color:var(--poor);font-weight:600}
-footer{color:var(--mute);font-size:.8125rem;padding-block:28px calc(28px + var(--dock,0px))}
-footer a{display:inline-block;padding-block:8px}
+footer{color:var(--mute);font-size:.8125rem;line-height:1.8;padding-block:28px calc(28px + var(--dock,0px))}
+footer a{padding-block:12px}
 
 /* phone: controls move to a bottom dock within thumb reach */
 @media(max-width:640px){
@@ -199,8 +201,17 @@ footer a{display:inline-block;padding-block:8px}
   .verdict .title{font-size:2.5rem}
   .hero{gap:14px;padding-block:14px 32px}
   .stake{width:64px}
-  .hero{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"s a" "v v";row-gap:10px}
-  .stake{grid-area:s}.altbox{grid-area:a;width:100%;max-width:240px;justify-self:start}.refpick{padding-left:0;flex-direction:column;align-items:stretch;gap:2px}.verdict{grid-area:v}
+  .hero{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"s a" "r r" "v v";row-gap:12px;column-gap:10px;padding-block:10px 32px}
+  .place{align-items:center;gap:4px 12px}
+  .place h1{flex:1 1 auto}
+  .elev{order:3;width:100%}.elev>span:not(.pnote){display:none}.elev:not(:has(.pnote)){display:none}
+  .cam{order:2;padding:0 12px}
+  .altbox{display:contents}
+  .refpick{grid-area:r;flex-direction:row!important;align-items:center!important;gap:10px!important}
+  .refpick .cs{flex:1}
+  #zoom{width:100%}#zoom button{flex:1;padding:0 4px;min-width:0}
+  .cs-pop{left:8px!important;width:calc(100vw - 16px)!important}
+  .stake{grid-area:s}.alt{grid-area:a;width:100%;max-width:300px;justify-self:start}.refpick{padding-left:0}.verdict{grid-area:v}
   .bar{position:fixed;z-index:20;left:0;right:0;bottom:0;margin:0;background:var(--night);border-top:1px solid #22394c;
        padding:8px max(12px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
   .bar .brand{display:none}
@@ -642,13 +653,13 @@ function render(){
   const best=pow||[...rated].sort((a,b)=>b.score-a.score)[0];
   const when=d=>{const n=dayName(d);return n==="Today"||n==="Tomorrow"?n.toLowerCase():dayName(d,true)};
   const sky=r=>r.sunny?"sunny":r.cloud<75?"some sun":"cloudy";
-  const det=r=>`${cm(r.fresh)} cm of fresh snow${r.partial?" this morning":" overnight"}, ${sky(r)}, ${fmt(r.tmin)} to ${fmt(r.tmax)} °C, top gusts ${fmt(r.gust)} km/h.`;
+  const det=r=>`${cm(r.fresh)} cm of fresh snow${r.partial?" this morning":" overnight"}, ${sky(r)}, ${fmt(r.tmin)}\u00a0to ${fmt(r.tmax)}\u00a0°C, top gusts ${fmt(r.gust)}\u00a0km/h.`;
   let lead,title;
   if(pow){lead="Time to go skiing";title=`${pow.k==="bluebird"?"Bluebird powder":"Powder day"} ${when(pow.day)}`}
   else{lead="No powder day in sight";title=`Best bet: ${when(best.day)}`}
   $("verdict").innerHTML=`<span class="lead">${esc(lead)}</span><div class="title">${esc(title)}</div>
     <p>${esc(det(best).replace(/^./,c=>c.toUpperCase()))}</p>
-    <p>Next 3 days: ${fmt(tot(all.top,3))} cm at the top, ${fmt(tot(all.mid,3))} mid, ${fmt(tot(all.bot,3))} at the base.</p>`;
+    <p>Next 3 days: ${fmt(tot(all.top,3))}\u00a0cm at the top, ${fmt(tot(all.mid,3))} mid, ${fmt(tot(all.bot,3))} at the\u00a0base.</p>`;
   drawStake(best.fresh,best.k);
 
   // day strip: each tile fills with its fresh snow (0-40 cm)
@@ -669,13 +680,15 @@ function render(){
   const cls=x=>[past(x)?"past":"",x.day===selDay?"sel":x.name==="Night"?"nt":"",x===b.find(y=>y.day===x.day)?"d0":""].join(" ");
   const BL={AM:["Morning","06–12"],PM:["Afternoon","12–18"],Night:["Night","18–06"]};
   const shade=c=>c<0.5?"":`style="background:color-mix(in srgb,var(--snow) ${Math.min(80,14+c*4)}%,transparent);${c>10?"color:#fff":""}"`;
-  const row=(label,f,extra="")=>`<tr><th class="rh" scope="row">${label}</th>${b.map(x=>`<td class="${cls(x)} ${extra}" ${extra==="sn"?shade(x.snow):""}>${f(x)}</td>`).join("")}</tr>`;
+  // "Name, unit": the name on one line, the unit below it, small, so labels never break mid-way
+  const lab=l=>{const [n,u]=l.split(", ");return u?`<b>${n}</b><span>${u}</span>`:`<b>${n}</b>`};
+  const row=(label,f,extra="")=>`<tr><th class="rh" scope="row">${lab(label)}</th>${b.map(x=>`<td class="${cls(x)} ${extra}" ${extra==="sn"?shade(x.snow):""}>${f(x)}</td>`).join("")}</tr>`;
   $("grid").innerHTML=`<thead><tr class="dh"><th class="rh"></th>${days.map(d=>`<th colspan="${b.filter(x=>x.day===d).length}" id="col-${d}" class="${isWeekend(d)?"we":""} ${d===selDay?"sel":""}"><span>${esc(dayName(d))} ${esc(dateShort(d))}</span></th>`).join("")}</tr>
-    <tr><th class="rh">Time of day</th>${b.map(x=>`<th class="bk ${cls(x)}"><b>${BL[x.name][0]}</b><span>${BL[x.name][1]}</span></th>`).join("")}</tr></thead><tbody>
+    <tr><th class="rh"><b>Time</b></th>${b.map(x=>`<th class="bk ${cls(x)}"><b>${BL[x.name][0]}</b><span>${BL[x.name][1]}</span></th>`).join("")}</tr></thead><tbody>
     ${row("Snow, cm",x=>x.snow>=0.05?fmt(x.snow,x.snow<10?1:0):"–","sn")}
     ${row("Weather",x=>`<span class="wx">${esc(WX[x.code]||x.code)}</span>`)}
     ${row("Rain, mm",x=>x.rain>=0.1?fmt(x.rain,1):"–")}
-    ${row("Freezing level, m",x=>Math.round(x.fl/50)*50)}
+    ${row("0°C line, m",x=>Math.round(x.fl/50)*50)}
     ${row("Temp, °C",x=>`<span class="${x.t>0?"hot":""}">${fmt(x.t)}</span>`)}
     ${row("Feels like, °C",x=>fmt(x.feel))}
     ${row("Wind, km/h",x=>`<svg class="ico" style="width:15px;height:15px;transform:rotate(${x.dir+180}deg)" aria-hidden="true"><use href="#i-arrow"/></svg> ${fmt(x.wind)} ${DIRS[Math.round(x.dir/45)%8]}`)}
@@ -699,7 +712,7 @@ async function load(){
   $("status").className="";$("status").textContent="Loading forecast…";
   syncResortSelect();markSelected();
   $("pname").textContent=p.n;
-  $("pelev").innerHTML=["top","mid","bot"].map(k=>`<span>${LV[k]} <b>${e[k]} m</b></span>`).join("")+`<span>${esc(p.note||"resort lift range")}</span>`;
+  $("pelev").innerHTML=["top","mid","bot"].map(k=>`<span>${LV[k]} <b>${e[k]} m</b></span>`).join("")+(p.note?`<span class="pnote">${esc(p.note)}</span>`:`<span class="gen">resort lift range</span>`);
   if(!data)$("days").innerHTML='<div class="day skel"></div>'.repeat(6);
   setCamButton(p);showView();drawAlt();
   try{
@@ -746,8 +759,8 @@ const MTN='<svg class="m" viewBox="0 0 160 60" preserveAspectRatio="none" aria-h
 function renderCams(){
   const list=camsFor(place);if(camSel>=list.length)camSel=0;
   $("camh").textContent=`Webcams · ${place.n}`;
-  $("camsub").textContent=list.length>1?`${list.length} cameras. Tap one to watch it above.`:"Live camera from the resort.";
-  $("tiles").innerHTML=list.map((c,i)=>`<button class="tile" data-i="${i}" aria-pressed="${i===camSel}"><span class="thumb">${c.th?`<img src="${esc(c.th)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:MTN}<span class="k"><i></i>${esc(KIND[c.k]||host(c.src))}</span></span><span class="t">${esc(c.t)}</span></button>`).join("");
+  $("camsub").textContent=list.length>1?`${list.length} cameras, tap one to switch`:"Live camera from the resort.";
+  $("tiles").innerHTML=list.map((c,i)=>`<button class="tile" data-i="${i}" aria-pressed="${i===camSel}"><span class="thumb">${c.th?`<img src="${esc(c.th)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:MTN}<span class="k"><i></i>${esc(KIND[c.k]||host(c.src).replace(/^(app|player|live|cams?|webcams?)\./,"").split(".")[0])}</span></span><span class="t">${esc(c.t)}</span></button>`).join("");
   $("camnote").innerHTML=`Cameras are run by the resorts and their camera operators and play in the operators' own players; images belong to them.${place.cam?` More cameras for this area: <a href="${esc(place.cam)}" target="_blank" rel="noopener">${esc(host(place.cam))}</a>.`:""}`;
   selectCam(camSel);
 }
@@ -887,7 +900,10 @@ function enhanceSelect(sel){
   btn.innerHTML='<span></span><svg class="ico"><use href="#i-down"/></svg>';
   wrap.append(btn,sel);sel.tabIndex=-1;sel.setAttribute("aria-hidden","true");
   const lab=sel.closest("label");if(lab){const t=[...lab.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent.trim()).join(" ");btn.setAttribute("aria-label",t);lab.addEventListener("click",ev=>{if(ev.target===lab){ev.preventDefault();btn.focus()}})}
-  const sync=()=>{const o=sel.selectedOptions[0];btn.firstChild.textContent=o?o.textContent:""};
+  // "Name (1234 m)" shows as the name, cut with an ellipsis if need be, and the height kept whole
+  const sync=()=>{const o=sel.selectedOptions[0],t=o?o.textContent:"",m=t.match(/^(.*?)\s*\((\d[\d ]* m)\)$/);
+    btn.firstChild.textContent=m?m[1]:t;let sm=btn.querySelector("small");
+    if(m){if(!sm){sm=document.createElement("small");btn.firstChild.after(sm)}sm.textContent=m[2]}else if(sm)sm.remove()};
   Object.defineProperty(sel,"value",{get(){return proto.get.call(this)},set(v){proto.set.call(this,v);sync()},configurable:true});
   new MutationObserver(sync).observe(sel,{childList:true,subtree:true,characterData:true,attributes:true});
   sync();
