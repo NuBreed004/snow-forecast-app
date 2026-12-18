@@ -58,6 +58,30 @@ h1{font-size:2.75rem}
 .cam:hover{background:#1a3854}
 .cam .n{font-size:.8125rem;color:var(--nmute);font-weight:600}
 
+/* custom select: the native <select> stays as the value store, hidden */
+.cs{position:relative;display:block;width:100%}
+.cs>select{position:absolute!important;inset:0;opacity:0;pointer-events:none;width:100%!important;height:100%;min-height:0}
+.cs-btn{width:100%;display:flex;align-items:center;gap:8px;text-align:left;padding:0 10px 0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-weight:500}
+.cs-btn span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cs-btn .ico{transition:transform .15s}
+.cs-btn[aria-expanded=true] .ico{transform:rotate(180deg)}
+.cs-btn:hover{border-color:var(--mute)}
+.refpick .cs-btn{min-height:40px;background:#0f2438;color:#e8f1f8;border-color:#31506b;font-size:.875rem}
+.refpick .cs-btn:hover{border-color:#6d8ba5}
+.cs-pop{position:fixed;z-index:1000;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 40px -12px #0b182666,0 2px 6px #0b182622;display:flex;flex-direction:column;overflow:hidden;animation:csin .14s var(--ease)}
+@keyframes csin{from{opacity:0;transform:translateY(var(--csdy,-4px))}}
+.cs-filter{margin:8px 8px 4px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;min-height:40px;font-size:1rem}
+.cs-list{position:relative;overflow-y:auto;overscroll-behavior:contain;padding:4px;outline:none}
+.cs-grp{font-size:.75rem;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;padding:10px 10px 4px}
+.cs-opt{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 10px;border-radius:8px;cursor:pointer;font-size:.9375rem;line-height:1.3}
+.cs-opt .ico{visibility:hidden;color:var(--snow);width:18px;height:18px}
+.cs-opt[aria-selected=true]{font-weight:600}
+.cs-opt[aria-selected=true] .ico{visibility:visible}
+.cs-opt.act{background:var(--panel2)}
+.cs-opt b{font-weight:inherit}
+.cs-opt small{margin-left:auto;white-space:nowrap;color:var(--mute);font-size:.8125rem;font-weight:500;padding-left:8px}
+.cs-none{padding:12px;color:var(--mute);font-size:.875rem}
+
 /* webcams view */
 #cams{padding-bottom:8px}
 .ghost{background:var(--panel);color:var(--ink);border:1px solid var(--line);padding:0 14px;display:inline-flex;align-items:center;gap:6px}
@@ -87,7 +111,7 @@ body.camview main{display:none}
 .altbox{display:flex;flex-direction:column;gap:6px;width:290px}
 .alt{width:100%;height:auto;display:block;overflow:visible}
 .refpick{display:flex;align-items:center;gap:8px;font-size:.8125rem;color:var(--nmute);padding-left:34px}
-.refpick select{flex:1;min-height:40px;background:#0f2438;color:#e8f1f8;border:1px solid #31506b;padding:0 8px;font-size:.875rem}
+.refpick .cs{flex:1}
 .alt .lv{cursor:pointer}
 .alt text{paint-order:stroke;stroke:#0b1826;stroke-width:3px;stroke-linejoin:round}
 .alt .lv:focus-visible{outline:none}.alt .lv:focus-visible rect{stroke:#7fb6ff;stroke-width:2}
@@ -176,7 +200,7 @@ footer a{display:inline-block;padding-block:8px}
   .hero{gap:14px;padding-block:14px 32px}
   .stake{width:64px}
   .hero{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"s a" "v v";row-gap:10px}
-  .stake{grid-area:s}.altbox{grid-area:a;width:100%;max-width:240px;justify-self:start}.refpick{padding-left:0;flex-direction:column;align-items:stretch;gap:2px}.refpick select{width:100%}.verdict{grid-area:v}
+  .stake{grid-area:s}.altbox{grid-area:a;width:100%;max-width:240px;justify-self:start}.refpick{padding-left:0;flex-direction:column;align-items:stretch;gap:2px}.verdict{grid-area:v}
   .bar{position:fixed;z-index:20;left:0;right:0;bottom:0;margin:0;background:var(--night);border-top:1px solid #22394c;
        padding:8px max(12px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
   .bar .brand{display:none}
@@ -206,6 +230,8 @@ footer a{display:inline-block;padding-block:8px}
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
   <symbol id="i-mtn" viewBox="0 0 24 24"><path d="M2.5 19.5 9 8l4 6.5 2.5-3.5 6 8.5Z"/><path d="M7 11.5l2-1.2 1.6 1.4"/></symbol>
   <symbol id="i-cam" viewBox="0 0 24 24"><rect x="3" y="6.5" width="13" height="11" rx="2"/><path d="m16 10.5 5-3v9l-5-3"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 20V5M6.5 10.5 12 5l5.5 5.5"/></symbol>
 </svg>
 
@@ -848,6 +874,100 @@ document.addEventListener("visibilitychange",refreshIfStale);
 addEventListener("pageshow",ev=>{if(ev.persisted)refreshIfStale()});
 addEventListener("online",refreshIfStale);
 setInterval(refreshIfStale,5*60e3);
+
+// ---------- custom select ----------
+// Wraps a native <select>: the select keeps the value, options and change events the rest of the
+// app relies on; the button and list replace the browser's own picker.
+let csOpen=null;
+function enhanceSelect(sel){
+  const proto=Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype,"value");
+  const wrap=document.createElement("span");wrap.className="cs";sel.before(wrap);
+  const btn=document.createElement("button");btn.type="button";btn.className="cs-btn";
+  btn.setAttribute("aria-haspopup","listbox");btn.setAttribute("aria-expanded","false");
+  btn.innerHTML='<span></span><svg class="ico"><use href="#i-down"/></svg>';
+  wrap.append(btn,sel);sel.tabIndex=-1;sel.setAttribute("aria-hidden","true");
+  const lab=sel.closest("label");if(lab){const t=[...lab.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent.trim()).join(" ");btn.setAttribute("aria-label",t);lab.addEventListener("click",ev=>{if(ev.target===lab){ev.preventDefault();btn.focus()}})}
+  const sync=()=>{const o=sel.selectedOptions[0];btn.firstChild.textContent=o?o.textContent:""};
+  Object.defineProperty(sel,"value",{get(){return proto.get.call(this)},set(v){proto.set.call(this,v);sync()},configurable:true});
+  new MutationObserver(sync).observe(sel,{childList:true,subtree:true,characterData:true,attributes:true});
+  sync();
+  const items=()=>{const out=[];for(const n of sel.children){
+      if(n.tagName==="OPTGROUP"){const os=[...n.children].filter(o=>!o.hidden&&!o.disabled);if(os.length){out.push({g:n.label});os.forEach(o=>out.push({o}))}}
+      else if(!n.hidden&&!n.disabled)out.push({o:n})}return out};
+  const open=()=>{
+    closeSelect();const all=items(),many=all.filter(x=>x.o).length>12;
+    const pop=document.createElement("div");pop.className="cs-pop";
+    const id="cs"+Math.random().toString(36).slice(2,8);
+    pop.innerHTML=(many?`<input class="cs-filter" type="search" placeholder="Filter" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="${id}" aria-autocomplete="list">`:"")+`<div class="cs-list" id="${id}" role="listbox" tabindex="-1"></div>`;
+    document.body.append(pop);
+    const list=pop.querySelector(".cs-list"),filter=pop.querySelector(".cs-filter");
+    // on touch screens don't focus the filter: that would pop up the keyboard before anyone asked for it
+    const focusEl=filter&&!matchMedia("(hover:none)").matches?filter:list;
+    if(btn.getAttribute("aria-label"))list.setAttribute("aria-label",btn.getAttribute("aria-label"));
+    let act=-1,opts=[];
+    const draw=()=>{
+      const q=filter?filter.value.trim().toLowerCase():"";
+      let shown=[];let pend=null;
+      if(q){// flat list, names that start with the text first, then words that do, then the rest
+        const rank=t=>{t=t.toLowerCase();return t.startsWith(q)?0:new RegExp("[\\s(\\-:]"+q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).test(t)?1:t.includes(q)?2:9};
+        shown=all.filter(x=>x.o&&rank(x.o.textContent)<9).sort((a,b)=>rank(a.o.textContent)-rank(b.o.textContent))}
+      else for(const x of all){if(x.g){pend=x.g;continue}
+        if(pend!=null){shown.push({g:pend});pend=null}shown.push(x)}
+      opts=[];
+      list.innerHTML=shown.map(x=>{if(x.g)return `<div class="cs-grp" role="presentation">${esc(x.g)}</div>`;
+        const i=opts.push(x.o)-1,m=x.o.textContent.match(/^(.*?)\s*\((\d[\d ]* m)\)$/);
+        return `<div class="cs-opt" role="option" id="${id}-${i}" data-i="${i}" aria-selected="${x.o.selected}"><svg class="ico"><use href="#i-check"/></svg>${m?`<b>${esc(m[1])}</b><small>${esc(m[2])}</small>`:`<b>${esc(x.o.textContent)}</b>`}</div>`}).join("")||'<div class="cs-none">Nothing matches</div>';
+      setAct(q?0:Math.max(0,opts.findIndex(o=>o.selected)),true);
+    };
+    const setAct=(i,center)=>{if(!opts.length){act=-1;focusEl.removeAttribute("aria-activedescendant");return}
+      act=Math.max(0,Math.min(opts.length-1,i));
+      list.querySelectorAll(".cs-opt.act").forEach(e=>e.classList.remove("act"));
+      const el=list.querySelector(`[data-i="${act}"]`);el.classList.add("act");focusEl.setAttribute("aria-activedescendant",el.id);
+      // scroll only the list, never the page (a page scroll closes the popup)
+      const t=el.offsetTop,b=t+el.offsetHeight;
+      if(center)list.scrollTop=t-list.clientHeight/2+el.offsetHeight/2;
+      else if(t<list.scrollTop)list.scrollTop=t-4;else if(b>list.scrollTop+list.clientHeight)list.scrollTop=b-list.clientHeight+4};
+    const choose=i=>{const o=opts[i];if(!o)return;const changed=!o.selected;sel.value=o.value;closeSelect();btn.focus({preventScroll:true});
+      if(changed)sel.dispatchEvent(new Event("change",{bubbles:true}))};
+    // position: below the button, or above when there is more room there (the phone dock covers the bottom)
+    const place=()=>{const r=btn.getBoundingClientRect(),dock=parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--dock"))||0;
+      const vw=document.documentElement.clientWidth,below=innerHeight-dock-r.bottom-8,above=r.top-8;
+      const up=below<280&&above>below,h=Math.min(440,Math.max(160,up?above:below));
+      const w=Math.min(vw-16,Math.max(r.width,260));
+      pop.style.width=w+"px";pop.style.left=Math.max(8,Math.min(r.left,vw-w-8))+"px";pop.style.maxHeight=h+"px";
+      if(up){pop.style.top="";pop.style.bottom=(innerHeight-r.top+4)+"px";pop.style.setProperty("--csdy","4px")}
+      else{pop.style.bottom="";pop.style.top=(r.bottom+4)+"px";pop.style.setProperty("--csdy","-4px")}};
+    place();draw();btn.setAttribute("aria-expanded","true");
+    list.addEventListener("click",ev=>{const o=ev.target.closest(".cs-opt");if(o)choose(+o.dataset.i)});
+    list.addEventListener("pointermove",ev=>{const o=ev.target.closest(".cs-opt");if(o&&+o.dataset.i!==act&&ev.pointerType==="mouse")setAct(+o.dataset.i)});
+    if(filter)filter.addEventListener("input",draw);
+    let typed="",typedAt=0;
+    pop.addEventListener("keydown",ev=>{
+      const k=ev.key,page=Math.max(1,Math.floor(list.clientHeight/44)-1);
+      if(k==="ArrowDown"){setAct(act+1);ev.preventDefault()}
+      else if(k==="ArrowUp"){setAct(act-1);ev.preventDefault()}
+      else if(k==="PageDown"){setAct(act+page);ev.preventDefault()}
+      else if(k==="PageUp"){setAct(act-page);ev.preventDefault()}
+      else if((k==="Home"||k==="End")&&!filter){setAct(k==="Home"?0:opts.length-1);ev.preventDefault()}
+      else if(k==="Enter"||(k===" "&&!filter)){choose(act);ev.preventDefault()}
+      else if(k==="Escape"){closeSelect();btn.focus();ev.preventDefault();ev.stopPropagation()}
+      else if(k==="Tab"){closeSelect()}
+      else if(!filter&&k.length===1){const now=Date.now();typed=(now-typedAt>700?"":typed)+k.toLowerCase();typedAt=now;
+        const i=opts.findIndex(o=>o.textContent.toLowerCase().startsWith(typed));if(i>=0)setAct(i)}
+    });
+    csOpen={pop,btn,place};
+    focusEl.focus({preventScroll:true});
+  };
+  btn.addEventListener("click",()=>csOpen&&csOpen.btn===btn?closeSelect():open());
+  btn.addEventListener("keydown",ev=>{if(["ArrowDown","ArrowUp"].includes(ev.key)){ev.preventDefault();open()}});
+}
+function closeSelect(){if(!csOpen)return;csOpen.pop.remove();csOpen.btn.setAttribute("aria-expanded","false");csOpen=null}
+addEventListener("pointerdown",ev=>{if(csOpen&&!csOpen.pop.contains(ev.target)&&!csOpen.btn.contains(ev.target))closeSelect()},true);
+// a page scroll moves the list with its button; it closes only once the button leaves the screen
+addEventListener("scroll",ev=>{if(!csOpen||csOpen.pop.contains(ev.target))return;
+  const r=csOpen.btn.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)closeSelect();else csOpen.place()},true);
+addEventListener("resize",()=>{if(csOpen&&!matchMedia("(hover:none)").matches)closeSelect()});
+document.querySelectorAll("select").forEach(enhanceSelect);
 
 load();
 if(firstVisit)setPick(true,false);
