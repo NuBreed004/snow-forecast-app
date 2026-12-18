@@ -292,7 +292,7 @@ const LV={top:"Top",mid:"Mid",bot:"Base"};
 let store={};try{store=JSON.parse(localStorage.getItem("snowfc")||"{}")}catch(e){}
 const save=()=>{try{localStorage.setItem("snowfc",JSON.stringify(store))}catch(e){}};
 let place=(store.place&&RESORTS.find(r=>r.n===store.place.n&&r.lat===store.place.lat))||store.place||RESORTS.find(r=>r.n==="Val Thorens");
-let level=store.level||"top", data=null, reqId=0, selDay=null;
+let level=store.level||"top", data=null, reqId=0, selDay=null, loadedAt=0, picking=false;
 const firstVisit=!store.place;
 
 // ---------- data ----------
@@ -495,7 +495,7 @@ async function load(){
   try{
     const res=await Promise.all(["top","mid","bot"].map(k=>getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${p.lat}&longitude=${p.lon}&elevation=${e[k]}&hourly=${VARS}&models=${model}&forecast_days=${days}&past_days=1&timezone=auto`)));
     if(id!==reqId)return;
-    data={top:res[0],mid:res[1],bot:res[2]};
+    data={top:res[0],mid:res[1],bot:res[2]};loadedAt=Date.now();
     $("status").textContent=`Updated ${new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"})} · ${$("model").selectedOptions[0].text} · ${res[0].timezone}`;
     render();scrollToNow();
   }catch(err){
@@ -529,6 +529,9 @@ $("model").addEventListener("change",()=>{store.model=$("model").value;save();lo
 $("days-n").addEventListener("change",()=>{store.days=$("days-n").value;save();load()});
 
 async function pickPlace(name,lat,lon){
+  picking=true;try{await pickPlaceInner(name,lat,lon)}finally{picking=false}
+}
+async function pickPlaceInner(name,lat,lon){
   closePick();scrollTo({top:0});
   const id=++reqId;
   $("pname").textContent=name;$("pelev").textContent="";
@@ -596,6 +599,19 @@ $("days").addEventListener("click",ev=>{const b=ev.target.closest(".day");if(!b)
 const step=dir=>{const s=$("days");s.scrollBy({left:dir*s.clientWidth*0.8,behavior:"smooth"})};
 $("prev").addEventListener("click",()=>step(-1));$("next").addEventListener("click",()=>step(1));
 $("days").addEventListener("keydown",ev=>{if(ev.key==="ArrowRight"){step(1);ev.preventDefault()}if(ev.key==="ArrowLeft"){step(-1);ev.preventDefault()}});
+
+// Refresh when the app comes back to the screen (home-screen app, background tab, phone unlock)
+// or stays open, once the forecast is older than 30 minutes or the date has changed.
+const STALE=30*60e3;
+let loadedDay=todayStr();
+function refreshIfStale(){
+  if(document.visibilityState!=="visible"||picking||!loadedAt)return;
+  if(Date.now()-loadedAt>STALE||todayStr()!==loadedDay){loadedDay=todayStr();load()}
+}
+document.addEventListener("visibilitychange",refreshIfStale);
+addEventListener("pageshow",ev=>{if(ev.persisted)refreshIfStale()});
+addEventListener("online",refreshIfStale);
+setInterval(refreshIfStale,5*60e3);
 
 load();
 if(firstVisit)setPick(true,false);
