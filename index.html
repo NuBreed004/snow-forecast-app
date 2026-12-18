@@ -105,8 +105,46 @@ h1{font-size:2.75rem}
 .thumb .k{position:absolute;left:8px;top:8px;background:rgba(11,24,38,.78);color:#e8f1f8;font-size:.75rem;font-weight:600;padding:2px 8px;border-radius:999px;display:inline-flex;align-items:center;gap:5px}
 .thumb .k i{width:7px;height:7px;border-radius:50%;background:#ff5a4f;display:inline-block}
 .tile .t{padding:8px 10px 10px;font-size:.875rem;font-weight:600;line-height:1.3}
-body.camview main,body.aboutview main,body.guideview main{display:none}
-body.guideview .place,body.guideview .hero{display:none}
+body.camview main,body.aboutview main,body.guideview main,body.homeview main{display:none}
+body.guideview .place,body.guideview .hero,body.homeview .place,body.homeview .hero{display:none}
+.tabs{display:flex;gap:6px}
+.tabs button{display:inline-flex;align-items:center;gap:7px;background:transparent;color:#d3e3f0;border:1px solid transparent;padding:0 14px;font-weight:600}
+.tabs button:hover{background:#1a3854}
+.tabs button[aria-current=page]{background:#e8f1f8;color:var(--night)}
+.lvbar{position:sticky;top:0;z-index:6;display:flex;align-items:center;gap:12px;background:var(--bg);padding:8px 0;margin-bottom:6px}
+.lvbar>span{font-size:.875rem;font-weight:600;color:var(--mute)}
+.lvbar .seg{background:var(--panel);border-color:var(--line)}
+.lvbar .seg button{color:var(--ink);min-width:86px}.lvbar .seg button:hover{background:var(--panel2)}
+.lvbar .seg button[aria-pressed=true]{background:var(--snow);color:#fff}
+.lvbar .seg small{font-size:.75rem;font-weight:400;opacity:.8;margin-left:2px}
+#home{padding-bottom:32px}
+.hhead .ghost{flex:none;white-space:nowrap}
+.hh{display:flex;align-items:center;gap:8px;font-size:1.0625rem;margin:22px 0 8px}
+.hh .ico{color:#e7a614;fill:currentColor}
+.hh.none .ico{display:none}
+.hnote{color:var(--mute);font-size:.875rem;margin:6px 0 10px;max-width:72ch;line-height:1.9}
+.hnote .chip{vertical-align:1px}
+.hcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:10px}
+.hc{display:flex;align-items:stretch;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.hc.ideal{border-color:var(--powder);box-shadow:inset 4px 0 0 var(--powder)}
+.hgo{flex:1;display:flex;flex-direction:column;gap:8px;text-align:left;background:transparent;border:0;border-radius:0;color:var(--ink);padding:12px 4px 12px 14px}
+.hgo:hover{background:var(--panel2)}
+.hn{display:flex;align-items:baseline;gap:8px;min-width:0}
+.hn b{font-size:1.0625rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hn small{flex:none;color:var(--mute);font-size:.8125rem}
+.hd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.hday{display:flex;flex-direction:column;gap:3px;align-items:flex-start;min-width:0}
+.hday>small{font-size:.75rem;color:var(--mute);font-weight:600}
+.hday .chip{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.hday .cm{font-size:.8125rem;font-weight:600}
+.hday.top .cm{color:var(--powder)}
+.hst{flex:none;width:48px;min-height:0;border:0;border-left:1px solid var(--line);border-radius:0;background:transparent;color:var(--mute);display:grid;place-items:center}
+.hst[aria-pressed=true]{color:#e7a614}.hst[aria-pressed=true] .ico{fill:currentColor}
+.hempty{background:var(--panel);border:1px dashed var(--line);border-radius:14px;padding:14px;color:var(--mute);font-size:.9375rem}
+.hempty .ghost{margin-top:10px}
+.hc.skel{height:104px}
+.hall{margin-top:10px}
+.hlist{margin-top:10px}
 .vtabs{display:flex;margin-top:18px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel);max-width:420px}
 .vtabs button{flex:1;border:0;border-radius:0;background:transparent;color:var(--ink);font-weight:600;padding:0 10px;white-space:nowrap}
 .vtabs button[aria-pressed=true]{background:var(--snow);color:#fff}
@@ -230,6 +268,12 @@ footer{display:none;padding-block:28px calc(28px + var(--dock,0px))}
 footer a{padding-block:12px}
 
 /* phone: controls stay pinned at the top (iOS Safari does not hold a bottom-fixed bar while its toolbar collapses) */
+@media(max-width:380px){
+  .tabs button{flex-direction:column;gap:1px;font-size:.75rem;min-height:48px;padding:4px 2px}
+  .tabs .ico{width:22px;height:22px}
+  .chg .ico,.cam .ico{display:none}
+  :root{--dock:calc(65px + env(safe-area-inset-top))!important}
+}
 @media(max-width:640px){
   h1{font-size:2.25rem}
   .verdict .title{font-size:2.5rem}
@@ -249,11 +293,15 @@ footer a{padding-block:12px}
   .bar{position:fixed;z-index:20;left:0;right:0;top:0;margin:0;gap:8px;background:var(--night);border-bottom:1px solid #22394c;box-shadow:0 6px 16px -10px #0006;
        padding:max(8px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 8px max(12px,env(safe-area-inset-left))}
   .bar .brand{display:none}
-  .bar .seg{flex:1}.bar .seg button{flex:1;min-width:0;padding:0 6px}
-  .bar .btn{padding:0 12px;gap:6px}
+  .tabs{flex:1;gap:4px}.tabs button{flex:1;justify-content:center;padding:0 6px;min-width:0}
+  .lvbar{top:var(--dock)}.lvbar .seg{flex:1}.lvbar .seg button{flex:1;min-width:0;padding:0 4px}.lvbar>span{display:none}
+  .place h1{flex:1 1 calc(100% - 64px)}
+  .chg{order:2;flex:1;justify-content:center;padding:0 10px}.cam{order:3;flex:1;justify-content:center}
+  .chg,.cam{white-space:nowrap}
+  .hcards{grid-template-columns:minmax(0,1fr)}
+  .hhead{flex-direction:column;align-items:stretch}.hhead .ghost{justify-content:center}
   :root{--dock:calc(61px + env(safe-area-inset-top))}
   header.top{padding-top:calc(var(--dock) + 4px)}
-  @media(max-width:379px){#info span{display:none}#info{width:44px;padding:0;justify-content:center}}
   html{scroll-padding-top:calc(var(--dock) + 8px)}
   #pick .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"a" "m" "o"}
   #map{height:min(52dvh,380px)}
@@ -281,6 +329,7 @@ footer a{padding-block:12px}
   <symbol id="i-cam" viewBox="0 0 24 24"><rect x="3" y="6.5" width="13" height="11" rx="2"/><path d="m16 10.5 5-3v9l-5-3"/></symbol>
   <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 8h7M9 11.5h5"/></symbol>
   <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.2 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8Z"/></symbol>
@@ -292,17 +341,18 @@ footer a{padding-block:12px}
   <div class="wrap">
     <div class="bar" id="bar">
       <span class="brand"><svg class="ico"><use href="#i-mtn"/></svg>Powder watch</span>
-      <div class="seg" id="lvl" role="group" aria-label="Elevation for the table">
-        <button data-l="top" aria-pressed="true">Top</button><button data-l="mid" aria-pressed="false">Mid</button><button data-l="bot" aria-pressed="false">Base</button>
-      </div>
-      <button class="btn" id="open" aria-expanded="false" aria-controls="pick"><svg class="ico"><use href="#i-pin"/></svg><span>Resort</span></button>
-      <button class="btn" id="info" aria-label="Mountain guide and about" title="Mountain guide and about"><svg class="ico"><use href="#i-book"/></svg><span>Guide</span></button>
+      <nav class="tabs" aria-label="Main">
+        <button data-go="home"><svg class="ico"><use href="#i-home"/></svg><span>Home</span></button>
+        <button data-go="forecast"><svg class="ico"><use href="#i-mtn"/></svg><span>Forecast</span></button>
+        <button data-go="guide" id="info"><svg class="ico"><use href="#i-book"/></svg><span>Guide</span></button>
+      </nav>
     </div>
     <div class="place">
       <h1 id="pname">Val Thorens</h1>
       <div class="elev" id="pelev"></div>
       <button class="btn icon fav" id="fav" aria-pressed="false" aria-label="Add to favorites" title="Add to favorites"><svg class="ico"><use href="#i-star"/></svg></button>
       <a class="btn cam" id="cam" target="_blank" rel="noopener"><svg class="ico"><use href="#i-cam"/></svg><span>Webcams</span></a>
+      <button class="btn chg" id="open" aria-expanded="false" aria-controls="pick"><svg class="ico"><use href="#i-pin"/></svg><span>Change resort</span></button>
     </div>
     <div class="hero">
       <svg class="stake" id="stake" viewBox="0 0 90 220" role="img" aria-label="Snow stake showing fresh snow"></svg>
@@ -315,6 +365,22 @@ footer a{padding-block:12px}
   </div>
   <svg class="edge" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 28 L0 18 L160 6 L300 20 L470 4 L640 22 L800 6 L980 20 L1110 8 L1200 18 L1200 28Z" fill="var(--bg)"/></svg>
 </header>
+
+<section id="home" class="wrap" hidden aria-labelledby="homeh">
+  <div class="sechead hhead">
+    <div><h2 id="homeh">Where to ski</h2><p id="homesub">Today and the next two days, rated at mid-mountain.</p></div>
+    <button class="ghost" id="homepick"><svg class="ico"><use href="#i-pin"/></svg>Choose a resort</button>
+  </div>
+  <h3 class="hh"><svg class="ico"><use href="#i-star"/></svg>Your favorites</h3>
+  <div class="hcards" id="hfavs"></div>
+  <h3 class="hh" id="hbesth">Best conditions now</h3>
+  <p class="hnote" id="hbestnote"></p>
+  <div class="hcards" id="hbest"></div>
+  <button class="ghost hall" id="hall" hidden></button>
+  <div class="hcards hlist" id="hrest" hidden></div>
+  <p class="hnote">Ideal: <span class="chip k-powder">Powder</span> 15 cm or more of fresh snow, <span class="chip k-powder">Bluebird</span> powder with sun, or <span class="chip k-good">Fresh, sun</span> 5 cm or more with sun. Fresh snow counts from noon the day before. Tap a resort for its full forecast.</p>
+  <p class="hnote" id="hstatus" role="status"></p>
+</section>
 
 <section id="pick" hidden aria-label="Choose a resort">
   <div class="wrap">
@@ -369,6 +435,9 @@ footer a{padding-block:12px}
   </div>
 
   <div class="sechead"><div><h2 id="th">Day by day</h2><p id="thsub">Morning, afternoon and night at the elevation chosen.</p></div></div>
+  <div class="lvbar"><span>Elevation</span><div class="seg" id="lvl" role="group" aria-label="Elevation for the table">
+    <button data-l="top" aria-pressed="true">Top</button><button data-l="mid" aria-pressed="false">Mid</button><button data-l="bot" aria-pressed="false">Base</button>
+  </div></div>
   <div class="scroll" id="tblwrap"><table id="grid"></table></div>
   <p id="status" role="status"></p>
 </main>
@@ -377,7 +446,6 @@ footer a{padding-block:12px}
   <div class="vtabs seg2" role="group" aria-label="Guide or about"><button data-v="guide" aria-pressed="true">Mountain guide</button><button data-v="about" aria-pressed="false">About the app</button></div>
   <div class="sechead">
     <div><h2 id="guideh">Mountain guide</h2></div>
-    <button class="ghost viewback"><svg class="ico"><use href="#i-left"/></svg>Forecast</button>
   </div>
   <div id="guidebody"><p class="note">Loading the guide…</p></div>
 </section>
@@ -385,7 +453,6 @@ footer a{padding-block:12px}
   <div class="vtabs seg2" role="group" aria-label="Guide or about"><button data-v="guide" aria-pressed="false">Mountain guide</button><button data-v="about" aria-pressed="true">About the app</button></div>
   <div class="sechead">
     <div><h2 id="abouth">About Powder watch</h2><p>How to read the forecast, and where the data comes from.</p></div>
-    <button class="ghost viewback"><svg class="ico"><use href="#i-left"/></svg>Forecast</button>
   </div>
   <div class="about">
     <h3>How days are rated</h3>
@@ -583,9 +650,9 @@ function blocks(j){
       const ix=[];
       for(let hr=from;hr<to;hr++){const i=idx[`${hr>=24?nextDay(d):d}T${String(hr%24).padStart(2,"0")}:00`];if(i!==undefined)ix.push(i)}
       if(ix.length<3)continue;
-      const v=k=>ix.map(i=>h[k][i]).filter(x=>x!=null);
+      const v=k=>h[k]?ix.map(i=>h[k][i]).filter(x=>x!=null):[];
       const sum=k=>v(k).reduce((a,b)=>a+b,0),max=k=>Math.max(...v(k)),min=k=>Math.min(...v(k)),mean=k=>sum(k)/Math.max(1,v(k).length);
-      let sx=0,sy=0;ix.forEach(i=>{const a=(h.wind_direction_10m[i]||0)*Math.PI/180,w=h.wind_speed_10m[i]||0;sx+=Math.sin(a)*w;sy+=Math.cos(a)*w});
+      let sx=0,sy=0;ix.forEach(i=>{const a=((h.wind_direction_10m||[])[i]||0)*Math.PI/180,w=(h.wind_speed_10m||[])[i]||0;sx+=Math.sin(a)*w;sy+=Math.cos(a)*w});
       out.push({day:d,name,end:h.time[ix[ix.length-1]],snow:sum("snowfall"),rain:sum("rain"),
         t:name==="Night"?min("temperature_2m"):max("temperature_2m"),feel:name==="Night"?min("apparent_temperature"):max("apparent_temperature"),
         fl:max("freezing_level_height"),wind:mean("wind_speed_10m"),gust:max("wind_gusts_10m"),dir:(Math.atan2(sx,sy)*180/Math.PI+360)%360,
@@ -754,7 +821,8 @@ function render(){
       <span class="m"><span><svg class="ico" aria-hidden="true"><use href="#i-${icon(r)}"/></svg> ${fmt(r.tmax)}°</span><span><svg class="ico" aria-hidden="true" style="width:16px"><use href="#i-wind"/></svg> ${fmt(r.gust)}</span></span></button>`}).join("");
 
   // table
-  $("th").textContent=`Day by day at ${e[level]} m`;$("thsub").textContent=`${LV[level]} of the lifts, three columns a day. Switch elevation with Top, Mid and Base.`;
+  $("th").textContent=`Day by day at ${e[level]} m`;$("thsub").textContent=`${LV[level]} of the lifts, three columns a day: morning, afternoon and night.`;
+  $("lvl").querySelectorAll("button").forEach(b=>b.innerHTML=`${LV[b.dataset.l]} <small>${e[b.dataset.l]}</small>`);
   const b=cur.filter(x=>new Date(x.end).getTime()>=now);
   const days=[...new Set(b.map(x=>x.day))];
   const past=x=>new Date(x.end).getTime()<now;
@@ -829,9 +897,15 @@ function setCamButton(p){
     cam.title=p.cam?`Live webcams on ${new URL(p.cam).hostname.replace(/^www\./,"")} (opens a new tab)`:"No webcam page known for this resort: search the web";
   }
 }
+// views: home (no hash), #forecast, #cams (a forecast sub-view), #guide, #about
+const curView=()=>{const h=location.hash.slice(1);return ["forecast","cams","guide","about"].includes(h)?h:"home"};
 function showView(){
-  const on=location.hash==="#cams"&&camsFor(place).length>0,about=location.hash==="#about",guide=location.hash==="#guide";
-  if(location.hash==="#cams"&&!on)history.replaceState(null,"",location.pathname+location.search);
+  let v=curView();
+  if(v==="cams"&&!camsFor(place).length){history.replaceState(history.state,"","#forecast");v="forecast"}
+  const on=v==="cams",about=v==="about",guide=v==="guide",home=v==="home";
+  $("home").hidden=!home;document.body.classList.toggle("homeview",home);if(home)loadHome();
+  const tab=on||v==="forecast"?"forecast":about?"guide":v;
+  document.querySelectorAll(".tabs button").forEach(b=>b.dataset.go===tab?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
   $("cams").hidden=!on;document.body.classList.toggle("camview",on);
   $("about").hidden=!about;document.body.classList.toggle("aboutview",about);
   $("guide").hidden=!guide;document.body.classList.toggle("guideview",guide);if(guide)loadGuide();
@@ -863,12 +937,15 @@ $("tiles").addEventListener("click",ev=>{const b=ev.target.closest(".tile");if(!
 $("cam").addEventListener("click",ev=>{if(!camsFor(place).length)return;ev.preventDefault();
   openView("cams")});
 // in-app views (#cams, #about): Back, the browser's or ours, returns to the forecast
-function openView(v){if(!$("pick").hidden)closePick();if(location.hash!=="#"+v)history.pushState({view:1},"","#"+v);showView();
-  v==="about"?scrollTo({top:0}):$(v).scrollIntoView({block:"start"})}
-function closeView(){if(history.state&&history.state.view)history.back();else{history.replaceState(null,"",location.pathname+location.search);showView()}scrollTo({top:0})}
+function go(v){
+  if(!$("pick").hidden)closePick();
+  if(curView()!==v)history.pushState({view:1},"",v==="home"?location.pathname+location.search:"#"+v);
+  showView();scrollTo({top:0});
+}
+function openView(v){go(v);if(v==="cams")$(v).scrollIntoView({block:"start"})}
+function closeView(){if(history.state&&history.state.view)history.back();else{history.replaceState({view:1},"","#forecast");showView()}scrollTo({top:0})}
 $("camback").addEventListener("click",closeView);
-document.querySelectorAll(".viewback").forEach(b=>b.addEventListener("click",closeView));
-$("info").addEventListener("click",()=>location.hash==="#about"||location.hash==="#guide"?closeView():openView("guide"));
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>go(b.dataset.go)));
 document.querySelectorAll(".vtabs button").forEach(b=>b.addEventListener("click",()=>{const v=b.dataset.v;if(location.hash!=="#"+v){history.replaceState({view:1},"","#"+v);showView()}scrollTo({top:0})}));
 const GUIDE_V="1";let guideState=0;
 async function loadGuide(){
@@ -919,7 +996,7 @@ function setPick(open,jump=true){
 const closePick=()=>setPick(false);
 $("open").addEventListener("click",()=>setPick(pick.hidden));
 addEventListener("keydown",ev=>{if(ev.key==="Escape"&&!pick.hidden){setPick(false);$("open").focus()}});
-const choose=p=>{place=p;camSel=0;store.place=p;save();selDay=null;data=null;closePick();scrollTo({top:0});load()};
+const choose=p=>{place=p;camSel=0;store.place=p;save();selDay=null;data=null;closePick();go("forecast");load()};
 $("resort").addEventListener("change",()=>{const v=$("resort").value;if(v.startsWith("fav:"))choose(favs()[+v.slice(4)]);else if(v!=="custom")choose(RESORTS[+v])});
 
 // ---------- favorites: whole place objects, so places found by search or on the map work too
@@ -938,9 +1015,9 @@ function renderFavs(){
     g.innerHTML=l.map((f,i)=>`<option value="fav:${i}">${esc(f.n)}</option>`).join("");sel.prepend(g);syncResortSelect()}
 }
 $("fav").addEventListener("click",()=>{const l=favs(),k=favKey(place),i=l.findIndex(f=>favKey(f)===k);
-  if(i>=0)l.splice(i,1);else l.push({...place});save();renderFavs()});
+  if(i>=0)l.splice(i,1);else l.push({...place});save();renderFavs();renderHome()});
 $("favlist").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;const i=+b.dataset.i;
-  if(b.classList.contains("rm")){favs().splice(i,1);save();renderFavs()}else choose(favs()[i])});
+  if(b.classList.contains("rm")){favs().splice(i,1);save();renderFavs();renderHome()}else choose(favs()[i])});
 $("model").addEventListener("change",()=>{store.model=$("model").value;save();load()});
 $("days-n").addEventListener("change",()=>{store.days=$("days-n").value;save();load()});
 
@@ -948,7 +1025,7 @@ async function pickPlace(name,lat,lon){
   picking=true;try{await pickPlaceInner(name,lat,lon)}finally{picking=false}
 }
 async function pickPlaceInner(name,lat,lon){
-  closePick();scrollTo({top:0});
+  closePick();go("forecast");
   const id=++reqId;
   $("pname").textContent=name;$("pelev").textContent="";
   const st=m=>{if(id===reqId){$("status").className="";$("status").textContent=m;$("verdict").innerHTML=`<span class="lead">${esc(m)}</span><div class="title">&nbsp;</div>`}};
@@ -1023,11 +1100,88 @@ let loadedDay=todayStr();
 function refreshIfStale(){
   if(document.visibilityState!=="visible"||picking||!loadedAt)return;
   if(Date.now()-loadedAt>STALE||todayStr()!==loadedDay){loadedDay=todayStr();load()}
+  if(curView()==="home")loadHome();
 }
 document.addEventListener("visibilitychange",refreshIfStale);
 addEventListener("pageshow",ev=>{if(ev.persisted)refreshIfStale()});
 addEventListener("online",refreshIfStale);
 setInterval(refreshIfStale,5*60e3);
+
+
+// ---------- home: where to ski today and the next two days ----------
+// One request per elevation rates every resort (Open-Meteo takes lists of coordinates);
+// mid-mountain for snow, sun and rain, the top for wind, as on the forecast page.
+const IDEAL=new Set(["bluebird","powder","sunfresh"]);
+const SHORT={powder:"Powder",bluebird:"Bluebird",fresh:"Fresh",sunfresh:"Fresh, sun",sun:"Sunny",avg:"Average",soft:"Soft",rain:"Rain",wind:"Wind hold"};
+const HSTALE=45*60e3;
+let home={data:null,key:"",at:0,busy:false,err:null,all:false};
+function homePlaces(){const out=[...RESORTS];for(const f of favs())if(!out.some(r=>favKey(r)===favKey(f)))out.push(f);return out}
+async function loadHome(force){
+  const model=$("model").value,list=homePlaces(),key=model+"|"+todayStr()+"|"+list.map(favKey).join(";");
+  if(!force&&home.data&&home.key===key&&Date.now()-home.at<HSTALE){renderHome();return}
+  if(home.busy)return;home.busy=true;renderHome();
+  const q=(k,vars)=>`https://api.open-meteo.com/v1/forecast?latitude=${list.map(p=>(+p.lat).toFixed(4)).join(",")}&longitude=${list.map(p=>(+p.lon).toFixed(4)).join(",")}&elevation=${list.map(p=>elevs(p)[k]).join(",")}&hourly=${vars}&models=${model}&forecast_days=3&past_days=1&timezone=auto`;
+  try{
+    let [mid,top]=await Promise.all([getJSON(q("mid","temperature_2m,snowfall,rain,wind_speed_10m,cloud_cover")),getJSON(q("top","wind_gusts_10m"))]);
+    if(!Array.isArray(mid))mid=[mid];if(!Array.isArray(top))top=[top];
+    home.data=list.map((p,i)=>{
+      const off=mid[i].utc_offset_seconds||0,today=new Date(Date.now()+off*1000).toISOString().slice(0,10);
+      const days=rateDays(blocks(mid[i]),blocks(top[i])).filter(d=>d.day>=today).slice(0,3);
+      const best=days.reduce((a,d)=>Math.max(a,d.score+(IDEAL.has(d.k)?100:0)),0);
+      return {p,days,best,ideal:days.some(d=>IDEAL.has(d.k))};
+    });
+    home.key=key;home.at=Date.now();home.err=null;
+  }catch(e){home.err=e}
+  home.busy=false;renderHome();
+}
+function hcard(r){
+  const fav=isFav(r.p),i=homePlaces().findIndex(x=>favKey(x)===favKey(r.p));
+  const top=r.days.reduce((a,d,j)=>d.score>(r.days[a]?.score??-1)?j:a,0);
+  const days=r.days.map((d,j)=>{const [lab,cls]=KINDS[d.k];
+    return `<span class="hday${j===top&&r.best>0?" top":""}"><small>${j===0?"Today":j===1?"Tomorrow":dayName(d.day)}</small><span class="chip ${cls}" title="${lab}">${SHORT[d.k]}</span><span class="cm">${fmt(d.fresh)} cm</span></span>`}).join("");
+  const lab=fav?`Remove ${r.p.n} from favorites`:`Add ${r.p.n} to favorites`;
+  return `<article class="hc${r.ideal?" ideal":""}"><button class="hgo" data-i="${i}" aria-label="Open the forecast for ${esc(r.p.n)}"><span class="hn"><b>${esc(r.p.n)}</b><small>${esc(r.p.r&&r.p.r!=="Custom"?r.p.r:"")}${r.p.r&&r.p.r!=="Custom"?" · ":""}${r.p.top} m</small></span><span class="hd">${days}</span></button><button class="hst" data-i="${i}" aria-pressed="${fav}" aria-label="${esc(lab)}" title="${esc(lab)}"><svg class="ico"><use href="#i-star"/></svg></button></article>`;
+}
+function renderHome(){
+  if(curView()!=="home")return;
+  const skel='<article class="hc skel"></article>';
+  const fk=new Set(favs().map(favKey));
+  if(!home.data){
+    $("hfavs").innerHTML=favs().length?skel.repeat(Math.min(3,favs().length)):"";
+    $("hbest").innerHTML=home.err?"":skel.repeat(3);$("hall").hidden=true;$("hrest").hidden=true;
+  }
+  if(home.err&&!home.data){
+    $("hstatus").innerHTML=(home.err.limit?"The free weather service limits requests per network; it resets within a day.":"Could not reach the weather service.")+' <button class="ghost" id="hretry">Try again</button>';
+    $("hretry").onclick=()=>loadHome(true);
+  }else $("hstatus").textContent=home.busy?"Loading the forecast for every resort…":home.at?`Updated ${new Date(home.at).toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"})} · ${$("model").selectedOptions[0].text}`:"";
+  if(!favs().length)$("hfavs").innerHTML='<div class="hempty">No favorites yet. Open a resort and tap the star next to its name to keep it here, with its next three days.</div>';
+  if(!home.data)return;
+  const byBest=[...home.data].sort((a,b)=>b.best-a.best);
+  if(favs().length)$("hfavs").innerHTML=byBest.filter(r=>fk.has(favKey(r.p))).map(hcard).join("");
+  // the ranking leaves out favorites, which are listed above
+  const others=byBest.filter(r=>RESORTS.includes(r.p)&&!fk.has(favKey(r.p))),ideal=others.filter(r=>r.ideal);
+  const favIdeal=byBest.filter(r=>fk.has(favKey(r.p))&&r.ideal).length,el=favs().length?" elsewhere":"";
+  if(ideal.length){
+    $("hbesth").textContent=`Ideal conditions${el}: ${ideal.length} resort${ideal.length>1?"s":""}`;
+    $("hbestnote").textContent="Powder, bluebird or fresh snow with sun, today or in the next two days. Best first."+(favIdeal?` ${favIdeal} of your favorites ${favIdeal>1?"have":"has"} them too.`:"");
+    $("hbest").innerHTML=ideal.slice(0,8).map(hcard).join("");
+  }else{
+    $("hbesth").textContent=`No ideal conditions${el} in the next three days`;
+    $("hbestnote").textContent="No powder and no fresh snow with sun. These are the best bets.";
+    $("hbest").innerHTML=others.slice(0,4).map(hcard).join("");
+  }
+  const rest=others,shown=ideal.length?Math.min(8,ideal.length):4;
+  $("hall").hidden=rest.length<=shown;
+  $("hall").textContent=home.all?"Hide the full ranking":`Show ${rest.length-shown} more resorts, best first`;
+  $("hrest").hidden=!home.all;
+  if(home.all)$("hrest").innerHTML=rest.slice(shown).map(hcard).join("");
+}
+$("home").addEventListener("click",ev=>{
+  const b=ev.target.closest(".hgo,.hst");if(!b)return;const p=homePlaces()[+b.dataset.i];if(!p)return;
+  if(b.classList.contains("hst")){const l=favs(),i=l.findIndex(f=>favKey(f)===favKey(p));if(i>=0)l.splice(i,1);else l.push({...p});save();renderFavs();loadHome();return}
+  choose(p);
+});
+$("hall").addEventListener("click",()=>{home.all=!home.all;renderHome()});
 
 // ---------- custom select ----------
 // Wraps a native <select>: the select keeps the value, options and change events the rest of the
@@ -1141,7 +1295,7 @@ addEventListener("resize",()=>{if(csOpen&&!matchMedia("(hover:none)").matches)cl
 document.querySelectorAll("select").forEach(enhanceSelect);
 
 load();
-if(firstVisit)setPick(true,false);
+$("homepick").addEventListener("click",()=>setPick(true));
 }
 </script>
 </body>
