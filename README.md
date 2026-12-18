@@ -8,6 +8,7 @@ A mobile-first ski forecast that answers one question: when should I go skiing? 
 - **When to go:** a swipeable strip of up to 16 days, each rated Powder, Bluebird powder, Fresh snow, Fresh & sunny, Sunny, Average, Soft snow, Rain or Wind hold. A tile fills with blue by its fresh snow.
 - **Day by day:** three columns a day, morning 06–12, afternoon 12–18 and night 18–06 (night columns tinted), from the current block onward, at the top, middle or base of the lifts: snow, weather, rain, freezing level, temperature, feels-like, wind and gusts, cloud.
 - **Choose a resort:** 36 French resorts (24 Alps, 12 Pyrenees), 5 in Georgia (Gudauri, Bakuriani, Goderdzi, Hatsvali, Tetnuldi), Flachau and Krvavec, and 7 elsewhere, search for any town, or a map where you tap a dot or any spot.
+- **Webcams:** a Webcams button under the resort name opens its live cameras: the resort's webcam page on skiresort.com for 39 resorts (checked on 18 Dec 2026), OnTheSnow for Bakuriani. Resorts without a known page, and places from search, get "Find webcams", a web search for that resort's webcams.
 - **Always fresh:** the forecast is fetched live on every open. When you come back to the app (home-screen app, background tab, phone unlock) or keep it open, it reloads by itself once the data is older than 30 minutes or the date has changed.
 - **Phone friendly:** controls sit in a bottom dock within thumb reach, 44 px touch targets, light and dark themes, and it installs to the home screen (Add to Home Screen) as "Powder watch".
 

@@ -54,6 +54,8 @@ header.top{background:var(--night);color:#e8f1f8;padding-top:max(10px,env(safe-a
 h1{font-size:2.75rem}
 .elev{color:var(--nmute);font-size:.875rem;display:flex;gap:2px 14px;flex-wrap:wrap}
 .elev b{color:#fff;font-weight:600}
+.cam{color:#e8f1f8;text-decoration:none;min-height:44px;border-radius:10px}
+.cam:hover{background:#1a3854}
 
 /* hero */
 .hero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:end;padding-block:18px 36px}
@@ -167,6 +169,7 @@ footer a{display:inline-block;padding-block:8px}
   <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
   <symbol id="i-mtn" viewBox="0 0 24 24"><path d="M2.5 19.5 9 8l4 6.5 2.5-3.5 6 8.5Z"/><path d="M7 11.5l2-1.2 1.6 1.4"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><rect x="3" y="6.5" width="13" height="11" rx="2"/><path d="m16 10.5 5-3v9l-5-3"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 20V5M6.5 10.5 12 5l5.5 5.5"/></symbol>
 </svg>
 
@@ -182,6 +185,7 @@ footer a{display:inline-block;padding-block:8px}
     <div class="place">
       <h1 id="pname">Val Thorens</h1>
       <div class="elev" id="pelev"></div>
+      <a class="btn cam" id="cam" target="_blank" rel="noopener"><svg class="ico"><use href="#i-cam"/></svg><span>Webcams</span></a>
     </div>
     <div class="hero">
       <svg class="stake" id="stake" viewBox="0 0 90 220" role="img" aria-label="Snow stake showing fresh snow"></svg>
@@ -242,60 +246,60 @@ footer a{display:inline-block;padding-block:8px}
 {
 const RESORTS=[
   // French Alps
-  {n:"Chamonix",r:"French Alps",lat:45.9237,lon:6.8694,bot:1035,top:3842},
-  {n:"Megève",r:"French Alps",lat:45.8567,lon:6.6175,bot:1113,top:2353},
-  {n:"La Clusaz",r:"French Alps",lat:45.9047,lon:6.4236,bot:1100,top:2600},
-  {n:"Flaine",r:"French Alps",lat:46.0058,lon:6.6900,bot:700,top:2500},
-  {n:"Les Gets",r:"French Alps",lat:46.1583,lon:6.6697,bot:1172,top:2002},
-  {n:"Morzine",r:"French Alps",lat:46.1792,lon:6.7089,bot:1000,top:2466},
-  {n:"Avoriaz",r:"French Alps",lat:46.1919,lon:6.7736,bot:1100,top:2466},
-  {n:"Val d'Isère",r:"French Alps",lat:45.4481,lon:6.9806,bot:1785,top:3456},
-  {n:"Tignes",r:"French Alps",lat:45.4690,lon:6.9060,bot:1550,top:3456},
-  {n:"Les Arcs",r:"French Alps",lat:45.5722,lon:6.8292,bot:1200,top:3226},
-  {n:"La Plagne",r:"French Alps",lat:45.5075,lon:6.6775,bot:1250,top:3250},
-  {n:"La Rosière",r:"French Alps",lat:45.6267,lon:6.8519,bot:1176,top:2800},
-  {n:"Sainte-Foy-Tarentaise",r:"French Alps",lat:45.5800,lon:6.8828,bot:1550,top:2620},
-  {n:"Courchevel",r:"French Alps",lat:45.4154,lon:6.6347,bot:1260,top:2738},
-  {n:"Méribel",r:"French Alps",lat:45.3967,lon:6.5656,bot:1400,top:2952},
-  {n:"Les Menuires",r:"French Alps",lat:45.3236,lon:6.5367,bot:1450,top:2850},
-  {n:"Val Thorens",r:"French Alps",lat:45.2983,lon:6.5802,bot:1850,top:3230},
-  {n:"Valmorel",r:"French Alps",lat:45.4614,lon:6.4425,bot:1250,top:2550},
-  {n:"Alpe d'Huez",r:"French Alps",lat:45.0922,lon:6.0697,bot:1250,top:3330},
-  {n:"Les Deux Alpes",r:"French Alps",lat:45.0167,lon:6.1222,bot:1300,top:3600},
-  {n:"Serre Chevalier",r:"French Alps",lat:44.9447,lon:6.5592,bot:1200,top:2800},
-  {n:"Montgenèvre",r:"French Alps",lat:44.9306,lon:6.7247,bot:1860,top:2700},
-  {n:"Vars",r:"French Alps",lat:44.5717,lon:6.6964,bot:1650,top:2750},
-  {n:"Isola 2000",r:"French Alps",lat:44.1872,lon:7.1561,bot:1800,top:2610},
+  {n:"Chamonix",r:"French Alps",lat:45.9237,lon:6.8694,bot:1035,top:3842,cam:"https://www.skiresort.com/en/ski-resort/brevent-flegere-chamonix/webcams/"},
+  {n:"Megève",r:"French Alps",lat:45.8567,lon:6.6175,bot:1113,top:2353,cam:"https://www.skiresort.com/en/ski-resort/megeve-saint-gervais/webcams/"},
+  {n:"La Clusaz",r:"French Alps",lat:45.9047,lon:6.4236,bot:1100,top:2600,cam:"https://www.skiresort.com/en/ski-resort/la-clusaz-manigod/webcams/"},
+  {n:"Flaine",r:"French Alps",lat:46.0058,lon:6.6900,bot:700,top:2500,cam:"https://www.skiresort.com/en/ski-resort/le-grand-massif-flaine-les-carroz-morillon-samoens-sixt/webcams/"},
+  {n:"Les Gets",r:"French Alps",lat:46.1583,lon:6.6697,bot:1172,top:2002,cam:"https://www.skiresort.com/en/ski-resort/les-portes-du-soleil-morzine-avoriaz-les-gets-chatel-morgins-champery/webcams/"},
+  {n:"Morzine",r:"French Alps",lat:46.1792,lon:6.7089,bot:1000,top:2466,cam:"https://www.skiresort.com/en/ski-resort/les-portes-du-soleil-morzine-avoriaz-les-gets-chatel-morgins-champery/webcams/"},
+  {n:"Avoriaz",r:"French Alps",lat:46.1919,lon:6.7736,bot:1100,top:2466,cam:"https://www.skiresort.com/en/ski-resort/les-portes-du-soleil-morzine-avoriaz-les-gets-chatel-morgins-champery/webcams/"},
+  {n:"Val d'Isère",r:"French Alps",lat:45.4481,lon:6.9806,bot:1785,top:3456,cam:"https://www.skiresort.com/en/ski-resort/tignes-val-disere/webcams/"},
+  {n:"Tignes",r:"French Alps",lat:45.4690,lon:6.9060,bot:1550,top:3456,cam:"https://www.skiresort.com/en/ski-resort/tignes-val-disere/webcams/"},
+  {n:"Les Arcs",r:"French Alps",lat:45.5722,lon:6.8292,bot:1200,top:3226,cam:"https://www.skiresort.com/en/ski-resort/les-arcs-peisey-vallandry-paradiski/webcams/"},
+  {n:"La Plagne",r:"French Alps",lat:45.5075,lon:6.6775,bot:1250,top:3250,cam:"https://www.skiresort.com/en/ski-resort/la-plagne-paradiski/webcams/"},
+  {n:"La Rosière",r:"French Alps",lat:45.6267,lon:6.8519,bot:1176,top:2800,cam:"https://www.skiresort.com/en/ski-resort/espace-san-bernardo-la-rosiere-la-thuile/webcams/"},
+  {n:"Sainte-Foy-Tarentaise",r:"French Alps",lat:45.5800,lon:6.8828,bot:1550,top:2620,cam:"https://www.skiresort.com/en/ski-resort/sainte-foy-tarentaise/webcams/"},
+  {n:"Courchevel",r:"French Alps",lat:45.4154,lon:6.6347,bot:1260,top:2738,cam:"https://www.skiresort.com/en/ski-resort/les-3-vallees-val-thorens-les-menuires-meribel-courchevel/webcams/"},
+  {n:"Méribel",r:"French Alps",lat:45.3967,lon:6.5656,bot:1400,top:2952,cam:"https://www.skiresort.com/en/ski-resort/les-3-vallees-val-thorens-les-menuires-meribel-courchevel/webcams/"},
+  {n:"Les Menuires",r:"French Alps",lat:45.3236,lon:6.5367,bot:1450,top:2850,cam:"https://www.skiresort.com/en/ski-resort/les-3-vallees-val-thorens-les-menuires-meribel-courchevel/webcams/"},
+  {n:"Val Thorens",r:"French Alps",lat:45.2983,lon:6.5802,bot:1850,top:3230,cam:"https://www.skiresort.com/en/ski-resort/les-3-vallees-val-thorens-les-menuires-meribel-courchevel/webcams/"},
+  {n:"Valmorel",r:"French Alps",lat:45.4614,lon:6.4425,bot:1250,top:2550,cam:"https://www.skiresort.com/en/ski-resort/le-grand-domaine-valmorel-doucy-celliers-st-francois-longchamp/webcams/"},
+  {n:"Alpe d'Huez",r:"French Alps",lat:45.0922,lon:6.0697,bot:1250,top:3330,cam:"https://www.skiresort.com/en/ski-resort/alpe-dhuez/webcams/"},
+  {n:"Les Deux Alpes",r:"French Alps",lat:45.0167,lon:6.1222,bot:1300,top:3600,cam:"https://www.skiresort.com/en/ski-resort/les-2-alpes/webcams/"},
+  {n:"Serre Chevalier",r:"French Alps",lat:44.9447,lon:6.5592,bot:1200,top:2800,cam:"https://www.skiresort.com/en/ski-resort/serre-chevalier-briancon-chantemerle-villeneuve-la-salle-le-monetier-les-bains/webcams/"},
+  {n:"Montgenèvre",r:"French Alps",lat:44.9306,lon:6.7247,bot:1860,top:2700,cam:"https://www.skiresort.com/en/ski-resort/via-lattea-sestriere-sauze-doulx-san-sicario-claviere-montgenevre/webcams/"},
+  {n:"Vars",r:"French Alps",lat:44.5717,lon:6.6964,bot:1650,top:2750,cam:"https://www.skiresort.com/en/ski-resort/vars-risoul-la-foret-blanche/webcams/"},
+  {n:"Isola 2000",r:"French Alps",lat:44.1872,lon:7.1561,bot:1800,top:2610,cam:"https://www.skiresort.com/en/ski-resort/isola-2000/webcams/"},
   // French Pyrenees
   {n:"La Pierre Saint-Martin",r:"French Pyrenees",lat:42.9800,lon:-0.7500,bot:1500,top:2200},
-  {n:"Gourette",r:"French Pyrenees",lat:42.9580,lon:-0.3330,bot:1350,top:2400},
-  {n:"Cauterets",r:"French Pyrenees",lat:42.8690,lon:-0.1310,bot:1730,top:2415},
-  {n:"Luz Ardiden",r:"French Pyrenees",lat:42.8780,lon:-0.0800,bot:1680,top:2500},
-  {n:"Grand Tourmalet (La Mongie)",r:"French Pyrenees",lat:42.9097,lon:0.1817,bot:1400,top:2500},
+  {n:"Gourette",r:"French Pyrenees",lat:42.9580,lon:-0.3330,bot:1350,top:2400,cam:"https://www.skiresort.com/en/ski-resort/gourette-eaux-bonnes/webcams/"},
+  {n:"Cauterets",r:"French Pyrenees",lat:42.8690,lon:-0.1310,bot:1730,top:2415,cam:"https://www.skiresort.com/en/ski-resort/le-lys-cauterets/webcams/"},
+  {n:"Luz Ardiden",r:"French Pyrenees",lat:42.8780,lon:-0.0800,bot:1680,top:2500,cam:"https://www.skiresort.com/en/ski-resort/luz-ardiden/webcams/"},
+  {n:"Grand Tourmalet (La Mongie)",r:"French Pyrenees",lat:42.9097,lon:0.1817,bot:1400,top:2500,cam:"https://www.skiresort.com/en/ski-resort/grand-tourmalet-pic-du-midi-la-mongie-bareges/webcams/"},
   {n:"Piau-Engaly",r:"French Pyrenees",lat:42.7850,lon:0.1580,bot:1420,top:2600},
-  {n:"Saint-Lary-Soulan",r:"French Pyrenees",lat:42.8170,lon:0.3220,bot:1700,top:2515},
-  {n:"Peyragudes",r:"French Pyrenees",lat:42.7920,lon:0.4500,bot:1600,top:2400},
+  {n:"Saint-Lary-Soulan",r:"French Pyrenees",lat:42.8170,lon:0.3220,bot:1700,top:2515,cam:"https://www.skiresort.com/en/ski-resort/saint-lary-soulan/webcams/"},
+  {n:"Peyragudes",r:"French Pyrenees",lat:42.7920,lon:0.4500,bot:1600,top:2400,cam:"https://www.skiresort.com/en/ski-resort/peyragudes/webcams/"},
   {n:"Superbagnères",r:"French Pyrenees",lat:42.7590,lon:0.5860,bot:1440,top:2260},
   {n:"Ax 3 Domaines",r:"French Pyrenees",lat:42.7000,lon:1.8200,bot:1400,top:2400},
   {n:"Les Angles",r:"French Pyrenees",lat:42.5770,lon:2.0700,bot:1600,top:2400},
   {n:"Font-Romeu Pyrénées 2000",r:"French Pyrenees",lat:42.5100,lon:2.0400,bot:1750,top:2213},
   // Georgia
-  {n:"Gudauri",r:"Georgia",lat:42.4769,lon:44.4786,bot:1990,top:3279},
-  {n:"Bakuriani",r:"Georgia",lat:41.7530,lon:43.5291,bot:1700,top:2850},
+  {n:"Gudauri",r:"Georgia",lat:42.4769,lon:44.4786,bot:1990,top:3279,cam:"https://www.skiresort.com/en/ski-resort/gudauri/webcams/"},
+  {n:"Bakuriani",r:"Georgia",lat:41.7530,lon:43.5291,bot:1700,top:2850,cam:"https://www.onthesnow.co.uk/mtskheta-mtianeti-region/bakuriani/webcams"},
   {n:"Goderdzi",r:"Georgia",lat:41.6270,lon:42.5153,bot:1700,top:2390},
-  {n:"Hatsvali (Mestia)",r:"Georgia",lat:43.0174,lon:42.7387,bot:1867,top:2348},
+  {n:"Hatsvali (Mestia)",r:"Georgia",lat:43.0174,lon:42.7387,bot:1867,top:2348,cam:"https://www.skiresort.com/en/ski-resort/hatsvali-mestia/webcams/"},
   {n:"Tetnuldi",r:"Georgia",lat:43.0300,lon:42.9000,bot:2263,top:3165},
   // Austria and Slovenia
-  {n:"Flachau",r:"Austria & Slovenia",lat:47.3441,lon:13.3915,bot:925,top:2188},
-  {n:"Krvavec",r:"Austria & Slovenia",lat:46.3005,lon:14.5349,bot:1450,top:1971},
+  {n:"Flachau",r:"Austria & Slovenia",lat:47.3441,lon:13.3915,bot:925,top:2188,cam:"https://www.skiresort.com/en/ski-resort/snow-space-salzburg-flachau-wagrain-st-johann-alpendorf/webcams/"},
+  {n:"Krvavec",r:"Austria & Slovenia",lat:46.3005,lon:14.5349,bot:1450,top:1971,cam:"https://www.skiresort.com/en/ski-resort/krvavec/webcams/"},
   // Elsewhere
-  {n:"Zermatt",r:"Elsewhere",lat:46.0207,lon:7.7491,bot:1620,top:3883},
-  {n:"St. Anton am Arlberg",r:"Elsewhere",lat:47.1297,lon:10.2683,bot:1304,top:2811},
-  {n:"Sierra Nevada (Spain)",r:"Elsewhere",lat:37.0960,lon:-3.3980,bot:2100,top:3300},
+  {n:"Zermatt",r:"Elsewhere",lat:46.0207,lon:7.7491,bot:1620,top:3883,cam:"https://www.skiresort.com/en/ski-resort/zermatt-breuil-cervinia-valtournenche-matterhorn/webcams/"},
+  {n:"St. Anton am Arlberg",r:"Elsewhere",lat:47.1297,lon:10.2683,bot:1304,top:2811,cam:"https://www.skiresort.com/en/ski-resort/st-anton-st-christoph-stuben-lech-zuers-warth-schroecken-ski-arlberg/webcams/"},
+  {n:"Sierra Nevada (Spain)",r:"Elsewhere",lat:37.0960,lon:-3.3980,bot:2100,top:3300,cam:"https://www.skiresort.com/en/ski-resort/sierra-nevada-pradollano/webcams/"},
   {n:"Rosa Khutor",r:"Elsewhere",lat:43.6466,lon:40.2988,bot:940,top:2320},
   {n:"Sheregesh",r:"Elsewhere",lat:52.9214,lon:87.9876,bot:560,top:1270},
-  {n:"Niseko",r:"Elsewhere",lat:42.8625,lon:140.6987,bot:240,top:1308},
-  {n:"Whistler Blackcomb",r:"Elsewhere",lat:50.1163,lon:-122.9574,bot:675,top:2284}
+  {n:"Niseko",r:"Elsewhere",lat:42.8625,lon:140.6987,bot:240,top:1308,cam:"https://www.skiresort.com/en/ski-resort/niseko-united-annupuri-grand-hirafu-hanazono-niseko-village/webcams/"},
+  {n:"Whistler Blackcomb",r:"Elsewhere",lat:50.1163,lon:-122.9574,bot:675,top:2284,cam:"https://www.skiresort.com/en/ski-resort/whistler-blackcomb/webcams/"}
 ];
 const REGION_COLOR={"French Alps":"#2f7fd8","French Pyrenees":"#d0532f","Georgia":"#0b7d72","Austria & Slovenia":"#8a6d1f","Elsewhere":"#7a8a99"};
 const $=id=>document.getElementById(id);
@@ -509,6 +513,10 @@ async function load(){
   $("pname").textContent=p.n;
   $("pelev").innerHTML=["top","mid","bot"].map(k=>`<span>${LV[k]} <b>${e[k]} m</b></span>`).join("")+`<span>${esc(p.note||"resort lift range")}</span>`;
   if(!data)$("days").innerHTML='<div class="day skel"></div>'.repeat(6);
+  const cam=$("cam"),q=p.n;cam.hidden=!p.cam&&/^Point /.test(p.n);
+  cam.href=p.cam||`https://www.google.com/search?q=${encodeURIComponent(q+" ski webcam live")}`;
+  cam.querySelector("span").textContent=p.cam?"Webcams":"Find webcams";
+  cam.title=p.cam?`Live webcams on ${new URL(p.cam).hostname.replace(/^www\./,"")}`:"No webcam page known for this resort: search the web";
   try{
     const res=await Promise.all(["top","mid","bot"].map(k=>getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${p.lat}&longitude=${p.lon}&elevation=${e[k]}&hourly=${VARS}&models=${model}&forecast_days=${days}&past_days=1&timezone=auto`)));
     if(id!==reqId)return;
