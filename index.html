@@ -954,7 +954,7 @@ function closeView(){if(history.state&&history.state.view)history.back();else{hi
 $("camback").addEventListener("click",closeView);
 document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>go(b.dataset.go)));
 document.querySelectorAll(".vtabs button").forEach(b=>b.addEventListener("click",()=>{const v=b.dataset.v;if(location.hash!=="#"+v){history.replaceState({view:1},"","#"+v);showView()}scrollTo({top:0})}));
-const GUIDE_V="1";let guideState=0;
+const GUIDE_V="2";let guideState=0;
 async function loadGuide(){
   if(guideState)return;guideState=1;
   try{const r=await fetch("guide.html?v="+GUIDE_V);if(!r.ok)throw new Error(r.status);$("guidebody").innerHTML=await r.text();wireGuide();guideState=2}

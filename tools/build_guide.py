@@ -27,7 +27,7 @@ def photo(slug):
     src = PREFIX + p["slug"] + ".jpg"
     cap = e(p.get("caption", ""))
     return (f'<figure class="ph"><img src="{src}" alt="{cap}" loading="lazy" decoding="async">'
-            f'<figcaption>{cap} <span class="cr">Photo: <a href="{e(p["commons_page"])}" target="_blank" rel="noopener">{e(p["author"])}</a>, '
+            f'<figcaption>{cap}{(' <span class="look"><b>Where to look:</b> ' + e(p["note"]) + "</span>") if p.get("note") else ""} <span class="cr">Photo: <a href="{e(p["commons_page"])}" target="_blank" rel="noopener">{e(p["author"])}</a>, '
             f'<a href="{e(p["license_url"])}" target="_blank" rel="noopener">{e(p["license"])}</a></span></figcaption></figure>')
 
 # ---------------------------------------------------------------- term card
@@ -477,7 +477,7 @@ add(term("rounding", "Rounding, settling", "rounding settlement sintering equili
 add(term("faceting", "Faceting", "facets faceting kinetic temperature gradient", "When the ground is warm (about 0 °C) and the surface is very cold, a steep temperature gradient moves vapour up through the pack. Grains grow into angular facets that hardly bond. Typical in a thin, early-season snowpack during cold, clear weather.",
          spot="In a pit: a layer of sugary, loose grains that run through your fingers.", pic="facets"))
 add(term("depthhoar", "Depth hoar", "depth hoar facets cup crystals sugar snow", "Large, cup-shaped faceted crystals near the ground, the end stage of faceting. A notorious persistent weak layer that can last all season.",
-         ski="Avalanches that step down to depth hoar are deep and huge, and can be triggered from a thin spot of the pack, near rocks."))
+         ski="Avalanches that step down to depth hoar are deep and huge, and can be triggered from a thin spot of the pack, near rocks.", pic="depthhoar"))
 add(term("surfacehoar", "Surface hoar", "surface hoar frost feathers", "Frost that grows on the snow surface on clear, calm, cold nights: sparkling feathers and plates, up to a few cm.",
          spot="Glittering flakes on the snow in the morning sun, especially in shady, sheltered places.",
          ski="Beautiful to ski, deadly once buried: it becomes a thin, persistent weak layer that can stay reactive for weeks.", pic="surfacehoar"))
@@ -503,7 +503,7 @@ add(term("loose", "Loose-snow avalanche", "loose snow sluff point release", "Sno
          ski="Usually small, but they can carry you over cliffs or into a gully. On steep runs, let your sluff go past.", pic="looseaval"))
 add(term("wet", "Wet-snow avalanche", "wet snow avalanche spring warming rain", "Released when melt water or rain weakens the pack: in spring afternoons, on sunny slopes, after the first rain on snow.",
          spot="Rollerballs (snowballs rolling down by themselves), sinking deep into wet snow, small wet slides on sunny slopes.",
-         ski="Start early and finish before the snow turns wet. A night without a refreeze (cloudy and mild) is a warning."))
+         ski="Start early and finish before the snow turns wet. A night without a refreeze (cloudy and mild) is a warning.", pic="wet"))
 add(term("glide", "Glide avalanche", "glide crack fish mouth gliding snow", "The whole snowpack slowly slides on smooth ground (grass, rock slabs) and opens glide cracks, \"fish mouths\". It can release at any moment, day or night, without a trigger.",
          spot="Dark, curved cracks in the snow showing ground underneath.",
          ski="Do not stop or ski below glide cracks.", pic="glide"))
@@ -606,6 +606,7 @@ GUIDE_CSS = r"""
 #guide .ph img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:10px;display:block;background:var(--panel2)}
 #guide .ph figcaption{font-size:.8125rem;color:var(--mute);margin-top:4px}
 #guide .ph .cr{display:block;font-size:.75rem}
+#guide .ph .look{display:block;color:var(--ink,inherit);margin-top:3px}
 #guide .gsec>.ph{max-width:520px}
 #guide .aspect{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:16px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px;max-width:900px}
 #guide .types{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:0 0 10px}
