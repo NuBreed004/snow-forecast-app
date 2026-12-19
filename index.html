@@ -117,6 +117,38 @@ body.guideview .place,body.guideview .hero,body.homeview .place,body.homeview .h
 .lvbar .seg button{color:var(--ink);min-width:86px}.lvbar .seg button:hover{background:var(--panel2)}
 .lvbar .seg button[aria-pressed=true]{background:var(--snow);color:#fff}
 .lvbar .seg small{font-size:.75rem;font-weight:400;opacity:.8;margin-left:2px}
+.vmode{margin:0;flex:none;max-width:none}.vmode button{min-width:78px;min-height:40px}
+.meteo{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:6px 0 8px}
+.mwrap{position:relative;display:flex}
+#maxis{flex:none;width:38px;display:block}
+.mscroll{overflow-x:auto;overscroll-behavior-x:contain;flex:1;min-width:0;scrollbar-width:thin}
+#mplot{display:block;touch-action:pan-x pan-y}
+.meteo text{font-family:inherit;font-size:11px;fill:var(--mute)}
+.meteo .dl{font-size:12px;font-weight:700;fill:var(--ink)}.meteo .ds{font-size:11px;font-weight:600;fill:light-dark(#1f6fe0,#7fb6ff)}
+.meteo .gr{stroke:var(--line);stroke-width:1}.meteo .gd{stroke:var(--mute);stroke-opacity:.45;stroke-width:1}
+.meteo .z0{stroke:var(--mute);stroke-dasharray:3 3;stroke-width:1}
+.meteo .selb{fill:var(--snow);fill-opacity:.07}
+.meteo .tw{fill:none;stroke:light-dark(#c8352b,#f07a6a);stroke-width:2;stroke-linejoin:round}
+.meteo .tc{fill:none;stroke:light-dark(#1f6fe0,#5a9bf0);stroke-width:2;stroke-linejoin:round}
+.meteo .bs{fill:light-dark(#1f6fe0,#5a9bf0)}.meteo .br{fill:url(#hatch)}
+.meteo .hs{stroke:light-dark(#008a7a,#2fb3a3);stroke-width:2}.meteo .hb{fill:light-dark(#008a7a,#2fb3a3);fill-opacity:.25}
+.meteo .ww{fill:none;stroke:light-dark(#7b3fc4,#a77ae6);stroke-width:2;stroke-linejoin:round}
+.meteo .wg{fill:none;stroke:light-dark(#7b3fc4,#a77ae6);stroke-width:1.5;stroke-dasharray:4 3}
+.meteo .ar{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.meteo .mi{fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.meteo .mi-sun{stroke:#e7a614}.meteo .mi-moon{stroke:var(--mute)}.meteo .mi-part{stroke:var(--mute)}.meteo .mi-cloud{stroke:var(--mute)}
+.meteo .mi-snow{stroke:light-dark(#1f6fe0,#5a9bf0)}.meteo .mi-rain{stroke:light-dark(#008a7a,#2fb3a3)}
+.meteo .xh{stroke:var(--ink);stroke-width:1;stroke-opacity:.5}.meteo .xd{stroke:var(--panel);stroke-width:2}
+.meteo .xd.t{fill:light-dark(#c8352b,#f07a6a)}.meteo .xd.tc0{fill:light-dark(#1f6fe0,#5a9bf0)}.meteo .xd.w{fill:light-dark(#7b3fc4,#a77ae6)}
+.mtip{position:absolute;top:40px;z-index:3;pointer-events:none;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 18px rgba(11,24,38,.18);padding:8px 10px;font-size:.8125rem;line-height:1.45;min-width:170px}
+.mtip b{display:block;font-size:.875rem}.mtip .k{color:var(--mute)}
+.mleg{display:flex;flex-wrap:wrap;gap:6px 16px;padding:8px 12px 0;font-size:.8125rem;color:var(--mute)}
+.mleg span{display:inline-flex;align-items:center;gap:6px}
+.mleg i{display:inline-block;width:18px;height:0;border-top:2px solid}
+.mleg .lg-t{border-color:light-dark(#c8352b,#f07a6a);box-shadow:0 5px 0 -0px light-dark(#1f6fe0,#5a9bf0);height:0}
+.mleg .lg-s{height:10px;border:0;background:light-dark(#1f6fe0,#5a9bf0);width:10px;border-radius:2px}
+.mleg .lg-r{height:10px;width:10px;border:0;border-radius:2px;background:repeating-linear-gradient(135deg,light-dark(#008a7a,#2fb3a3) 0 2px,transparent 2px 4px);outline:1px solid light-dark(#008a7a,#2fb3a3);outline-offset:-1px}
+.mleg .lg-w{border-color:light-dark(#7b3fc4,#a77ae6)}.mleg .lg-g{border-top:2px dashed light-dark(#7b3fc4,#a77ae6)}
 #home{padding-bottom:32px}
 .hhead .ghost{flex:none;white-space:nowrap}
 .hh{display:flex;align-items:center;gap:8px;font-size:1.0625rem;margin:22px 0 8px}
@@ -321,6 +353,7 @@ footer a{padding-block:12px}
   <symbol id="i-part" viewBox="0 0 24 24"><path d="M8.5 7.6A3.6 3.6 0 0 1 14.6 5M8.6 2.6v1.4M3.6 7.6h1.4M5 4l1 1"/><path d="M9 20h8.5a3.6 3.6 0 0 0 .3-7.2 5 5 0 0 0-9.6-1.2A4.1 4.1 0 0 0 9 20Z"/></symbol>
   <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2.5v19M3.8 7.2l16.4 9.6M3.8 16.8l16.4-9.6M9.5 4l2.5 2.4L14.5 4M9.5 20l2.5-2.4 2.5 2.4M4.2 10.6l3.3-.8-.9-3.3M19.8 13.4l-3.3.8.9 3.3M4.2 13.4l3.3.8-.9 3.3M19.8 10.6l-3.3-.8.9-3.3"/></symbol>
   <symbol id="i-rain" viewBox="0 0 24 24"><path d="M7 15h10.5a4 4 0 0 0 .4-8 5.5 5.5 0 0 0-10.6-1.4A4.5 4.5 0 0 0 7 15Z"/><path d="M8.5 18l-1 2.5M12.5 18l-1 2.5M16.5 18l-1 2.5"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10Z"/></symbol>
   <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 9h11a3 3 0 1 0-3-3M3 15h15a3 3 0 1 1-3 3M3 12h7"/></symbol>
   <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
   <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
@@ -434,11 +467,13 @@ footer a{padding-block:12px}
     <div class="day skel"></div><div class="day skel"></div><div class="day skel"></div><div class="day skel"></div><div class="day skel"></div><div class="day skel"></div>
   </div>
 
-  <div class="sechead"><div><h2 id="th">Day by day</h2><p id="thsub">Morning, afternoon and night at the elevation chosen.</p></div></div>
+  <div class="sechead"><div><h2 id="th">Day by day</h2><p id="thsub">Morning, afternoon and night at the elevation chosen.</p></div><div class="vtabs vmode" id="vmode" role="group" aria-label="Show as"><button data-m="table" aria-pressed="true">Table</button><button data-m="graph" aria-pressed="false">Graph</button></div></div>
   <div class="lvbar"><span>Elevation</span><div class="seg" id="lvl" role="group" aria-label="Elevation for the table">
     <button data-l="top" aria-pressed="true">Top</button><button data-l="mid" aria-pressed="false">Mid</button><button data-l="bot" aria-pressed="false">Base</button>
   </div></div>
   <div class="scroll" id="tblwrap"><table id="grid"></table></div>
+  <div id="meteo" class="meteo" hidden><div class="mwrap"><svg id="maxis" aria-hidden="true"></svg><div class="mscroll" id="mscroll"><svg id="mplot" role="img"></svg></div><div class="mtip" id="mtip" role="status" hidden></div></div>
+    <div class="mleg"><span><i class="lg-t"></i>Temperature, °C</span><span><i class="lg-s"></i>Snow, mm of water</span><span><i class="lg-r"></i>Rain, mm</span><span><i class="lg-w"></i>Wind, m/s</span><span><i class="lg-g"></i>Gusts, m/s</span></div></div>
   <p id="status" role="status"></p>
 </main>
 
@@ -460,11 +495,13 @@ footer a{padding-block:12px}
     <ul>
       <li><b>Powder</b>: 15&nbsp;cm or more of fresh snow; <b>Bluebird powder</b> when the sky is also clear.</li>
       <li><b>Fresh</b>: 5&nbsp;cm or more.</li>
-      <li><b>Windy</b>: gusts at the top of 80&nbsp;km/h or more, so top lifts may close.</li>
+      <li><b>Windy</b>: gusts at the top of 22&nbsp;m/s (80&nbsp;km/h) or more, so top lifts may close.</li>
       <li><b>Rain</b>: 1&nbsp;mm of rain or more. <b>Soft</b>: warmer than +3&nbsp;°C.</li>
     </ul>
     <h3>The table</h3>
-    <p>Each day has three columns: morning 06–12, afternoon 12–18 and night 18–06 (into the next morning), in the resort's local time. Snow and rain are totals for the column; temperature is its high, or its low at night. Wind is the mean speed with the strongest gust; gusts of 70&nbsp;km/h or more are marked because top lifts may close. Top, Mid and Base switch the elevation.</p>
+    <p>Each day has three columns: morning 06–12, afternoon 12–18 and night 18–06 (into the next morning), in the resort's local time. Snow and rain are totals for the column; temperature is its high, or its low at night. Wind is the mean speed with the strongest gust; gusts of 20&nbsp;m/s or more are marked because top lifts may close. Wind is in metres per second: 10&nbsp;m/s is 36&nbsp;km/h. Top, Mid and Base switch the elevation.</p>
+    <h3>The graph</h3>
+    <p>Graph shows the same forecast hour by hour: weather icons every three hours, temperature (red above 0&nbsp;°C, blue below), snow and rain as bars, and wind with gusts, the arrows pointing where the wind blows to. Snow is shown as millimetres of water so it shares one scale with rain: 1&nbsp;mm of water is about 0.7&nbsp;cm of fresh snow, and each day's snow in centimetres is written next to its date. Touch or hover the graph for the numbers of any hour.</p>
     <h3>The elevation diagram</h3>
     <p>The resort drawn to scale from sea level: snow from the lowest lift to the top, the 0&nbsp;°C line for the current hour (above it precipitation is usually snow), and a dashed outline to compare with, set in “Compare with”.</p>
     <h3>Data sources</h3>
@@ -588,7 +625,7 @@ const CAMS={
 const REGION_COLOR={"French Alps":"#2f7fd8","French Pyrenees":"#d0532f","Andorra":"#8b4fc4","Georgia":"#0b7d72","Austria & Slovenia":"#8a6d1f","Elsewhere":"#7a8a99"};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const VARS="temperature_2m,apparent_temperature,snowfall,rain,freezing_level_height,wind_speed_10m,wind_gusts_10m,wind_direction_10m,cloud_cover,weather_code";
+const VARS="temperature_2m,apparent_temperature,snowfall,rain,showers,freezing_level_height,wind_speed_10m,wind_gusts_10m,wind_direction_10m,cloud_cover,weather_code";
 const WX={0:"clear",1:"fair",2:"part cloud",3:"cloudy",45:"fog",48:"rime fog",51:"drizzle",53:"drizzle",55:"drizzle",56:"frz drizzle",57:"frz drizzle",61:"light rain",63:"rain",65:"heavy rain",66:"frz rain",67:"frz rain",71:"light snow",73:"snow",75:"heavy snow",77:"snow grains",80:"showers",81:"showers",82:"heavy showers",85:"snow showers",86:"heavy snow",95:"storm",96:"storm, hail",99:"storm, hail"};
 const DIRS=["N","NE","E","SE","S","SW","W","NW"];
 const LV={top:"Top",mid:"Mid",bot:"Base"};
@@ -660,7 +697,7 @@ function blocks(j){
       const v=k=>h[k]?ix.map(i=>h[k][i]).filter(x=>x!=null):[];
       const sum=k=>v(k).reduce((a,b)=>a+b,0),max=k=>Math.max(...v(k)),min=k=>Math.min(...v(k)),mean=k=>sum(k)/Math.max(1,v(k).length);
       let sx=0,sy=0;ix.forEach(i=>{const a=((h.wind_direction_10m||[])[i]||0)*Math.PI/180,w=(h.wind_speed_10m||[])[i]||0;sx+=Math.sin(a)*w;sy+=Math.cos(a)*w});
-      out.push({day:d,name,end:h.time[ix[ix.length-1]],snow:sum("snowfall"),rain:sum("rain"),
+      out.push({day:d,name,end:h.time[ix[ix.length-1]],snow:sum("snowfall"),rain:sum("rain")+sum("showers"),
         t:name==="Night"?min("temperature_2m"):max("temperature_2m"),feel:name==="Night"?min("apparent_temperature"):max("apparent_temperature"),
         fl:max("freezing_level_height"),wind:mean("wind_speed_10m"),gust:max("wind_gusts_10m"),dir:(Math.atan2(sx,sy)*180/Math.PI+360)%360,
         cloud:mean("cloud_cover"),code:max("weather_code")});
@@ -697,6 +734,7 @@ function rateDays(mid,top){
 }
 
 // ---------- formatting ----------
+const ms=k=>k/3.6; // the API gives km/h; the app shows m/s
 const fmt=(x,dp=0)=>Number.isFinite(x)?x.toFixed(dp):"–";
 const cm=x=>x>=0.5?fmt(x,x<10?1:0).replace(/\.0$/,""):"0";
 const todayStr=()=>{const x=new Date();return `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,"0")}-${String(x.getDate()).padStart(2,"0")}`};
@@ -808,7 +846,7 @@ function render(){
   const best=pow||[...rated].sort((a,b)=>b.score-a.score)[0];
   const when=d=>{const n=dayName(d);return n==="Today"||n==="Tomorrow"?n.toLowerCase():dayName(d,true)};
   const sky=r=>r.sunny?"sunny":r.cloud<75?"some sun":"cloudy";
-  const det=r=>`${cm(r.fresh)} cm of fresh snow${r.partial?" this morning":" overnight"}, ${sky(r)}, ${fmt(r.tmin)}\u00a0to ${fmt(r.tmax)}\u00a0°C, top gusts ${fmt(r.gust)}\u00a0km/h.`;
+  const det=r=>`${cm(r.fresh)} cm of fresh snow${r.partial?" this morning":" overnight"}, ${sky(r)}, ${fmt(r.tmin)}\u00a0to ${fmt(r.tmax)}\u00a0°C, top gusts ${fmt(ms(r.gust))}\u00a0m/s.`;
   let lead,title;
   if(pow){lead="Time to go skiing";title=`${pow.k==="bluebird"?"Bluebird powder":"Powder day"} ${when(pow.day)}`}
   else{lead="No powder day in sight";title=`Best bet: ${when(best.day)}`}
@@ -825,10 +863,11 @@ function render(){
       <span class="d">${esc(dayName(r.day))} <span>${esc(dateShort(r.day))}</span></span>
       <span class="cm">${cm(r.fresh)}<small> cm</small></span>
       <span class="chip ${cls}">${lab}</span>
-      <span class="m"><span><svg class="ico" aria-hidden="true"><use href="#i-${icon(r)}"/></svg> ${fmt(r.tmax)}°</span><span><svg class="ico" aria-hidden="true" style="width:16px"><use href="#i-wind"/></svg> ${fmt(r.gust)}</span></span></button>`}).join("");
+      <span class="m"><span><svg class="ico" aria-hidden="true"><use href="#i-${icon(r)}"/></svg> ${fmt(r.tmax)}°</span><span><svg class="ico" aria-hidden="true" style="width:16px"><use href="#i-wind"/></svg> ${fmt(ms(r.gust))}<small> m/s</small></span></span></button>`}).join("");
 
   // table
-  $("th").textContent=`Day by day at ${e[level]} m`;$("thsub").textContent=`${LV[level]} of the lifts, three columns a day: morning, afternoon and night.`;
+  const gm=store.vm==="graph";$("th").textContent=`${gm?"Hour by hour":"Day by day"} at ${e[level]} m`;$("thsub").textContent=gm?`${LV[level]} of the lifts: weather, temperature, snow and rain, wind.`:`${LV[level]} of the lifts, three columns a day: morning, afternoon and night.`;
+  $("tblwrap").hidden=gm;$("meteo").hidden=!gm;$("vmode").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.m===(gm?"graph":"table")));
   $("lvl").querySelectorAll("button").forEach(b=>b.innerHTML=`${LV[b.dataset.l]} <small>${e[b.dataset.l]}</small>`);
   const b=cur.filter(x=>new Date(x.end).getTime()>=now);
   const days=[...new Set(b.map(x=>x.day))];
@@ -847,17 +886,127 @@ function render(){
     ${row("0°C line, m",x=>Math.round(x.fl/50)*50)}
     ${row("Temp, °C",x=>`<span class="${x.t>0?"hot":""}">${fmt(x.t)}</span>`)}
     ${row("Feels like, °C",x=>fmt(x.feel))}
-    ${row("Wind, km/h",x=>`<svg class="ico" style="width:15px;height:15px;transform:rotate(${x.dir+180}deg)" aria-hidden="true"><use href="#i-arrow"/></svg> ${fmt(x.wind)} ${DIRS[Math.round(x.dir/45)%8]}`)}
-    ${row("Gusts, km/h",x=>`<span class="${x.gust>=70?"hot":""}">${fmt(x.gust)}</span>`)}
+    ${row("Wind, m/s",x=>`<svg class="ico" style="width:15px;height:15px;transform:rotate(${x.dir+180}deg)" aria-hidden="true"><use href="#i-arrow"/></svg> ${fmt(ms(x.wind))} ${DIRS[Math.round(x.dir/45)%8]}`)}
+    ${row("Gusts, m/s",x=>`<span class="${x.gust>=72?"hot":""}">${fmt(ms(x.gust))}</span>`)}
     ${row("Cloud, %",x=>fmt(x.cloud))}
   </tbody>`;
+  if(gm)drawMeteo();
 }
 
+// ---------- hour-by-hour graph ----------
+// Panels share one time axis; each has its own scale and unit (no dual axes).
+let meteoDayX={},meteoPts=null;
+function wxIcon(code,snow,rain,cloud,day){
+  if(snow>=0.1||[71,73,75,77,85,86].includes(code))return "snow";
+  if(rain>=0.2||(code>=51&&code<=67)||(code>=80&&code<=82)||code>=95)return "rain";
+  if(cloud<25)return day?"sun":"moon";
+  if(cloud<70)return day?"part":"cloud";
+  return "cloud";
+}
+const WXL={sun:"Clear",moon:"Clear",part:"Partly cloudy",cloud:"Cloudy",snow:"Snow",rain:"Rain"};
+function niceMax(v,step){return Math.max(step,Math.ceil(v/step)*step)}
+function drawMeteo(){
+  const j=data&&data[level];if(!j||!j.hourly)return;
+  const h=j.hourly,nowKey=new Date(Date.now()+(j.utc_offset_seconds||0)*1000).toISOString().slice(0,13);
+  let i0=h.time.findIndex(t=>t.slice(0,13)>=nowKey);if(i0<0)i0=0;
+  const N=h.time.length-i0;if(N<2)return;
+  const g=k=>(h[k]||[]).slice(i0).map(v=>v??0);
+  const T=g("temperature_2m"),SN=g("snowfall"),RN=g("rain").map((v,i)=>v+(g("showers")[i]||0)),W=g("wind_speed_10m").map(ms),G=g("wind_gusts_10m").map(ms),D=g("wind_direction_10m"),C=g("cloud_cover"),WC=g("weather_code"),FEEL=g("apparent_temperature"),TM=h.time.slice(i0);
+  const phone=innerWidth<700,PX=phone?11:16,Wd=N*PX,step=phone?3:3;
+  // vertical layout
+  const Y={day:15,hr:31,ico:40,t0:82,t1:184,p0:214,p1:264,w0:294,w1:354,dir:370},H=382;
+  const x=i=>(i+.5)*PX;
+  // scales
+  let tmin=Math.min(...T),tmax=Math.max(...T);const ts=tmax-tmin>20?10:5;
+  tmin=Math.floor(tmin/ts)*ts;tmax=Math.ceil(tmax/ts)*ts;if(tmax-tmin<10){tmax+=5;tmin-=5}
+  const yt=v=>Y.t1-(v-tmin)/(tmax-tmin)*(Y.t1-Y.t0);
+  const PW=SN.map(v=>v/0.7),pmax=niceMax(Math.max(...PW.map((v,i)=>v+RN[i])),1);
+  const yp=v=>Y.p1-v/pmax*(Y.p1-Y.p0);
+  const wmax=niceMax(Math.max(...G,...W),5),ws=wmax>30?10:5;
+  const yw=v=>Y.w1-v/wmax*(Y.w1-Y.w0);
+  const out=[`<defs><pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="4" class="hb"/><line x1="0" y1="0" x2="0" y2="4" class="hs"/></pattern>
+    <clipPath id="cw"><rect x="0" y="0" width="${Wd}" height="${Math.max(0,yt(0))}"/></clipPath><clipPath id="cc"><rect x="0" y="${Math.max(0,yt(0))}" width="${Wd}" height="${H}"/></clipPath></defs>`];
+  const ax=[];
+  // selected day band, day lines and labels
+  meteoDayX={};
+  const days=[...new Set(TM.map(t=>t.slice(0,10)))];
+  days.forEach(d=>{
+    const a=TM.findIndex(t=>t.startsWith(d)),b=TM.length-1-[...TM].reverse().findIndex(t=>t.startsWith(d));
+    const xa=a*PX,xb=(b+1)*PX;meteoDayX[d]=xa;
+    if(d===selDay)out.push(`<rect class="selb" x="${xa}" y="0" width="${xb-xa}" height="${H}"/>`);
+    if(a>0)out.push(`<line class="gd" x1="${xa}" x2="${xa}" y1="2" y2="${H}"/>`);
+    const snow=SN.slice(a,b+1).reduce((s,v)=>s+v,0);
+    if(xb-xa>=60){out.push(`<text class="dl" x="${xa+5}" y="${Y.day}">${esc(dayName(d))} ${esc(dateShort(d))}${snow>=0.5?`<tspan class="ds" dx="6">${cm(snow)} cm</tspan>`:""}</text>`)}
+  });
+  // grid
+  for(let v=tmin;v<=tmax;v+=ts){out.push(`<line class="${v===0?"z0":"gr"}" x1="0" x2="${Wd}" y1="${yt(v)}" y2="${yt(v)}"/>`);ax.push(`<text x="32" y="${yt(v)+4}" text-anchor="end">${v}°</text>`)}
+  [0,pmax/2,pmax].forEach(v=>{out.push(`<line class="gr" x1="0" x2="${Wd}" y1="${yp(v)}" y2="${yp(v)}"/>`);ax.push(`<text x="32" y="${yp(v)+4}" text-anchor="end">${+v.toFixed(1)}</text>`)});
+  for(let v=0;v<=wmax;v+=ws){out.push(`<line class="gr" x1="0" x2="${Wd}" y1="${yw(v)}" y2="${yw(v)}"/>`);ax.push(`<text x="32" y="${yw(v)+4}" text-anchor="end">${v}</text>`)}
+  ax.push(`<text x="32" y="${Y.t0-12}" text-anchor="end" class="dl">°C</text><text x="32" y="${Y.p0-12}" text-anchor="end" class="dl">mm</text><text x="32" y="${Y.w0-12}" text-anchor="end" class="dl">m/s</text>`);
+  // hours, icons, wind arrows every 3 hours
+  for(let i=0;i<N;i++){
+    const hr=+TM[i].slice(11,13);
+    if(hr%step)continue;
+    out.push(`<text x="${x(i)}" y="${Y.hr}" text-anchor="middle">${String(hr).padStart(2,"0")}</text>`);
+    const r=[i,i+1,i+2].filter(k=>k<N),mid=r[Math.floor(r.length/2)];
+    const ic=wxIcon(Math.max(...r.map(k=>WC[k])),r.reduce((s,k)=>s+SN[k],0),r.reduce((s,k)=>s+RN[k],0),r.reduce((s,k)=>s+C[k],0)/r.length,hr>=7&&hr<18);
+    const cx=x(mid);
+    out.push(`<use href="#i-${ic}" class="mi mi-${ic}" x="${cx-11}" y="${Y.ico}" width="22" height="22"/>`);
+    out.push(`<g transform="translate(${cx} ${Y.dir}) rotate(${D[mid]+180})"><path class="ar" d="M0 6V-6M-4 -2 0 -6 4 -2"/></g>`);
+  }
+  // precipitation: snow (as water) with rain stacked on top, 2px gap between hours
+  for(let i=0;i<N;i++){
+    const s=PW[i],r=RN[i];if(s+r<0.05)continue;
+    const bx=i*PX+1,bw=PX-2;
+    if(s>=0.05)out.push(`<rect class="bs" x="${bx}" y="${yp(s)}" width="${bw}" height="${Y.p1-yp(s)}" rx="1.5"/>`);
+    if(r>=0.05)out.push(`<rect class="br" x="${bx}" y="${yp(s+r)}" width="${bw}" height="${yp(s)-yp(s+r)}" rx="1.5"/>`);
+  }
+  // lines
+  const path=(arr,f)=>arr.map((v,i)=>`${i?"L":"M"}${x(i).toFixed(1)} ${f(v).toFixed(1)}`).join("");
+  const tp=path(T,yt);
+  out.push(`<path class="tw" d="${tp}" clip-path="url(#cw)"/><path class="tc" d="${tp}" clip-path="url(#cc)"/>`);
+  out.push(`<path class="wg" d="${path(G,yw)}"/><path class="ww" d="${path(W,yw)}"/>`);
+  out.push(`<g id="mx" visibility="hidden"><line class="xh" x1="0" x2="0" y1="${Y.hr+4}" y2="${Y.w1}"/><circle class="xd t" r="4.5"/><circle class="xd w" r="4.5"/></g>`);
+  const plot=$("mplot");plot.setAttribute("width",Wd);plot.setAttribute("height",H);plot.setAttribute("viewBox",`0 0 ${Wd} ${H}`);
+  plot.innerHTML=out.join("");
+  const axis=$("maxis");axis.setAttribute("height",H);axis.setAttribute("viewBox",`0 0 38 ${H}`);axis.innerHTML=ax.join("");
+  const tn=T.length;
+  plot.setAttribute("aria-label",`Hour by hour at ${elevs(place)[level]} m for ${Math.round(tn/24)} days: temperature ${fmt(Math.min(...T))} to ${fmt(Math.max(...T))} °C, ${cm(SN.reduce((a,b)=>a+b,0))} cm of snow, gusts up to ${fmt(Math.max(...G))} m/s. The table view has the same numbers.`);
+  meteoPts={N,PX,x,yt,yw,T,W,G,D,SN,RN,FEEL,TM,C,WC,Y};
+  $("mtip").hidden=true;
+}
+function meteoAt(clientX){
+  const m=meteoPts;if(!m)return;
+  const plot=$("mplot"),rc=plot.getBoundingClientRect();
+  const i=Math.max(0,Math.min(m.N-1,Math.floor((clientX-rc.left)/m.PX)));
+  const xx=m.x(i),g=$("mx");g.setAttribute("visibility","visible");
+  g.querySelector("line").setAttribute("x1",xx);g.querySelector("line").setAttribute("x2",xx);
+  const [ct,cw]=g.querySelectorAll("circle");ct.setAttribute("class","xd "+(m.T[i]>0?"t":"tc0"));ct.setAttribute("cx",xx);ct.setAttribute("cy",m.yt(m.T[i]));cw.setAttribute("cx",xx);cw.setAttribute("cy",m.yw(m.W[i]));
+  const t=m.TM[i],hr=+t.slice(11,13),ic=wxIcon(m.WC[i],m.SN[i],m.RN[i],m.C[i],hr>=7&&hr<18);
+  const tip=$("mtip");
+  tip.innerHTML=`<b>${esc(dayName(t.slice(0,10)))} ${esc(dateShort(t.slice(0,10)))}, ${t.slice(11,16)}</b>${esc(WX[m.WC[i]]?WX[m.WC[i]].replace(/^./,c=>c.toUpperCase()):WXL[ic])}<br>
+    ${fmt(m.T[i])}&nbsp;°C <span class="k">feels ${fmt(m.FEEL[i])}</span><br>
+    Snow ${m.SN[i]>=0.05?fmt(m.SN[i],1):"0"}&nbsp;cm · Rain ${m.RN[i]>=0.05?fmt(m.RN[i],1):"0"}&nbsp;mm<br>
+    Wind ${fmt(m.W[i])}&nbsp;m/s ${DIRS[Math.round(m.D[i]/45)%8]} <span class="k">gusts ${fmt(m.G[i])}</span>`;
+  tip.hidden=false;
+  const wrap=tip.parentElement.getBoundingClientRect(),px=rc.left+xx-wrap.left,tw=tip.offsetWidth;
+  tip.style.left=Math.max(4,Math.min(wrap.width-tw-4,px+(px+tw+16>wrap.width?-tw-12:12)))+"px";
+}
+function meteoHide(){const g=$("mx");if(g)g.setAttribute("visibility","hidden");$("mtip").hidden=true}
+$("mplot").addEventListener("pointermove",ev=>{if(ev.pointerType==="mouse")meteoAt(ev.clientX)});
+$("mplot").addEventListener("pointerleave",ev=>{if(ev.pointerType==="mouse")meteoHide()});
+$("mplot").addEventListener("click",ev=>meteoAt(ev.clientX));
+$("mscroll").addEventListener("scroll",()=>{if(!matchMedia("(hover:hover)").matches)meteoHide()},{passive:true});
+$("vmode").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;store.vm=b.dataset.m;save();render();selDay?scrollToDay(selDay,false):scrollToNow()});
+let meteoW=innerWidth;addEventListener("resize",()=>{if(store.vm==="graph"&&(innerWidth<700)!==(meteoW<700)){meteoW=innerWidth;drawMeteo()}});
+
 function scrollToNow(){
+  if(store.vm==="graph"){$("mscroll").scrollLeft=0;return}
   const w=$("tblwrap"),c=w.querySelector("tbody tr td:not(.past)");if(!c)return;
   w.scrollLeft=c.offsetLeft-w.querySelector("th.rh").offsetWidth;
 }
 function scrollToDay(d,smooth=true){
+  if(store.vm==="graph"){const x=meteoDayX[d];if(x!=null)$("mscroll").scrollTo({left:Math.max(0,x-4),behavior:smooth&&!matchMedia("(prefers-reduced-motion: reduce)").matches?"smooth":"auto"});return}
   const th=$("col-"+d),w=$("tblwrap");if(!th)return;
   const lab=w.querySelector("th.rh").offsetWidth;
   w.scrollTo({left:th.offsetLeft-lab,behavior:smooth&&!matchMedia("(prefers-reduced-motion: reduce)").matches?"smooth":"auto"});
@@ -953,7 +1102,7 @@ function openView(v){go(v);if(v==="cams")$(v).scrollIntoView({block:"start"})}
 function closeView(){if(history.state&&history.state.view)history.back();else{history.replaceState({view:1},"","#forecast");showView()}scrollTo({top:0})}
 $("camback").addEventListener("click",closeView);
 document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>go(b.dataset.go)));
-document.querySelectorAll(".vtabs button").forEach(b=>b.addEventListener("click",()=>{const v=b.dataset.v;if(location.hash!=="#"+v){history.replaceState({view:1},"","#"+v);showView()}scrollTo({top:0})}));
+document.querySelectorAll(".vtabs button[data-v]").forEach(b=>b.addEventListener("click",()=>{const v=b.dataset.v;if(location.hash!=="#"+v){history.replaceState({view:1},"","#"+v);showView()}scrollTo({top:0})}));
 const GUIDE_V="2";let guideState=0;
 async function loadGuide(){
   if(guideState)return;guideState=1;
