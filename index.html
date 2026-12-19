@@ -26,6 +26,9 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
+/* Home Screen app (iOS 26): the system blurs the top edge and tints it with the page background,
+   which washed the dark top bar grey. There the root is as dark as the bar; the body keeps the light page. */
+@media (display-mode:standalone){html{background:#0b1826}body{min-height:100vh;min-height:100dvh}}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%;font-variant-numeric:tabular-nums}
 ::selection{background:#1f6fe0;color:#fff}
 *{scrollbar-color:var(--line) transparent}
