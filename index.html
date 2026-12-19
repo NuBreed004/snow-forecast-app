@@ -454,7 +454,7 @@ footer a{padding-block:12px}
     </div>
     <div class="col mapcol">
       <div class="maptop">
-        <div class="legend"><span><i style="background:#1f6fe0"></i>French Alps</span><span><i style="background:#d0532f"></i>Pyrenees</span><span><i style="background:#8b4fc4"></i>Andorra</span><span><i style="background:#0b7d72"></i>Georgia</span><span><i style="background:#8a6d1f"></i>Austria, Slovenia</span><span><i style="background:#7a8a99"></i>Elsewhere</span></div>
+        <div class="legend"><span><i style="background:#1f6fe0"></i>French Alps</span><span><i style="background:#d0532f"></i>Pyrenees</span><span><i style="background:#8b4fc4"></i>Andorra</span><span><i style="background:#c2185b"></i>Spain</span><span><i style="background:#0b7d72"></i>Georgia</span><span><i style="background:#8a6d1f"></i>Austria, Slovenia</span><span><i style="background:#7a8a99"></i>Elsewhere</span></div>
         <div class="seg" id="zoom" role="group" aria-label="Map area"><button data-z="alps">Alps</button><button data-z="pyr">Pyrenees</button><button data-z="geo">Georgia</button><button data-z="all">All</button></div>
       </div>
       <div id="map" aria-label="Map of ski resorts: tap a dot to choose it"></div>
@@ -585,6 +585,8 @@ const RESORTS=[
   {n:"Grandvalira",r:"Andorra",lat:42.5560,lon:1.6950,bot:1710,top:2640,note:"Pas de la Casa to Encamp",cam:"https://www.skiresort.com/en/ski-resort/grandvalira-pas-de-la-casa-grau-roig-soldeu-el-tarter-canillo-encamp/webcams/"},
   {n:"Pal Arinsal",r:"Andorra",lat:42.5600,lon:1.4840,bot:1550,top:2560,cam:"https://www.skiresort.com/en/ski-resort/pal-arinsal-la-massana/webcams/"},
   {n:"Ordino Arcalís",r:"Andorra",lat:42.6290,lon:1.4920,bot:1940,top:2625,cam:"https://www.skiresort.com/en/ski-resort/ordino-arcalis/webcams/"},
+  // Spanish Pyrenees (Val d'Aran, next to Andorra)
+  {n:"Baqueira Beret",r:"Spanish Pyrenees",lat:42.7100,lon:0.9650,bot:1500,top:2610,note:"Baqueira, Beret and Bonaigua",cam:"https://www.skiresort.com/en/ski-resort/baqueira-beret/webcams/"},
   // Georgia
   {n:"Gudauri",r:"Georgia",lat:42.4769,lon:44.4786,bot:1990,top:3279,cam:"https://www.skiresort.com/en/ski-resort/gudauri/webcams/"},
   {n:"Bakuriani",r:"Georgia",lat:41.7530,lon:43.5291,bot:1700,top:2850,cam:"https://www.onthesnow.co.uk/mtskheta-mtianeti-region/bakuriani/webcams"},
@@ -645,7 +647,7 @@ const CAMS={
 "Zermatt":[{"t":"Matterhorn Glacier Paradise 3883 m (panorama)","src":"https://zermatt.roundshot.com/glacierparadise/","k":"roundshot"},{"t":"Schönegg (panorama)","src":"https://zermatt.roundshot.com/schonegg/","k":"roundshot"},{"t":"Zermatterhof (panorama)","src":"https://zermatt.roundshot.com/zermatterhof/","k":"roundshot"}],
 "St. Anton am Arlberg":[{"t":"St. Anton","src":"https://www.foto-webcam.eu/webcam/st-anton/?frame=1","k":"other","page":"https://www.stantonamarlberg.com/en/webcams"},{"t":"EWA","src":"https://www.foto-webcam.eu/webcam/ewa/?frame=1","k":"other","page":"https://www.stantonamarlberg.com/en/webcams"}],
 };
-const REGION_COLOR={"French Alps":"#2f7fd8","French Pyrenees":"#d0532f","Andorra":"#8b4fc4","Georgia":"#0b7d72","Austria & Slovenia":"#8a6d1f","Elsewhere":"#7a8a99"};
+const REGION_COLOR={"French Alps":"#2f7fd8","French Pyrenees":"#d0532f","Andorra":"#8b4fc4","Spanish Pyrenees":"#c2185b","Georgia":"#0b7d72","Austria & Slovenia":"#8a6d1f","Elsewhere":"#7a8a99"};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const VARS="temperature_2m,apparent_temperature,snowfall,rain,showers,freezing_level_height,wind_speed_10m,wind_gusts_10m,wind_direction_10m,cloud_cover,weather_code";
@@ -796,10 +798,12 @@ const PEAKS=[
   ["Pyrenees",[["Aneto",3404],["Vignemale",3298],["Pic du Midi de Bigorre",2877]]],
   ["Caucasus",[["Elbrus",5642],["Shkhara",5193],["Kazbek",5054],["Ushba",4710]]],
   ["World",[["Everest",8849],["Aconcagua",6961],["Denali",6190],["Kilimanjaro",5895],["Fuji",3776],["Yotei (Niseko)",1898]]]];
-// default reference: the highest other resort in the same region; for "Elsewhere" (a mixed group) and custom places, the highest anywhere
+// default reference: the highest other resort in the same region; alone in a region, the highest nearby; for "Elsewhere" and custom places far from others, the highest anywhere
 function autoRef(p){
   const others=RESORTS.filter(r=>r.n!==p.n),same=p.r&&p.r!=="Elsewhere"?others.filter(r=>r.r===p.r):[];
-  return (same.length?same:others).reduce((a,b)=>b.top>a.top?b:a);
+  // alone in its region: the highest resort within about 150 km, else the highest anywhere
+  const km=r=>Math.hypot(r.lat-p.lat,(r.lon-p.lon)*Math.cos(p.lat*Math.PI/180))*111,near=same.length?same:others.filter(r=>km(r)<150);
+  return (near.length?near:others).reduce((a,b)=>b.top>a.top?b:a);
 }
 function refFor(p){
   const v=store.ref||"auto";
