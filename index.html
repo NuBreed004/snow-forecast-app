@@ -655,8 +655,24 @@ const WX={0:"clear",1:"fair",2:"part cloud",3:"cloudy",45:"fog",48:"rime fog",51
 const DIRS=["N","NE","E","SE","S","SW","W","NW"];
 const LV={top:"Top",mid:"Mid",bot:"Base"};
 
-let store={};try{store=JSON.parse(localStorage.getItem("snowfc")||"{}")}catch(e){}
-const save=()=>{try{localStorage.setItem("snowfc",JSON.stringify(store))}catch(e){}};
+// Saved settings and favorites live in localStorage under one key.
+const readStore=()=>{try{const v=JSON.parse(localStorage.getItem("snowfc")||"{}");return v&&typeof v==="object"?v:{}}catch(e){return null}};
+let store=readStore()||{};
+// Does this browser keep what we save? (Not in some private or "block website data" setups.)
+let storeOk=(()=>{try{localStorage.setItem("snowfc-test","1");localStorage.removeItem("snowfc-test");return true}catch(e){return false}})();
+const save=()=>{try{localStorage.setItem("snowfc",JSON.stringify(store));storeOk=true}catch(e){storeOk=false}};
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+// Another open tab of the app (an old Safari tab, say) holds its own copy of `store`. Re-read the saved
+// copy whenever this tab comes back or another tab saves, so a stale tab never writes old favorites back.
+function syncStore(){
+  const s=readStore();if(!s)return;
+  const before=JSON.stringify(store.favs||[]);store=s;
+  if(JSON.stringify(store.favs||[])!==before){renderFavs();if(curView()==="home")renderHome()}
+}
+addEventListener("storage",ev=>{if(ev.key==="snowfc"||ev.key===null)syncStore()});
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")syncStore()});
+addEventListener("pageshow",ev=>{if(ev.persisted)syncStore()});
+addEventListener("focus",syncStore);
 let place=(store.place&&RESORTS.find(r=>r.n===store.place.n&&r.lat===store.place.lat))||store.place||RESORTS.find(r=>r.n==="Val Thorens");
 let level=store.level||"top", data=null, reqId=0, selDay=null, loadedAt=0, picking=false;
 const firstVisit=!store.place;
@@ -1368,6 +1384,7 @@ function renderHome(){
   if(!home.data)return;
   const byBest=[...home.data].sort((a,b)=>b.best-a.best);
   if(favs().length)$("hfavs").innerHTML=byBest.filter(r=>fk.has(favKey(r.p))).map(hcard).join("");
+  if(!storeOk)$("hfavs").insertAdjacentHTML("beforeend",'<p class="hnote" style="grid-column:1/-1"><b>This browser is not keeping saved data</b>, so favorites last only until the tab closes. In Safari this happens in a Private tab, or with Settings › Safari › Block All Cookies on.</p>');
   // the ranking leaves out favorites, which are listed above
   const others=byBest.filter(r=>RESORTS.includes(r.p)&&!fk.has(favKey(r.p))),ideal=others.filter(r=>r.ideal);
   const favIdeal=byBest.filter(r=>fk.has(favKey(r.p))&&r.ideal).length,el=favs().length?" elsewhere":"";
