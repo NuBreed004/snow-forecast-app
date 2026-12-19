@@ -1318,9 +1318,55 @@ $("lvl").addEventListener("click",ev=>{const btn=ev.target.closest("button");if(
 $("lvl").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.l===level));
 $("days").addEventListener("click",ev=>{const b=ev.target.closest(".day");if(!b)return;selDay=b.dataset.d;render();scrollToDay(selDay);
   $("tblwrap").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"nearest"})});
-const step=dir=>{const s=$("days");s.scrollBy({left:dir*s.clientWidth*0.8,behavior:"smooth"})};
+const step=dir=>{const s=$("days");holdSync("strip");s.scrollBy({left:dir*s.clientWidth*0.8,behavior:"smooth"})};
 $("prev").addEventListener("click",()=>step(-1));$("next").addEventListener("click",()=>step(1));
 $("days").addEventListener("keydown",ev=>{if(ev.key==="ArrowRight"){step(1);ev.preventDefault()}if(ev.key==="ArrowLeft"){step(-1);ev.preventDefault()}});
+
+// ---------- the day strip and the table (or graph) scroll together ----------
+// Whichever one the user moves leads; the other follows. Dragging the strip moves the table
+// continuously to the same point of the same day; scrolling the table brings the strip to the
+// day now at the table's left edge.
+let syncSrc=null,syncT=0,syncRaf=0,syncDay=null;
+function holdSync(src){syncSrc=src;clearTimeout(syncT);syncT=setTimeout(()=>{syncSrc=null},450)}
+const detailEl=()=>store.vm==="graph"?$("mscroll"):$("tblwrap");
+const reduceMotion=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
+// day spans [{d,x,w}] in each scroller's own scroll coordinates
+function detailSpans(){
+  if(store.vm==="graph"){const ks=Object.keys(meteoDayX),W=+$("mplot").getAttribute("width")||0;
+    return ks.map((d,i)=>({d,x:meteoDayX[d],w:(i+1<ks.length?meteoDayX[ks[i+1]]:W)-meteoDayX[d]}))}
+  const w=$("tblwrap"),lab=w.querySelector("th.rh");if(!lab)return [];const L=lab.offsetWidth;
+  return [...w.querySelectorAll('thead th[id^="col-"]')].map(th=>({d:th.id.slice(4),x:th.offsetLeft-L,w:th.offsetWidth}));
+}
+function stripSpans(){
+  const s=$("days"),o=s.getBoundingClientRect().left-s.scrollLeft,t=[...s.querySelectorAll(".day[data-d]")];
+  return t.map((el,i)=>{const x=el.getBoundingClientRect().left-o,nx=i+1<t.length?t[i+1].getBoundingClientRect().left-o:x+el.offsetWidth;return {d:el.dataset.d,x,w:nx-x}});
+}
+function spanAt(sp,p){
+  for(let i=0;i<sp.length;i++)if(p<sp[i].x+sp[i].w||i===sp.length-1)return {i,d:sp[i].d,f:Math.max(0,Math.min(1,(p-sp[i].x)/(sp[i].w||1)))};
+  return null;
+}
+const STRIP_PAD=2;
+function stripFollows(){
+  const el=detailEl(),det=detailSpans(),at=spanAt(det,el.scrollLeft);if(!at)return;
+  const d=at.f>0.5&&det[at.i+1]?det[at.i+1].d:at.d;
+  if(d===syncDay)return;syncDay=d;
+  const t=stripSpans().find(x=>x.d===d);if(!t)return;
+  $("days").scrollTo({left:Math.max(0,t.x-STRIP_PAD),behavior:reduceMotion()?"auto":"smooth"});
+}
+function detailFollows(){
+  const s=$("days"),at=spanAt(stripSpans(),s.scrollLeft+STRIP_PAD);if(!at)return;
+  const sp=detailSpans().find(x=>x.d===at.d);if(!sp)return;
+  syncDay=at.d;detailEl().scrollLeft=sp.x+at.f*sp.w;
+}
+const onScroll=(src,fn)=>()=>{if(syncSrc!==src)return;holdSync(src);cancelAnimationFrame(syncRaf);syncRaf=requestAnimationFrame(fn)};
+["pointerdown","touchstart","wheel"].forEach(ev=>{
+  $("days").addEventListener(ev,()=>holdSync("strip"),{passive:true});
+  $("tblwrap").addEventListener(ev,()=>holdSync("detail"),{passive:true});
+  $("mscroll").addEventListener(ev,()=>holdSync("detail"),{passive:true});
+});
+$("days").addEventListener("scroll",onScroll("strip",detailFollows),{passive:true});
+$("tblwrap").addEventListener("scroll",onScroll("detail",stripFollows),{passive:true});
+$("mscroll").addEventListener("scroll",onScroll("detail",stripFollows),{passive:true});
 
 // Refresh when the app comes back to the screen (home-screen app, background tab, phone unlock)
 // or stays open, once the forecast is older than 30 minutes or the date has changed.
