@@ -118,6 +118,7 @@ body.guideview .place,body.guideview .hero,body.homeview .place,body.homeview .h
 .lvbar .seg button[aria-pressed=true]{background:var(--snow);color:#fff}
 .lvbar .seg small{font-size:.75rem;font-weight:400;opacity:.8;margin-left:2px}
 .vmode{margin:0;flex:none;max-width:none}.vmode button{min-width:78px;min-height:40px}
+@media(max-width:600px){.vmode button{min-width:0;padding:0 11px}}
 .meteo{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:6px 0 8px}
 .mwrap{position:relative;display:flex}
 #maxis{flex:none;width:38px;display:block}
@@ -866,7 +867,7 @@ function render(){
       <span class="m"><span><svg class="ico" aria-hidden="true"><use href="#i-${icon(r)}"/></svg> ${fmt(r.tmax)}°</span><span><svg class="ico" aria-hidden="true" style="width:16px"><use href="#i-wind"/></svg> ${fmt(ms(r.gust))}<small> m/s</small></span></span></button>`}).join("");
 
   // table
-  const gm=store.vm==="graph";$("th").textContent=`${gm?"Hour by hour":"Day by day"} at ${e[level]} m`;$("thsub").textContent=gm?`${LV[level]} of the lifts: weather, temperature, snow and rain, wind.`:`${LV[level]} of the lifts, three columns a day: morning, afternoon and night.`;
+  const gm=store.vm==="graph";$("th").textContent=`${gm?"Hourly":"Day by day"} at ${e[level]}\u00a0m`;$("thsub").textContent=gm?`${LV[level]} of the lifts: weather, temperature, snow and rain, wind.`:`${LV[level]} of the lifts, three columns a day: morning, afternoon and night.`;
   $("tblwrap").hidden=gm;$("meteo").hidden=!gm;$("vmode").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.m===(gm?"graph":"table")));
   $("lvl").querySelectorAll("button").forEach(b=>b.innerHTML=`${LV[b.dataset.l]} <small>${e[b.dataset.l]}</small>`);
   const b=cur.filter(x=>new Date(x.end).getTime()>=now);
