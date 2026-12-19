@@ -157,7 +157,12 @@ body.guideview .place,body.guideview .hero,body.homeview .place,body.homeview .h
 .where summary small{color:var(--mute);font-size:.8125rem}
 .where summary .ico{color:var(--snow)}.where .chev{color:var(--mute);transition:transform .15s}
 .where[open] .chev{transform:rotate(180deg)}
-#wmap{height:320px;border-top:1px solid var(--line)}
+#wmap{height:420px;border-top:1px solid var(--line)}
+@media(max-width:600px){#wmap{height:62vh;max-height:520px}}
+.wleg{display:flex;flex-wrap:wrap;gap:4px 14px;padding:8px 14px 0;font-size:.8125rem;color:var(--mute)}
+.wleg span{display:inline-flex;align-items:center;gap:6px}
+.wleg i{width:16px;height:4px;border-radius:2px;display:inline-block}
+.wleg i.lift{height:0;border-top:2px dotted var(--ink);background:none}
 .wlinks{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:0;padding:10px 14px;font-size:.875rem;color:var(--mute)}
 .wlinks span{margin-right:auto}.wlinks a{color:var(--snow);font-weight:600;min-height:32px;display:inline-flex;align-items:center}
 .wpin{background:none;border:0}
@@ -487,9 +492,10 @@ footer a{padding-block:12px}
   <div class="scroll" id="tblwrap"><table id="grid"></table></div>
   <div id="meteo" class="meteo" hidden><div class="mwrap"><svg id="maxis" aria-hidden="true"></svg><div class="mscroll" id="mscroll"><svg id="mplot" role="img"></svg></div><div class="mtip" id="mtip" role="status" hidden></div></div>
     <div class="mleg"><span><i class="lg-t"></i>Temperature, °C</span><span><i class="lg-s"></i>Snow, mm of water</span><span><i class="lg-r"></i>Rain, mm</span><span><i class="lg-w"></i>Wind, m/s</span><span><i class="lg-g"></i>Gusts, m/s</span></div></div>
-  <details class="where" id="where"><summary><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span><b>Where it is</b><small id="wsub">Map of the resort</small></span><svg class="ico chev" aria-hidden="true"><use href="#i-down"/></svg></summary>
-    <div id="wmap" aria-label="Map of the resort"></div>
-    <p class="wlinks"><span id="wcoord"></span><a id="wapple" target="_blank" rel="noopener">Apple Maps</a><a id="wgoogle" target="_blank" rel="noopener">Google Maps</a></p>
+  <details class="where" id="where"><summary><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span><b>Piste map</b><small id="wsub">Pistes, lifts and where the resort is</small></span><svg class="ico chev" aria-hidden="true"><use href="#i-down"/></svg></summary>
+    <div id="wmap" aria-label="Piste map of the resort"></div>
+    <div class="wleg" aria-label="Legend"><span><i style="background:#2aa02a"></i>Beginner</span><span><i style="background:#2a6fd6"></i>Easy</span><span><i style="background:#d62a2a"></i>Intermediate</span><span><i style="background:#111"></i>Advanced</span><span><i style="background:#f08a00"></i>Freeride</span><span><i class="lift"></i>Lift</span></div>
+    <p class="wlinks"><span id="wcoord"></span><a id="wofficial" target="_blank" rel="noopener" hidden>Official piste map</a><a id="wapple" target="_blank" rel="noopener">Apple Maps</a><a id="wgoogle" target="_blank" rel="noopener">Google Maps</a></p>
   </details>
   <p id="status" role="status"></p>
 </main>
@@ -1017,6 +1023,8 @@ $("mscroll").addEventListener("scroll",()=>{if(!matchMedia("(hover:hover)").matc
 $("vmode").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;store.vm=b.dataset.m;save();render();selDay?scrollToDay(selDay,false):scrollToNow()});
 let meteoW=innerWidth;addEventListener("resize",()=>{if(store.vm==="graph"&&(innerWidth<700)!==(meteoW<700)){meteoW=innerWidth;drawMeteo()}});
 
+// Piste overlay: OpenSnowMap tiles from OpenStreetMap data (tiles CC BY-SA, data ODbL); no bulk downloading.
+const PISTES="https://tiles.opensnowmap.org/pistes/{z}/{x}/{y}.png",PISTES_ATTR='pistes © <a href="https://www.opensnowmap.org">www.opensnowmap.org</a> <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA</a>';
 // ---------- "Where it is": a small map of the current resort, inside a closed accordion ----------
 let wmap=null,wmark=null;
 function whereUpdate(){
@@ -1025,15 +1033,18 @@ function whereUpdate(){
   $("wcoord").textContent=`${(+p.lat).toFixed(4)}, ${(+p.lon).toFixed(4)}`;
   $("wapple").href=`https://maps.apple.com/?ll=${p.lat},${p.lon}&q=${encodeURIComponent(p.n)}&z=11`;
   $("wgoogle").href=`https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`;
+  const sr=/^https:\/\/www\.skiresort\.com\/en\/ski-resort\/[^/]+\//.exec(p.cam||"");
+  $("wofficial").hidden=!sr;if(sr)$("wofficial").href=sr[0]+"trail-map/";
   if(!$("where").open||!window.L)return;
   if(!wmap){
     wmap=L.map("wmap",{scrollWheelZoom:false,tap:true,zoomControl:true});
-    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:17,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(wmap);
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,opacity:.55,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(wmap);
+    L.tileLayer(PISTES,{maxZoom:18,attribution:PISTES_ATTR}).addTo(wmap);
     RESORTS.forEach(r=>L.circleMarker([r.lat,r.lon],{radius:5,color:"#fff",weight:1.5,fillColor:REGION_COLOR[r.r],fillOpacity:.9}).addTo(wmap).bindTooltip(`${r.n} · ${r.bot}–${r.top} m`).on("click",()=>choose(r)));
   }
   if(wmark)wmark.remove();
   wmark=L.marker([p.lat,p.lon],{title:p.n,keyboard:false}).addTo(wmap).bindTooltip(p.n,{permanent:true,direction:"top",offset:[-15,-4],className:"wlab"});
-  wmap.invalidateSize();wmap.setView([p.lat,p.lon],9);
+  wmap.invalidateSize();wmap.setView([p.lat,p.lon],13);
 }
 $("where").addEventListener("toggle",()=>{store.wopen=$("where").open;save();whereUpdate()});
 if(store.wopen)$("where").open=true;
@@ -1254,6 +1265,7 @@ function initMap(){
   if(map||!window.L)return;
   map=L.map("map",{scrollWheelZoom:false,worldCopyJump:true,tap:true});
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:17,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+  L.tileLayer(PISTES,{minZoom:11,maxZoom:17,attribution:PISTES_ATTR}).addTo(map);
   RESORTS.forEach((r,i)=>{
     const m=L.circleMarker([r.lat,r.lon],{radius:9,color:"#fff",weight:2,fillColor:REGION_COLOR[r.r],fillOpacity:1})
       .addTo(map).bindTooltip(`${r.n} · ${r.bot}–${r.top} m`);
