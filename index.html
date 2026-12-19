@@ -150,6 +150,18 @@ body.guideview .place,body.guideview .hero,body.homeview .place,body.homeview .h
 .mleg .lg-s{height:10px;border:0;background:light-dark(#1f6fe0,#5a9bf0);width:10px;border-radius:2px}
 .mleg .lg-r{height:10px;width:10px;border:0;border-radius:2px;background:repeating-linear-gradient(135deg,light-dark(#008a7a,#2fb3a3) 0 2px,transparent 2px 4px);outline:1px solid light-dark(#008a7a,#2fb3a3);outline-offset:-1px}
 .mleg .lg-w{border-color:light-dark(#7b3fc4,#a77ae6)}.mleg .lg-g{border-top:2px dashed light-dark(#7b3fc4,#a77ae6)}
+.where{margin-top:22px;border:1px solid var(--line);border-radius:12px;background:var(--panel);overflow:hidden}
+.where summary{list-style:none;display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 14px;cursor:pointer}
+.where summary::-webkit-details-marker{display:none}
+.where summary>span{flex:1;display:flex;flex-direction:column;line-height:1.3}
+.where summary small{color:var(--mute);font-size:.8125rem}
+.where summary .ico{color:var(--snow)}.where .chev{color:var(--mute);transition:transform .15s}
+.where[open] .chev{transform:rotate(180deg)}
+#wmap{height:320px;border-top:1px solid var(--line)}
+.wlinks{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:0;padding:10px 14px;font-size:.875rem;color:var(--mute)}
+.wlinks span{margin-right:auto}.wlinks a{color:var(--snow);font-weight:600;min-height:32px;display:inline-flex;align-items:center}
+.wpin{background:none;border:0}
+.leaflet-tooltip.wlab{font-weight:700;font-size:.8125rem}
 #home{padding-bottom:32px}
 .hhead .ghost{flex:none;white-space:nowrap}
 .hh{display:flex;align-items:center;gap:8px;font-size:1.0625rem;margin:22px 0 8px}
@@ -475,6 +487,10 @@ footer a{padding-block:12px}
   <div class="scroll" id="tblwrap"><table id="grid"></table></div>
   <div id="meteo" class="meteo" hidden><div class="mwrap"><svg id="maxis" aria-hidden="true"></svg><div class="mscroll" id="mscroll"><svg id="mplot" role="img"></svg></div><div class="mtip" id="mtip" role="status" hidden></div></div>
     <div class="mleg"><span><i class="lg-t"></i>Temperature, °C</span><span><i class="lg-s"></i>Snow, mm of water</span><span><i class="lg-r"></i>Rain, mm</span><span><i class="lg-w"></i>Wind, m/s</span><span><i class="lg-g"></i>Gusts, m/s</span></div></div>
+  <details class="where" id="where"><summary><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span><b>Where it is</b><small id="wsub">Map of the resort</small></span><svg class="ico chev" aria-hidden="true"><use href="#i-down"/></svg></summary>
+    <div id="wmap" aria-label="Map of the resort"></div>
+    <p class="wlinks"><span id="wcoord"></span><a id="wapple" target="_blank" rel="noopener">Apple Maps</a><a id="wgoogle" target="_blank" rel="noopener">Google Maps</a></p>
+  </details>
   <p id="status" role="status"></p>
 </main>
 
@@ -1001,6 +1017,27 @@ $("mscroll").addEventListener("scroll",()=>{if(!matchMedia("(hover:hover)").matc
 $("vmode").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;store.vm=b.dataset.m;save();render();selDay?scrollToDay(selDay,false):scrollToNow()});
 let meteoW=innerWidth;addEventListener("resize",()=>{if(store.vm==="graph"&&(innerWidth<700)!==(meteoW<700)){meteoW=innerWidth;drawMeteo()}});
 
+// ---------- "Where it is": a small map of the current resort, inside a closed accordion ----------
+let wmap=null,wmark=null;
+function whereUpdate(){
+  const p=place;
+  $("wsub").textContent=`${p.r&&p.r!=="Custom"?p.r+" · ":""}${(+p.lat).toFixed(3)}, ${(+p.lon).toFixed(3)}`;
+  $("wcoord").textContent=`${(+p.lat).toFixed(4)}, ${(+p.lon).toFixed(4)}`;
+  $("wapple").href=`https://maps.apple.com/?ll=${p.lat},${p.lon}&q=${encodeURIComponent(p.n)}&z=11`;
+  $("wgoogle").href=`https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`;
+  if(!$("where").open||!window.L)return;
+  if(!wmap){
+    wmap=L.map("wmap",{scrollWheelZoom:false,tap:true,zoomControl:true});
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:17,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(wmap);
+    RESORTS.forEach(r=>L.circleMarker([r.lat,r.lon],{radius:5,color:"#fff",weight:1.5,fillColor:REGION_COLOR[r.r],fillOpacity:.9}).addTo(wmap).bindTooltip(`${r.n} · ${r.bot}–${r.top} m`).on("click",()=>choose(r)));
+  }
+  if(wmark)wmark.remove();
+  wmark=L.marker([p.lat,p.lon],{title:p.n,keyboard:false}).addTo(wmap).bindTooltip(p.n,{permanent:true,direction:"top",offset:[-15,-4],className:"wlab"});
+  wmap.invalidateSize();wmap.setView([p.lat,p.lon],9);
+}
+$("where").addEventListener("toggle",()=>{store.wopen=$("where").open;save();whereUpdate()});
+if(store.wopen)$("where").open=true;
+
 function scrollToNow(){
   if(store.vm==="graph"){$("mscroll").scrollLeft=0;return}
   const w=$("tblwrap"),c=w.querySelector("tbody tr td:not(.past)");if(!c)return;
@@ -1020,7 +1057,7 @@ async function load(){
   $("pname").textContent=p.n;
   $("pelev").innerHTML=["top","mid","bot"].map(k=>`<span>${LV[k]} <b>${e[k]} m</b></span>`).join("")+(p.note?`<span class="pnote">${esc(p.note)}</span>`:`<span class="gen">resort lift range</span>`);
   if(!data)$("days").innerHTML='<div class="day skel"></div>'.repeat(6);
-  setCamButton(p);showView();drawAlt();renderFavs();
+  setCamButton(p);showView();drawAlt();renderFavs();whereUpdate();
   try{
     const res=await Promise.all(["top","mid","bot"].map(k=>getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${p.lat}&longitude=${p.lon}&elevation=${e[k]}&hourly=${VARS}&models=${model}&forecast_days=${days}&past_days=1&timezone=auto`)));
     if(id!==reqId)return;
