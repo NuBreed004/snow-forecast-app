@@ -1,0 +1,262 @@
+{
+ "resort": "Cauterets",
+ "operator": "N'PY",
+ "source": "https://www.n-py.com/fr/cauterets/infos-neige",
+ "updated": "2026-12-20T15:00:00+01:00",
+ "station": {
+  "open": true,
+  "hours": "08:30 - 17:30"
+ },
+ "lifts": [
+  {
+   "name": "Lys",
+   "sector": "Cirque du Lys",
+   "kind": "Gondola",
+   "status": "OPEN",
+   "wait": 3
+  },
+  {
+   "name": "Crêtes",
+   "sector": "Cirque du Lys",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Breche",
+   "sector": "Cirque du Lys",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grand-Barbat",
+   "sector": "Cirque du Lys",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Touyarolles",
+   "sector": "Cirque du Lys",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Baumes",
+   "sector": "Cirque du Lys",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Source",
+   "sector": "Cirque du Lys",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big Foot",
+   "sector": "Cirque du Lys",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grand Yéti",
+   "sector": "Cirque du Lys",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jonction",
+   "sector": "Cirque du Lys",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "T'Kids",
+   "sector": "Cirque du Lys",
+   "kind": "Rope tow",
+   "status": "OPEN"
+  },
+  {
+   "name": "Puntas",
+   "sector": "Pont d'Espagne",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gaube",
+   "sector": "Pont d'Espagne",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Clot Court",
+   "sector": "Pont d'Espagne",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Clot Long",
+   "sector": "Pont d'Espagne",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  }
+ ],
+ "runs": [
+  {
+   "name": "Debutants",
+   "sector": "Cirque du Lys",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jonction",
+   "sector": "Cirque du Lys",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Yéti",
+   "sector": "Cirque du Lys",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Aconit",
+   "sector": "Cirque du Lys",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chardon",
+   "sector": "Cirque du Lys",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crêtes",
+   "sector": "Cirque du Lys",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dryade",
+   "sector": "Cirque du Lys",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gentiane",
+   "sector": "Cirque du Lys",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gentiane Variante",
+   "sector": "Cirque du Lys",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nouvelle Piste des Crêtes",
+   "sector": "Cirque du Lys",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sacca",
+   "sector": "Cirque du Lys",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ancolie",
+   "sector": "Cirque du Lys",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Asphodele",
+   "sector": "Cirque du Lys",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Campanule",
+   "sector": "Cirque du Lys",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Edelweiss",
+   "sector": "Cirque du Lys",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mahl Blanc",
+   "sector": "Cirque du Lys",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Martagon",
+   "sector": "Cirque du Lys",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stade de Slalom",
+   "sector": "Cirque du Lys",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Combe du Barbat",
+   "sector": "Cirque du Lys",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Orchis",
+   "sector": "Cirque du Lys",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Génépi",
+   "sector": "Cirque du Lys",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jonction Stade",
+   "sector": "Cirque du Lys",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Laquet",
+   "sector": "Cirque du Lys",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Clot",
+   "sector": "Pont d'Espagne",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gaube",
+   "sector": "Pont d'Espagne",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tremplin",
+   "sector": "Pont d'Espagne",
+   "level": "red",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-20T15:11:48+00:00"
+}

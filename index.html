@@ -162,6 +162,23 @@ body.guideview .place,body.guideview .hero,body.homeview .place,body.homeview .h
 .where[open] .chev{transform:rotate(180deg)}
 #wmap{height:420px;border-top:1px solid var(--line)}
 @media(max-width:600px){#wmap{height:62vh;max-height:520px}}
+.lifts .lsum{display:flex;flex-wrap:wrap;gap:2px 10px}
+.lifts .lbody{padding:4px 14px 14px}
+.lifts .lmeta{margin:6px 0 2px;color:var(--mute);font-size:.8125rem}
+.lifts .lmeta.old{color:#c46a00}
+.lifts h3{font-size:.9375rem;margin:16px 0 4px;display:flex;justify-content:space-between;gap:8px}
+.lifts h3.sec{font-size:1.0625rem;margin-top:22px;padding-top:12px;border-top:2px solid var(--line)}.lifts h3.sec:first-of-type{border-top:0;padding-top:0}
+.lifts h3 small{color:var(--mute);font-weight:400}
+.lifts ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:0 16px}
+.lifts li{display:flex;align-items:center;gap:8px;min-height:32px;border-bottom:1px solid var(--line);font-size:.875rem}
+.lifts li .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lifts li small{color:var(--mute)}
+.lifts li.off .nm{color:var(--mute)}
+.lifts .st{font-size:.75rem;font-weight:600;white-space:nowrap}
+.lifts .st.OPEN{color:#1e8e45}.lifts .st.CLOSED,.lifts .st.OUT_OF_PERIOD{color:var(--mute)}.lifts .st.DELAYED,.lifts .st.IN_PREVISION{color:#c46a00}
+.lifts .lv{width:12px;height:12px;border-radius:3px;flex:none;background:var(--mute)}
+.lifts .lv.green{background:#2aa02a}.lifts .lv.blue{background:#2a6fd6}.lifts .lv.red{background:#d62a2a}.lifts .lv.black{background:#111;outline:1px solid #fff4}
+@media (prefers-color-scheme:dark){.lifts .st.OPEN{color:#4cc777}}
 .wleg{display:flex;flex-wrap:wrap;gap:4px 14px;padding:8px 14px 0;font-size:.8125rem;color:var(--mute)}
 .wleg span{display:inline-flex;align-items:center;gap:6px}
 .wleg i{width:16px;height:4px;border-radius:2px;display:inline-block}
@@ -495,6 +512,9 @@ footer a{padding-block:12px}
   <div class="scroll" id="tblwrap"><table id="grid"></table></div>
   <div id="meteo" class="meteo" hidden><div class="mwrap"><svg id="maxis" aria-hidden="true"></svg><div class="mscroll" id="mscroll"><svg id="mplot" role="img"></svg></div><div class="mtip" id="mtip" role="status" hidden></div></div>
     <div class="mleg"><span><i class="lg-t"></i>Temperature, °C</span><span><i class="lg-s"></i>Snow, mm of water</span><span><i class="lg-r"></i>Rain, mm</span><span><i class="lg-w"></i>Wind, m/s</span><span><i class="lg-g"></i>Gusts, m/s</span></div></div>
+  <details class="where lifts" id="lifts" hidden><summary><svg class="ico" aria-hidden="true"><use href="#i-snow"/></svg><span><b>Lifts and runs</b><small class="lsum" id="lsub">Loading what is open…</small></span><svg class="ico chev" aria-hidden="true"><use href="#i-down"/></svg></summary>
+    <div class="lbody" id="lbody"></div>
+  </details>
   <details class="where" id="where"><summary><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span><b>Piste map</b><small id="wsub">Pistes, lifts and where the resort is</small></span><svg class="ico chev" aria-hidden="true"><use href="#i-down"/></svg></summary>
     <div id="wmap" aria-label="Piste map of the resort"></div>
     <div class="wleg" aria-label="Legend"><span><i style="background:#2aa02a"></i>Beginner</span><span><i style="background:#2a6fd6"></i>Easy</span><span><i style="background:#d62a2a"></i>Intermediate</span><span><i style="background:#111"></i>Advanced</span><span><i style="background:#f08a00"></i>Freeride</span><span><i class="lift"></i>Lift</span></div>
@@ -574,7 +594,7 @@ const RESORTS=[
   // French Pyrenees
   {n:"La Pierre Saint-Martin",r:"French Pyrenees",lat:42.9800,lon:-0.7500,bot:1500,top:2200},
   {n:"Gourette",r:"French Pyrenees",lat:42.9580,lon:-0.3330,bot:1350,top:2400,cam:"https://www.skiresort.com/en/ski-resort/gourette-eaux-bonnes/webcams/"},
-  {n:"Cauterets",r:"French Pyrenees",lat:42.8690,lon:-0.1310,bot:1730,top:2415,cam:"https://www.skiresort.com/en/ski-resort/le-lys-cauterets/webcams/"},
+  {n:"Cauterets",r:"French Pyrenees",lat:42.8690,lon:-0.1310,bot:1730,top:2415,live:"cauterets",cam:"https://www.skiresort.com/en/ski-resort/le-lys-cauterets/webcams/"},
   {n:"Luz Ardiden",r:"French Pyrenees",lat:42.8780,lon:-0.0800,bot:1680,top:2500,cam:"https://www.skiresort.com/en/ski-resort/luz-ardiden/webcams/"},
   {n:"Grand Tourmalet (La Mongie)",r:"French Pyrenees",lat:42.9097,lon:0.1817,bot:1400,top:2500,cam:"https://www.skiresort.com/en/ski-resort/grand-tourmalet-pic-du-midi-la-mongie-bareges/webcams/"},
   {n:"Piau-Engaly",r:"French Pyrenees",lat:42.7850,lon:0.1580,bot:1420,top:2600},
@@ -1070,6 +1090,35 @@ function whereUpdate(){
   wmap.invalidateSize();wmap.setView([p.lat,p.lon],13);
 }
 $("where").addEventListener("toggle",()=>{store.wopen=$("where").open;save();whereUpdate()});
+
+// ---------- Lifts and runs: the operator's own status, copied every 20 min into status/<id>.json (tools/lift_status.py) ----------
+const LSTAT={OPEN:"Open",CLOSED:"Closed",DELAYED:"Delayed",OUT_OF_PERIOD:"Out of season",IN_PREVISION:"Opening soon"};
+let liftReq=0;
+async function liftsUpdate(){
+  const p=place,box=$("lifts"),id=++liftReq;
+  box.hidden=!p.live;if(!p.live)return;
+  $("lsub").textContent="Loading what is open…";$("lbody").innerHTML="";
+  let d;
+  try{
+    const r=await fetch(`status/${p.live}.json?t=${Math.floor(Date.now()/300000)}`,{cache:"no-cache"});
+    if(!r.ok)throw new Error("HTTP "+r.status);d=await r.json();
+  }catch(e){if(id===liftReq)$("lsub").textContent="Lift status unavailable right now";return}
+  if(id!==liftReq)return;
+  const open=a=>a.filter(x=>x.status==="OPEN").length,when=d.updated?new Date(d.updated):null;
+  const age=when?(Date.now()-when)/36e5:Infinity,old=age>30;
+  const hhmm=x=>x.toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});
+  const said=!when?"":todayStr()===when.toLocaleDateString("sv")?`today ${hhmm(when)}`:when.toLocaleDateString("en-GB",{day:"numeric",month:"short"})+" "+hhmm(when);
+  $("lsub").innerHTML=old?`<span>Last report ${esc(said||"unknown")}</span>`
+    :`<span>${d.station&&!d.station.open?"Resort closed · ":""}${open(d.lifts)}/${d.lifts.length} lifts open</span><span>${open(d.runs)}/${d.runs.length} runs open</span>`;
+  const sectors=[...new Set([...d.lifts,...d.runs].map(x=>x.sector||""))];
+  const byOpen=(a,b)=>(b.status==="OPEN")-(a.status==="OPEN");
+  const st=x=>`<span class="st ${esc(x.status)}">${LSTAT[x.status]||esc(x.status)}</span>`;
+  const lift=x=>`<li class="${x.status==="OPEN"?"":"off"}"><span class="nm">${esc(x.name)} <small>${esc(x.kind)}</small></span>${x.status==="OPEN"&&x.wait!=null?`<small>${x.wait} min wait</small>`:""}${st(x)}</li>`;
+  const run=x=>`<li class="${x.status==="OPEN"?"":"off"}"><span class="lv ${esc(x.level||"")}" title="${esc(x.level||"")}" aria-label="${esc(x.level||"")} run"></span><span class="nm">${esc(x.name)}</span>${st(x)}</li>`;
+  $("lbody").innerHTML=`<p class="lmeta${old?" old":""}">${d.station?`Resort ${d.station.open?"open":"closed"}${d.station.hours?" "+esc(d.station.hours):""} · `:""}Reported by ${esc(d.operator)} ${esc(said)}${old?" — no newer report, check before you go":""} · <a href="${esc(d.source)}" target="_blank" rel="noopener">Source</a></p>`+
+    sectors.map(s=>{const L=d.lifts.filter(x=>(x.sector||"")===s).sort(byOpen),R=d.runs.filter(x=>(x.sector||"")===s).sort(byOpen);
+      return `${sectors.length>1?`<h3 class="sec">${esc(s)}</h3>`:""}${L.length?`<h3>Lifts <small>${open(L)} of ${L.length} open</small></h3><ul>${L.map(lift).join("")}</ul>`:""}${R.length?`<h3>Runs <small>${open(R)} of ${R.length} open</small></h3><ul>${R.map(run).join("")}</ul>`:""}`}).join("");
+}
 if(store.wopen)$("where").open=true;
 
 function scrollToNow(){
@@ -1091,7 +1140,7 @@ async function load(){
   $("pname").textContent=p.n;
   $("pelev").innerHTML=["top","mid","bot"].map(k=>`<span>${LV[k]} <b>${e[k]} m</b></span>`).join("")+(p.note?`<span class="pnote">${esc(p.note)}</span>`:`<span class="gen">resort lift range</span>`);
   if(!data)$("days").innerHTML='<div class="day skel"></div>'.repeat(6);
-  setCamButton(p);showView();drawAlt();renderFavs();whereUpdate();
+  setCamButton(p);showView();drawAlt();renderFavs();whereUpdate();liftsUpdate();
   try{
     const res=await Promise.all(["top","mid","bot"].map(k=>getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${p.lat}&longitude=${p.lon}&elevation=${e[k]}&hourly=${VARS}&models=${model}&forecast_days=${days}&past_days=1&timezone=auto`)));
     if(id!==reqId)return;

@@ -1,0 +1,35 @@
+name: Lift status
+
+# Reads the resorts' lift and run status every 20 minutes in ski hours (07:00-19:00 Paris)
+# and commits status/*.json when it changed. GitHub can run a scheduled job some minutes late.
+on:
+  schedule:
+    - cron: "7,27,47 6-17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lift-status
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch status
+        run: python3 tools/lift_status.py
+      - name: Commit if changed
+        if: always()
+        run: |
+          git add status
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git -c user.name="lift-status bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Update lift status"
+          git pull -q --rebase && git push -q
