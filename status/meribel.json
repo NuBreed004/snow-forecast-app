@@ -1,0 +1,810 @@
+{
+ "resort": "Méribel",
+ "operator": "Les 3 Vallées",
+ "source": "https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Adret",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Aigle",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Altiport",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Arolles",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Arpasson",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Bouquetin",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Caves",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Chalets",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Chatelet",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Cherferie",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Combes 1",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Combes 2",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Cote Brune",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Côtes",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Dent Burgin",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Doron",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Fontany",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Golf",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Inuits",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Legends",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Loupiot",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Loze",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Mont Vallon",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Morel",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Mûres Rouges",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Olympe 1",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Olympe 2",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Olympic",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Ourson",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Pas du Lac 1",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Pas du Lac 2",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Plan des Mains",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Plattières",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Rhodos",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Roc de Tougne",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Saulire 1",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Saulire 2",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Stade",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Table Verte",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Tougnète 1",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Tougnète 2",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  }
+ ],
+ "runs": [
+  {
+   "name": "Aigle",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Alouette",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Bartavelle",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Biche",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Blaireau",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Blanchot",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Bosses",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Boulevard Loze",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Bourbon",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bouvreuil Bleue",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Bouvreuil Rouge",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Bumpy Run - Bump'N'Jump",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Buse",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Campagnol",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Chamois - 1",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Chamois - 2",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Chardonneret Bleue",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Chardonneret Rouge",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Chatelet",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Choucas",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Combe Tougnète",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Combe du Vallon",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Combe du laitelet",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Coqs",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Couloir Tournier Vertical Xperience",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Crêtes",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Daguet",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Dahu",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Doron",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Ecureuil",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Escargot",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Eterlou",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Face",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Faon",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Forêt",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Fouine",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Funny Run - Bump'N'Jump",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Geai",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Gelinotte",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Grande Rosière",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Grive",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Gypaète",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Hulotte",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Ibex",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Jn'Bee",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Julie",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Lac de la Chambre Bleue",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Lac de la Chambre Rouge",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Lapin",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Little Himalaya",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Lièvre",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Marcassin",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Marmotte",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Martre",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Mauduit - 1",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Mauduit - 2",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Mauduit - 3",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Mouflon",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Mûres Rouges",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Niverolle",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Ours",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Ourson",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Perdrix",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Pic Bleu",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Piste Des Animaux",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Piste Des Inuits",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Pouillard",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Raffort",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Renard",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Renardeau",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rhodos",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Roc De Fer",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rossignol",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sanglier",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Sapins",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Sittelle",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Slalom World Champion",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Snowpark - Boardercross",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Snowpark - Half Pipe",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Snowpark - Parcours bleu",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Snowpark - Parcours noir",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Snowpark - Parcours rouge",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Snowpark - Turn & Run",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Speedy Run - Bump'N'Jump",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Stade Corbey",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Stade de Slalom",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Tara",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Tetras",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Truite",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Venturon",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Villages",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Yéti Park",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  }
+ ],
+ "checked": "2026-12-20T15:50:58+00:00"
+}

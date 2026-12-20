@@ -1,0 +1,1290 @@
+{
+ "resort": "Grandvalira",
+ "operator": "Grandvalira",
+ "source": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
+ "updated": "2026-12-20T15:40:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Funicamp",
+   "sector": "Encamp",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TK Cortals",
+   "sector": "Encamp",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Cortals II",
+   "sector": "Encamp",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Cortals III",
+   "sector": "Encamp",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSD6 Pla de les Pedres",
+   "sector": "Encamp",
+   "status": "CLOSED",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSF4 Colibrí",
+   "sector": "Encamp",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF4 Enradort",
+   "sector": "Encamp",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Canillo",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Tapís Jardí Forn",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapís Tubbing",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TK Encampadana",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Forn",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSD4 Portella",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSF4 Clots",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF4 Júnior Canillo",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF4 Seig",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Tapís Escola Riba",
+   "sector": "El Tarter",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapís Jardí Riba",
+   "sector": "El Tarter",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TC10 Tarter",
+   "sector": "El Tarter",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TK Font Roges",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Llosada",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Refugi",
+   "sector": "El Tarter",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Riba",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSD4 Tarter",
+   "sector": "El Tarter",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD6 Llosada",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD6 Tosa Espiolets",
+   "sector": "El Tarter",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSF2 Riba",
+   "sector": "El Tarter",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF4 Pi de Migdia",
+   "sector": "El Tarter",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Soldeu",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Tapís Estany",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapís Jardí Espiolets",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TK Bassots",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Escola",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Eslàlom",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Espiolets",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Gall de Bosc",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "kind": "Rope tow"
+  },
+  {
+   "name": "TLC Espiolets",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "kind": "Rope tow"
+  },
+  {
+   "name": "TLC Gall de Bosc",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TLC Solana",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "kind": "Rope tow"
+  },
+  {
+   "name": "TSD6 Pla de les Pedres",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD6 Solana",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD6 Soldeu",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSF4 Assaladors",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF4 Planell de la Font",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF4 Solanelles",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Bordes",
+   "sector": "Peretol",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Peretol",
+   "sector": "Peretol",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapís Jardí",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TK Clot",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Coma III",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Llac del Cubil",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Montmalús",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Moretó",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Pessons",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Pessons II",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Valira",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSD4 Cubil",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD4 Les Antenes",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD6 Coma Blanca",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD6 Pic Blanc",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSF4 Llac del Cubil",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF4 Xavi",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Tapís Les Abelletes",
+   "sector": "El Pas de la Casa",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TC10 Els Pioners",
+   "sector": "El Pas de la Casa",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TK Les Abelletes",
+   "sector": "El Pas de la Casa",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Pic Negre",
+   "sector": "El Pas de la Casa",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TLC Riberal I",
+   "sector": "El Pas de la Casa",
+   "status": "CLOSED",
+   "kind": "Rope tow"
+  },
+  {
+   "name": "TLC Riberal II",
+   "sector": "El Pas de la Casa",
+   "status": "CLOSED",
+   "kind": "Rope tow"
+  },
+  {
+   "name": "TSD4 Pas de la Casa",
+   "sector": "El Pas de la Casa",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD6 Font Negre",
+   "sector": "El Pas de la Casa",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSF2 Coll dels Isards",
+   "sector": "El Pas de la Casa",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF4 Costa Rodona",
+   "sector": "El Pas de la Casa",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF4 Solana",
+   "sector": "El Pas de la Casa",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  }
+ ],
+ "runs": [
+  {
+   "name": "Cortals I",
+   "sector": "Encamp",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Cortals II",
+   "sector": "Encamp",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Baladre",
+   "sector": "Encamp",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Cortalets",
+   "sector": "Encamp",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Cortals",
+   "sector": "Encamp",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Enllaç",
+   "sector": "Encamp",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Burna",
+   "sector": "Encamp",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les deveses",
+   "sector": "Encamp",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Neret",
+   "sector": "Encamp",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Riu Cubil",
+   "sector": "Encamp",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Solanella XL",
+   "sector": "Encamp",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Xicoia",
+   "sector": "Encamp",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Colibrí",
+   "sector": "Encamp",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Concòrdia",
+   "sector": "Encamp",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Enradort",
+   "sector": "Encamp",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Riu Solanelles",
+   "sector": "Encamp",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Escola",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Forn I",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Forn II",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Jardí Forn",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Júnior",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Cadernera",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Daina",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Geneta",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Perdiu",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Picot",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Rossinyol",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "La Font",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Pala",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Seig",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Gaig",
+   "sector": "Canillo",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Jardí Riba",
+   "sector": "El Tarter",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Riba I",
+   "sector": "El Tarter",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Riba II",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Enllaç Esquirol",
+   "sector": "El Tarter",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Esquirol",
+   "sector": "El Tarter",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Guineu",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Oreneta",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Pi de Migdia",
+   "sector": "El Tarter",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Teixó",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Variant Tamarro",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Accés Miquel",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Corb",
+   "sector": "El Tarter",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Esparver",
+   "sector": "El Tarter",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Isard",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Llop",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Miquel Baró",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Mussol",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Tamarro",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Àliga",
+   "sector": "El Tarter",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Mufló",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Voltor",
+   "sector": "El Tarter",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Bassots",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Escola I",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Escola Soldeu",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Espiolets",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Estany",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Jardí Espiolets",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Astoret",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bosc fosc",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Fura",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Gall de Bosc",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Marmota",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Obac de la Solana",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Obaga",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Ós",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Paniquera",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Solana",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Variant ós",
+   "sector": "Soldeu",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Cucut",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Duc",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Llebre",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Obagot I",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Obagot II",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pinet",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pla de les Pedres",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Salvans",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Serra de les Solanelles",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Serrat de la Posa",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Torrallardona",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Tritó",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Avet",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Cabirol",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Estadi Creand",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Falcó",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "La Cova",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Trencalós",
+   "sector": "Soldeu",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Bordes 1",
+   "sector": "Peretol",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Bordes 2",
+   "sector": "Peretol",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Jardí de neu",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Pessons",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Valira 1",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Valira 2",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Bosc",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bosquet",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Camí dels Pessons",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Clot",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Fugida I",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Fugida II",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Fugida III",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "L'Avi",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Pastora",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Portella",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Tobogan",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Tortuga",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Aigües Tortes",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Diagonal",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Gençana",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Grandalles",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Grió",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Menera",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Montmalús",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Moretó",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pala central",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pala Nova",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Perdiu Blanca",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pista llarga",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Serrat Pinós",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Antenes",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Granota",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Mirador",
+   "sector": "Grau Roig",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Riberal",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tamarro",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tub del Bosc",
+   "sector": "Grau Roig",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Abelletes",
+   "sector": "El Pas de la Casa",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Escola",
+   "sector": "El Pas de la Casa",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Jardí de neu",
+   "sector": "El Pas de la Casa",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Fletxa",
+   "sector": "El Pas de la Casa",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Isards",
+   "sector": "El Pas de la Casa",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Pioners",
+   "sector": "El Pas de la Casa",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Port",
+   "sector": "El Pas de la Casa",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Tubs",
+   "sector": "El Pas de la Casa",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Directa I",
+   "sector": "El Pas de la Casa",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Directa II",
+   "sector": "El Pas de la Casa",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Gavatxa",
+   "sector": "El Pas de la Casa",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Llac",
+   "sector": "El Pas de la Casa",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Estadi Francesc Viladomat",
+   "sector": "El Pas de la Casa",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "FIS",
+   "sector": "El Pas de la Casa",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Jordi Anglès",
+   "sector": "El Pas de la Casa",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Taupes",
+   "sector": "El Pas de la Casa",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-20T15:48:53+00:00"
+}

@@ -1,0 +1,750 @@
+{
+ "resort": "Les Menuires",
+ "operator": "Les 3 Vallées",
+ "source": "https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Becca",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Bettex",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Biolley 1",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Biolley 2",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Bruyeres",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Bruyeres 1",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Bruyeres 2",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Croisette",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Doron",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Granges",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Jardin Enfants",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Masse",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Menuires",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Mont de la Chambre",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Pelvoux",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Plans",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Pointe de la Masse",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Preyerand",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Preyerand",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Reberty",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Reberty",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "ROC",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Roc 1",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Roc 2",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Saint Martin 1",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Saint Martin Express",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Stade",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Sunny Express",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Teppes",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Tortollet",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Village",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  }
+ ],
+ "runs": [
+  {
+   "name": "3 Marches",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "4 Vents",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Aiglon",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Allamands",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Allée",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Alpage Bas",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Alpage Haut",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "BD Echauds",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "BD France",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "BD Girauds",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "BD Guri",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "BD Loy",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "BD Masse",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "BD Sunny",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "BD Tête",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "BD du Mollard",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Bd Becca",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Bd Doron",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Bd Lance",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Becca",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Bettex Bas",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Bettex Haut",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Biolley",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Bouquetin",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Boyes",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Bruyères",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Bruyères",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Chemin Vallons",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Cherferie",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Crêtes",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Cumin Bas",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Côte Brulée",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Dame Blanche",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "David Douillet Bas",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "David Douillet Haut",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Enverses",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Evons",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Femaz",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Fontanettes",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Fred Covili",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Friendly Natural Park",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Gaston",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Grand Lac",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Grandes Combes",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Gros Tougne Bas",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Gros Tougne Haut",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Jerusalem",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "La Montagnette Funslope Bas",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "La Montagnette Funslope Haut",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Lac Noir",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Lac des Combes",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Les Marières",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Les Pylônes",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Liberty Ride Masse",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Liberty Ride Riondaz",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Longet",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Léo Lacroix Bas",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Léo Lacroix Haut",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Masse",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Menuires",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Montagnette",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Mont de la Chambre",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Mur Rouge",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Paturages Bas",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Paturages Haut",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Pelozet",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Pelvoux",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Petits Creux",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Pixel Area Boarder",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Pixel Area Boarder Hoops",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Pixel Area Snowpark",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Planes",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Plans",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Plans",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Pramint",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Preyerand",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Preyerand Bas",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Preyerand Haut",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Reberty",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Roc 1",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Rocher Noir",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Rochers",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "St Martin",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "St Martin",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Stade des Combes",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Stade de slalom",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Teppes",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Vallons",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Verdet",
+   "sector": null,
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Violette Bas",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Violette Haut",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "accès Chasse",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  }
+ ],
+ "checked": "2026-12-20T15:50:58+00:00"
+}

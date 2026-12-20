@@ -1,0 +1,510 @@
+{
+ "resort": "Saint-Lary",
+ "operator": "Altiservice",
+ "source": "https://www.altiservice.com/saint-lary/info-pistes",
+ "updated": "2026-12-20T10:26:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Télécabine Village",
+   "sector": "Village/Station",
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Téléphérique Pic Lumière",
+   "sector": "Village/Station",
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Adet",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Bouleaux",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Ecole",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Garlitz",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Kid Park",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Ludette",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Soum",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Arrouyes",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Baby Merlan",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Col",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Corneblanque",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Gentianes",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Glacier",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Isard",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Lac",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Sabourès",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Tourette",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Aulon",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Lita",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Soumaye",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Télécabine Espiaube",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Forêt",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "kind": "Lift"
+  }
+ ],
+ "runs": [
+  {
+   "name": "Balcon Cabane",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Bassia",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Bouleaux",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Cabane",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Carrots",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Chemin du Garlitz",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Corniche 1",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Corniche 2",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Couloir",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Desman",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Echarpe",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Ecole",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Escalette",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "François Vignole",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Garlitz",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Ludette",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Mickeys",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Soum",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Tétras",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Violette",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Kidpark",
+   "sector": "Pla d'Adet",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Arrouyes",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Baby Merlans",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Balcon de l'Oule",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Bastan",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Col",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Combe Sabourès",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Corneblanque",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Gentianes",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Isard",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Jetas",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "L'Oule",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Lagopède",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Marmotte",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Montarrouyes",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Mur Merlans",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Ours",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Oussadet",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Palombes",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Pichaleye",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Soumaye",
+   "sector": "Le Vallon",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Adret",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Arbizon",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Balcon Lita",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Balcon Mouscades 1",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Balcon Mouscades 2",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Balcon Mouscades 3",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Combes d'Aulon",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Forêt",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Tours",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Lupins",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Mirabelle 1",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Mirabelle 2",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Peyramède",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Rhodos",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Sarrat",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Sorbiers",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Terrenère",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tortes",
+   "sector": "Espiaube",
+   "status": "CLOSED",
+   "level": "blue"
+  }
+ ],
+ "checked": "2026-12-20T15:48:53+00:00"
+}

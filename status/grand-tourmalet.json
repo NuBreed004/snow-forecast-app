@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2026-12-20T15:25:00+01:00",
+ "updated": "2026-12-20T15:45:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -102,13 +102,13 @@
    "name": "TS Adour",
    "sector": "Mongie",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TS Béarnais",
    "sector": "Mongie",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "TS Chapelle",
@@ -126,7 +126,7 @@
    "name": "TS Sapins",
    "sector": "Mongie",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TS Sud",
@@ -138,7 +138,7 @@
    "name": "TK Baby",
    "sector": "Mongie",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TK Carrières",
@@ -188,7 +188,7 @@
    "name": "Tournaboup Verte",
    "sector": "Barèges",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Bastan",
@@ -260,7 +260,7 @@
    "name": "Tournaboup Bleue",
    "sector": "Barèges",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Campana",
@@ -326,7 +326,7 @@
    "name": "Ecureuils",
    "sector": "Mongie",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Oursons",
@@ -404,7 +404,7 @@
    "name": "Sapins Bleue",
    "sector": "Mongie",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sud Bleue",
@@ -479,5 +479,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-20T15:29:33+00:00"
+ "checked": "2026-12-20T15:50:58+00:00"
 }

@@ -175,9 +175,9 @@ body.guideview .place,body.guideview .hero,body.homeview .place,body.homeview .h
 .lifts li small{color:var(--mute)}
 .lifts li.off .nm{color:var(--mute)}
 .lifts .st{font-size:.75rem;font-weight:600;white-space:nowrap}
-.lifts .st.OPEN{color:#1e8e45}.lifts .st.CLOSED,.lifts .st.OUT_OF_PERIOD{color:var(--mute)}.lifts .st.DELAYED,.lifts .st.IN_PREVISION{color:#c46a00}
+.lifts .st.OPEN{color:#1e8e45}.lifts .st.CLOSED,.lifts .st.OUT_OF_PERIOD{color:var(--mute)}.lifts .st.DELAYED,.lifts .st.HOLD,.lifts .st.IN_PREVISION{color:#c46a00}
 .lifts .lv{width:12px;height:12px;border-radius:3px;flex:none;background:var(--mute)}
-.lifts .lv.green{background:#2aa02a}.lifts .lv.blue{background:#2a6fd6}.lifts .lv.red{background:#d62a2a}.lifts .lv.black{background:#111;outline:1px solid #fff4}
+.lifts .lv.green{background:#2aa02a}.lifts .lv.blue{background:#2a6fd6}.lifts .lv.red{background:#d62a2a}.lifts .lv.black{background:#111;outline:1px solid #fff4}.lifts .lv.route{background:#f08a00}
 @media (prefers-color-scheme:dark){.lifts .st.OPEN{color:#4cc777}}
 .wleg{display:flex;flex-wrap:wrap;gap:4px 14px;padding:8px 14px 0;font-size:.8125rem;color:var(--mute)}
 .wleg span{display:inline-flex;align-items:center;gap:6px}
@@ -1093,8 +1093,13 @@ $("where").addEventListener("toggle",()=>{store.wopen=$("where").open;save();whe
 
 // ---------- Lifts and runs: the operator's own status, copied every 20 min into status/<id>.json (tools/lift_status.py) ----------
 // resort name -> status/<id>.json, written by tools/lift_status.py (its SOURCES)
-const LIVE={"Cauterets":"cauterets","Gourette":"gourette","Grand Tourmalet (La Mongie)":"grand-tourmalet","Luz Ardiden":"luz-ardiden","Piau-Engaly":"piau-engaly","Peyragudes":"peyragudes","La Pierre Saint-Martin":"pierre-saint-martin"};
-const LSTAT={OPEN:"Open",CLOSED:"Closed",DELAYED:"Delayed",OUT_OF_PERIOD:"Out of season",IN_PREVISION:"Opening soon"};
+const LIVE={"Cauterets":"cauterets","Gourette":"gourette","Grand Tourmalet (La Mongie)":"grand-tourmalet","Luz Ardiden":"luz-ardiden","Piau-Engaly":"piau-engaly","Peyragudes":"peyragudes","La Pierre Saint-Martin":"pierre-saint-martin",
+  "Saint-Lary-Soulan":"saint-lary","Font-Romeu Pyrénées 2000":"font-romeu","Grandvalira":"grandvalira","Pal Arinsal":"pal-arinsal","Ordino Arcalís":"ordino-arcalis",
+  "Megève":"megeve","La Clusaz":"la-clusaz","Val d'Isère":"val-d-isere","Tignes":"tignes","Les Arcs":"les-arcs","La Plagne":"la-plagne",
+  "Courchevel":"courchevel","Méribel":"meribel","Les Menuires":"les-menuires","Val Thorens":"val-thorens","Montgenèvre":"montgenevre",
+  "Gudauri":"gudauri","Bakuriani":"bakuriani","Goderdzi":"goderdzi","Hatsvali (Mestia)":"hatsvali","Tetnuldi":"tetnuldi",
+  "Flachau":"flachau","Krvavec":"krvavec","Zermatt":"zermatt","St. Anton am Arlberg":"st-anton","Hakuba (Happo-one)":"hakuba-happo","Niseko":"niseko"};
+const LSTAT={OPEN:"Open",CLOSED:"Closed",HOLD:"On hold",DELAYED:"Delayed",OUT_OF_PERIOD:"Out of season",IN_PREVISION:"Opening soon",UNKNOWN:"No report"};
 let liftReq=0;
 async function liftsUpdate(){
   const p=place,box=$("lifts"),id=++liftReq,live=LIVE[p.n];
@@ -1106,19 +1111,22 @@ async function liftsUpdate(){
     if(!r.ok)throw new Error("HTTP "+r.status);d=await r.json();
   }catch(e){if(id===liftReq)$("lsub").textContent="Lift status unavailable right now";return}
   if(id!==liftReq)return;
-  const lifts=d.lifts||[],runs=d.runs||[],open=a=>a.filter(x=>x.status==="OPEN").length,when=d.updated?new Date(d.updated):null;
-  const age=when?(Date.now()-when)/36e5:Infinity,old=age>30;
+  // "runs" missing: this source never lists runs. null: the resort withholds them right now.
+  const lifts=d.lifts||[],runs=d.runs||[],hasRuns="runs" in d,open=a=>a.filter(x=>x.status==="OPEN").length;
+  // With no time of its own from the resort, show when we last saw this state; no staleness flag then.
+  const own=!!d.updated,when=d.updated?new Date(d.updated):d.checked?new Date(d.checked):null;
+  const age=when?(Date.now()-when)/36e5:Infinity,old=own&&age>30;
   const hhmm=x=>x.toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});
   const said=!when?"":todayStr()===when.toLocaleDateString("sv")?`today ${hhmm(when)}`:when.toLocaleDateString("en-GB",{day:"numeric",month:"short"})+" "+hhmm(when);
   $("lsub").innerHTML=old?`<span>Last report ${esc(said||"unknown")}</span>`
-    :`<span>${d.station&&!d.station.open?"Resort closed · ":""}${d.lifts?`${open(lifts)}/${lifts.length} lifts open`:"Lifts not reported"}</span><span>${d.runs?`${open(runs)}/${runs.length} runs open`:"Runs not reported"}</span>`;
+    :`<span>${d.station&&!d.station.open?"Resort closed · ":""}${d.lifts?`${open(lifts)}/${lifts.length} lifts open`:"Lifts not reported"}</span>${hasRuns?`<span>${d.runs?`${open(runs)}/${runs.length} runs open`:"Runs not reported"}</span>`:""}`;
   const sectors=[...new Set([...lifts,...runs].map(x=>x.sector||""))];
   const byOpen=(a,b)=>(b.status==="OPEN")-(a.status==="OPEN");
   const st=x=>`<span class="st ${esc(x.status)}">${LSTAT[x.status]||esc(x.status)}</span>`;
-  const lift=x=>`<li class="${x.status==="OPEN"?"":"off"}"><span class="nm">${esc(x.name)} <small>${esc(x.kind)}</small></span>${x.status==="OPEN"&&x.wait!=null?`<small>${x.wait} min wait</small>`:""}${st(x)}</li>`;
+  const lift=x=>`<li class="${x.status==="OPEN"?"":"off"}"><span class="nm">${esc(x.name)} ${x.kind&&x.kind!=="Lift"?`<small>${esc(x.kind)}</small>`:""}</span>${x.status==="OPEN"&&x.wait!=null?`<small>${x.wait} min wait</small>`:""}${st(x)}</li>`;
   const run=x=>`<li class="${x.status==="OPEN"?"":"off"}"><span class="lv ${esc(x.level||"")}" title="${esc(x.level||"")}" aria-label="${esc(x.level||"")} run"></span><span class="nm">${esc(x.name)}</span>${st(x)}</li>`;
-  $("lbody").innerHTML=`<p class="lmeta${old?" old":""}">${d.station?`Resort ${d.station.open?"open":"closed"}${d.station.hours?(/[a-z]/i.test(d.station.hours)?` (${esc(d.station.hours)})`:" "+esc(d.station.hours)):""} · `:""}Reported by ${esc(d.operator)} ${esc(said)}${old?" — no newer report, check before you go":""} · <a href="${esc(d.source)}" target="_blank" rel="noopener">Source</a></p>`+
-    (d.lifts?"":`<p class="lmeta old">The resort is not reporting its lifts right now.</p>`)+(d.runs?"":`<p class="lmeta old">The resort is not reporting its runs right now.</p>`)+
+  $("lbody").innerHTML=`<p class="lmeta${old?" old":""}">${d.station?`Resort ${d.station.open?"open":"closed"}${d.station.hours?(/[a-z]/i.test(d.station.hours)?` (${esc(d.station.hours)})`:" "+esc(d.station.hours)):""} · `:""}${own?`Reported by ${esc(d.operator)} ${esc(said)}`:`${esc(d.operator)} · status since ${esc(said)}`}${old?" — no newer report, check before you go":""} · <a href="${esc(d.source)}" target="_blank" rel="noopener">Source</a></p>`+
+    (d.lifts?"":`<p class="lmeta old">The resort is not reporting its lifts right now.</p>`)+(d.runs||!hasRuns?"":`<p class="lmeta old">The resort is not reporting its runs right now.</p>`)+
     sectors.map(s=>{const L=lifts.filter(x=>(x.sector||"")===s).sort(byOpen),R=runs.filter(x=>(x.sector||"")===s).sort(byOpen);
       return `${sectors.length>1?`<h3 class="sec">${esc(s)}</h3>`:""}${L.length?`<h3>Lifts <small>${open(L)} of ${L.length} open</small></h3><ul>${L.map(lift).join("")}</ul>`:""}${R.length?`<h3>Runs <small>${open(R)} of ${R.length} open</small></h3><ul>${R.map(run).join("")}</ul>`:""}`}).join("");
 }

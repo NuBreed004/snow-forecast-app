@@ -1,0 +1,708 @@
+{
+ "resort": "Val Thorens",
+ "operator": "Les 3 Vallées",
+ "source": "https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "3 Vallées",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "3 Vallées",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Boismint",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Bouchet",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Cairn",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Campagnols",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Caron",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Cascades",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Castor Pollux",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Cime Caron",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Deux Lacs",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Face Nord",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Grand Fond",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Lac Blanc",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Moraine",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Moutière",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Musaraigne",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Orelle Caron",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Peyron",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Pionniers",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Plan de l'Eau",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Plateau",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Plein Sud",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Portette",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Péclet",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Rosaël",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Tapis des Marmottons",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Thorens",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Télécabine d'Orelle",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  }
+ ],
+ "runs": [
+  {
+   "name": "2 Combes",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Accès UCPA",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Accès balcons",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Adrien Théaux",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Ardoises",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Armoise",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Arolle",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Asters",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Bd Goitschel",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Bd Rosaël",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Bd Téléphérique",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Beranger",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Blanchot",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Bleuets",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Boismint",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Bouchet",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Cairn",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Campagnols",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Cascades",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Chalets",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Chamois",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Chardons",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Chasse",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Chocard",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Christine",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Cime",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Col de l'Audzin",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Combe de Caron",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Combe de Peclet",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Combe de Rosaël",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Combe de Thorens",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Coraia",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Corniche",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Cristaux",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Croissant",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Croix d'Antide",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Cumin Haut",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Dalles",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Espace Débutant",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Espace Junior",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Eterlou",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Expérience spatiale",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Face Nord",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Falaise",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Flocon",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Fond Bas",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Fond Haut",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Gentiane",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Gentianes",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Génépi",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Haute Combe",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Hermine",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lac Blanc",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Lagopède",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Lauzes",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Lory",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Marielle Goitschel",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Mauriennaise",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Moraine",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Musaraigne",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Médaille",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Niverolle",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Ours",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Peyron",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Piste de l'espace",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Plan de l'Eau",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Plateau",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Plein Sud",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Pluviomètre",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Portette",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Retour Sud",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rhodos",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Roc",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "STADE Yannick Richard",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "SkiCross Jean Fred Chapuis",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Stade Chloé Trespeuch",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Tourbière",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Traversée Montaulever VT",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Traversée des 2 Lacs",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Tétras",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Tête Ronde",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "VT Park",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Val Tho",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Variante",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Vires",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Voie Lactée",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Voie de la Boucle",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "level": "blue"
+  }
+ ],
+ "checked": "2026-12-20T15:50:58+00:00"
+}

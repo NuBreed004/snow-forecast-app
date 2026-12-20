@@ -1,0 +1,618 @@
+{
+ "resort": "Megève",
+ "operator": "Megève (Lumiplan)",
+ "source": "https://www.megeve-tourisme.fr/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "TPH Rocharbois",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "TPH Rochebrune",
+   "sector": "Rochebrune",
+   "status": "IN_PREVISION",
+   "kind": "Cable car"
+  },
+  {
+   "name": "TC Caboche",
+   "sector": "Rochebrune",
+   "status": "IN_PREVISION",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TC Chamois",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TSD Alpette",
+   "sector": "Rochebrune",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Petite Fontaine",
+   "sector": "Rochebrune",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Radaz",
+   "sector": "Rochebrune",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Cote 2000",
+   "sector": "Rochebrune",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Grands Champs",
+   "sector": "Rochebrune",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Jardin",
+   "sector": "Rochebrune",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Petit Rochebrune",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Cabochon",
+   "sector": "Rochebrune",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Lanchettes",
+   "sector": "Rochebrune",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Moutely",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Rochefort",
+   "sector": "Rochebrune",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Tour",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Village",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tp Lady",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tp Schuss",
+   "sector": "Rochebrune",
+   "status": "IN_PREVISION",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TC Mont d Arbois",
+   "sector": "Mont d'Arbois",
+   "status": "IN_PREVISION",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TC Princesse",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TSD Ideal",
+   "sector": "Mont d'Arbois",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TK Debutants",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Etudiants",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Grand Vorasset",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK la Cry",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Mandarines",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Petit Bois",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Petit Vorasset",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tp Jardineige",
+   "sector": "Mont d'Arbois",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tp Ourson",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Magic carpet"
+  }
+ ],
+ "runs": [
+  {
+   "name": "Capucine",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Coccinelle",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Flocon",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Marmots",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Papillon",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Piste A",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Plaine Joux",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Rosiere",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Slalom Geant",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Tour Bis",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Airelles",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Chalet Forestier",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Echappatoire",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Girolle",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Jardin",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Mouillettes",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Pre Rosset",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Retour Alpette",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Retour Jardin",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Thurn",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Tour",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Variante Mouillettes",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Village",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Alpette",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Chalet",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Chamois",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Fontaine",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Lanchettes",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Mouillebiot",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Olympique",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Piste A II",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Raverette",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Rochefort",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Sallanglaz",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Scion",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Stade Slalom",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Variante Chamois",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Bosses Alpette",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Combe Allais",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Marmotte",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Soleil",
+   "sector": "Rochebrune",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Stade Descente",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Super Megeve",
+   "sector": "Rochebrune",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Alpage",
+   "sector": "Mont d'Arbois",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Debutante",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Grand Bois",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Lanches d'Arbois",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Lutin",
+   "sector": "Mont d'Arbois",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Mandarines",
+   "sector": "Mont d'Arbois",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Myrtille",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Plan",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Traversaille",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Encraty",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Ideal",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Noemie",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Oratoire",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Prapacot",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Adrien Duvillard Sr",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Belle d'Arbois",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Bruyere",
+   "sector": "Mont d'Arbois",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Calvaire",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Etudiants",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "La Combe.",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Milloz",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Rare",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Schuss",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Bridans",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Princesse",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Sanglier",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Voltigeurs",
+   "sector": "Mont d'Arbois",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-20T15:50:58+00:00"
+}

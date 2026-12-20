@@ -1,0 +1,444 @@
+{
+ "resort": "Pal Arinsal",
+ "operator": "Pal Arinsal",
+ "source": "https://www.palarinsal.com/ca/estacio/comunicat-neu",
+ "updated": "2026-12-20T08:07:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Cinta El Planell",
+   "sector": "Pal",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cinta El Planell II",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cinta Pedres Blanques",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cinta Pedres Blanques II",
+   "sector": "Pal",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cinta Pla de la Cot I",
+   "sector": "Pal",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cinta Pla de la Cot II",
+   "sector": "Pal",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Telecadira El Cubil",
+   "sector": "Pal",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira La Botella",
+   "sector": "Pal",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira Carbonera",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira La Caubella",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecabina La Massana",
+   "sector": "Pal",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Teleesquí La Serra",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Telecadira La Serra II",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Teleesquí La Tossa I",
+   "sector": "Pal",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Teleesquí La Tossa II",
+   "sector": "Pal",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Telecadira Setúria",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira Serra I",
+   "sector": "Pal",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Cinta Esquirol I",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cinta Esquirol II",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cinta Tapís jardí",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Telecadira El Cortal",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira Josep Serra",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira Les Fonts",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira Port Negre",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecabina Els Orriols",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "kind": "Gondola"
+  }
+ ],
+ "runs": [
+  {
+   "name": "El Planell",
+   "sector": "Pal",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Jardí de neu",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Transversal",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Camí del mig",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Camí inferior",
+   "sector": "Pal",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Camí superior",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Coll de la Botella",
+   "sector": "Pal",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "El Beç",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "El Besurt II",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "El Gall",
+   "sector": "Pal",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Els Avets",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "La Serra inferior",
+   "sector": "Pal",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Tossa",
+   "sector": "Pal",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Setúria",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Coll de la Botella",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Cóms",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Corpalanca",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Cubil",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "El Besurt",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Eslàlom",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Estadi Joan Carchat",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Font Roja",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Fontanals",
+   "sector": "Pal",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Fontanals de les roques",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Cot",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Serra superior",
+   "sector": "Pal",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Comellada",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "El Cortal",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Escola I",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Escola II",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Jardí",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Comallemple",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "La Solana",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Fonts",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Marrades",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Margarita",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Niu",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Port Vell",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Salador",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Bony",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Estadi",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Pala",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Tossa",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Tub Estadi",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Bony Vaques",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "La Capa",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tub del Coll",
+   "sector": "Arinsal",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-20T15:48:53+00:00"
+}

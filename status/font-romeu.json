@@ -1,0 +1,432 @@
+{
+ "resort": "Font-Romeu Pyrénées 2000",
+ "operator": "Altiservice",
+ "source": "https://www.altiservice.com/font-romeu-pyrenees-2000/info-pistes",
+ "updated": "2026-12-20T16:45:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "TK Ecole",
+   "sector": "Pistes Ludiques",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Isard",
+   "sector": "Pistes Ludiques",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Tremplin",
+   "sector": "Pistes Ludiques",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis Airelles",
+   "sector": "Pistes Ludiques",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapis Axurit",
+   "sector": "Pistes Ludiques",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TC Airelles Express",
+   "sector": "Gallinera",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TSD Airelles",
+   "sector": "Gallinera",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Aveillans",
+   "sector": "Gallinera",
+   "status": "CLOSED",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSF Col del Pam",
+   "sector": "Gallinera",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Col Rouge",
+   "sector": "Gallinera",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Levant",
+   "sector": "Gallinera",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Sud 1",
+   "sector": "Gallinera",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Sud 2",
+   "sector": "Gallinera",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSD du Roc",
+   "sector": "La Calme",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TK Perdrix",
+   "sector": "La Calme",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSD Carlit Express",
+   "sector": "La Calme",
+   "status": "CLOSED",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Belvédère",
+   "sector": "Pyrenees 2000",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSF Nord P2000",
+   "sector": "Pyrenees 2000",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Baby P2000",
+   "sector": "Pyrenees 2000",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Colchiques",
+   "sector": "Pyrenees 2000",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Liaison",
+   "sector": "Pyrenees 2000",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSF Gentianes",
+   "sector": "Pyrenees 2000",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Tapis P2000",
+   "sector": "Pyrenees 2000",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  }
+ ],
+ "runs": [
+  {
+   "name": "Dual Slalom",
+   "sector": "Pistes Ludiques",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Galipette",
+   "sector": "Pistes Ludiques",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Gliss pas perso",
+   "sector": "Pistes Ludiques",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "P'tits Loups",
+   "sector": "Pistes Ludiques",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Piste Ecole Baby",
+   "sector": "Pistes Ludiques",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Piste Ecole Tapis",
+   "sector": "Pistes Ludiques",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Boarder Cross",
+   "sector": "Pistes Ludiques",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Natural Spirit",
+   "sector": "Pistes Ludiques",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Boarder Cross 'Chrono Zone'",
+   "sector": "Pistes Ludiques",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Piste Ecole Axurit",
+   "sector": "Pistes Ludiques",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Ceinture",
+   "sector": "Gallinera",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Poule au Pot",
+   "sector": "Gallinera",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Skiplan du Levant",
+   "sector": "Gallinera",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Tremplin",
+   "sector": "Gallinera",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Belvédère Haut",
+   "sector": "Gallinera",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Discovery",
+   "sector": "Gallinera",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Grand Tétras haut",
+   "sector": "Gallinera",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sapinettes",
+   "sector": "Gallinera",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Tabaries Fun Run",
+   "sector": "Gallinera",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Compétition",
+   "sector": "Gallinera",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Grand Tétras bas",
+   "sector": "Gallinera",
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Myrtilles",
+   "sector": "Gallinera",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Record",
+   "sector": "Gallinera",
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Rhodos",
+   "sector": "Gallinera",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Fornells",
+   "sector": "Gallinera",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Belvédère Bas",
+   "sector": "Gallinera",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Championnat",
+   "sector": "Gallinera",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Mouillères",
+   "sector": "La Calme",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Genêts",
+   "sector": "La Calme",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Ski Cross Zone",
+   "sector": "La Calme",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Perdrix",
+   "sector": "La Calme",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pradeilles",
+   "sector": "La Calme",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Ski Plan du Roc",
+   "sector": "La Calme",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Stade de slalom Loïc Aribaud",
+   "sector": "La Calme",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Paul Ribeill / CNN",
+   "sector": "La Calme",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Snowpark",
+   "sector": "La Calme",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Snake Run",
+   "sector": "La Calme",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Retour Airelles",
+   "sector": "La Calme",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Baby Tapis P2000",
+   "sector": "Pyrenees 2000",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Bois Joli",
+   "sector": "Pyrenees 2000",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Colchiques",
+   "sector": "Pyrenees 2000",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Primevère",
+   "sector": "Pyrenees 2000",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Gentianes",
+   "sector": "Pyrenees 2000",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Perce Neige",
+   "sector": "Pyrenees 2000",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Ski Bob",
+   "sector": "Pyrenees 2000",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Bouton d'Or",
+   "sector": "Pyrenees 2000",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Zone Fun Run",
+   "sector": "Pyrenees 2000",
+   "status": "CLOSED",
+   "level": "blue"
+  }
+ ],
+ "checked": "2026-12-20T15:50:58+00:00"
+}

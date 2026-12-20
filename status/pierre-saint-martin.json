@@ -2,7 +2,7 @@
  "resort": "La Pierre Saint-Martin",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/pierre-saint-martin/infos-neige",
- "updated": "2026-12-20T15:25:00+01:00",
+ "updated": "2026-12-20T15:45:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -48,7 +48,7 @@
    "name": "Panoramique",
    "sector": "Coté Horizon",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sapins.",
@@ -72,7 +72,7 @@
    "name": "Télécorde La Combe",
    "sector": "Pescamou",
    "kind": "Rope tow",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   }
  ],
  "runs": [
@@ -140,7 +140,7 @@
    "name": "Bd des Pyrenees",
    "sector": "Coté Horizon",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Grand Tetras",
@@ -152,13 +152,13 @@
    "name": "Palombes",
    "sector": "Coté Horizon",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Lagopedes",
    "sector": "Coté Horizon",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Les Ifs",
@@ -176,7 +176,7 @@
    "name": "Family Park",
    "sector": "Découverte",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Piou piou",
@@ -212,19 +212,19 @@
    "name": "Moonwalk",
    "sector": "Freestyle",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Ibéris",
    "sector": "Pescamou",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pescamou",
    "sector": "Pescamou",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "La Combe",
@@ -233,5 +233,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-20T15:29:50+00:00"
+ "checked": "2026-12-20T15:50:58+00:00"
 }

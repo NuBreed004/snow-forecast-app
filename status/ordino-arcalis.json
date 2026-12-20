@@ -1,0 +1,270 @@
+{
+ "resort": "Ordino Arcalís",
+ "operator": "Ordino Arcalís",
+ "source": "https://www.ordinoarcalis.com/ca/estacio/estat-de-pistes",
+ "updated": "2026-12-20T15:01:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Abarsetar",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Creussans",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Els Feixans",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Els Marrecs",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Els Vailets",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Jardí de Neu",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "L'Abarsetar",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "La Basera",
+   "sector": "Ordino Arcalís",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "La Coma",
+   "sector": "Ordino Arcalís",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Les Marmotes",
+   "sector": "Ordino Arcalís",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Orris",
+   "sector": "Ordino Arcalís",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Pla de la coma 1",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "kind": "Rope tow"
+  },
+  {
+   "name": "Pla de la coma 2",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "kind": "Rope tow"
+  },
+  {
+   "name": "Pla de la coma 3",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "kind": "Rope tow"
+  },
+  {
+   "name": "Planells",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tristaina",
+   "sector": "Ordino Arcalís",
+   "status": "OPEN",
+   "kind": "Gondola"
+  }
+ ],
+ "runs": [
+  {
+   "name": "El Pont",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "El Tunel",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Els Orris",
+   "sector": "Ordino Arcalís",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Jardí de Neu",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "L'Escola",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "La Basera",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "La Pleta",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Megaverda",
+   "sector": "Ordino Arcalís",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Ecoa",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Els Terragalls",
+   "sector": "Ordino Arcalís",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Bassa",
+   "sector": "Ordino Arcalís",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Coma",
+   "sector": "Ordino Arcalís",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Font",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Canals",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "El Bosc",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "El Clot",
+   "sector": "Ordino Arcalís",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "El Mur",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "L'Avetar",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "L'Estadi",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "L'Hortell",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Balma",
+   "sector": "Ordino Arcalís",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Canaleta",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Portella del Mig",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Congestes",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Mur - Orris",
+   "sector": "Ordino Arcalís",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Canal Gran",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "La Portella d'Arcalís",
+   "sector": "Ordino Arcalís",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-20T15:48:53+00:00"
+}
