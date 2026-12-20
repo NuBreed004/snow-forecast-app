@@ -1,0 +1,81 @@
+{
+ "resort": "Gourette",
+ "operator": "N'PY",
+ "source": "https://www.n-py.com/fr/gourette/infos-neige",
+ "updated": "2026-12-20T15:15:00+01:00",
+ "station": {
+  "open": true,
+  "hours": "Ley 08:00–18:00 · Station 09:00–17:30"
+ },
+ "lifts": [
+  {
+   "name": "Ley",
+   "sector": "Acces Station",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cotch",
+   "sector": "Cotch",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bezou",
+   "sector": "Plateau Débutant Bézou",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pitchouns",
+   "sector": "Plateau Débutant Bézou",
+   "kind": "Chairlift",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Lievre",
+   "sector": "Plateau Débutant Bézou",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tétras",
+   "sector": "Plateau Débutant Bézou",
+   "kind": "Magic carpet",
+   "status": "OUT_OF_PERIOD"
+  }
+ ],
+ "runs": [
+  {
+   "name": "Bouy",
+   "sector": "Plateau Débutant Bézou",
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Hakuna Matata",
+   "sector": "Plateau Débutant Bézou",
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "La Cabane",
+   "sector": "Plateau Débutant Bézou",
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Les Iris",
+   "sector": "Plateau Débutant Bézou",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bleue Pitchouns",
+   "sector": "Plateau Débutant Bézou",
+   "level": "blue",
+   "status": "OUT_OF_PERIOD"
+  }
+ ],
+ "checked": "2026-12-20T15:19:36+00:00"
+}

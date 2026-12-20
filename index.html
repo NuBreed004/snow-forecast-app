@@ -593,10 +593,10 @@ const RESORTS=[
   {n:"Isola 2000",r:"French Alps",lat:44.1872,lon:7.1561,bot:1800,top:2610,cam:"https://www.skiresort.com/en/ski-resort/isola-2000/webcams/"},
   // French Pyrenees
   {n:"La Pierre Saint-Martin",r:"French Pyrenees",lat:42.9800,lon:-0.7500,bot:1500,top:2200},
-  {n:"Gourette",r:"French Pyrenees",lat:42.9580,lon:-0.3330,bot:1350,top:2400,cam:"https://www.skiresort.com/en/ski-resort/gourette-eaux-bonnes/webcams/"},
+  {n:"Gourette",r:"French Pyrenees",lat:42.9580,lon:-0.3330,bot:1350,top:2400,live:"gourette",cam:"https://www.skiresort.com/en/ski-resort/gourette-eaux-bonnes/webcams/"},
   {n:"Cauterets",r:"French Pyrenees",lat:42.8690,lon:-0.1310,bot:1730,top:2415,live:"cauterets",cam:"https://www.skiresort.com/en/ski-resort/le-lys-cauterets/webcams/"},
   {n:"Luz Ardiden",r:"French Pyrenees",lat:42.8780,lon:-0.0800,bot:1680,top:2500,cam:"https://www.skiresort.com/en/ski-resort/luz-ardiden/webcams/"},
-  {n:"Grand Tourmalet (La Mongie)",r:"French Pyrenees",lat:42.9097,lon:0.1817,bot:1400,top:2500,cam:"https://www.skiresort.com/en/ski-resort/grand-tourmalet-pic-du-midi-la-mongie-bareges/webcams/"},
+  {n:"Grand Tourmalet (La Mongie)",r:"French Pyrenees",lat:42.9097,lon:0.1817,bot:1400,top:2500,live:"grand-tourmalet",cam:"https://www.skiresort.com/en/ski-resort/grand-tourmalet-pic-du-midi-la-mongie-bareges/webcams/"},
   {n:"Piau-Engaly",r:"French Pyrenees",lat:42.7850,lon:0.1580,bot:1420,top:2600},
   {n:"Saint-Lary-Soulan",r:"French Pyrenees",lat:42.8170,lon:0.3220,bot:1700,top:2515,cam:"https://www.skiresort.com/en/ski-resort/saint-lary-soulan/webcams/"},
   {n:"Peyragudes",r:"French Pyrenees",lat:42.7920,lon:0.4500,bot:1600,top:2400,cam:"https://www.skiresort.com/en/ski-resort/peyragudes/webcams/"},
@@ -1104,19 +1104,20 @@ async function liftsUpdate(){
     if(!r.ok)throw new Error("HTTP "+r.status);d=await r.json();
   }catch(e){if(id===liftReq)$("lsub").textContent="Lift status unavailable right now";return}
   if(id!==liftReq)return;
-  const open=a=>a.filter(x=>x.status==="OPEN").length,when=d.updated?new Date(d.updated):null;
+  const lifts=d.lifts||[],runs=d.runs||[],open=a=>a.filter(x=>x.status==="OPEN").length,when=d.updated?new Date(d.updated):null;
   const age=when?(Date.now()-when)/36e5:Infinity,old=age>30;
   const hhmm=x=>x.toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});
   const said=!when?"":todayStr()===when.toLocaleDateString("sv")?`today ${hhmm(when)}`:when.toLocaleDateString("en-GB",{day:"numeric",month:"short"})+" "+hhmm(when);
   $("lsub").innerHTML=old?`<span>Last report ${esc(said||"unknown")}</span>`
-    :`<span>${d.station&&!d.station.open?"Resort closed · ":""}${open(d.lifts)}/${d.lifts.length} lifts open</span><span>${open(d.runs)}/${d.runs.length} runs open</span>`;
-  const sectors=[...new Set([...d.lifts,...d.runs].map(x=>x.sector||""))];
+    :`<span>${d.station&&!d.station.open?"Resort closed · ":""}${d.lifts?`${open(lifts)}/${lifts.length} lifts open`:"Lifts not reported"}</span><span>${d.runs?`${open(runs)}/${runs.length} runs open`:"Runs not reported"}</span>`;
+  const sectors=[...new Set([...lifts,...runs].map(x=>x.sector||""))];
   const byOpen=(a,b)=>(b.status==="OPEN")-(a.status==="OPEN");
   const st=x=>`<span class="st ${esc(x.status)}">${LSTAT[x.status]||esc(x.status)}</span>`;
   const lift=x=>`<li class="${x.status==="OPEN"?"":"off"}"><span class="nm">${esc(x.name)} <small>${esc(x.kind)}</small></span>${x.status==="OPEN"&&x.wait!=null?`<small>${x.wait} min wait</small>`:""}${st(x)}</li>`;
   const run=x=>`<li class="${x.status==="OPEN"?"":"off"}"><span class="lv ${esc(x.level||"")}" title="${esc(x.level||"")}" aria-label="${esc(x.level||"")} run"></span><span class="nm">${esc(x.name)}</span>${st(x)}</li>`;
-  $("lbody").innerHTML=`<p class="lmeta${old?" old":""}">${d.station?`Resort ${d.station.open?"open":"closed"}${d.station.hours?" "+esc(d.station.hours):""} · `:""}Reported by ${esc(d.operator)} ${esc(said)}${old?" — no newer report, check before you go":""} · <a href="${esc(d.source)}" target="_blank" rel="noopener">Source</a></p>`+
-    sectors.map(s=>{const L=d.lifts.filter(x=>(x.sector||"")===s).sort(byOpen),R=d.runs.filter(x=>(x.sector||"")===s).sort(byOpen);
+  $("lbody").innerHTML=`<p class="lmeta${old?" old":""}">${d.station?`Resort ${d.station.open?"open":"closed"}${d.station.hours?(/[a-z]/i.test(d.station.hours)?` (${esc(d.station.hours)})`:" "+esc(d.station.hours)):""} · `:""}Reported by ${esc(d.operator)} ${esc(said)}${old?" — no newer report, check before you go":""} · <a href="${esc(d.source)}" target="_blank" rel="noopener">Source</a></p>`+
+    (d.lifts?"":`<p class="lmeta old">The resort is not reporting its lifts right now.</p>`)+(d.runs?"":`<p class="lmeta old">The resort is not reporting its runs right now.</p>`)+
+    sectors.map(s=>{const L=lifts.filter(x=>(x.sector||"")===s).sort(byOpen),R=runs.filter(x=>(x.sector||"")===s).sort(byOpen);
       return `${sectors.length>1?`<h3 class="sec">${esc(s)}</h3>`:""}${L.length?`<h3>Lifts <small>${open(L)} of ${L.length} open</small></h3><ul>${L.map(lift).join("")}</ul>`:""}${R.length?`<h3>Runs <small>${open(R)} of ${R.length} open</small></h3><ul>${R.map(run).join("")}</ul>`:""}`}).join("");
 }
 if(store.wopen)$("where").open=true;

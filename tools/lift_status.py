@@ -7,6 +7,7 @@ Source today: N'PY, the operator of Cauterets (and of Gourette, Grand Tourmalet,
 Luz Ardiden, Peyragudes, La Pierre Saint-Martin). Its "infos neige" page is rendered on
 the server and carries every lift and run with its status in the page's embedded data.
 
+A section the resort does not report right now is null.
 A file is rewritten only when the status itself changes, so the repo gets a commit only then.
 If a page cannot be read or parsed, the last good file stays and the run fails loudly.
 """
@@ -16,6 +17,7 @@ import json
 import pathlib
 import re
 import sys
+import time
 import urllib.request
 from zoneinfo import ZoneInfo
 
@@ -26,9 +28,11 @@ UA = "Mozilla/5.0 (compatible; snow-forecast-status/1.0)"
 # id -> operator page. The id is what RESORTS[].live names in index.html.
 SOURCES = {
     "cauterets": {"resort": "Cauterets", "url": "https://www.n-py.com/fr/cauterets/infos-neige", "operator": "N'PY"},
+    "gourette": {"resort": "Gourette", "url": "https://www.n-py.com/fr/gourette/infos-neige", "operator": "N'PY"},
+    "grand-tourmalet": {"resort": "Grand Tourmalet", "url": "https://www.n-py.com/fr/grand-tourmalet/infos-neige", "operator": "N'PY"},
 }
 
-LIFT_TYPES = {"GONDOLA": "Gondola", "CABLE_CAR": "Cable car", "DETACHABLE_CHAIRLIFT": "Detachable chairlift",
+LIFT_TYPES = {"GONDOLA": "Gondola", "CABLE_CAR": "Cable car", "TRAM": "Cable car", "DETACHABLE_CHAIRLIFT": "Detachable chairlift",
               "CHAIRLIFT": "Chairlift", "SKI_LIFT": "Drag lift", "ROPE_TOW": "Rope tow", "MAGIC_CARPET": "Magic carpet"}
 RUN_TYPES = {"DOWNHILL"}
 STATUSES = {"OPEN", "CLOSED", "DELAYED", "OUT_OF_PERIOD", "IN_PREVISION"}
@@ -74,18 +78,26 @@ def parse_npy(page):
     station = None
     m = re.search(r"Station</strong>.{0,300}?>(Ouverte|Fermée)</span></span><span[^>]*>([^<]*)<", page, re.S)
     if m:
-        station = {"open": m.group(1) == "Ouverte", "hours": m.group(2).strip().replace("h", ":") or None}
+        hours = re.sub(r"\b(\d{1,2})h(\d{2})?", lambda h: f"{int(h.group(1)):02d}:{h.group(2) or '00'}", m.group(2).strip())
+        station = {"open": m.group(1) == "Ouverte", "hours": re.sub(r"\s*-\s*", "–", hours).replace("//", "·") or None}
     return lifts, runs, updated, station
 
 
 def main():
     OUT.mkdir(exist_ok=True)
     failed = []
-    for rid, src in SOURCES.items():
+    for n, (rid, src) in enumerate(SOURCES.items()):
+        if n:
+            time.sleep(3)  # one page at a time, gently
         try:
-            lifts, runs, updated, station = parse_npy(fetch(src["url"]))
-            if len(lifts) < 3 or len(runs) < 3:
-                raise ValueError(f"only {len(lifts)} lifts and {len(runs)} runs found: the page changed")
+            page = fetch(src["url"])
+            lifts, runs, updated, station = parse_npy(page)
+            # The resort can withhold a section ("Info non disponible"): then it is null, not an empty list.
+            # An empty section with no such notice means the page changed, so the last good file stays.
+            withheld = "Aucune info pour le moment" in page
+            if (not lifts or not runs) and not withheld:
+                raise ValueError(f"{len(lifts)} lifts and {len(runs)} runs found: the page changed")
+            lifts, runs = lifts or None, runs or None
         except Exception as e:  # keep the last good file
             print(f"{rid}: {e}", file=sys.stderr)
             failed.append(rid)
@@ -99,8 +111,8 @@ def main():
             continue
         doc["checked"] = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
         path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
-        print(f"{rid}: {sum(l['status'] == 'OPEN' for l in lifts)}/{len(lifts)} lifts, "
-              f"{sum(r['status'] == 'OPEN' for r in runs)}/{len(runs)} runs open, updated {updated}")
+        said = lambda a, what: f"{sum(x['status'] == 'OPEN' for x in a)}/{len(a)} {what}" if a else f"no {what} report"
+        print(f"{rid}: {said(lifts, 'lifts')}, {said(runs, 'runs')} open, updated {updated}")
     return 1 if failed else 0
 
 
