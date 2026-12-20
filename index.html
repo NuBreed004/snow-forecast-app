@@ -1085,14 +1085,71 @@ let meteoW=innerWidth;addEventListener("resize",()=>{if(store.vm==="graph"&&(inn
 const PISTES="https://tiles.opensnowmap.org/pistes/{z}/{x}/{y}.png",PISTES_ATTR='pistes © <a href="https://www.opensnowmap.org">www.opensnowmap.org</a> <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA</a>';
 // ---------- "Where it is": a small map of the current resort, inside a closed accordion ----------
 let wmap=null,wmark=null;
+// Official piste maps: the resort's, its lift operator's or its ski area's own page (checked Dec 2026).
+const PISTEMAP={"Chamonix":"https://www.montblancnaturalresort.com/fr/brochures",
+  "Megève":"https://forfait.megeve.com/hiver/plan-des-pistes-temps-reel/",
+  "La Clusaz":"https://www.laclusaz.com/ski/plan-des-pistes/",
+  "Flaine":"https://www.flaine.com/plan-des-pistes/",
+  "Les Gets":"https://www.lesgets.com/ski/plan-des-pistes-les-gets/",
+  "Morzine":"https://www.morzine-avoriaz.com/decouvrir/hiver/plan-des-pistes/",
+  "Avoriaz":"https://www.avoriaz.com/decouvrir/plans--guide/plans-du-domaine-skiable/",
+  "Val d'Isère":"https://www.valdisere.com/val-disere-en-hiver/ski-et-glisse/plan-des-pistes/",
+  "Tignes":"https://www.tignes.net/ski/domaine-skiable/plan-des-pistes",
+  "Les Arcs":"https://www.lesarcs.com/fr/guide-pratique-les-arcs/domaines-et-remontees-mecaniques",
+  "La Plagne":"https://www.la-plagne.com/decouvrir-la-plagne/domaine-skiable/plan-des-pistes",
+  "La Rosière":"https://www.larosiere.net/plan-des-pistes/",
+  "Sainte-Foy-Tarentaise":"https://www.saintefoy-tarentaise.com/a-faire/activites-hiver/ski-et-snowboard/plan-des-pistes/",
+  "Courchevel":"https://courchevel.com/fr/plans-et-documentations-de-l-hiver/",
+  "Méribel":"https://www.meribel.net/informations-pratiques/ouverture-plan-pistes-3-vallees/",
+  "Les Menuires":"https://lesmenuires.com/fr/plan-pistes",
+  "Val Thorens":"https://www.les3vallees.com/media/download/plan-val-thorens.pdf",
+  "Valmorel":"https://skipass.valmorel.com/fr/plan-des-pistes",
+  "Alpe d'Huez":"https://www.alpedhuez.com/fr/plan-des-pistes",
+  "Les Deux Alpes":"https://explore.les2alpes.com/fr/carte",
+  "Serre Chevalier":"https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif",
+  "Montgenèvre":"https://montgenevre.com/plan-des-pistes",
+  "Vars":"https://www.vars.com/fr/a-faire-sur-place/infolive/plan-des-pistes/",
+  "Isola 2000":"https://isola2000.com/domaine-skiable/",
+  "La Pierre Saint-Martin":"https://www.n-py.com/fr/pierre-saint-martin/plan-des-pistes",
+  "Gourette":"https://www.n-py.com/fr/gourette/plan-des-pistes",
+  "Cauterets":"https://www.n-py.com/fr/cauterets/plan-des-pistes",
+  "Luz Ardiden":"https://www.n-py.com/fr/luz-ardiden/plan-des-pistes",
+  "Grand Tourmalet (La Mongie)":"https://www.n-py.com/fr/grand-tourmalet/plan-des-pistes",
+  "Piau-Engaly":"https://www.n-py.com/fr/piau-engaly/plan-des-pistes",
+  "Saint-Lary-Soulan":"https://www.altiservice.com/saint-lary/le-domaine-skiable",
+  "Peyragudes":"https://www.n-py.com/fr/peyragudes/plan-des-pistes",
+  "Superbagnères":"https://www.pyrenees31.com/destinations/luchon-superbagneres",
+  "Les Angles":"https://forfait-ski.lesangles.com/fr/domaine-skiable",
+  "Font-Romeu Pyrénées 2000":"https://font-romeu.fr/skier/plan-des-pistes/",
+  "Grandvalira":"https://www.grandvalira.com/en/resort/ski-map",
+  "Pal Arinsal":"https://www.palarinsal.com/en/resort/ski-resort-map",
+  "Ordino Arcalís":"https://www.ordinoarcalis.com/en/resort/map-tracks",
+  "Baqueira Beret":"https://www.baqueira.es/en/mapas",
+  "Sierra Nevada (Spain)":"https://sierranevada.es/en/invierno/slopes/zones-and-circuits/track-map/",
+  "Gudauri":"https://mta.ski/en/resorts/gudauri-kobi/maps",
+  "Bakuriani":"https://mta.ski/en/resorts/bakuriani/maps",
+  "Goderdzi":"https://mta.ski/en/resorts/goderdzi/maps",
+  "Hatsvali (Mestia)":"https://mta.ski/en/resorts/mestia/maps",
+  "Tetnuldi":"https://mta.ski/en/resorts/mestia/maps",
+  "Flachau":"https://www.snow-space.com/en/winter/ski-resort-salzburg/facts/piste-map",
+  "St. Anton am Arlberg":"https://www.skiarlberg.at/en/live-info/map-navigation",
+  "Krvavec":"https://www.rtc-krvavec.si/krvavec-live-en#panorama",
+  "Zermatt":"https://www.matterhornparadise.ch/en/experience/skiing/piste-map",
+  "Rosa Khutor":"https://rosakhutor.ru/maps/",
+  "Hakuba (Happo-one)":"https://www.happo-one.jp/en/gelande/#gelande02",
+  "Niseko":"https://www.niseko.ne.jp/en/map/",
+  "Whistler Blackcomb":"https://www.whistlerblackcomb.com/the-mountain/about-the-mountain/trail-maps"};
 function whereUpdate(){
   const p=place;
   $("wsub").textContent=`${p.r&&p.r!=="Custom"?p.r+" · ":""}${(+p.lat).toFixed(3)}, ${(+p.lon).toFixed(3)}`;
   $("wcoord").textContent=`${(+p.lat).toFixed(4)}, ${(+p.lon).toFixed(4)}`;
   $("wapple").href=`https://maps.apple.com/?ll=${p.lat},${p.lon}&q=${encodeURIComponent(p.n)}&z=11`;
   $("wgoogle").href=`https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`;
-  const sr=/^https:\/\/www\.skiresort\.com\/en\/ski-resort\/[^/]+\//.exec(p.cam||"");
-  $("wofficial").hidden=!sr;if(sr)$("wofficial").href=sr[0]+"trail-map/";
+  // The resort's own piste map (PISTEMAP); else its page on skiresort.com, labelled as such.
+  const sr=/^https:\/\/www\.skiresort\.com\/en\/ski-resort\/[^/]+\//.exec(p.cam||""),own=PISTEMAP[p.n];
+  $("wofficial").hidden=!own&&!sr;
+  if(own){$("wofficial").href=own;$("wofficial").textContent="Official piste map"}
+  else if(sr){$("wofficial").href=sr[0]+"trail-map/";$("wofficial").textContent="Piste map on skiresort.com"}
   if(!$("where").open||!window.L)return;
   if(!wmap){
     wmap=L.map("wmap",{scrollWheelZoom:false,tap:true,zoomControl:true});

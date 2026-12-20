@@ -101,9 +101,21 @@ Cameras play in their operators' own embeddable players, taken from each resort'
 
 Resorts without embedded cameras open a webcam page on skiresort.com (OnTheSnow for Bakuriani) or a web search. These are links only.
 
-## 6. Piste map link
+## 6. Official piste maps (links only)
 
-The "Piste map on skiresort.com" link in the piste-map panel is built from the resort's skiresort.com page (`<page>/trail-map/`). It is a link only, labelled with the site it opens.
+The "Official piste map" link in the piste-map panel opens the resort's own map page, from `PISTEMAP` in `index.html`. Each link was checked in December 2026. It points to the resort, its lift operator, its ski area or its official tourist board, and to a page rather than a dated PDF where possible, so the link survives the next season.
+
+Examples:
+- N'PY resorts: `n-py.com/fr/<slug>/plan-des-pistes`
+- Val Thorens: the Les 3 Vallées PDF
+- Georgian resorts: MTA's maps pages
+- Alpe d'Huez: `alpedhuez.com/fr/plan-des-pistes`, which redirects to the current PDF
+
+Resorts without an official map link:
+- Ax 3 Domaines: its site could not be checked.
+- Sheregesh: no single operator.
+
+For these, the panel falls back to the resort's piste map on skiresort.com, labelled as such, or shows no link.
 
 ## 7. Mountain guide photos
 
