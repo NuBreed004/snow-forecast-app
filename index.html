@@ -166,6 +166,8 @@ body.guideview .place,body.guideview .hero,body.homeview .place,body.homeview .h
 .lifts .lbody{padding:4px 14px 14px}
 .lifts .lmeta{margin:6px 0 2px;color:var(--mute);font-size:.8125rem}
 .lifts .lmeta.old{color:#c46a00}
+.lifts .lgo{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin:6px 0 2px;border-radius:10px;background:var(--fill);color:var(--ink);font-weight:600;text-decoration:none}.lifts .lgo:hover{background:var(--fillp)}
+.lifts .lgo::after{content:"↗";margin-left:8px;color:var(--snow)}
 .lifts h3{font-size:.9375rem;margin:16px 0 4px;display:flex;justify-content:space-between;gap:8px}
 .lifts h3.sec{font-size:1.0625rem;margin-top:22px;padding-top:12px;border-top:2px solid var(--line)}.lifts h3.sec:first-of-type{border-top:0;padding-top:0}
 .lifts h3 small{color:var(--mute);font-weight:400}
@@ -1109,6 +1111,17 @@ const NOLIVE_WHY={
 const NOLIVE={"Serre Chevalier":"app","Vars":"app","Les Gets":"app","Morzine":"app","Avoriaz":"app","Superbagnères":"app",
   "Alpe d'Huez":"robots","Les Deux Alpes":"robots","Baqueira Beret":"robots","Sierra Nevada (Spain)":"robots",
   "Rosa Khutor":"blocked","Whistler Blackcomb":"blocked","Sheregesh":"none"};
+// The resort's own page with today's lifts and runs, for resorts the app cannot read.
+const NOLIVE_URL={"Chamonix":"https://www.montblancnaturalresort.com/fr/info-live","La Rosière":"https://www.larosiere.ski/fr/ouvertures",
+  "Flaine":"https://www.flaine.com/meteo-ouverture/","Les Gets":"https://www.lesgets.com/fr/live/",
+  "Morzine":"https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/","Avoriaz":"https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/",
+  "Sainte-Foy-Tarentaise":"https://www.saintefoy-tarentaise.com/infos-live/ouverture-des-pistes/","Valmorel":"https://www.valmorel.com/pistes-et-remontees-mecaniques/",
+  "Alpe d'Huez":"https://skipass.alpedhuez.com/hiver/meteo-et-ouvertures-en-direct/","Les Deux Alpes":"https://www.les2alpes.com/hiver/live/etat-des-pistes-en-live/",
+  "Serre Chevalier":"https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif","Vars":"https://www.vars.com/fr/a-faire-sur-place/infolive/bulletin-ouverture/",
+  "Isola 2000":"https://isola2000.com/informations-meteo-et-etat-des-pistes/","Superbagnères":"https://www.pyrenees31.com/superbagneres",
+  "Ax 3 Domaines":"https://www.ax-ski.com/","Les Angles":"https://lesangles.com/infos-pistes/",
+  "Baqueira Beret":"https://www.baqueira.es/es/estado-de-la-estacion","Sierra Nevada (Spain)":"https://sierranevada.es/es/invierno/la-estacion/en-directo/parte-nieve/",
+  "Rosa Khutor":"https://rosaski.com/","Whistler Blackcomb":"https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"};
 const LSTAT={OPEN:"Open",CLOSED:"Closed",HOLD:"On hold",DELAYED:"Delayed",OUT_OF_PERIOD:"Out of season",IN_PREVISION:"Opening soon",UNKNOWN:"No report"};
 let liftReq=0;
 async function liftsUpdate(){
@@ -1116,7 +1129,10 @@ async function liftsUpdate(){
   box.hidden=/^Point /.test(p.n);
   if(!live){
     $("lsub").textContent="No lift status for this resort";
-    $("lbody").innerHTML=`<p class="lmeta">${NOLIVE_WHY[NOLIVE[p.n]||"later"]} Check the resort's own site before you go.</p>`;
+    const url=NOLIVE_URL[p.n];
+    $("lsub").textContent=url?"Not shown here · open the resort's page":"No lift status for this resort";
+    $("lbody").innerHTML=`<p class="lmeta">${NOLIVE_WHY[NOLIVE[p.n]||"later"]}</p>`+
+      (url?`<p><a class="lgo" href="${esc(url)}" target="_blank" rel="noopener">Lifts and runs on the resort's site</a></p>`:`<p class="lmeta">Check with the resort before you go.</p>`);
     liftReq++;return;
   }
   $("lsub").textContent="Loading what is open…";$("lbody").innerHTML="";
