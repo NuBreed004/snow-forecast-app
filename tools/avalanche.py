@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""Fetch the official avalanche bulletin for each resort and write status/avalanche.json.
+
+Run by .github/workflows/lift-status.yml after the lift status. Standard library only.
+Sources, all official and keyless:
+  - EAWS bulletins as re-published by avalanche.report (CAAML v6), one file per warning service and day:
+    Meteo-France (FR), Andorra (AD), Lauegi / Val d'Aran (ES-CT-L), Salzburg (AT-05), Tyrol (AT-07), ARSO Slovenia (SI)
+  - SLF, Switzerland (its own CAAML v6 API)
+  - Avalanche Canada (point forecast API)
+  - Japan Avalanche Network (its public list page; level and link only: the text is theirs)
+The region of each resort was found once from the EAWS micro-region polygons and the resort's coordinates.
+Resorts not listed here have no official bulletin we can use; the app says so.
+
+Output per resort:
+  {level 0-5 (highest today), ratings: [{level, above?, below?, period}], bands?: [{name, level}],
+   problems: [{type, above?, below?, aspects?}], published, from, until, provider, link, kind: forecast|current}
+"""
+import datetime as dt
+import gzip
+import html
+import json
+import pathlib
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+OUT = ROOT / "status" / "avalanche.json"
+UA = "Mozilla/5.0 (compatible; snow-forecast-status/1.0)"
+EAWS = "https://static.avalanche.report/eaws_bulletins/{d}/{d}-{p}.json"
+
+# app resort name -> (source, region)
+RESORTS = {
+    "Chamonix": ("FR", "FR-03"), "Megève": ("FR", "FR-03"), "La Clusaz": ("FR", "FR-02"), "Flaine": ("FR", "FR-01"),
+    "Les Gets": ("FR", "FR-01"), "Morzine": ("FR", "FR-01"), "Avoriaz": ("FR", "FR-01"),
+    "Val d'Isère": ("FR", "FR-06"), "Tignes": ("FR", "FR-06"), "Les Arcs": ("FR", "FR-06"), "La Rosière": ("FR", "FR-06"),
+    "Sainte-Foy-Tarentaise": ("FR", "FR-06"), "La Plagne": ("FR", "FR-10"), "Courchevel": ("FR", "FR-10"), "Méribel": ("FR", "FR-10"),
+    "Les Menuires": ("FR", "FR-10"), "Val Thorens": ("FR", "FR-10"), "Valmorel": ("FR", "FR-10"),
+    "Alpe d'Huez": ("FR", "FR-12"), "Les Deux Alpes": ("FR", "FR-15"), "Serre Chevalier": ("FR", "FR-16"),
+    "Montgenèvre": ("FR", "FR-13"), "Vars": ("FR", "FR-20"), "Isola 2000": ("FR", "FR-23"),
+    "La Pierre Saint-Martin": ("FR", "FR-64"), "Gourette": ("FR", "FR-65"), "Cauterets": ("FR", "FR-66"), "Luz Ardiden": ("FR", "FR-66"),
+    "Grand Tourmalet (La Mongie)": ("FR", "FR-66"), "Piau-Engaly": ("FR", "FR-66"), "Saint-Lary-Soulan": ("FR", "FR-67"),
+    "Peyragudes": ("FR", "FR-67"), "Superbagnères": ("FR", "FR-68"), "Ax 3 Domaines": ("FR", "FR-70"),
+    "Les Angles": ("FR", "FR-73"), "Font-Romeu Pyrénées 2000": ("FR", "FR-73"),
+    "Grandvalira": ("AD", "AD-01"), "Ordino Arcalís": ("AD", "AD-01"), "Pal Arinsal": ("AD", "AD-02"),
+    "Baqueira Beret": ("ES-CT-L", "ES-CT-L-01"),
+    "Flachau": ("AT-05", "AT-05-08"), "St. Anton am Arlberg": ("AT-07", "AT-07-07"), "Krvavec": ("SI", "SI-3"),
+    "Zermatt": ("SLF", "CH-4222"),
+    "Whistler Blackcomb": ("AVCAN", (50.06, -122.95)),
+    "Niseko": ("JAN", 6), "Hakuba (Happo-one)": ("JAN", 2),
+}
+LINKS = {  # the service's own bulletin page, when the feed's link is only a home page
+    "FR": "https://meteofrance.com/meteo-montagne", "AT-07": "https://avalanche.report/bulletin/latest",
+    "SLF": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
+}
+LEVEL = {"low": 1, "moderate": 2, "considerable": 3, "high": 4, "very_high": 5}
+
+
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "gzip"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        body = r.read()
+        if body[:2] == b"\x1f\x8b":
+            body = gzip.decompress(body)
+    return body.decode("utf-8", "replace")
+
+
+def when(s):
+    return dt.datetime.fromisoformat(s.replace("Z", "+00:00")) if s else None
+
+
+def bound(e, key):
+    v = (e or {}).get(key)
+    return int(v) if v and str(v).isdigit() else None  # "treeline" and the like are left out
+
+
+def caaml(b, provider_key):
+    """One CAAML v6 bulletin -> our shape."""
+    ratings = [{"level": LEVEL.get(r.get("mainValue"), 0), "above": bound(r.get("elevation"), "lowerBound"),
+                "below": bound(r.get("elevation"), "upperBound"), "period": r.get("validTimePeriod", "all_day")}
+               for r in b.get("dangerRatings", [])]
+    problems = [{"type": p.get("problemType"), "above": bound(p.get("elevation"), "lowerBound"),
+                 "below": bound(p.get("elevation"), "upperBound"), "aspects": p.get("aspects")}
+                for p in b.get("avalancheProblems", []) if p.get("problemType")]
+    prov = (b.get("source") or {}).get("provider") or {}
+    return {"level": max([r["level"] for r in ratings] or [0]), "ratings": ratings, "problems": problems,
+            "published": b.get("publicationTime"), "from": b["validTime"]["startTime"], "until": b["validTime"]["endTime"],
+            "provider": prov.get("name") or {"SLF": "SLF"}.get(provider_key), "link": LINKS.get(provider_key) or prov.get("website"), "kind": "forecast"}
+
+
+def pick(bulletins, region, now):
+    """The bulletin for this region valid now; else the next one to start; else the latest."""
+    mine = [b for b in bulletins if any(r.get("regionID") == region for r in b.get("regions", []))]
+    if not mine:
+        return None
+    valid = [b for b in mine if when(b["validTime"]["startTime"]) <= now <= when(b["validTime"]["endTime"])]
+    if valid:
+        return max(valid, key=lambda b: when(b["validTime"]["startTime"]))
+    future = [b for b in mine if when(b["validTime"]["startTime"]) > now]
+    if future:
+        return min(future, key=lambda b: when(b["validTime"]["startTime"]))
+    return max(mine, key=lambda b: when(b["validTime"]["endTime"]))
+
+
+def eaws(provider, now):
+    """Today's and tomorrow's files: tomorrow's appears in the afternoon and is valid from then."""
+    out = []
+    for day in (now.date(), now.date() + dt.timedelta(days=1)):
+        try:
+            out += json.loads(fetch(EAWS.format(d=day.isoformat(), p=provider)))["bulletins"]
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                raise
+        time.sleep(1)
+    if not out:
+        raise ValueError(f"no {provider} bulletin for today or tomorrow")
+    return out
+
+
+def avcan(lat, lon):
+    d = json.loads(fetch(f"https://api.avalanche.ca/forecasts/en/products/point?lat={lat}&long={lon}"))
+    r = d["report"]
+    today = (r.get("dangerRatings") or [{}])[0].get("ratings", {})
+    bands = [{"name": v["display"], "level": LEVEL.get(v["rating"]["value"], 0)} for k, v in today.items()]
+    return {"level": max([x["level"] for x in bands] or [0]), "ratings": [], "bands": bands,
+            "problems": [{"type": p["type"]["value"]} for p in r.get("problems", [])],
+            "published": r.get("dateIssued"), "from": r.get("dateIssued"), "until": r.get("validUntil"),
+            "provider": "Avalanche Canada", "link": d.get("url"), "kind": "forecast"}
+
+
+def jan(area, now):
+    page = fetch(f"https://data.nadare.jp/avalanche_informations?area_id={area}")
+    row = re.search(r'href="(/avalanche_informations/\d+)">\s*(\d{4})/(\d\d)/(\d\d) (\d\d):(\d\d)\s*</a>.*?</tr>', page, re.S)
+    if not row:
+        raise ValueError("no JAN bulletin row")
+    alts = re.findall(r'<img alt="([A-Za-z ]+)"', row.group(0))
+    bands = [{"name": n, "level": LEVEL.get(a.strip().lower().replace(" ", "_"), 0)} for n, a in zip(("Alpine", "Treeline", "Below treeline"), alts)]
+    y, mo, d, h, mi = map(int, row.groups()[1:])
+    published = dt.datetime(y, mo, d, h, mi, tzinfo=dt.timezone(dt.timedelta(hours=9)))
+    return {"level": max([b["level"] for b in bands] or [0]), "ratings": [], "bands": bands, "problems": [],
+            "published": published.isoformat(), "from": published.isoformat(),
+            "until": (published + dt.timedelta(days=1)).isoformat(),  # issued daily; the app flags an old one
+            "provider": "Japan Avalanche Network", "link": "https://data.nadare.jp" + row.group(1), "kind": "current"}
+
+
+def main():
+    now = dt.datetime.now(dt.timezone.utc)
+    cache, out, failed = {}, {}, []
+    for name, (src, region) in RESORTS.items():
+        try:
+            if src == "AVCAN":
+                out[name] = avcan(*region)
+            elif src == "JAN":
+                out[name] = jan(region, now)
+            else:
+                if src not in cache:
+                    cache[src] = (json.loads(fetch("https://aws.slf.ch/api/bulletin/caaml/en/json"))["bulletins"]
+                                  if src == "SLF" else eaws(src, now))
+                b = pick(cache[src], region, now)
+                if not b:
+                    raise ValueError(f"region {region} not in the {src} bulletin")
+                out[name] = caaml(b, src)
+            out[name]["region"] = region if isinstance(region, str) else None
+        except Exception as e:
+            print(f"{name}: {type(e).__name__}: {e}", file=sys.stderr)
+            failed.append(name)
+        time.sleep(1)
+    old = json.loads(OUT.read_text()) if OUT.exists() else {"resorts": {}}
+    for name in failed:  # keep the last good bulletin; the app shows its validity time
+        if name in old["resorts"]:
+            out[name] = old["resorts"][name]
+    if out == old.get("resorts"):
+        print("avalanche: no change")
+    else:
+        OUT.parent.mkdir(exist_ok=True)
+        OUT.write_text(json.dumps({"checked": now.replace(microsecond=0).isoformat(), "resorts": out}, ensure_ascii=False, indent=1) + "\n")
+        print("avalanche: " + ", ".join(f"{n} {r['level']}" for n, r in out.items()))
+    if failed:
+        print("failed: " + ", ".join(failed), file=sys.stderr)
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

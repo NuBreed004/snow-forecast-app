@@ -1,7 +1,7 @@
 name: Lift status
 
-# Reads the resorts' lift and run status every 20 minutes in ski hours (07:00-19:00 Paris)
-# and commits status/*.json when it changed. GitHub can run a scheduled job some minutes late.
+# Every 20 minutes: reads the resorts' lift and run status (each resort in its own ski hours)
+# and the official avalanche bulletins, and commits status/*.json when something changed. GitHub can run a scheduled job some minutes late.
 on:
   schedule:
     - cron: "7,27,47 * * * *"
@@ -17,7 +17,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,11 +25,14 @@ jobs:
           python-version: "3.12"
       - name: Fetch status
         run: python3 tools/lift_status.py
+      - name: Fetch avalanche bulletins
+        if: always()
+        run: python3 tools/avalanche.py
       - name: Commit if changed
         if: always()
         run: |
           git add status
           if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git -c user.name="lift-status bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -q -m "Update lift status"
+            commit -q -m "Update lift status and avalanche bulletins"
           git pull -q --rebase && git push -q

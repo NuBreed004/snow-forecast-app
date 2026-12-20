@@ -166,6 +166,11 @@ body.guideview .place,body.guideview .hero,body.homeview .place,body.homeview .h
 .lifts .lbody{padding:4px 14px 14px}
 .lifts .lmeta{margin:6px 0 2px;color:var(--mute);font-size:.8125rem}
 .lifts .lmeta.old{color:#c46a00}
+.ava .dl{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:22px;padding:0 5px;border-radius:5px;font-weight:700;font-size:.8125rem;color:#111;flex:none}
+.ava .dl.l1{background:#ccff66}.ava .dl.l2{background:#ffff00}.ava .dl.l3{background:#ff9900}.ava .dl.l4{background:#ff0000;color:#fff}.ava .dl.l5{background:repeating-linear-gradient(45deg,#000 0 6px,#e00 6px 12px);color:#fff}.ava .dl.l0{background:var(--line);color:var(--mute)}
+.ava .lsum .dl{height:18px;min-width:18px;font-size:.75rem;margin-right:6px}
+.ava ul.rt{display:block}.ava ul.rt li{gap:10px;min-height:40px;font-size:.9375rem}.ava ul.rt li .nm{white-space:normal}
+.ava .pr{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px;padding:0;list-style:none}.ava .pr li{border:0;min-height:0;padding:4px 10px;border-radius:999px;background:var(--fill);font-size:.8125rem}
 .lifts .lgo{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin:6px 0 2px;border-radius:10px;background:var(--fill);color:var(--ink);font-weight:600;text-decoration:none}.lifts .lgo:hover{background:var(--fillp)}
 .lifts .lgo::after{content:"↗";margin-left:8px;color:var(--snow)}
 .lifts h3{font-size:.9375rem;margin:16px 0 4px;display:flex;justify-content:space-between;gap:8px}
@@ -514,6 +519,9 @@ footer a{padding-block:12px}
   <div class="scroll" id="tblwrap"><table id="grid"></table></div>
   <div id="meteo" class="meteo" hidden><div class="mwrap"><svg id="maxis" aria-hidden="true"></svg><div class="mscroll" id="mscroll"><svg id="mplot" role="img"></svg></div><div class="mtip" id="mtip" role="status" hidden></div></div>
     <div class="mleg"><span><i class="lg-t"></i>Temperature, °C</span><span><i class="lg-s"></i>Snow, mm of water</span><span><i class="lg-r"></i>Rain, mm</span><span><i class="lg-w"></i>Wind, m/s</span><span><i class="lg-g"></i>Gusts, m/s</span></div></div>
+  <details class="where lifts ava" id="ava" hidden><summary><svg class="ico" aria-hidden="true"><use href="#i-mtn"/></svg><span><b>Avalanche danger</b><small class="lsum" id="asub">Loading the bulletin…</small></span><svg class="ico chev" aria-hidden="true"><use href="#i-down"/></svg></summary>
+    <div class="lbody" id="abody"></div>
+  </details>
   <details class="where lifts" id="lifts" hidden><summary><svg class="ico" aria-hidden="true"><use href="#i-snow"/></svg><span><b>Lifts and runs</b><small class="lsum" id="lsub">Loading what is open…</small></span><svg class="ico chev" aria-hidden="true"><use href="#i-down"/></svg></summary>
     <div class="lbody" id="lbody"></div>
   </details>
@@ -1124,6 +1132,55 @@ const NOLIVE_URL={"Chamonix":"https://www.montblancnaturalresort.com/fr/info-liv
   "Rosa Khutor":"https://rosaski.com/","Whistler Blackcomb":"https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"};
 const LSTAT={OPEN:"Open",CLOSED:"Closed",HOLD:"On hold",DELAYED:"Delayed",OUT_OF_PERIOD:"Out of season",IN_PREVISION:"Opening soon",UNKNOWN:"No report"};
 let liftReq=0;
+// ---------- avalanche bulletin (status/avalanche.json, written by tools/avalanche.py) ----------
+const DANGER=["No rating","Low","Moderate","Considerable","High","Very high"];
+const PROBLEM={new_snow:"New snow",wind_slab:"Wind slab",persistent_weak_layers:"Persistent weak layers",wet_snow:"Wet snow",gliding_snow:"Gliding snow",
+  cornices:"Cornices",no_distinct_avalanche_problem:"No distinct problem",favourable_situation:"Favourable situation",
+  windslab:"Wind slab",persistentslab:"Persistent slab",deeppersistentslab:"Deep persistent slab",stormslab:"Storm slab",wetslab:"Wet slab",
+  loosewet:"Loose wet",loosedry:"Loose dry",cornice:"Cornices",glide:"Glide slab"};
+const PERIOD={earlier:"morning",later:"afternoon"};
+let avaReq=0,avaData=null,avaAt=0;
+async function avaUpdate(){
+  const p=place,box=$("ava"),id=++avaReq;
+  box.hidden=/^Point /.test(p.n);if(box.hidden)return;
+  $("asub").textContent="Loading the bulletin…";$("abody").innerHTML="";
+  try{
+    if(!avaData||Date.now()-avaAt>3e5){
+      const r=await fetch(`status/avalanche.json?t=${Math.floor(Date.now()/300000)}`,{cache:"no-cache"});
+      if(!r.ok)throw new Error("HTTP "+r.status);avaData=await r.json();avaAt=Date.now();
+    }
+  }catch(e){if(id===avaReq)$("asub").textContent="Avalanche bulletin unavailable right now";return}
+  if(id!==avaReq)return;
+  const b=avaData.resorts[p.n];
+  if(!b){
+    $("asub").textContent="No official avalanche bulletin";
+    $("abody").innerHTML=`<p class="lmeta">No official avalanche warning service publishes a bulletin for this area that the app can show. Ask the resort's ski patrol about avalanche risk before you go off-piste.</p>`;return;
+  }
+  const chip=n=>`<span class="dl l${n}" aria-hidden="true">${n||"–"}</span>`;
+  const day=x=>{const d=new Date(x);return (d.toLocaleDateString("sv")===todayStr()?"today":d.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"}))+" "+d.toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"})};
+  const until=new Date(b.until),pub=new Date(b.published||b.from),old=until<Date.now(),stale=Date.now()-pub>4*864e5;
+  if(stale){
+    $("asub").textContent="No current bulletin";
+    $("abody").innerHTML=`<p class="lmeta old">The last bulletin from ${esc(b.provider)} was issued on ${esc(pub.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}))}; there is none for now, often because the season has not started.</p><p><a class="lgo" href="${esc(b.link)}" target="_blank" rel="noopener">Bulletins on the service's site</a></p>`;return;
+  }
+  // Rows: by elevation (Europe), by terrain band (Canada, Japan), else one level. Unsplit duplicates collapse to the highest.
+  let rows;
+  if(b.bands&&b.bands.length)rows=b.bands.map(x=>({lv:x.level,txt:x.name}));
+  else{
+    const split=b.ratings.filter(r=>r.above||r.below||PERIOD[r.period]);
+    rows=split.length?split.map(r=>({lv:r.level,txt:[r.above?`Above ${r.above} m`:r.below?`Below ${r.below} m`:"All elevations",PERIOD[r.period]].filter(Boolean).join(", ")}))
+      :[{lv:b.level,txt:"All elevations"}];
+  }
+  const top=rows.reduce((a,r)=>r.lv>a.lv?r:a,rows[0]);
+  $("asub").innerHTML=old?`<span>Bulletin expired ${esc(day(until))}</span>`
+    :`<span>${chip(b.level)}${esc(DANGER[b.level])}${rows.length>1&&top.txt!=="All elevations"?" · "+esc(top.txt.toLowerCase()):""}</span>`;
+  const probs=(b.problems||[]).filter(x=>x.type);
+  $("abody").innerHTML=`<ul class="rt">${rows.map(r=>`<li><span class="dl l${r.lv}" aria-hidden="true">${r.lv||"–"}</span><span class="nm"><b>${esc(DANGER[r.lv]||"")}</b> · ${esc(r.txt)}</span></li>`).join("")}</ul>`+
+    (probs.length?`<h3>Avalanche problems</h3><ul class="pr">${probs.map(x=>`<li>${esc(PROBLEM[x.type]||x.type.replace(/_/g," "))}${x.above?` · above ${x.above} m`:x.below?` · below ${x.below} m`:""}</li>`).join("")}</ul>`:"")+
+    `<p class="lmeta${old?" old":""}">${esc(b.provider)} · ${b.kind==="current"?`current conditions, issued ${esc(day(pub))}`:`valid ${esc(day(b.from))} – ${esc(day(until))}`}${old?" — expired, read the full bulletin":""}${b.kind==="current"?". Not a forecast.":""}</p>`+
+    `<p><a class="lgo" href="${esc(b.link)}" target="_blank" rel="noopener">Full bulletin</a></p>`;
+}
+
 async function liftsUpdate(){
   const p=place,box=$("lifts"),id=++liftReq,live=LIVE[p.n];
   box.hidden=/^Point /.test(p.n);
@@ -1182,7 +1239,7 @@ async function load(){
   $("pname").textContent=p.n;
   $("pelev").innerHTML=["top","mid","bot"].map(k=>`<span>${LV[k]} <b>${e[k]} m</b></span>`).join("")+(p.note?`<span class="pnote">${esc(p.note)}</span>`:`<span class="gen">resort lift range</span>`);
   if(!data)$("days").innerHTML='<div class="day skel"></div>'.repeat(6);
-  setCamButton(p);showView();drawAlt();renderFavs();whereUpdate();liftsUpdate();
+  setCamButton(p);showView();drawAlt();renderFavs();whereUpdate();avaUpdate();liftsUpdate();
   try{
     const res=await Promise.all(["top","mid","bot"].map(k=>getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${p.lat}&longitude=${p.lon}&elevation=${e[k]}&hourly=${VARS}&models=${model}&forecast_days=${days}&past_days=1&timezone=auto`)));
     if(id!==reqId)return;
