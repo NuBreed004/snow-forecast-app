@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-20T10:26:00+01:00",
+ "updated": "2026-12-20T20:35:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -14,7 +14,7 @@
   {
    "name": "Téléphérique Pic Lumière",
    "sector": "Village/Station",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Cable car"
   },
   {
@@ -150,6 +150,7 @@
    "kind": "Lift"
   }
  ],
+ "tz": "Europe/Paris",
  "runs": [
   {
    "name": "Balcon Cabane",
@@ -506,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-20T15:48:53+00:00"
+ "checked": "2026-12-20T20:13:05+00:00"
 }

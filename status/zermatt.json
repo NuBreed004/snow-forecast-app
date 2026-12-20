@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-20T17:50:00+01:00",
+ "updated": "2026-12-20T21:10:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -141,19 +141,19 @@
    "name": "Riffelalp - Riffelberg",
    "sector": "Gornergrat",
    "kind": "Train",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Riffelberg - Rotenboden",
    "sector": "Gornergrat",
    "kind": "Train",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Rotenboden - Gornergrat",
    "sector": "Gornergrat",
    "kind": "Train",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gifthittli",
@@ -222,6 +222,7 @@
    "status": "CLOSED"
   }
  ],
+ "tz": "Europe/Zurich",
  "runs": [
   {
    "name": "85.2 Matterhorn Glacier Paradise",
@@ -782,5 +783,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-20T16:50:12+00:00"
+ "checked": "2026-12-20T20:13:05+00:00"
 }

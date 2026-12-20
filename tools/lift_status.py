@@ -532,7 +532,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     now = dt.datetime.now(dt.timezone.utc)
     pick = args.only.split(",") if args.only else list(SOURCES)
-    failed, first = [], True
+    failed, first, seen = [], True, {}
     for rid in pick:
         src, path = SOURCES[rid], OUT / f"{rid}.json"
         if not args.all and not args.only and path.exists() and not in_hours(src, now):
@@ -550,9 +550,10 @@ def main():
             failed.append(rid)
             continue
         doc = {"resort": src["resort"], "operator": src["operator"], "source": src["url"], "updated": updated,
-               "station": station, "lifts": lifts}
+               "station": station, "lifts": lifts, "tz": src.get("tz", "Europe/Paris")}
         if runs != NONE:
             doc["runs"] = runs
+        seen[rid] = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
         old = json.loads(path.read_text()) if path.exists() else None
         if old and {k: v for k, v in old.items() if k != "checked"} == doc:
             print(f"{rid}: no change")
@@ -562,6 +563,12 @@ def main():
         path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
         said = lambda a, what: f"{sum(x['status'] == 'OPEN' for x in a)}/{len(a)} {what} open" if a else f"no {what} report"
         print(f"{rid}: {said(lifts, 'lifts')}, {said(runs, 'runs') if runs != NONE else 'no run list'}, updated {updated}")
+    # When we last read each source: the app shows it beside the resort's own report time.
+    if seen:
+        cpath = OUT / "checked.json"
+        checked = json.loads(cpath.read_text()) if cpath.exists() else {}
+        checked.update(seen)
+        cpath.write_text(json.dumps(dict(sorted(checked.items())), indent=1) + "\n")
     if failed:
         print("failed: " + ", ".join(failed), file=sys.stderr)
     return 1 if failed else 0

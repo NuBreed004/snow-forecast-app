@@ -186,6 +186,7 @@ body.guideview .place,body.guideview .hero,body.homeview .place,body.homeview .h
 .lifts .lv{width:12px;height:12px;border-radius:3px;flex:none;background:var(--mute)}
 .lifts .lv.green{background:#2aa02a}.lifts .lv.blue{background:#2a6fd6}.lifts .lv.red{background:#d62a2a}.lifts .lv.black{background:#111;outline:1px solid #fff4}.lifts .lv.route{background:#f08a00}
 @media (prefers-color-scheme:dark){.lifts .st.OPEN{color:#4cc777}}
+.lifts .shut .st{color:var(--mute)!important;font-weight:500}
 .wleg{display:flex;flex-wrap:wrap;gap:4px 14px;padding:8px 14px 0;font-size:.8125rem;color:var(--mute)}
 .wleg span{display:inline-flex;align-items:center;gap:6px}
 .wleg i{width:16px;height:4px;border-radius:2px;display:inline-block}
@@ -1243,6 +1244,18 @@ async function avaUpdate(){
     `<p><a class="lgo" href="${esc(b.link)}" target="_blank" rel="noopener">Full bulletin</a></p>`;
 }
 
+// "before" or "after" when the resort's lifts are not running now, in the resort's own time; "" while they run.
+// The hours come from the resort's report; with none, 08:00–18:00 (21:00 in Japan, for night skiing).
+function liftHours(d,when){
+  const tz=d.tz||"Europe/Paris",mins=w=>{const [h,m]=w.toLocaleTimeString("en-GB",{timeZone:tz,hour:"2-digit",minute:"2-digit",hour12:false}).split(":");return (+h%24)*60+ +m};
+  const span=[...String(d.station&&d.station.hours||"").matchAll(/(\d{1,2})[:h.](\d{2})\s*[–-]\s*(\d{1,2})[:h.](\d{2})/g)];
+  const from=span.length?Math.min(...span.map(m=>m[1]*60+ +m[2])):480,to=span.length?Math.max(...span.map(m=>m[3]*60+ +m[4])):(/^Asia\/Tokyo/.test(tz)?1260:1080);
+  const now=new Date(),n=mins(now),dayOf=w=>w.toLocaleDateString("sv",{timeZone:tz});
+  if(n>=to)return "after";
+  // Before opening, a report made this morning is the day's plan: show it as it is.
+  if(n<from)return when&&dayOf(when)===dayOf(now)?"":"before";
+  return "";
+}
 async function liftsUpdate(){
   const p=place,box=$("lifts"),id=++liftReq,live=LIVE[p.n];
   box.hidden=/^Point /.test(p.n);
@@ -1252,13 +1265,14 @@ async function liftsUpdate(){
     $("lsub").textContent=url?"Not shown here · open the resort's page":"No lift status for this resort";
     $("lbody").innerHTML=`<p class="lmeta">${NOLIVE_WHY[NOLIVE[p.n]||"later"]}</p>`+
       (url?`<p><a class="lgo" href="${esc(url)}" target="_blank" rel="noopener">Lifts and runs on the resort's site</a></p>`:`<p class="lmeta">Check with the resort before you go.</p>`);
-    liftReq++;return;
+    $("lbody").classList.remove("shut");liftReq++;return;
   }
   $("lsub").textContent="Loading what is open…";$("lbody").innerHTML="";
   let d;
   try{
-    const r=await fetch(`status/${live}.json?t=${Math.floor(Date.now()/300000)}`,{cache:"no-cache"});
-    if(!r.ok)throw new Error("HTTP "+r.status);d=await r.json();
+    const t=Math.floor(Date.now()/300000),[r,c]=await Promise.all([`status/${live}.json?t=${t}`,`status/checked.json?t=${t}`].map(u=>fetch(u,{cache:"no-cache"}).catch(()=>null)));
+    if(!r||!r.ok)throw new Error("HTTP "+(r&&r.status));d=await r.json();
+    d.lastRead=c&&c.ok?(await c.json().catch(()=>({})))[live]:null;
   }catch(e){if(id===liftReq)$("lsub").textContent="Lift status unavailable right now";return}
   if(id!==liftReq)return;
   // "runs" missing: this source never lists runs. null: the resort withholds them right now.
@@ -1267,15 +1281,20 @@ async function liftsUpdate(){
   const own=!!d.updated,when=d.updated?new Date(d.updated):d.checked?new Date(d.checked):null;
   const age=when?(Date.now()-when)/36e5:Infinity,old=own&&age>30;
   const hhmm=x=>x.toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});
-  const said=!when?"":todayStr()===when.toLocaleDateString("sv")?`today ${hhmm(when)}`:when.toLocaleDateString("en-GB",{day:"numeric",month:"short"})+" "+hhmm(when);
+  const day=w=>todayStr()===w.toLocaleDateString("sv")?`today ${hhmm(w)}`:w.toLocaleDateString("en-GB",{day:"numeric",month:"short"})+" "+hhmm(w);
+  const said=when?day(when):"",read=d.lastRead?new Date(d.lastRead):null;
+  const shut=!old&&liftHours(d,when);  // outside the resort's lift hours: the list is the last report, not what runs now
   $("lsub").innerHTML=old?`<span>Last report ${esc(said||"unknown")}</span>`
+    :shut?`<span>${shut==="before"?"Not open yet":"Closed for the day"}</span><span>last report ${esc(said||"unknown")}</span>`
     :`<span>${d.station&&!d.station.open?"Resort closed · ":""}${d.lifts?`${open(lifts)}/${lifts.length} lifts open`:"Lifts not reported"}</span>${hasRuns?`<span>${d.runs?`${open(runs)}/${runs.length} runs open`:"Runs not reported"}</span>`:""}`;
   const sectors=[...new Set([...lifts,...runs].map(x=>x.sector||""))];
   const byOpen=(a,b)=>(b.status==="OPEN")-(a.status==="OPEN");
   const st=x=>`<span class="st ${esc(x.status)}">${LSTAT[x.status]||esc(x.status)}</span>`;
-  const lift=x=>`<li class="${x.status==="OPEN"?"":"off"}"><span class="nm">${esc(x.name)} ${x.kind&&x.kind!=="Lift"?`<small>${esc(x.kind)}</small>`:""}</span>${x.status==="OPEN"&&x.wait!=null?`<small>${x.wait} min wait</small>`:""}${st(x)}</li>`;
-  const run=x=>`<li class="${x.status==="OPEN"?"":"off"}"><span class="lv ${esc(x.level||"")}" title="${esc(x.level||"")}" aria-label="${esc(x.level||"")} run"></span><span class="nm">${esc(x.name)}</span>${st(x)}</li>`;
-  $("lbody").innerHTML=`<p class="lmeta${old?" old":""}">${d.station?`Resort ${d.station.open?"open":"closed"}${d.station.hours?(/[a-z]/i.test(d.station.hours)?` (${esc(d.station.hours)})`:" "+esc(d.station.hours)):""} · `:""}${own?`Reported by ${esc(d.operator)} ${esc(said)}`:`${esc(d.operator)} · status since ${esc(said)}`}${old?" — no newer report, check before you go":""} · <a href="${esc(d.source)}" target="_blank" rel="noopener">Source</a></p>`+
+  const lift=x=>`<li class="${x.status==="OPEN"&&!shut?"":"off"}"><span class="nm">${esc(x.name)} ${x.kind&&x.kind!=="Lift"?`<small>${esc(x.kind)}</small>`:""}</span>${x.status==="OPEN"&&!shut&&x.wait!=null?`<small>${x.wait} min wait</small>`:""}${st(x)}</li>`;
+  const run=x=>`<li class="${x.status==="OPEN"&&!shut?"":"off"}"><span class="lv ${esc(x.level||"")}" title="${esc(x.level||"")}" aria-label="${esc(x.level||"")} run"></span><span class="nm">${esc(x.name)}</span>${st(x)}</li>`;
+  $("lbody").classList.toggle("shut",!!shut);
+  $("lbody").innerHTML=`<p class="lmeta${old?" old":""}">${d.station?`Resort ${d.station.open?"open":"closed"}${d.station.hours?(/[a-z]/i.test(d.station.hours)?` (${esc(d.station.hours)})`:" "+esc(d.station.hours)):""} · `:""}${own?`Reported by ${esc(d.operator)} ${esc(said)}`:`${esc(d.operator)} · status since ${esc(said)}`}${read&&own?` · checked ${esc(day(read))}`:""}${old?" — no newer report, check before you go":""} · <a href="${esc(d.source)}" target="_blank" rel="noopener">Source</a></p>`+
+    (shut?`<p class="lmeta old">${shut==="before"?"The lifts are not open yet.":"The lifts are closed for the day."} Below is the last report, ${esc(said)}.</p>`:"")+
     (d.lifts?"":`<p class="lmeta old">The resort is not reporting its lifts right now.</p>`)+(d.runs||!hasRuns?"":`<p class="lmeta old">The resort is not reporting its runs right now.</p>`)+
     sectors.map(s=>{const L=lifts.filter(x=>(x.sector||"")===s).sort(byOpen),R=runs.filter(x=>(x.sector||"")===s).sort(byOpen);
       return `${sectors.length>1?`<h3 class="sec">${esc(s)}</h3>`:""}${L.length?`<h3>Lifts <small>${open(L)} of ${L.length} open</small></h3><ul>${L.map(lift).join("")}</ul>`:""}${R.length?`<h3>Runs <small>${open(R)} of ${R.length} open</small></h3><ul>${R.map(run).join("")}</ul>`:""}`}).join("");

@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-20T16:40:00+01:00",
+ "updated": "2026-12-20T20:05:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -12,31 +12,31 @@
    "name": "Campbielh",
    "sector": "Remontees Mecaniques",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tapis école",
    "sector": "Remontees Mecaniques",
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Engaly",
    "sector": "Remontees Mecaniques",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pic de Piau",
    "sector": "Remontees Mecaniques",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Mouscades",
    "sector": "Remontees Mecaniques",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Lac",
@@ -48,51 +48,52 @@
    "name": "Telecorde Mouscades",
    "sector": "Remontees Mecaniques",
    "kind": "Rope tow",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Marmottes 1",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Marmottes 2",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   }
  ],
+ "tz": "Europe/Paris",
  "runs": [
   {
    "name": "Ecole",
    "sector": "Pistes",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Edelweiss",
    "sector": "Pistes",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Isards",
    "sector": "Pistes",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Marmottes",
    "sector": "Pistes",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "ESF",
    "sector": "Pistes",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "3 Ruisseaux",
@@ -104,13 +105,13 @@
    "name": "Badet",
    "sector": "Pistes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Boulevard Skieurs",
    "sector": "Pistes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Canyon",
@@ -128,19 +129,19 @@
    "name": "Col",
    "sector": "Pistes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Combe du Piau",
    "sector": "Pistes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Combe Engaly",
    "sector": "Pistes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Fontaine",
@@ -158,19 +159,19 @@
    "name": "Grande Bleue Haut",
    "sector": "Pistes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Grives",
    "sector": "Pistes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Laquette",
    "sector": "Pistes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Liaison Cantoural",
@@ -206,7 +207,7 @@
    "name": "Crêtes",
    "sector": "Pistes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Arnica",
@@ -224,7 +225,7 @@
    "name": "Coume Longue",
    "sector": "Pistes",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Kamikaze",
@@ -308,8 +309,8 @@
    "name": "La Vidoni",
    "sector": "Pistes",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-20T16:50:12+00:00"
+ "checked": "2026-12-20T20:13:05+00:00"
 }
