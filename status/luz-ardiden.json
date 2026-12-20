@@ -1,0 +1,243 @@
+{
+ "resort": "Luz Ardiden",
+ "operator": "N'PY",
+ "source": "https://www.n-py.com/fr/luz-ardiden/infos-neige",
+ "updated": "2026-12-20T15:25:00+01:00",
+ "station": {
+  "open": true,
+  "hours": "09:00–17:00"
+ },
+ "lifts": [
+  {
+   "name": "Pourtère",
+   "sector": "Espace Freestyle",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Aulian Express",
+   "sector": "Secteur AULIAN EXPRESS",
+   "kind": "Detachable chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Bederet Express",
+   "sector": "Secteur BEDERET EXPRESS",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Caperette",
+   "sector": "Secteur CAPERETTE",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cloze",
+   "sector": "Secteur CLOZE",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bambi",
+   "sector": "Secteur DEBUTANT",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Source",
+   "sector": "Secteur DEBUTANT",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Baby",
+   "sector": "Secteur DEBUTANT",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Turon",
+   "sector": "Secteur DEBUTANT",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "runs": [
+  {
+   "name": "Belle Bleue",
+   "sector": "Secteur AULIAN EXPRESS",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chardons Bleus",
+   "sector": "Secteur AULIAN EXPRESS",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "NPY Moov Source",
+   "sector": "Secteur AULIAN EXPRESS",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Picot",
+   "sector": "Secteur AULIAN EXPRESS",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Source",
+   "sector": "Secteur AULIAN EXPRESS",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Banila 2",
+   "sector": "Secteur AULIAN EXPRESS",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bruyères",
+   "sector": "Secteur AULIAN EXPRESS",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Château d'eau",
+   "sector": "Secteur AULIAN EXPRESS",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Combe",
+   "sector": "Secteur AULIAN EXPRESS",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crêtes",
+   "sector": "Secteur AULIAN EXPRESS",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lisey",
+   "sector": "Secteur AULIAN EXPRESS",
+   "level": "red",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Bergères",
+   "sector": "Secteur BEDERET EXPRESS",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mur du Gay",
+   "sector": "Secteur BEDERET EXPRESS",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Myrtilles",
+   "sector": "Secteur BEDERET EXPRESS",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Aulheres",
+   "sector": "Secteur BEDERET EXPRESS",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Banila 1",
+   "sector": "Secteur BEDERET EXPRESS",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Riou",
+   "sector": "Secteur BEDERET EXPRESS",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Toy",
+   "sector": "Secteur BEDERET EXPRESS",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Badette",
+   "sector": "Secteur CAPERETTE",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lagopèdes",
+   "sector": "Secteur CAPERETTE",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Marmottes",
+   "sector": "Secteur CAPERETTE",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vallons",
+   "sector": "Secteur CAPERETTE",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Aulian",
+   "sector": "Secteur CAPERETTE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pique",
+   "sector": "Secteur CAPERETTE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cîmes",
+   "sector": "Secteur CLOZE",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Perdrix",
+   "sector": "Secteur CLOZE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Baby",
+   "sector": "Secteur DEBUTANT",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Oursons",
+   "sector": "Secteur DEBUTANT",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Turon",
+   "sector": "Secteur DEBUTANT",
+   "level": "green",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-20T15:30:24+00:00"
+}

@@ -1,0 +1,405 @@
+{
+ "resort": "Peyragudes",
+ "operator": "N'PY",
+ "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
+ "updated": "2026-12-20T15:25:00+01:00",
+ "station": {
+  "open": true,
+  "hours": "09:00–17:30"
+ },
+ "lifts": [
+  {
+   "name": "Cap de Pales.",
+   "sector": "Agudes Bas",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Flamme",
+   "sector": "Agudes Bas",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lac",
+   "sector": "Agudes Bas",
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Barbioules Ad 1",
+   "sector": "Agudes Bas",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Soulas",
+   "sector": "Agudes Bas",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Barbioules Enf 1",
+   "sector": "Agudes Bas",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Privilege",
+   "sector": "Cimes",
+   "kind": "Detachable chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Cimes",
+   "sector": "Cimes",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Teleski Snowpark des Aigles",
+   "sector": "Nouvelles Glisses",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skyvall",
+   "sector": "Peyresourde Bas",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Serias.",
+   "sector": "Peyresourde Bas",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cabanou",
+   "sector": "Peyresourde Bas",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Carrousel.",
+   "sector": "Peyresourde Bas",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Plateau",
+   "sector": "Peyresourde Bas",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Aladin",
+   "sector": "Peyresourde Bas",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blanche Neige.",
+   "sector": "Peyresourde Bas",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Serre Doumenge",
+   "sector": "Serre Doumenge",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Boum",
+   "sector": "Serre Doumenge",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "des 1000",
+   "sector": "Serre Doumenge",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  }
+ ],
+ "runs": [
+  {
+   "name": "Barbioules Adultes",
+   "sector": "Agudes Bas",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Barbioules Enfants",
+   "sector": "Agudes Bas",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Col",
+   "sector": "Agudes Bas",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Combe de la Flamme",
+   "sector": "Agudes Bas",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L'Alouette",
+   "sector": "Agudes Bas",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Perdrix",
+   "sector": "Agudes Bas",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Val des Agudes",
+   "sector": "Agudes Bas",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cap de Pales",
+   "sector": "Agudes Bas",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Traverse Rouge",
+   "sector": "Agudes Bas",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Aigles",
+   "sector": "Cimes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Aiglons",
+   "sector": "Cimes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Belvedere",
+   "sector": "Cimes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Descente",
+   "sector": "Cimes",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lumieres",
+   "sector": "Cimes",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eperviers",
+   "sector": "Cimes",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Faucon Haut",
+   "sector": "Cimes",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blanche Neige",
+   "sector": "Peyresourde Bas",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Carrousel",
+   "sector": "Peyresourde Bas",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grande Traverse",
+   "sector": "Peyresourde Bas",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grande Traverse Haut",
+   "sector": "Peyresourde Bas",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "007",
+   "sector": "Peyresourde Bas",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Circuit Palombes",
+   "sector": "Peyresourde Bas",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Col de la Flamme",
+   "sector": "Peyresourde Bas",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Combe de Magneras",
+   "sector": "Peyresourde Bas",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Privilège",
+   "sector": "Peyresourde Bas",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Retour Privilège",
+   "sector": "Peyresourde Bas",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Traverse Vive",
+   "sector": "Peyresourde Bas",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Faucon Bas",
+   "sector": "Peyresourde Bas",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stade de Slalom",
+   "sector": "Peyresourde Bas",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Val des Lumieres",
+   "sector": "Peyresourde Bas",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Solene",
+   "sector": "Peyresourde Bas",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Courbes Serre Doum",
+   "sector": "Serre Doumenge",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crete de Boum",
+   "sector": "Serre Doumenge",
+   "level": "blue",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Gourgs Blancs",
+   "sector": "Serre Doumenge",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Cabane",
+   "sector": "Serre Doumenge",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sources",
+   "sector": "Serre Doumenge",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Traverse Isards",
+   "sector": "Serre Doumenge",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ardoisiere",
+   "sector": "Serre Doumenge",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Estives",
+   "sector": "Serre Doumenge",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Marmottes",
+   "sector": "Serre Doumenge",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Prat",
+   "sector": "Serre Doumenge",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Traverse des Estives",
+   "sector": "Serre Doumenge",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cap de Hittes",
+   "sector": "Serre Doumenge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pene Nere",
+   "sector": "Serre Doumenge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Val de Montsegu 1",
+   "sector": "Serre Doumenge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vallee Blanche",
+   "sector": "Vallee Blanche",
+   "level": "red",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-20T15:29:46+00:00"
+}

@@ -593,10 +593,10 @@ const RESORTS=[
   {n:"Isola 2000",r:"French Alps",lat:44.1872,lon:7.1561,bot:1800,top:2610,cam:"https://www.skiresort.com/en/ski-resort/isola-2000/webcams/"},
   // French Pyrenees
   {n:"La Pierre Saint-Martin",r:"French Pyrenees",lat:42.9800,lon:-0.7500,bot:1500,top:2200},
-  {n:"Gourette",r:"French Pyrenees",lat:42.9580,lon:-0.3330,bot:1350,top:2400,live:"gourette",cam:"https://www.skiresort.com/en/ski-resort/gourette-eaux-bonnes/webcams/"},
-  {n:"Cauterets",r:"French Pyrenees",lat:42.8690,lon:-0.1310,bot:1730,top:2415,live:"cauterets",cam:"https://www.skiresort.com/en/ski-resort/le-lys-cauterets/webcams/"},
+  {n:"Gourette",r:"French Pyrenees",lat:42.9580,lon:-0.3330,bot:1350,top:2400,cam:"https://www.skiresort.com/en/ski-resort/gourette-eaux-bonnes/webcams/"},
+  {n:"Cauterets",r:"French Pyrenees",lat:42.8690,lon:-0.1310,bot:1730,top:2415,cam:"https://www.skiresort.com/en/ski-resort/le-lys-cauterets/webcams/"},
   {n:"Luz Ardiden",r:"French Pyrenees",lat:42.8780,lon:-0.0800,bot:1680,top:2500,cam:"https://www.skiresort.com/en/ski-resort/luz-ardiden/webcams/"},
-  {n:"Grand Tourmalet (La Mongie)",r:"French Pyrenees",lat:42.9097,lon:0.1817,bot:1400,top:2500,live:"grand-tourmalet",cam:"https://www.skiresort.com/en/ski-resort/grand-tourmalet-pic-du-midi-la-mongie-bareges/webcams/"},
+  {n:"Grand Tourmalet (La Mongie)",r:"French Pyrenees",lat:42.9097,lon:0.1817,bot:1400,top:2500,cam:"https://www.skiresort.com/en/ski-resort/grand-tourmalet-pic-du-midi-la-mongie-bareges/webcams/"},
   {n:"Piau-Engaly",r:"French Pyrenees",lat:42.7850,lon:0.1580,bot:1420,top:2600},
   {n:"Saint-Lary-Soulan",r:"French Pyrenees",lat:42.8170,lon:0.3220,bot:1700,top:2515,cam:"https://www.skiresort.com/en/ski-resort/saint-lary-soulan/webcams/"},
   {n:"Peyragudes",r:"French Pyrenees",lat:42.7920,lon:0.4500,bot:1600,top:2400,cam:"https://www.skiresort.com/en/ski-resort/peyragudes/webcams/"},
@@ -1092,15 +1092,17 @@ function whereUpdate(){
 $("where").addEventListener("toggle",()=>{store.wopen=$("where").open;save();whereUpdate()});
 
 // ---------- Lifts and runs: the operator's own status, copied every 20 min into status/<id>.json (tools/lift_status.py) ----------
+// resort name -> status/<id>.json, written by tools/lift_status.py (its SOURCES)
+const LIVE={"Cauterets":"cauterets","Gourette":"gourette","Grand Tourmalet (La Mongie)":"grand-tourmalet","Luz Ardiden":"luz-ardiden","Piau-Engaly":"piau-engaly","Peyragudes":"peyragudes","La Pierre Saint-Martin":"pierre-saint-martin"};
 const LSTAT={OPEN:"Open",CLOSED:"Closed",DELAYED:"Delayed",OUT_OF_PERIOD:"Out of season",IN_PREVISION:"Opening soon"};
 let liftReq=0;
 async function liftsUpdate(){
-  const p=place,box=$("lifts"),id=++liftReq;
-  box.hidden=!p.live;if(!p.live)return;
+  const p=place,box=$("lifts"),id=++liftReq,live=LIVE[p.n];
+  box.hidden=!live;if(!live)return;
   $("lsub").textContent="Loading what is open…";$("lbody").innerHTML="";
   let d;
   try{
-    const r=await fetch(`status/${p.live}.json?t=${Math.floor(Date.now()/300000)}`,{cache:"no-cache"});
+    const r=await fetch(`status/${live}.json?t=${Math.floor(Date.now()/300000)}`,{cache:"no-cache"});
     if(!r.ok)throw new Error("HTTP "+r.status);d=await r.json();
   }catch(e){if(id===liftReq)$("lsub").textContent="Lift status unavailable right now";return}
   if(id!==liftReq)return;

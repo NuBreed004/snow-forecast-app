@@ -1,0 +1,315 @@
+{
+ "resort": "Piau-Engaly",
+ "operator": "N'PY",
+ "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
+ "updated": "2026-12-20T15:25:00+01:00",
+ "station": {
+  "open": true,
+  "hours": "09:00–17:30"
+ },
+ "lifts": [
+  {
+   "name": "Campbielh",
+   "sector": "Remontees mecaniques",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tapis école",
+   "sector": "Remontees mecaniques",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Engaly",
+   "sector": "Remontees mecaniques",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pic de Piau",
+   "sector": "Remontees mecaniques",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mouscades",
+   "sector": "Remontees mecaniques",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lac",
+   "sector": "Remontees mecaniques",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Telecorde Mouscades",
+   "sector": "Remontees mecaniques",
+   "kind": "Rope tow",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Marmottes 1",
+   "sector": "Remontees mecaniques",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Marmottes 2",
+   "sector": "Remontees mecaniques",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  }
+ ],
+ "runs": [
+  {
+   "name": "Ecole",
+   "sector": "Pistes",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Edelweiss",
+   "sector": "Pistes",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Isards",
+   "sector": "Pistes",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Marmottes",
+   "sector": "Pistes",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "ESF",
+   "sector": "Pistes",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 Ruisseaux",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Badet",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Boulevard Skieurs",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Canyon",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chardons",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Col",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Combe du Piau",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Combe Engaly",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fontaine",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grande Bleue Bas",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grande Bleue Haut",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grives",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Laquette",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Liaison Cantoural",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ludette",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lys",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Perce-Neige",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tours",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crêtes",
+   "sector": "Pistes",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Arnica",
+   "sector": "Pistes",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Auroise",
+   "sector": "Pistes",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Coume Longue",
+   "sector": "Pistes",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kamikaze",
+   "sector": "Pistes",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lucifer",
+   "sector": "Pistes",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Parc",
+   "sector": "Pistes",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ramondia",
+   "sector": "Pistes",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rhodos",
+   "sector": "Pistes",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sarrous",
+   "sector": "Pistes",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mephisto",
+   "sector": "Pistes",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Myrtilles",
+   "sector": "Pistes",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Perdreaux",
+   "sector": "Pistes",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piau",
+   "sector": "Pistes",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Samba",
+   "sector": "Pistes",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Soulecou",
+   "sector": "Pistes",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tetras",
+   "sector": "Pistes",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Vidoni",
+   "sector": "Pistes",
+   "level": "green",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-20T15:30:29+00:00"
+}
