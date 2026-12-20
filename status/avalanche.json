@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T19:54:56+00:00",
+ "checked": "2026-12-20T23:21:20+00:00",
  "resorts": {
   "Chamonix": {
    "level": 3,
@@ -1176,7 +1176,7 @@
     },
     {
      "name": "Treeline",
-     "level": 2
+     "level": 3
     },
     {
      "name": "Below Treeline",
@@ -1185,31 +1185,31 @@
    ],
    "problems": [
     {
-     "type": "windslab"
+     "type": "persistentslab"
     },
     {
-     "type": "persistentslab"
+     "type": "windslab"
     }
    ],
-   "published": "2026-12-19T23:00:00Z",
-   "from": "2026-12-19T23:00:00Z",
-   "until": "2026-12-20T23:00:00Z",
+   "published": "2026-12-20T23:00:00.000Z",
+   "from": "2026-12-20T23:00:00.000Z",
+   "until": "2026-12-21T23:00:00.000Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/25dc4dc0-95e3-4794-9728-03295beb1d20_6832021ccd53924459d6723ac8ec1fb45577deff7f5fef50b2c8ebd0b66e671d",
+   "link": "https://avalanche.ca/forecasts/44f70c68-a515-43fe-a9fa-c41cc044f168_6832021ccd53924459d6723ac8ec1fb45577deff7f5fef50b2c8ebd0b66e671d",
    "kind": "forecast",
    "region": null
   },
   "Niseko": {
-   "level": 3,
+   "level": 2,
    "ratings": [],
    "bands": [
     {
      "name": "Alpine",
-     "level": 3
+     "level": 2
     },
     {
      "name": "Treeline",
-     "level": 3
+     "level": 2
     },
     {
      "name": "Below treeline",
@@ -1217,11 +1217,11 @@
     }
    ],
    "problems": [],
-   "published": "2026-12-20T06:00:00+09:00",
-   "from": "2026-12-20T06:00:00+09:00",
-   "until": "2026-12-21T06:00:00+09:00",
+   "published": "2026-12-21T07:00:00+09:00",
+   "from": "2026-12-21T07:00:00+09:00",
+   "until": "2026-12-22T07:00:00+09:00",
    "provider": "Japan Avalanche Network",
-   "link": "https://data.nadare.jp/avalanche_informations/11498",
+   "link": "https://data.nadare.jp/avalanche_informations/11530",
    "kind": "current",
    "region": null
   },
