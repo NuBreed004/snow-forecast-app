@@ -1099,11 +1099,26 @@ const LIVE={"Cauterets":"cauterets","Gourette":"gourette","Grand Tourmalet (La M
   "Courchevel":"courchevel","Méribel":"meribel","Les Menuires":"les-menuires","Val Thorens":"val-thorens","Montgenèvre":"montgenevre",
   "Gudauri":"gudauri","Bakuriani":"bakuriani","Goderdzi":"goderdzi","Hatsvali (Mestia)":"hatsvali","Tetnuldi":"tetnuldi",
   "Flachau":"flachau","Krvavec":"krvavec","Zermatt":"zermatt","St. Anton am Arlberg":"st-anton","Hakuba (Happo-one)":"hakuba-happo","Niseko":"niseko"};
+// Resorts with no lift status, and why. Anything not listed here or in LIVE: "not connected yet".
+const NOLIVE_WHY={
+  app:"The resort publishes its lift status only through a live widget that needs its own login, so this app cannot read it.",
+  robots:"The resort's site does not allow automated reading of its lift status.",
+  blocked:"The resort's site blocks automated reading.",
+  none:"No official source publishes it in one place.",
+  later:"Not connected yet: the resort's page could not be read reliably from here."};
+const NOLIVE={"Serre Chevalier":"app","Vars":"app","Les Gets":"app","Morzine":"app","Avoriaz":"app","Superbagnères":"app",
+  "Alpe d'Huez":"robots","Les Deux Alpes":"robots","Baqueira Beret":"robots","Sierra Nevada (Spain)":"robots",
+  "Rosa Khutor":"blocked","Whistler Blackcomb":"blocked","Sheregesh":"none"};
 const LSTAT={OPEN:"Open",CLOSED:"Closed",HOLD:"On hold",DELAYED:"Delayed",OUT_OF_PERIOD:"Out of season",IN_PREVISION:"Opening soon",UNKNOWN:"No report"};
 let liftReq=0;
 async function liftsUpdate(){
   const p=place,box=$("lifts"),id=++liftReq,live=LIVE[p.n];
-  box.hidden=!live;if(!live)return;
+  box.hidden=/^Point /.test(p.n);
+  if(!live){
+    $("lsub").textContent="No lift status for this resort";
+    $("lbody").innerHTML=`<p class="lmeta">${NOLIVE_WHY[NOLIVE[p.n]||"later"]} Check the resort's own site before you go.</p>`;
+    liftReq++;return;
+  }
   $("lsub").textContent="Loading what is open…";$("lbody").innerHTML="";
   let d;
   try{
