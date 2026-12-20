@@ -40,6 +40,8 @@ Fresh snow is what falls at mid-mountain from noon the day before to noon on the
 | Sunny | cloud cover under 40% |
 | Average | anything else |
 
+All outside data sources, what each is used for and its terms are listed in [SOURCES.md](SOURCES.md).
+
 ## Run
 
 Open `index.html` in a browser, or serve the folder:
