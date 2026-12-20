@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-20T16:52:00+01:00",
+ "updated": "2026-12-20T16:55:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -179,7 +179,7 @@
    "name": "Bois",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Place des Neiges",
@@ -245,7 +245,7 @@
    "name": "Chenaillet",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Citadelle",
@@ -275,7 +275,7 @@
    "name": "Reservoir",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Querelay",
@@ -293,7 +293,7 @@
    "name": "Sources",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Doire",
@@ -434,5 +434,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-20T15:50:58+00:00"
+ "checked": "2026-12-20T15:55:25+00:00"
 }

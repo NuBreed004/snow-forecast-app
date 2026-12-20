@@ -2,7 +2,7 @@
  "resort": "Gourette",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/gourette/infos-neige",
- "updated": "2026-12-20T15:40:00+01:00",
+ "updated": "2026-12-20T15:45:00+01:00",
  "station": {
   "open": true,
   "hours": "Ley 08:00–18:00 · Station 09:00–17:30"
@@ -31,6 +31,12 @@
    "sector": "Plateau Débutant Bézou",
    "kind": "Chairlift",
    "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Lievre",
+   "sector": "Plateau Débutant Bézou",
+   "kind": "Magic carpet",
+   "status": "OPEN"
   },
   {
    "name": "Tétras",
@@ -71,5 +77,5 @@
    "status": "OUT_OF_PERIOD"
   }
  ],
- "checked": "2026-12-20T15:50:58+00:00"
+ "checked": "2026-12-20T15:55:25+00:00"
 }

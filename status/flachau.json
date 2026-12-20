@@ -270,6 +270,12 @@
    "kind": "Lift"
   },
   {
+   "name": "35b Übungslift Obergassalm",
+   "sector": "St. Johann",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
    "name": "Tellerlift Kreistenalm",
    "sector": "St. Johann",
    "status": "OPEN",
@@ -283,12 +289,6 @@
   },
   {
    "name": "32 Stegbachlift",
-   "sector": "St. Johann",
-   "status": "CLOSED",
-   "kind": "Lift"
-  },
-  {
-   "name": "35b Übungslift Obergassalm",
    "sector": "St. Johann",
    "status": "CLOSED",
    "kind": "Lift"
@@ -788,6 +788,12 @@
    "level": "blue"
   },
   {
+   "name": "35b Übungshang Obergass",
+   "sector": "St. Johann",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
    "name": "36 Talabfahrt Alpendorf",
    "sector": "St. Johann",
    "status": "OPEN",
@@ -816,12 +822,6 @@
    "sector": "St. Johann",
    "status": "OPEN",
    "level": null
-  },
-  {
-   "name": "35b Übungshang Obergass",
-   "sector": "St. Johann",
-   "status": "CLOSED",
-   "level": "blue"
   },
   {
    "name": "31 Hirschkogel",
@@ -1346,5 +1346,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-20T15:50:58+00:00"
+ "checked": "2026-12-20T15:55:25+00:00"
 }
