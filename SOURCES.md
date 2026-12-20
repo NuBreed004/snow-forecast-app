@@ -103,7 +103,7 @@ Resorts without embedded cameras open a webcam page on skiresort.com (OnTheSnow 
 
 ## 6. Piste map link
 
-The "Official piste map" link in the piste-map panel is built from the resort's skiresort.com page (`<page>/trail-map/`). It is a skiresort.com page, not the resort's own map, so the label does not match what it opens.
+The "Piste map on skiresort.com" link in the piste-map panel is built from the resort's skiresort.com page (`<page>/trail-map/`). It is a link only, labelled with the site it opens.
 
 ## 7. Mountain guide photos
 
