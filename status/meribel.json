@@ -86,7 +86,7 @@
   {
    "name": "Côtes",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -158,13 +158,13 @@
   {
    "name": "Olympe 1",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
    "name": "Olympe 2",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -206,7 +206,7 @@
   {
    "name": "Rhodos",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -256,7 +256,7 @@
   {
    "name": "Aigle",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -274,19 +274,19 @@
   {
    "name": "Biche",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Blaireau",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Blanchot",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -304,7 +304,7 @@
   {
    "name": "Bourbon",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -340,7 +340,7 @@
   {
    "name": "Chamois - 1",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -352,13 +352,13 @@
   {
    "name": "Chardonneret Bleue",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Chardonneret Rouge",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -370,13 +370,13 @@
   {
    "name": "Choucas",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Combe Tougnète",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -394,7 +394,7 @@
   {
    "name": "Coqs",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -406,7 +406,7 @@
   {
    "name": "Crêtes",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -424,67 +424,67 @@
   {
    "name": "Doron",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Ecureuil",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "Escargot",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Eterlou",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Face",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "Faon",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Forêt",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Fouine",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Funny Run - Bump'N'Jump",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Geai",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Gelinotte",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -496,7 +496,7 @@
   {
    "name": "Grive",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -508,7 +508,7 @@
   {
    "name": "Hulotte",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -544,19 +544,19 @@
   {
    "name": "Lapin",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Little Himalaya",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Lièvre",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -574,13 +574,13 @@
   {
    "name": "Martre",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Mauduit - 1",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -604,7 +604,7 @@
   {
    "name": "Mûres Rouges",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -616,43 +616,43 @@
   {
    "name": "Ours",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Ourson",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Perdrix",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Pic Bleu",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Piste Des Animaux",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Piste Des Inuits",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Pouillard",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -664,31 +664,31 @@
   {
    "name": "Renard",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Renardeau",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Rhodos",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Roc De Fer",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Rossignol",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -700,13 +700,13 @@
   {
    "name": "Sapins",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Sittelle",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -772,7 +772,7 @@
   {
    "name": "Tara",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -784,7 +784,7 @@
   {
    "name": "Truite",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -802,9 +802,9 @@
   {
    "name": "Yéti Park",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   }
  ],
- "checked": "2026-12-20T15:50:58+00:00"
+ "checked": "2026-12-20T16:50:12+00:00"
 }

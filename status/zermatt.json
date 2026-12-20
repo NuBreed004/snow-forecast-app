@@ -2,14 +2,14 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-20T16:55:00+01:00",
+ "updated": "2026-12-20T17:50:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Zermatt - Furi (Matterhorn-Express)",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Furi - Schwarzsee",
@@ -224,13 +224,13 @@
  ],
  "runs": [
   {
-   "name": "50 Blatten",
+   "name": "85.2 Matterhorn Glacier Paradise",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
-   "name": "85.2 Matterhorn Glacier Paradise",
+   "name": "50 Blatten",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
    "status": "CLOSED"
@@ -416,12 +416,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "42 Schweigmatten",
-   "sector": "Gornergrat",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "26 Grünsee",
    "sector": "Gornergrat",
    "level": "red",
@@ -453,6 +447,12 @@
   },
   {
    "name": "41 Landtunnel",
+   "sector": "Gornergrat",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "42 Schweigmatten",
    "sector": "Gornergrat",
    "level": "red",
    "status": "CLOSED"
@@ -782,5 +782,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-20T15:55:25+00:00"
+ "checked": "2026-12-20T16:50:12+00:00"
 }

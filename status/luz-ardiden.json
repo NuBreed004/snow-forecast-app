@@ -2,7 +2,7 @@
  "resort": "Luz Ardiden",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/luz-ardiden/infos-neige",
- "updated": "2026-12-20T15:45:00+01:00",
+ "updated": "2026-12-20T16:40:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -18,7 +18,7 @@
    "name": "Aulian Express",
    "sector": "Secteur AULIAN EXPRESS",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Bederet Express",
@@ -86,7 +86,7 @@
    "name": "Picot",
    "sector": "Secteur AULIAN EXPRESS",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Source",
@@ -128,7 +128,7 @@
    "name": "Lisey",
    "sector": "Secteur AULIAN EXPRESS",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Bergères",
@@ -230,7 +230,7 @@
    "name": "Oursons",
    "sector": "Secteur DEBUTANT",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Turon",
@@ -239,5 +239,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-20T15:55:25+00:00"
+ "checked": "2026-12-20T16:50:12+00:00"
 }

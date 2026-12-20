@@ -2,68 +2,68 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-20T16:55:00+01:00",
+ "updated": "2026-12-20T17:50:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "TK Col",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TSF4 Brousset",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TSD4 Gondrans",
    "sector": "Montgenèvre",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TSF4 Prarial",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TSF4 Montquitaine",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TK Durance",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TK Querelay",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TSF4 Crete",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TSF4 Tremplin",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TSF4 Observatoire",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TSF2 Rocher Rouge",
@@ -75,37 +75,37 @@
    "name": "TK Alpet",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tmx Serre Thibaud",
    "sector": "Montgenèvre",
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TK Alp",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TC10 Rocher de l Aigle",
    "sector": "Montgenèvre",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TK Clot",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TSF4 Col Boeuf",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TK Obelisque",
@@ -117,25 +117,25 @@
    "name": "Tp la Butte",
    "sector": "Montgenèvre",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tmx Chalmettes",
    "sector": "Montgenèvre",
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TC10 Chalvet",
    "sector": "Montgenèvre",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TC10 Fourneous",
    "sector": "Montgenèvre",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   }
  ],
  "runs": [
@@ -143,13 +143,13 @@
    "name": "Le Lac",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "La Durance",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Obelisque",
@@ -161,25 +161,25 @@
    "name": "La Crete",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Suffin",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sagnes",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Bois",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Place des Neiges",
@@ -191,19 +191,19 @@
    "name": "Les Melezes",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Col",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sentier",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Ch. du Rocher Rouge",
@@ -215,43 +215,43 @@
    "name": "Poussins",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pre Chare",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pharo bleue",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Traversee",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Vallon",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Chenaillet",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Citadelle",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Baisses",
@@ -269,19 +269,19 @@
    "name": "Alpet",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Reservoir",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Querelay",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pharo rouge",
@@ -293,7 +293,7 @@
    "name": "Sources",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Doire",
@@ -305,13 +305,13 @@
    "name": "Jauffret",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Chauvet rouge (réservée compétition)",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Marmottes",
@@ -323,25 +323,25 @@
    "name": "Envers",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Chamois",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Combe du Loup",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Office",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Barral",
@@ -365,25 +365,25 @@
    "name": "Mandarine",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pres",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Soureou",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "3 Fourneous",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tremplin",
@@ -395,19 +395,19 @@
    "name": "Rhodos",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Observatoire",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Chauvet noire (réservée compétition)",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Trois Scies",
@@ -434,5 +434,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-20T15:55:25+00:00"
+ "checked": "2026-12-20T16:50:12+00:00"
 }

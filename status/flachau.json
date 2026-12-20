@@ -788,12 +788,6 @@
    "level": "blue"
   },
   {
-   "name": "35b Übungshang Obergass",
-   "sector": "St. Johann",
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
    "name": "36 Talabfahrt Alpendorf",
    "sector": "St. Johann",
    "status": "OPEN",
@@ -822,6 +816,12 @@
    "sector": "St. Johann",
    "status": "OPEN",
    "level": null
+  },
+  {
+   "name": "35b Übungshang Obergass",
+   "sector": "St. Johann",
+   "status": "CLOSED",
+   "level": "blue"
   },
   {
    "name": "31 Hirschkogel",
@@ -1346,5 +1346,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-20T15:55:25+00:00"
+ "checked": "2026-12-20T16:50:12+00:00"
 }

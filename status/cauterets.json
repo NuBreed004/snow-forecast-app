@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2026-12-20T15:50:00+01:00",
+ "updated": "2026-12-20T16:40:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -25,7 +25,7 @@
    "name": "Breche",
    "sector": "Cirque du Lys",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Grand-Barbat",
@@ -43,13 +43,13 @@
    "name": "Baumes",
    "sector": "Cirque du Lys",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Source",
    "sector": "Cirque du Lys",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Big Foot",
@@ -111,7 +111,7 @@
    "name": "Jonction",
    "sector": "Cirque du Lys",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Yéti",
@@ -129,7 +129,7 @@
    "name": "Chardon",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Crêtes",
@@ -171,7 +171,7 @@
    "name": "Ancolie",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Asphodele",
@@ -207,7 +207,7 @@
    "name": "Stade de Slalom",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Combe du Barbat",
@@ -231,7 +231,7 @@
    "name": "Jonction Stade",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Laquet",
@@ -258,5 +258,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-20T15:55:25+00:00"
+ "checked": "2026-12-20T16:50:12+00:00"
 }

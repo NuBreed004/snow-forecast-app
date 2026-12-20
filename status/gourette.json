@@ -2,7 +2,7 @@
  "resort": "Gourette",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/gourette/infos-neige",
- "updated": "2026-12-20T15:45:00+01:00",
+ "updated": "2026-12-20T16:45:00+01:00",
  "station": {
   "open": true,
   "hours": "Ley 08:00–18:00 · Station 09:00–17:30"
@@ -12,37 +12,37 @@
    "name": "Ley",
    "sector": "Acces Station",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Cotch",
    "sector": "Cotch",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Bezou",
    "sector": "Plateau Débutant Bézou",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pitchouns",
    "sector": "Plateau Débutant Bézou",
    "kind": "Chairlift",
-   "status": "OUT_OF_PERIOD"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Lievre",
    "sector": "Plateau Débutant Bézou",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tétras",
    "sector": "Plateau Débutant Bézou",
    "kind": "Magic carpet",
-   "status": "OUT_OF_PERIOD"
+   "status": "IN_PREVISION"
   }
  ],
  "runs": [
@@ -50,32 +50,32 @@
    "name": "Bouy",
    "sector": "Plateau Débutant Bézou",
    "level": "green",
-   "status": "OUT_OF_PERIOD"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Hakuna Matata",
    "sector": "Plateau Débutant Bézou",
    "level": "green",
-   "status": "OUT_OF_PERIOD"
+   "status": "IN_PREVISION"
   },
   {
    "name": "La Cabane",
    "sector": "Plateau Débutant Bézou",
    "level": "green",
-   "status": "OUT_OF_PERIOD"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Les Iris",
    "sector": "Plateau Débutant Bézou",
    "level": "green",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Bleue Pitchouns",
    "sector": "Plateau Débutant Bézou",
    "level": "blue",
-   "status": "OUT_OF_PERIOD"
+   "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-20T15:55:25+00:00"
+ "checked": "2026-12-20T16:50:12+00:00"
 }
