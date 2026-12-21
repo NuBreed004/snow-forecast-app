@@ -2,7 +2,7 @@
  "resort": "Peyragudes",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
- "updated": "2026-12-20T20:05:00+01:00",
+ "updated": "2026-12-21T09:05:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -12,19 +12,19 @@
    "name": "Cap de Pales.",
    "sector": "Agudes Bas",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Flamme",
    "sector": "Agudes Bas",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Lac",
    "sector": "Agudes Bas",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Barbioules Ad 1",
@@ -48,7 +48,7 @@
    "name": "Privilege",
    "sector": "Cimes",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Cimes",
@@ -72,7 +72,7 @@
    "name": "Serias.",
    "sector": "Peyresourde Bas",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Cabanou",
@@ -102,13 +102,13 @@
    "name": "Blanche Neige.",
    "sector": "Peyresourde Bas",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Serre Doumenge",
    "sector": "Serre Doumenge",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Boum",
@@ -135,19 +135,19 @@
    "name": "Barbioules Enfants",
    "sector": "Agudes Bas",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Col",
    "sector": "Agudes Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Combe de la Flamme",
    "sector": "Agudes Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "L'Alouette",
@@ -165,13 +165,13 @@
    "name": "Val des Agudes",
    "sector": "Agudes Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Cap de Pales",
    "sector": "Agudes Bas",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Traverse Rouge",
@@ -183,31 +183,31 @@
    "name": "Aigles",
    "sector": "Cimes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Aiglons",
    "sector": "Cimes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Belvedere",
    "sector": "Cimes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Descente",
    "sector": "Cimes",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Lumieres",
    "sector": "Cimes",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Eperviers",
@@ -225,7 +225,7 @@
    "name": "Blanche Neige",
    "sector": "Peyresourde Bas",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Carrousel",
@@ -261,37 +261,37 @@
    "name": "Col de la Flamme",
    "sector": "Peyresourde Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Combe de Magneras",
    "sector": "Peyresourde Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Privilège",
    "sector": "Peyresourde Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Retour Privilège",
    "sector": "Peyresourde Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Traverse Vive",
    "sector": "Peyresourde Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Faucon Bas",
    "sector": "Peyresourde Bas",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Stade de Slalom",
@@ -321,13 +321,13 @@
    "name": "Crete de Boum",
    "sector": "Serre Doumenge",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Gourgs Blancs",
    "sector": "Serre Doumenge",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "La Cabane",
@@ -345,7 +345,7 @@
    "name": "Traverse Isards",
    "sector": "Serre Doumenge",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Ardoisiere",
@@ -363,7 +363,7 @@
    "name": "Marmottes",
    "sector": "Serre Doumenge",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Prat",
@@ -375,7 +375,7 @@
    "name": "Traverse des Estives",
    "sector": "Serre Doumenge",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Cap de Hittes",
@@ -402,5 +402,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-20T20:13:05+00:00"
+ "checked": "2026-12-21T09:14:47+00:00"
 }

@@ -2,19 +2,19 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-20T20:35:00+01:00",
+ "updated": "2026-12-21T09:58:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Télécabine Village",
    "sector": "Village/Station",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "Téléphérique Pic Lumière",
    "sector": "Village/Station",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Cable car"
   },
   {
@@ -26,13 +26,13 @@
   {
    "name": "Bouleaux",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Ecole",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -68,7 +68,7 @@
   {
    "name": "Baby Merlan",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -104,19 +104,19 @@
   {
    "name": "Lac",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Sabourès",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Tourette",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -134,13 +134,13 @@
   {
    "name": "Soumaye",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Télécabine Espiaube",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -185,19 +185,19 @@
   {
    "name": "Chemin du Garlitz",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Corniche 1",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Corniche 2",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -209,25 +209,25 @@
   {
    "name": "Desman",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Echarpe",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Ecole",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Escalette",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -257,7 +257,7 @@
   {
    "name": "Soum",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -287,7 +287,7 @@
   {
    "name": "Baby Merlans",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -311,7 +311,7 @@
   {
    "name": "Combe Sabourès",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -329,7 +329,7 @@
   {
    "name": "Isard",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -383,7 +383,7 @@
   {
    "name": "Palombes",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -419,7 +419,7 @@
   {
    "name": "Balcon Mouscades 1",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -461,7 +461,7 @@
   {
    "name": "Mirabelle 1",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -503,9 +503,9 @@
   {
    "name": "Tortes",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   }
  ],
- "checked": "2026-12-20T20:13:05+00:00"
+ "checked": "2026-12-21T09:14:47+00:00"
 }

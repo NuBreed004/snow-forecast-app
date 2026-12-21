@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2026-12-20T20:10:00+01:00",
+ "updated": "2026-12-21T09:05:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -112,7 +112,7 @@
    "name": "Jonction",
    "sector": "Cirque du Lys",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Yéti",
@@ -130,7 +130,7 @@
    "name": "Chardon",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Crêtes",
@@ -208,7 +208,7 @@
    "name": "Stade de Slalom",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Combe du Barbat",
@@ -232,7 +232,7 @@
    "name": "Jonction Stade",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Laquet",
@@ -259,5 +259,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-20T20:13:05+00:00"
+ "checked": "2026-12-21T09:14:47+00:00"
 }

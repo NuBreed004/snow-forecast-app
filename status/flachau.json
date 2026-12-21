@@ -366,12 +366,6 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "Gamskogelbahn II",
-   "sector": "Zauchensee",
-   "status": "IN_PREVISION",
-   "kind": "Lift"
-  },
-  {
    "name": "Schwarzwandbahn",
    "sector": "Zauchensee",
    "status": "OPEN",
@@ -391,6 +385,12 @@
   },
   {
    "name": "Gamskogelbahn I",
+   "sector": "Zauchensee",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Gamskogelbahn II",
    "sector": "Zauchensee",
    "status": "OPEN",
    "kind": "Lift"
@@ -789,6 +789,12 @@
    "level": "blue"
   },
   {
+   "name": "35b Übungshang Obergass",
+   "sector": "St. Johann",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
    "name": "36 Talabfahrt Alpendorf",
    "sector": "St. Johann",
    "status": "OPEN",
@@ -817,12 +823,6 @@
    "sector": "St. Johann",
    "status": "OPEN",
    "level": null
-  },
-  {
-   "name": "35b Übungshang Obergass",
-   "sector": "St. Johann",
-   "status": "CLOSED",
-   "level": "blue"
   },
   {
    "name": "31 Hirschkogel",
@@ -981,12 +981,6 @@
    "level": "route"
   },
   {
-   "name": "Black Trail",
-   "sector": "Flachauwinkl-Kleinarl",
-   "status": "OPEN",
-   "level": "route"
-  },
-  {
    "name": "Family Trail",
    "sector": "Flachauwinkl-Kleinarl",
    "status": "OPEN",
@@ -1045,6 +1039,12 @@
    "sector": "Flachauwinkl-Kleinarl",
    "status": "CLOSED",
    "level": "red"
+  },
+  {
+   "name": "Black Trail",
+   "sector": "Flachauwinkl-Kleinarl",
+   "status": "CLOSED",
+   "level": "route"
   },
   {
    "name": "Champion Village Trail",
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-20T20:13:05+00:00"
+ "checked": "2026-12-21T09:14:47+00:00"
 }

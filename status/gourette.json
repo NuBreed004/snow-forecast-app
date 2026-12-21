@@ -2,7 +2,7 @@
  "resort": "Gourette",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/gourette/infos-neige",
- "updated": "2026-12-20T20:10:00+01:00",
+ "updated": "2026-12-21T09:10:00+01:00",
  "station": {
   "open": true,
   "hours": "Ley 08:00–18:00 · Station 09:00–17:30"
@@ -12,43 +12,61 @@
    "name": "Ley",
    "sector": "Acces Station",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Cotch",
    "sector": "Cotch",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Bezou",
    "sector": "Plateau Débutant Bézou",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Pitchouns",
    "sector": "Plateau Débutant Bézou",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lievre",
    "sector": "Plateau Débutant Bézou",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tétras",
    "sector": "Plateau Débutant Bézou",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Paris",
  "runs": [
   {
+   "name": "Les Rhododendrons",
+   "sector": "Cotch",
+   "level": "blue",
+   "status": "IN_PREVISION"
+  },
+  {
    "name": "Bouy",
+   "sector": "Plateau Débutant Bézou",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hakuna Matata",
+   "sector": "Plateau Débutant Bézou",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Balade",
    "sector": "Plateau Débutant Bézou",
    "level": "green",
    "status": "IN_PREVISION"
@@ -57,13 +75,13 @@
    "name": "La Cabane",
    "sector": "Plateau Débutant Bézou",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Iris",
    "sector": "Plateau Débutant Bézou",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Bleue Pitchouns",
@@ -72,5 +90,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-20T20:13:05+00:00"
+ "checked": "2026-12-21T09:14:47+00:00"
 }

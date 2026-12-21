@@ -2,7 +2,7 @@
  "resort": "Grandvalira",
  "operator": "Grandvalira",
  "source": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
- "updated": "2026-12-20T15:40:00+01:00",
+ "updated": "2026-12-21T10:09:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -152,7 +152,7 @@
   {
    "name": "TSD6 Llosada",
    "sector": "El Tarter",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -308,7 +308,7 @@
   {
    "name": "TK Llac del Cubil",
    "sector": "Grau Roig",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -368,7 +368,7 @@
   {
    "name": "TSF4 Llac del Cubil",
    "sector": "Grau Roig",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -647,7 +647,7 @@
   {
    "name": "Riba II",
    "sector": "El Tarter",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -665,13 +665,13 @@
   {
    "name": "Guineu",
    "sector": "El Tarter",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Oreneta",
    "sector": "El Tarter",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -689,7 +689,7 @@
   {
    "name": "Variant Tamarro",
    "sector": "El Tarter",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -803,7 +803,7 @@
   {
    "name": "Bosc fosc",
    "sector": "Soldeu",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -845,7 +845,7 @@
   {
    "name": "Paniquera",
    "sector": "Soldeu",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -923,7 +923,7 @@
   {
    "name": "Torrallardona",
    "sector": "Soldeu",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -1287,5 +1287,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-20T20:13:05+00:00"
+ "checked": "2026-12-21T09:14:47+00:00"
 }
