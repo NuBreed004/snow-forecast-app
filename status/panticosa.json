@@ -1,0 +1,380 @@
+{
+ "resort": "Panticosa",
+ "operator": "Aramón",
+ "source": "https://www.aramon.com/formigal-panticosa/partes/parteNieve",
+ "updated": "2026-12-21T15:16:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Sabocos",
+   "sector": "Sabocos",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Corona de Aragón",
+   "sector": "Sabocos",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Javier Escartín",
+   "sector": "Sabocos",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Ibon de Sabocos",
+   "sector": "Sabocos",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "O'Fonil",
+   "sector": "Sabocos",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Panticosa",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Petrosos",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Fobas",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Mandilar",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Fobas II",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Yanel",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Alimoche",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Telecabina",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Selva Verde",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Chiquitines",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  }
+ ],
+ "tz": "Europe/Madrid",
+ "runs": [
+  {
+   "name": "Cuartalé",
+   "sector": "Sabocos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Faceras",
+   "sector": "Sabocos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Marmotas",
+   "sector": "Sabocos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Martín Belio",
+   "sector": "Sabocos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Napazal",
+   "sector": "Sabocos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "O'fonil",
+   "sector": "Sabocos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Pista del Bolo",
+   "sector": "Sabocos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sabocos",
+   "sector": "Sabocos",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Senderos",
+   "sector": "Sabocos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Ibón",
+   "sector": "Sabocos",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Ripera",
+   "sector": "Sabocos",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Los Asnos",
+   "sector": "Sabocos",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Peña Blanca",
+   "sector": "Sabocos",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Tendeñera",
+   "sector": "Sabocos",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Surferos",
+   "sector": "Sabocos",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Valle de Tena",
+   "sector": "Sabocos",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Argualas",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Chiquitines",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Debutantes",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Debutantes II",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Edelweiss",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Yanel",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Fobas del Pueyo",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Fobas I",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Fobas II",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Funny Track",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Garmo Negro",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Hoz de Jaca",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Los Corzos",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Petrosos",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Estrimal",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Fora O'Maduro",
+   "sector": "Petrosos",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Mandilar",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Mazaranuala",
+   "sector": "Petrosos",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pala del Pino",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pala Fobas I",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pala Fobas II",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pala Petrosos",
+   "sector": "Petrosos",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Selva Verde",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Stadium",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Tozal",
+   "sector": "Petrosos",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Zorros",
+   "sector": "Petrosos",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Travenosa",
+   "sector": "Petrosos",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tubo de Mandilar",
+   "sector": "Petrosos",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tubo del Espejo",
+   "sector": "Petrosos",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "El Bosque",
+   "sector": "Petrosos",
+   "status": "CLOSED",
+   "level": "route"
+  }
+ ],
+ "plan_for": "2026-12-22",
+ "checked": "2026-12-21T19:52:28+00:00"
+}

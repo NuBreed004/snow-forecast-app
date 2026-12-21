@@ -47,6 +47,7 @@ RESORTS = {
     "Grandvalira": ("AD", "AD-01"), "Ordino Arcalís": ("AD", "AD-01"), "Pal Arinsal": ("AD", "AD-02"),
     "Baqueira Beret": ("ES-CT-L", "ES-CT-L-01"),
     "Formigal": ("ES-AR", "ES-AR-05"),  # Canfranc-Formigal, Aludes Aragón
+    "Panticosa": ("ES-AR", "ES-AR-08"),  # Balneario de Panticosa-Bachimaña: the ski area's own region
     "Flachau": ("AT-05", "AT-05-08"), "St. Anton am Arlberg": ("AT-07", "AT-07-07"), "Krvavec": ("SI", "SI-3"),
     "Zermatt": ("SLF", "CH-4222"),
     "Whistler Blackcomb": ("AVCAN", (50.06, -122.95)),
