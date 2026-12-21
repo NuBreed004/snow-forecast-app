@@ -29,7 +29,7 @@ permissions:
 
 env:
   # Expiry date of the fine-grained token that cron-job.org uses (never the token itself).
-  TRIGGER_TOKEN_EXPIRES: "2027-12-21"
+  TRIGGER_TOKEN_EXPIRES: "2027-12-20"
   TRIGGER_GRACE_MIN: "90"
 
 concurrency:

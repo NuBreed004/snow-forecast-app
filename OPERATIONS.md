@@ -52,7 +52,7 @@ This records the tokens only, never their values. A value lives only where it is
 
 | Token | Type and scope | Used by | Created | Expires | Owner |
 |---|---|---|---|---|---|
-| `cron-job.org lift status` | Fine-grained PAT. Only `snow-forecast-app`; Actions: read and write, Metadata: read | Authorization header of the cron-job.org job | 2026-12-21 | 2027-12-21 | NuBreed004 |
+| `cron-job.org lift status` | Fine-grained PAT. Only `snow-forecast-app`; Actions: read and write, Metadata: read | Authorization header of the cron-job.org job | 2026-12-21 | 2027-12-20 | NuBreed004 |
 
 To renew the token:
 
