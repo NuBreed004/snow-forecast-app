@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-21T17:05:00+01:00",
+ "updated": "2026-12-21T17:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -225,66 +225,6 @@
  "tz": "Europe/Zurich",
  "runs": [
   {
-   "name": "51 Weisse Perle",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "52 Stafelalp",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "53 Oberer Tiefbach",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "54 Hörnli",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "57 Aroleid",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "61 Skiweg",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "63 Sandiger Boden",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "64 Garten",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "65 Rennstrecke/Skimovie",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "66 Theodulsee",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "85.2 Matterhorn Glacier Paradise",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
@@ -292,6 +232,66 @@
   },
   {
    "name": "50 Blatten",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "51 Weisse Perle",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "52 Stafelalp",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "53 Oberer Tiefbach",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "54 Hörnli",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "57 Aroleid",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "61 Skiweg",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "63 Sandiger Boden",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "64 Garten",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "65 Rennstrecke/Skimovie",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "66 Theodulsee",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
    "status": "CLOSED"
@@ -789,5 +789,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-21T16:07:19+00:00"
+ "checked": "2026-12-21T16:27:21+00:00"
 }

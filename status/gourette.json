@@ -2,7 +2,7 @@
  "resort": "Gourette",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/gourette/infos-neige",
- "updated": "2026-12-21T16:00:00+01:00",
+ "updated": "2026-12-21T16:20:00+01:00",
  "station": {
   "open": true,
   "hours": "Ley 08:00–18:00 · Station 09:00–17:30"
@@ -19,6 +19,18 @@
    "sector": "Cotch",
    "kind": "Gondola",
    "status": "OPEN"
+  },
+  {
+   "name": "Sarriere",
+   "sector": "Cotch",
+   "kind": "Detachable chairlift",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Bosses",
+   "sector": "Espace Débutant Plus",
+   "kind": "Chairlift",
+   "status": "OUT_OF_PERIOD"
   },
   {
    "name": "Bezou",
@@ -52,6 +64,12 @@
    "sector": "Cotch",
    "level": "blue",
    "status": "IN_PREVISION"
+  },
+  {
+   "name": "Prehistoire",
+   "sector": "Cotch",
+   "level": "blue",
+   "status": "OUT_OF_PERIOD"
   },
   {
    "name": "Bouy",
@@ -90,5 +108,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-21T16:07:19+00:00"
+ "checked": "2026-12-21T16:27:21+00:00"
 }
