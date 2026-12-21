@@ -2,14 +2,14 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-21T16:45:00+01:00",
+ "updated": "2026-12-21T17:05:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Zermatt - Furi (Matterhorn-Express)",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Furi - Schwarzsee",
@@ -168,13 +168,13 @@
    "status": "CLOSED"
   },
   {
-   "name": "Breuil-Cervinia - Plan Maison",
+   "name": "Plan Maison",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
-   "name": "Plan Maison",
+   "name": "Breuil-Cervinia - Plan Maison",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "CLOSED"
@@ -224,12 +224,6 @@
  ],
  "tz": "Europe/Zurich",
  "runs": [
-  {
-   "name": "50 Blatten",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
   {
    "name": "51 Weisse Perle",
    "sector": "Glacier Paradise – Schwarzsee",
@@ -292,6 +286,12 @@
   },
   {
    "name": "85.2 Matterhorn Glacier Paradise",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "50 Blatten",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
    "status": "CLOSED"
@@ -471,54 +471,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "5a Plan Maison - Plan Torrette",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "11 Gran Roc - Pre de Veau",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "2 Cretaz",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "3 Plan Torrette - Pre de Veau",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "3.0 Pre de Veau - Pirovano",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "3.00 Pirovano - Cervinia",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "3bis Falliniere",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "5 Plan Maison - Cervinia",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "6a Testa-Bontadini",
    "sector": "Breuil-Cervinia",
    "level": "red",
@@ -540,6 +492,12 @@
    "name": "34 Raccordo Cielalto-Bardoney",
    "sector": "Breuil-Cervinia",
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5a Plan Maison - Plan Torrette",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -567,9 +525,51 @@
    "status": "CLOSED"
   },
   {
+   "name": "11 Gran Roc - Pre de Veau",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "29bis Alpe Giomein 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "2 Cretaz",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3 Plan Torrette - Pre de Veau",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3.0 Pre de Veau - Pirovano",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3.00 Pirovano - Cervinia",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3bis Falliniere",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5 Plan Maison - Cervinia",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -693,19 +693,13 @@
    "status": "CLOSED"
   },
   {
-   "name": "1 Raine Blanche - Pistone",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "8b Salette",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "1m Raine Blanche Media",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "1 Raine Blanche - Pistone",
    "sector": "Valtournenche",
    "level": "red",
    "status": "CLOSED"
@@ -744,6 +738,12 @@
    "name": "7 Rientro 1",
    "sector": "Valtournenche",
    "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "8b Salette",
+   "sector": "Valtournenche",
+   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -789,5 +789,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-21T15:47:18+00:00"
+ "checked": "2026-12-21T16:07:19+00:00"
 }

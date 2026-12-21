@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2026-12-21T15:40:00+01:00",
+ "updated": "2026-12-21T16:00:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -18,7 +18,7 @@
    "name": "TSD Caoubère",
    "sector": "Barèges",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TSD Tourmalet",
@@ -66,7 +66,7 @@
    "name": "Tapis Laquette",
    "sector": "Barèges",
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TPH Pic du Midi",
@@ -90,7 +90,7 @@
    "name": "TSD Pourteilh",
    "sector": "Mongie",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TS 4 Termes",
@@ -108,7 +108,7 @@
    "name": "TS Béarnais",
    "sector": "Mongie",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "TS Chapelle",
@@ -183,7 +183,7 @@
    "name": "Laquette Verte",
    "sector": "Barèges",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tournaboup Verte",
@@ -195,13 +195,13 @@
    "name": "Bastan",
    "sector": "Barèges",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Caoubère Bleue",
    "sector": "Barèges",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Castillon Bleue",
@@ -231,7 +231,7 @@
    "name": "Labach",
    "sector": "Barèges",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Laquette bleue",
@@ -399,7 +399,7 @@
    "name": "Pourteilh Bleue",
    "sector": "Mongie",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sapins Bleue",
@@ -480,5 +480,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-21T15:47:18+00:00"
+ "checked": "2026-12-21T16:07:19+00:00"
 }
