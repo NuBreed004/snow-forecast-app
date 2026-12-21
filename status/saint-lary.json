@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-21T14:16:00+01:00",
+ "updated": "2026-12-21T14:47:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -134,7 +134,7 @@
   {
    "name": "Soumaye",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -383,7 +383,7 @@
   {
    "name": "Palombes",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-21T13:47:22+00:00"
+ "checked": "2026-12-21T14:07:18+00:00"
 }
