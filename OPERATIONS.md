@@ -37,6 +37,17 @@ means a wrong body or input name.
 
 ## Alerts
 
+A failed run shows red in Actions, and GitHub emails the owner. A run fails only when
+something needs attention:
+
+- **A source keeps failing.** The run fails when the same resort or bulletin has not been
+  read 3 runs in a row (about an hour), and again after each further 72 failed runs in a row
+  (about a day). A single failure, such as a timeout or a DNS hiccup, is only written to the
+  log and shown as a warning in the run (`tools/alert.py`).
+- **Many sources fail at once.** The run fails when 5 or more sources fail in the same run,
+  which usually means a network problem or a broken script.
+- **The commit fails.**
+
 - **Watchdog.** `tools/watchdog.py` runs on every hourly backup run. It fails the run,
   and GitHub emails the repository owner, when:
   - cron-job.org has not started the job for 90 minutes. Likely causes are an expired

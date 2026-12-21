@@ -10,7 +10,9 @@ name: Lift status
 #   still starts the job and that its token is not about to expire; if not, it fails and
 #   GitHub emails the owner.
 # - By hand: Actions > Lift status > Run workflow.
-# Every run adds a line to logs/runs.jsonl.
+# Every run adds a line to logs/runs.jsonl. A run fails (and GitHub emails) only when a source
+# failed 3 runs in a row, 5 or more failed at once, the trigger watchdog found a problem, or
+# the commit failed.
 run-name: ${{ github.event_name == 'schedule' && 'Lift status · GitHub schedule (backup)' || format('Lift status · {0}', inputs.source || 'manual') }}
 
 on:
@@ -52,10 +54,12 @@ jobs:
           python-version: "3.12"
       - name: Fetch status
         id: lift
+        continue-on-error: true  # a failed source is logged; tools/alert.py decides if it is worth an email
         run: python3 tools/lift_status.py 2>&1 | tee "$RUNNER_TEMP/lift.log"
       - name: Fetch avalanche bulletins
         id: ava
         if: always()
+        continue-on-error: true
         run: python3 tools/avalanche.py 2>&1 | tee "$RUNNER_TEMP/ava.log"
       - name: Check the cron-job.org trigger
         id: watchdog
@@ -78,3 +82,6 @@ jobs:
       - name: Commit if changed
         if: always()
         run: python3 tools/publish.py "$RUNNER_TEMP/entry.json"
+      - name: Alert on repeated or widespread failures
+        if: always()
+        run: python3 tools/alert.py
