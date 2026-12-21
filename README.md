@@ -41,6 +41,7 @@ Fresh snow is what falls at mid-mountain from noon the day before to noon on the
 | Average | anything else |
 
 All outside data sources, what each is used for and its terms are listed in [SOURCES.md](SOURCES.md).
+How the data jobs are started, their run log, alerts and tokens are in [OPERATIONS.md](OPERATIONS.md).
 
 ## Run
 

@@ -1,14 +1,36 @@
 name: Lift status
 
-# Every 20 minutes: reads the resorts' lift and run status (each resort in its own ski hours)
-# and the official avalanche bulletins, and commits status/*.json when something changed. GitHub can run a scheduled job some minutes late.
+# Reads the resorts' lift and run status (each resort in its own ski hours) and the official
+# avalanche bulletins, and commits status/*.json when something changed.
+#
+# Who starts it (see OPERATIONS.md):
+# - cron-job.org every 20 minutes (7,27,47 * * * *), through the API with
+#   {"ref":"main","inputs":{"source":"cron-job.org"}}. GitHub's own schedule runs late or not at all.
+# - GitHub's schedule once an hour, as a backup. That run also checks that cron-job.org
+#   still starts the job and that its token is not about to expire; if not, it fails and
+#   GitHub emails the owner.
+# - By hand: Actions > Lift status > Run workflow.
+# Every run adds a line to logs/runs.jsonl.
+run-name: ${{ github.event_name == 'schedule' && 'Lift status · GitHub schedule (backup)' || format('Lift status · {0}', inputs.source || 'manual') }}
+
 on:
   schedule:
-    - cron: "7,27,47 * * * *"
+    - cron: "37 * * * *"
   workflow_dispatch:
+    inputs:
+      source:
+        description: What started the run
+        type: string
+        default: manual
 
 permissions:
   contents: write
+  actions: read
+
+env:
+  # Expiry date of the fine-grained token that cron-job.org uses (never the token itself).
+  TRIGGER_TOKEN_EXPIRES: "2027-12-21"
+  TRIGGER_GRACE_MIN: "90"
 
 concurrency:
   group: lift-status
@@ -24,14 +46,33 @@ jobs:
         with:
           python-version: "3.12"
       - name: Fetch status
-        run: python3 tools/lift_status.py
+        id: lift
+        run: python3 tools/lift_status.py 2>&1 | tee "$RUNNER_TEMP/lift.log"
       - name: Fetch avalanche bulletins
+        id: ava
         if: always()
-        run: python3 tools/avalanche.py
+        run: python3 tools/avalanche.py 2>&1 | tee "$RUNNER_TEMP/ava.log"
+      - name: Check the cron-job.org trigger
+        id: watchdog
+        if: always() && github.event_name == 'schedule'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/watchdog.py "$RUNNER_TEMP/watchdog.json"
+      - name: Log the run
+        if: always()
+        env:
+          TRIGGER: ${{ github.event_name == 'schedule' && 'github-schedule' || inputs.source || 'manual' }}
+        run: >
+          python3 tools/runlog.py
+          --trigger "$TRIGGER"
+          --run "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          --lift "${{ steps.lift.outcome }}" --ava "${{ steps.ava.outcome }}"
+          --lift-log "$RUNNER_TEMP/lift.log" --ava-log "$RUNNER_TEMP/ava.log"
+          --watchdog "$RUNNER_TEMP/watchdog.json"
       - name: Commit if changed
         if: always()
         run: |
-          git add status
+          git add status logs
           if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git -c user.name="lift-status bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "Update lift status and avalanche bulletins"
