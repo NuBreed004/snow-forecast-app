@@ -2,7 +2,7 @@
  "resort": "Peyragudes",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
- "updated": "2026-12-21T13:00:00+01:00",
+ "updated": "2026-12-21T13:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -30,7 +30,7 @@
    "name": "Barbioules Ad 1",
    "sector": "Agudes Bas",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Soulas",
@@ -42,7 +42,7 @@
    "name": "Barbioules Enf 1",
    "sector": "Agudes Bas",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Privilege",
@@ -78,13 +78,13 @@
    "name": "Cabanou",
    "sector": "Peyresourde Bas",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Carrousel.",
    "sector": "Peyresourde Bas",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Plateau",
@@ -129,7 +129,7 @@
    "name": "Barbioules Adultes",
    "sector": "Agudes Bas",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Barbioules Enfants",
@@ -141,7 +141,7 @@
    "name": "Col",
    "sector": "Agudes Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Combe de la Flamme",
@@ -219,7 +219,7 @@
    "name": "Faucon Haut",
    "sector": "Cimes",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Blanche Neige",
@@ -255,13 +255,13 @@
    "name": "Circuit Palombes",
    "sector": "Peyresourde Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Col de la Flamme",
    "sector": "Peyresourde Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Combe de Magneras",
@@ -279,13 +279,13 @@
    "name": "Retour Privilège",
    "sector": "Peyresourde Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Traverse Vive",
    "sector": "Peyresourde Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Faucon Bas",
@@ -339,7 +339,7 @@
    "name": "Sources",
    "sector": "Serre Doumenge",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Traverse Isards",
@@ -402,5 +402,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-21T13:07:20+00:00"
+ "checked": "2026-12-21T13:27:19+00:00"
 }
