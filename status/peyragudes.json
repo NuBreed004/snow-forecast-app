@@ -2,7 +2,7 @@
  "resort": "Peyragudes",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
- "updated": "2026-12-21T11:40:00+01:00",
+ "updated": "2026-12-21T12:00:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -141,7 +141,7 @@
    "name": "Col",
    "sector": "Agudes Bas",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Combe de la Flamme",
@@ -261,7 +261,7 @@
    "name": "Col de la Flamme",
    "sector": "Peyresourde Bas",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Combe de Magneras",
@@ -279,13 +279,13 @@
    "name": "Retour Privilège",
    "sector": "Peyresourde Bas",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Traverse Vive",
    "sector": "Peyresourde Bas",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Faucon Bas",
@@ -402,5 +402,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-21T11:47:30+00:00"
+ "checked": "2026-12-21T12:07:20+00:00"
 }
