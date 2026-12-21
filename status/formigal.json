@@ -1,0 +1,752 @@
+{
+ "resort": "Formigal",
+ "operator": "Aramón",
+ "source": "https://www.aramon.com/formigal-panticosa/partes/parteNieve",
+ "updated": "2026-12-21T15:16:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Sallent",
+   "sector": "Sextas-Tres Hombres",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Crestas",
+   "sector": "Sextas-Tres Hombres",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Furco",
+   "sector": "Sextas-Tres Hombres",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Tramacastilla",
+   "sector": "Sextas-Tres Hombres",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Sextas",
+   "sector": "Sextas-Tres Hombres",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cantal",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Collado",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Sarrios",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Lanuza",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Pico Royo",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Cubilares",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Escarra",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Huegas",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Peña Blanca",
+   "sector": "Izas - Sarrios",
+   "status": "CLOSED",
+   "kind": "Rope tow"
+  },
+  {
+   "name": "Garmet",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Anayet",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Culivillas",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "La Mina",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Snowy",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Marmotas",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Batallero",
+   "sector": "Portalet",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Espelunciecha",
+   "sector": "Portalet",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  }
+ ],
+ "tz": "Europe/Madrid",
+ "runs": [
+  {
+   "name": "Selva",
+   "sector": "Sextas-Tres Hombres",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Sextas",
+   "sector": "Sextas-Tres Hombres",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Enlace Cantal",
+   "sector": "Sextas-Tres Hombres",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Entrenamientos",
+   "sector": "Sextas-Tres Hombres",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Peñablanca",
+   "sector": "Sextas-Tres Hombres",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Pista de Enrique",
+   "sector": "Sextas-Tres Hombres",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Río",
+   "sector": "Sextas-Tres Hombres",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Snow Park Cantal Azul",
+   "sector": "Sextas-Tres Hombres",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bosque",
+   "sector": "Sextas-Tres Hombres",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Descenso",
+   "sector": "Sextas-Tres Hombres",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Desvío del Fuentes",
+   "sector": "Sextas-Tres Hombres",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "El Furco",
+   "sector": "Sextas-Tres Hombres",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Estadium",
+   "sector": "Sextas-Tres Hombres",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Las Fuentes",
+   "sector": "Sextas-Tres Hombres",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pala del Furco",
+   "sector": "Sextas-Tres Hombres",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pista del Agua",
+   "sector": "Sextas-Tres Hombres",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Tosquera",
+   "sector": "Sextas-Tres Hombres",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Tres Hombres",
+   "sector": "Sextas-Tres Hombres",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Catarreta",
+   "sector": "Sextas-Tres Hombres",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Las Lomas",
+   "sector": "Sextas-Tres Hombres",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Tubo Crestas",
+   "sector": "Sextas-Tres Hombres",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tubo de Tosquera",
+   "sector": "Sextas-Tres Hombres",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Crono Slalom",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Izas",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Nido",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Pico Royo",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sarrios",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Valle de Izas",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Arandanos",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Boarder Cross",
+   "sector": "Izas - Sarrios",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Collado",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Collado II",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Escarra",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Estadium Huegas",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Funny track",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Huegas",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Ralla",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Lanuza",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Minutar",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pala Escarra",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Snow Park Cantal Roja",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Tobogán Huegas",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Tubo Lanuza",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "El tubo",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "La Canal",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Tubo Collado",
+   "sector": "Izas - Sarrios",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tubo del Pino",
+   "sector": "Izas - Sarrios",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tubo Escarra Inf.",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Tubo Escarra Sup.",
+   "sector": "Izas - Sarrios",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Tubo Inferior",
+   "sector": "Izas - Sarrios",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tubo Mirador",
+   "sector": "Izas - Sarrios",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tubo Sarrios",
+   "sector": "Izas - Sarrios",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tubo Superior",
+   "sector": "Izas - Sarrios",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "TuboMinutar",
+   "sector": "Izas - Sarrios",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Chinepros",
+   "sector": "Izas - Sarrios",
+   "status": "CLOSED",
+   "level": "route"
+  },
+  {
+   "name": "Las Saleras",
+   "sector": "Izas - Sarrios",
+   "status": "CLOSED",
+   "level": "route"
+  },
+  {
+   "name": "Debutantes Anayet",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "El Enlace",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Snowy",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Anayet",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Culivillas",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "El Garmet",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Carbonera",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Escollera",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Glera",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Mina",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Pastores",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "El Solano",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Lapazuso",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Las Arroyetas",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Midi",
+   "sector": "Anayet",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pipos",
+   "sector": "Anayet",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Brocuso",
+   "sector": "Anayet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "El Paco",
+   "sector": "Anayet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Escarrilla",
+   "sector": "Anayet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "La Foratata",
+   "sector": "Anayet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Las Hayas",
+   "sector": "Anayet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Las Masacuas",
+   "sector": "Anayet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Las Peirinas",
+   "sector": "Anayet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Ministerio",
+   "sector": "Anayet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Pecariza",
+   "sector": "Anayet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tubo de Anayet",
+   "sector": "Anayet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tubo la glera",
+   "sector": "Anayet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Arrigal",
+   "sector": "Anayet",
+   "status": "CLOSED",
+   "level": "route"
+  },
+  {
+   "name": "Garmo la Mina",
+   "sector": "Anayet",
+   "status": "CLOSED",
+   "level": "route"
+  },
+  {
+   "name": "Batallero",
+   "sector": "Portalet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rinconada",
+   "sector": "Portalet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rododendros",
+   "sector": "Portalet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Corona",
+   "sector": "Portalet",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Espelunciecha",
+   "sector": "Portalet",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Vacarizal",
+   "sector": "Portalet",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Bocalé",
+   "sector": "Portalet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Canal Roya",
+   "sector": "Portalet",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Cubilaret",
+   "sector": "Portalet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "El Ibon",
+   "sector": "Portalet",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "El Infierno",
+   "sector": "Portalet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "El Petruso",
+   "sector": "Portalet",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Grallera",
+   "sector": "Portalet",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "La Cueva",
+   "sector": "Portalet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "La Losa",
+   "sector": "Portalet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Las Corbas",
+   "sector": "Portalet",
+   "status": "OPEN",
+   "level": "black"
+  }
+ ],
+ "plan_for": "2026-12-22",
+ "checked": "2026-12-21T19:15:04+00:00"
+}

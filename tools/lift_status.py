@@ -74,6 +74,9 @@ SOURCES = {
     "font-romeu": {"resort": "Font-Romeu Pyrénées 2000", "provider": "altiservice", "operator": "Altiservice", "url": "https://www.altiservice.com/font-romeu-pyrenees-2000/info-pistes", "tz": "Europe/Paris"},
     "grandvalira": {"resort": "Grandvalira", "provider": "nevasa", "operator": "Grandvalira", "url": "https://www.grandvalira.com/ca/estacio/estat-de-pistes", "tz": "Europe/Andorra"},
     "pal-arinsal": {"resort": "Pal Arinsal", "provider": "nevasa", "operator": "Pal Arinsal", "url": "https://www.palarinsal.com/ca/estacio/comunicat-neu", "tz": "Europe/Andorra", "sectors": ["Pal", "Arinsal"]},
+    "formigal": {"resort": "Formigal", "provider": "aramon", "operator": "Aramón", "url": "https://www.aramon.com/formigal-panticosa/partes/parteNieve", "tz": "Europe/Madrid",
+                 # The report covers Formigal-Panticosa; Sabocos and Petrosos are Panticosa's sectors.
+                 "sectors": ["Sextas-Tres Hombres", "Izas - Sarrios", "Anayet", "Portalet"]},
     "ordino-arcalis": {"resort": "Ordino Arcalís", "provider": "nevasa", "operator": "Ordino Arcalís", "url": "https://www.ordinoarcalis.com/ca/estacio/estat-de-pistes", "tz": "Europe/Andorra", "sectors": ["Ordino Arcalís"]},
 }
 
@@ -514,9 +517,52 @@ def p_nevasa(src):
     return lifts, runs, updated, None
 
 
+AR_KIND = {"ts": "Chairlift", "tsd": "Detachable chairlift", "tq": "Drag lift", "tc": "Gondola", "tf": "Cable car",
+           "ct": "Magic carpet", "tcu": "Rope tow"}
+AR_LEVEL = {"verde": "green", "azul": "blue", "roja": "red", "negra": "black", "itinerario": "route"}
+AR_STATUS = {"open": "OPEN", "warning": "OPEN", "close": "CLOSED", "process": "IN_PREVISION"}
+ES_MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+
+
+def p_aramon(src):
+    """Aramón's snow report (Formigal): sectors, each with a list of runs and a list of lifts."""
+    page = fetch(src["url"])
+    start = page.find("sectors__content")
+    if start < 0:
+        raise ValueError("no sectors")
+    lifts, runs = [], []
+    for part in page[start:].split('<span class="section-faqs__question">')[1:]:
+        sector = clean(html.unescape(part[:part.find("<")]))
+        if src.get("sectors") and sector not in src["sectors"]:
+            continue
+        for block in part.split('<p class="score-list__title">')[1:]:
+            title = block[:block.find("<")].strip().lower()
+            for item in block.split('<div class="score-item">')[1:]:
+                m = re.search(r'<span class="score-item__text">([^<]*)</span>\s*<div class="tag-legend tag-legend--(\w+)">.*?'
+                              r'<span class="tag-legend__value-text">\s*([^<]*?)\s*</span>', item, re.S)
+                if not m:
+                    continue
+                name, st, what = clean(html.unescape(m.group(1))), m.group(2), m.group(3).strip().lower()
+                entry = {"name": name, "sector": sector, "status": AR_STATUS.get(st, "UNKNOWN")}
+                if title == "pistas":
+                    entry["level"] = AR_LEVEL.get(what)
+                    runs.append(entry)
+                elif title == "remontes":
+                    entry["kind"] = AR_KIND.get(what) or kind_of(name)
+                    lifts.append(entry)
+    t = re.search(r"Emitido a las (\d{1,2}):(\d{2}) h del (\d{1,2}) de (\w+) de (\d{4})", page)
+    updated = local_iso(t.group(5), ES_MONTHS.index(t.group(4).lower()) + 1, t.group(3), t.group(1), t.group(2), src["tz"]) \
+        if t and t.group(4).lower() in ES_MONTHS else None
+    # After the lifts close the page turns into the opening plan for the next day.
+    if updated and re.search(r"Previsi[oó]n de apertura para ma[nñ]ana", page):
+        src["_plan_for"] = (dt.date.fromisoformat(updated[:10]) + dt.timedelta(days=1)).isoformat()
+    return lifts, runs, updated, None
+
+
 PROVIDERS = {"npy": p_npy, "mta": p_mta, "snowspace": p_snowspace, "arlberg": p_arlberg, "krvavec": p_krvavec,
              "zermatt": p_zermatt, "happo": p_happo, "yukiyama": p_yukiyama, "lumiplay": p_lumiplay, "3v": p_3v,
-             "montgenevre": p_montgenevre, "altiservice": p_altiservice, "nevasa": p_nevasa}
+             "montgenevre": p_montgenevre, "altiservice": p_altiservice, "nevasa": p_nevasa,
+             "aramon": p_aramon}
 
 
 def in_hours(src, now):
@@ -553,6 +599,10 @@ def main():
                "station": station, "lifts": lifts, "tz": src.get("tz", "Europe/Paris")}
         if runs != NONE:
             doc["runs"] = runs
+        plan = src.pop("_plan_for", None)  # the report is the opening plan for that day, not the state now
+        if plan:
+            doc["plan_for"] = plan
+
         seen[rid] = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
         old = json.loads(path.read_text()) if path.exists() else None
         if old and {k: v for k, v in old.items() if k != "checked"} == doc:

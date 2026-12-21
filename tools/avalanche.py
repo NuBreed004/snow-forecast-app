@@ -4,7 +4,7 @@
 Run by .github/workflows/lift-status.yml after the lift status. Standard library only.
 Sources, all official and keyless:
   - EAWS bulletins as re-published by avalanche.report (CAAML v6), one file per warning service and day:
-    Meteo-France (FR), Andorra (AD), Lauegi / Val d'Aran (ES-CT-L), Salzburg (AT-05), Tyrol (AT-07), ARSO Slovenia (SI)
+    Meteo-France (FR), Andorra (AD), Lauegi / Val d'Aran (ES-CT-L), Aludes Aragón (ES-AR), Salzburg (AT-05), Tyrol (AT-07), ARSO Slovenia (SI)
   - SLF, Switzerland (its own CAAML v6 API)
   - Avalanche Canada (point forecast API)
   - Japan Avalanche Network (its public list page; level and link only: the text is theirs)
@@ -46,6 +46,7 @@ RESORTS = {
     "Les Angles": ("FR", "FR-73"), "Font-Romeu Pyrénées 2000": ("FR", "FR-73"),
     "Grandvalira": ("AD", "AD-01"), "Ordino Arcalís": ("AD", "AD-01"), "Pal Arinsal": ("AD", "AD-02"),
     "Baqueira Beret": ("ES-CT-L", "ES-CT-L-01"),
+    "Formigal": ("ES-AR", "ES-AR-05"),  # Canfranc-Formigal, Aludes Aragón
     "Flachau": ("AT-05", "AT-05-08"), "St. Anton am Arlberg": ("AT-07", "AT-07-07"), "Krvavec": ("SI", "SI-3"),
     "Zermatt": ("SLF", "CH-4222"),
     "Whistler Blackcomb": ("AVCAN", (50.06, -122.95)),

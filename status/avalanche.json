@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T16:09:31+00:00",
+ "checked": "2026-12-21T19:13:23+00:00",
  "resorts": {
   "Chamonix": {
    "level": 3,
@@ -1055,6 +1055,62 @@
    "link": "https://lauegi.report/en",
    "kind": "forecast",
    "region": "ES-CT-L-01"
+  },
+  "Formigal": {
+   "level": 4,
+   "ratings": [
+    {
+     "level": 3,
+     "above": null,
+     "below": 2200,
+     "period": "all_day"
+    },
+    {
+     "level": 4,
+     "above": 2200,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "N",
+      "E",
+      "NW",
+      "SE",
+      "SW",
+      "NE",
+      "S",
+      "W"
+     ]
+    },
+    {
+     "type": "new_snow",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "N",
+      "E",
+      "NW",
+      "SE",
+      "SW",
+      "NE",
+      "S",
+      "W"
+     ]
+    }
+   ],
+   "published": "2026-12-21T16:00:00+00:00",
+   "from": "2026-12-21T16:00:00+00:00",
+   "until": "2026-12-22T16:00:00+00:00",
+   "provider": "Aludes Aragón, Gobierno Aragón",
+   "link": "https://aludes.aragon.es/",
+   "kind": "forecast",
+   "region": "ES-AR-05"
   },
   "Flachau": {
    "level": 2,

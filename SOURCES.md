@@ -41,6 +41,7 @@ Each resort is read only from 07:00 to 19:30 in its own time zone.
 | Cauterets, Gourette, Grand Tourmalet, Luz Ardiden, Piau-Engaly, Peyragudes, La Pierre Saint-Martin | N'PY | `https://www.n-py.com/fr/<slug>/infos-neige` (data embedded in the page) | lifts, runs, waiting times, resort hours, update time |
 | Saint-Lary, Font-Romeu Pyrénées 2000 | Altiservice | `https://www.altiservice.com/{saint-lary,font-romeu-pyrenees-2000}/info-pistes` | lifts, runs by sector, update time |
 | Grandvalira, Pal Arinsal, Ordino Arcalís | Grandvalira Resorts | `https://www.grandvalira.com/ca/estacio/estat-de-pistes`, `https://www.palarinsal.com/ca/estacio/comunicat-neu`, `https://www.ordinoarcalis.com/ca/estacio/estat-de-pistes` | lifts, runs by sector, update time |
+| Formigal | Aramón | `https://www.aramon.com/formigal-panticosa/partes/parteNieve` (Formigal's four sectors; Sabocos and Petrosos are Panticosa) | lifts, runs by sector, issue time; in the afternoon the page becomes the opening plan for the next day, which the app labels as such |
 | Val d'Isère, Tignes, Les Arcs, La Plagne, Megève, La Clusaz | Lumiplan interactive map, the one the resorts' sites embed | `https://public.lumiplay.link/interactive-map/v1/map/name/<map>`, then `/map/<id>/staticPoiData` and `/map/<id>/dynamicPoiData` (maps: `Val-d-isere-Tignes`, `Paradiski`, `evasion-mont-blanc`, `La-Clusaz-Manigod`) | lifts, runs by sector; no update time |
 | Courchevel, Méribel, Les Menuires, Val Thorens | Les 3 Vallées | `https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees` (read once for all four) | lifts, runs; no update time, no lift types |
 | Montgenèvre | Montgenèvre resort | `https://montgenevre.com/hiver/en-direct/infos-neige` (Montgenèvre sector only) | lifts, runs, update time |
@@ -72,6 +73,7 @@ The job writes `status/avalanche.json`. Each resort's warning region was found o
 | 24 French Alps and 12 French Pyrenees resorts | Météo-France | EAWS copy: `https://static.avalanche.report/eaws_bulletins/<date>/<date>-FR.json` | level by elevation, validity time | Météo-France content, credited with a link |
 | Grandvalira, Ordino Arcalís, Pal Arinsal | Servei Meteorològic d'Andorra | `…/<date>-AD.json` | one level | Credited with a link |
 | Baqueira Beret | Centre de Lauegi d'Aran | `…/<date>-ES-CT-L.json` | level by elevation, problems | Credited with a link |
+| Formigal | Aludes Aragón, Gobierno de Aragón (region ES-AR-05 Canfranc-Formigal) | `…/<date>-ES-AR.json` | level by elevation, problems | Credited with a link |
 | Flachau | Lawinenwarndienst Salzburg | `…/<date>-AT-05.json` | level, problems | Credited with a link |
 | St. Anton am Arlberg | Lawinenwarndienst Tirol (Euregio) | `…/<date>-AT-07.json` | level, problems | CC BY 4.0 (ALBINA) |
 | Krvavec | ARSO (Slovenia) | `…/<date>-SI.json` | level by elevation, problems | Credited with a link |
@@ -96,7 +98,7 @@ Cameras play in their operators' own embeddable players, taken from each resort'
 | Viewsurf (`pv.viewsurf.com`) | 5 |
 | WhatsUpCams | 5 |
 | YouTube live | 3 |
-| feratel webtv | 2 |
+| feratel webtv | 14 |
 | foto-webcam.eu | 2 |
 
 Resorts without embedded cameras open a webcam page on skiresort.com (OnTheSnow for Bakuriani) or a web search. These are links only.
