@@ -2,7 +2,7 @@
  "resort": "Peyragudes",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
- "updated": "2026-12-21T09:05:00+01:00",
+ "updated": "2026-12-21T11:10:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -18,7 +18,7 @@
    "name": "Flamme",
    "sector": "Agudes Bas",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lac",
@@ -30,7 +30,7 @@
    "name": "Barbioules Ad 1",
    "sector": "Agudes Bas",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Soulas",
@@ -42,7 +42,7 @@
    "name": "Barbioules Enf 1",
    "sector": "Agudes Bas",
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Privilege",
@@ -129,19 +129,19 @@
    "name": "Barbioules Adultes",
    "sector": "Agudes Bas",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Barbioules Enfants",
    "sector": "Agudes Bas",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Col",
    "sector": "Agudes Bas",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Combe de la Flamme",
@@ -159,19 +159,19 @@
    "name": "La Perdrix",
    "sector": "Agudes Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Val des Agudes",
    "sector": "Agudes Bas",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Cap de Pales",
    "sector": "Agudes Bas",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Traverse Rouge",
@@ -183,19 +183,19 @@
    "name": "Aigles",
    "sector": "Cimes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Aiglons",
    "sector": "Cimes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Belvedere",
    "sector": "Cimes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Descente",
@@ -231,7 +231,7 @@
    "name": "Carrousel",
    "sector": "Peyresourde Bas",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Grande Traverse",
@@ -279,7 +279,7 @@
    "name": "Retour Privilège",
    "sector": "Peyresourde Bas",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Traverse Vive",
@@ -402,5 +402,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-21T09:14:47+00:00"
+ "checked": "2026-12-21T11:16:52+00:00"
 }

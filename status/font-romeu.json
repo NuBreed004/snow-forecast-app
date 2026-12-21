@@ -2,13 +2,13 @@
  "resort": "Font-Romeu Pyrénées 2000",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/font-romeu-pyrenees-2000/info-pistes",
- "updated": "2026-12-21T10:11:00+01:00",
+ "updated": "2026-12-21T12:11:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "TK Ecole",
    "sector": "Pistes Ludiques",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -173,7 +173,7 @@
   {
    "name": "Piste Ecole Baby",
    "sector": "Pistes Ludiques",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -227,7 +227,7 @@
   {
    "name": "Tremplin",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -245,7 +245,7 @@
   {
    "name": "Grand Tétras haut",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -429,5 +429,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-21T09:14:47+00:00"
+ "checked": "2026-12-21T11:16:52+00:00"
 }

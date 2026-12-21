@@ -50,7 +50,7 @@
   {
    "name": "Bouc Blanc",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -74,13 +74,13 @@
   {
    "name": "Cospillot",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Dou des Lanches",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -455,7 +455,7 @@
   {
    "name": "Bouc Blanc",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -539,7 +539,7 @@
   {
    "name": "Dou des Lanches",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -755,7 +755,7 @@
   {
    "name": "Mur",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -1041,5 +1041,5 @@
    "level": "green"
   }
  ],
- "checked": "2026-12-21T09:14:47+00:00"
+ "checked": "2026-12-21T11:16:52+00:00"
 }

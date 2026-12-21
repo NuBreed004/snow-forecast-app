@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2026-12-21T09:10:00+01:00",
+ "updated": "2026-12-21T11:10:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -12,7 +12,7 @@
    "name": "TC Tournaboup",
    "sector": "Barèges",
    "kind": "Gondola",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "TSD Caoubère",
@@ -108,7 +108,7 @@
    "name": "TS Béarnais",
    "sector": "Mongie",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TS Chapelle",
@@ -189,7 +189,7 @@
    "name": "Tournaboup Verte",
    "sector": "Barèges",
    "level": "green",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Bastan",
@@ -261,7 +261,7 @@
    "name": "Tournaboup Bleue",
    "sector": "Barèges",
    "level": "blue",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Campana",
@@ -453,7 +453,7 @@
    "name": "Sapins Rouge",
    "sector": "Mongie",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Sud Rouge",
@@ -480,5 +480,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-21T09:14:47+00:00"
+ "checked": "2026-12-21T11:16:52+00:00"
 }
