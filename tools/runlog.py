@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Appends one line per lift-status run to logs/runs.jsonl and writes the run's summary.
+"""Makes the log line of a lift-status run (for logs/runs.jsonl) and writes the run's summary.
 
 Each line says when the run started, what started it (cron-job.org, the GitHub backup
 schedule or a manual run), how each step ended, which sources failed and the watchdog's
@@ -33,6 +33,7 @@ def main():
     ap.add_argument("--lift-log", default="")
     ap.add_argument("--ava-log", default="")
     ap.add_argument("--watchdog", default="", help="file the watchdog wrote, if it ran")
+    ap.add_argument("--out", default="", help="write the line to this file for tools/publish.py instead of appending it")
     a = ap.parse_args()
     entry = {
         "at": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
@@ -44,10 +45,13 @@ def main():
     w = pathlib.Path(a.watchdog) if a.watchdog else None
     if w and w.exists():
         entry["watchdog"] = json.loads(w.read_text())
-    LOG.parent.mkdir(exist_ok=True)
-    lines = LOG.read_text().splitlines() if LOG.exists() else []
-    lines = (lines + [json.dumps(entry, ensure_ascii=False)])[-KEEP:]
-    LOG.write_text("\n".join(lines) + "\n")
+    if a.out:
+        pathlib.Path(a.out).write_text(json.dumps(entry, ensure_ascii=False) + "\n")
+    else:
+        LOG.parent.mkdir(exist_ok=True)
+        lines = LOG.read_text().splitlines() if LOG.exists() else []
+        lines = (lines + [json.dumps(entry, ensure_ascii=False)])[-KEEP:]
+        LOG.write_text("\n".join(lines) + "\n")
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         with open(summary, "a") as f:

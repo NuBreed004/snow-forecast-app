@@ -42,6 +42,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # the latest data, not the commit the run was queued on
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -69,11 +71,7 @@ jobs:
           --lift "${{ steps.lift.outcome }}" --ava "${{ steps.ava.outcome }}"
           --lift-log "$RUNNER_TEMP/lift.log" --ava-log "$RUNNER_TEMP/ava.log"
           --watchdog "$RUNNER_TEMP/watchdog.json"
+          --out "$RUNNER_TEMP/entry.json"
       - name: Commit if changed
         if: always()
-        run: |
-          git add status logs
-          if git diff --cached --quiet; then echo "No change"; exit 0; fi
-          git -c user.name="lift-status bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -q -m "Update lift status and avalanche bulletins"
-          git pull -q --rebase && git push -q
+        run: python3 tools/publish.py "$RUNNER_TEMP/entry.json"
