@@ -2,7 +2,7 @@
  "resort": "Peyragudes",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
- "updated": "2026-12-22T15:15:00+01:00",
+ "updated": "2026-12-22T15:35:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -108,13 +108,13 @@
    "name": "Serre Doumenge",
    "sector": "Serre Doumenge",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Boum",
    "sector": "Serre Doumenge",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "des 1000",
@@ -243,7 +243,7 @@
    "name": "Grande Traverse Haut",
    "sector": "Peyresourde Bas",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "007",
@@ -333,7 +333,7 @@
    "name": "La Cabane",
    "sector": "Serre Doumenge",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sources",
@@ -387,7 +387,7 @@
    "name": "Pene Nere",
    "sector": "Serre Doumenge",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Val de Montsegu 1",
@@ -402,5 +402,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-22T15:27:18+00:00"
+ "checked": "2026-12-22T15:47:34+00:00"
 }

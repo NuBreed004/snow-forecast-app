@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T15:10:11+00:00",
+ "checked": "2026-12-22T15:50:12+00:00",
  "resorts": {
   "Chamonix": {
    "level": 3,
@@ -182,20 +182,32 @@
     {
      "level": 2,
      "above": null,
-     "below": 1900,
-     "period": "all_day"
+     "below": 2200,
+     "period": "later"
+    },
+    {
+     "level": 2,
+     "above": 2200,
+     "below": null,
+     "period": "earlier"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": 2200,
+     "period": "later"
     },
     {
      "level": 3,
-     "above": 1900,
+     "above": 2200,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -207,20 +219,32 @@
     {
      "level": 2,
      "above": null,
-     "below": 1900,
-     "period": "all_day"
+     "below": 2200,
+     "period": "later"
+    },
+    {
+     "level": 2,
+     "above": 2200,
+     "below": null,
+     "period": "earlier"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": 2200,
+     "period": "later"
     },
     {
      "level": 3,
-     "above": 1900,
+     "above": 2200,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -232,20 +256,32 @@
     {
      "level": 2,
      "above": null,
-     "below": 1900,
-     "period": "all_day"
+     "below": 2200,
+     "period": "later"
+    },
+    {
+     "level": 2,
+     "above": 2200,
+     "below": null,
+     "period": "earlier"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": 2200,
+     "period": "later"
     },
     {
      "level": 3,
-     "above": 1900,
+     "above": 2200,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -257,20 +293,32 @@
     {
      "level": 2,
      "above": null,
-     "below": 1900,
-     "period": "all_day"
+     "below": 2200,
+     "period": "later"
+    },
+    {
+     "level": 2,
+     "above": 2200,
+     "below": null,
+     "period": "earlier"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": 2200,
+     "period": "later"
     },
     {
      "level": 3,
-     "above": 1900,
+     "above": 2200,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -282,20 +330,32 @@
     {
      "level": 2,
      "above": null,
-     "below": 1900,
-     "period": "all_day"
+     "below": 2200,
+     "period": "later"
+    },
+    {
+     "level": 2,
+     "above": 2200,
+     "below": null,
+     "period": "earlier"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": 2200,
+     "period": "later"
     },
     {
      "level": 3,
-     "above": 1900,
+     "above": 2200,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -307,20 +367,32 @@
     {
      "level": 2,
      "above": null,
-     "below": 1800,
-     "period": "all_day"
+     "below": 2000,
+     "period": "later"
+    },
+    {
+     "level": 2,
+     "above": 2000,
+     "below": null,
+     "period": "earlier"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": 2000,
+     "period": "later"
     },
     {
      "level": 3,
-     "above": 1800,
+     "above": 2000,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -332,20 +404,32 @@
     {
      "level": 2,
      "above": null,
-     "below": 1800,
-     "period": "all_day"
+     "below": 2000,
+     "period": "later"
+    },
+    {
+     "level": 2,
+     "above": 2000,
+     "below": null,
+     "period": "earlier"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": 2000,
+     "period": "later"
     },
     {
      "level": 3,
-     "above": 1800,
+     "above": 2000,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -357,20 +441,32 @@
     {
      "level": 2,
      "above": null,
-     "below": 1800,
-     "period": "all_day"
+     "below": 2000,
+     "period": "later"
+    },
+    {
+     "level": 2,
+     "above": 2000,
+     "below": null,
+     "period": "earlier"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": 2000,
+     "period": "later"
     },
     {
      "level": 3,
-     "above": 1800,
+     "above": 2000,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -382,20 +478,32 @@
     {
      "level": 2,
      "above": null,
-     "below": 1800,
-     "period": "all_day"
+     "below": 2000,
+     "period": "later"
+    },
+    {
+     "level": 2,
+     "above": 2000,
+     "below": null,
+     "period": "earlier"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": 2000,
+     "period": "later"
     },
     {
      "level": 3,
-     "above": 1800,
+     "above": 2000,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -407,20 +515,32 @@
     {
      "level": 2,
      "above": null,
-     "below": 1800,
-     "period": "all_day"
+     "below": 2000,
+     "period": "later"
+    },
+    {
+     "level": 2,
+     "above": 2000,
+     "below": null,
+     "period": "earlier"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": 2000,
+     "period": "later"
     },
     {
      "level": 3,
-     "above": 1800,
+     "above": 2000,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -432,20 +552,32 @@
     {
      "level": 2,
      "above": null,
-     "below": 1800,
-     "period": "all_day"
+     "below": 2000,
+     "period": "later"
+    },
+    {
+     "level": 2,
+     "above": 2000,
+     "below": null,
+     "period": "earlier"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": 2000,
+     "period": "later"
     },
     {
      "level": 3,
-     "above": 1800,
+     "above": 2000,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -612,9 +744,9 @@
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -624,22 +756,22 @@
    "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
-     "below": 2000,
-     "period": "all_day"
+     "below": null,
+     "period": "earlier"
     },
     {
-     "level": 4,
-     "above": 2000,
+     "level": 3,
+     "above": null,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -649,22 +781,22 @@
    "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
-     "below": 2000,
-     "period": "all_day"
+     "below": null,
+     "period": "earlier"
     },
     {
-     "level": 4,
-     "above": 2000,
+     "level": 3,
+     "above": null,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -674,22 +806,22 @@
    "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
-     "below": 2000,
-     "period": "all_day"
+     "below": null,
+     "period": "earlier"
     },
     {
-     "level": 4,
-     "above": 2000,
+     "level": 3,
+     "above": null,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -699,22 +831,22 @@
    "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
-     "below": 2000,
-     "period": "all_day"
+     "below": null,
+     "period": "earlier"
     },
     {
-     "level": 4,
-     "above": 2000,
+     "level": 3,
+     "above": null,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -724,22 +856,22 @@
    "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
-     "below": 2000,
-     "period": "all_day"
+     "below": null,
+     "period": "earlier"
     },
     {
-     "level": 4,
-     "above": 2000,
+     "level": 3,
+     "above": null,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -749,22 +881,22 @@
    "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
-     "below": 1900,
-     "period": "all_day"
+     "below": null,
+     "period": "earlier"
     },
     {
-     "level": 4,
-     "above": 1900,
+     "level": 3,
+     "above": null,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -774,22 +906,22 @@
    "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
-     "below": 1900,
-     "period": "all_day"
+     "below": null,
+     "period": "earlier"
     },
     {
-     "level": 4,
-     "above": 1900,
+     "level": 3,
+     "above": null,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -799,22 +931,22 @@
    "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
-     "below": 1900,
-     "period": "all_day"
+     "below": null,
+     "period": "earlier"
     },
     {
-     "level": 4,
-     "above": 1900,
+     "level": 3,
+     "above": null,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -824,34 +956,34 @@
    "level": 4,
    "ratings": [
     {
-     "level": 2,
+     "level": 3,
      "above": null,
-     "below": 1800,
-     "period": "earlier"
+     "below": 2000,
+     "period": "later"
     },
     {
-     "level": 3,
-     "above": 1800,
+     "level": 4,
+     "above": 2000,
      "below": null,
      "period": "earlier"
     },
     {
      "level": 3,
      "above": null,
-     "below": 1800,
+     "below": 2000,
      "period": "later"
     },
     {
-     "level": 4,
-     "above": 1800,
+     "level": 3,
+     "above": 2000,
      "below": null,
      "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -867,7 +999,7 @@
      "period": "later"
     },
     {
-     "level": 3,
+     "level": 4,
      "above": 2200,
      "below": null,
      "period": "earlier"
@@ -879,16 +1011,16 @@
      "period": "later"
     },
     {
-     "level": 4,
+     "level": 3,
      "above": 2200,
      "below": null,
      "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -904,7 +1036,7 @@
      "period": "later"
     },
     {
-     "level": 3,
+     "level": 4,
      "above": 2200,
      "below": null,
      "period": "earlier"
@@ -916,16 +1048,16 @@
      "period": "later"
     },
     {
-     "level": 4,
+     "level": 3,
      "above": 2200,
      "below": null,
      "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-21T17:00:00+01:00",
-   "from": "2026-12-21T17:00:00+01:00",
-   "until": "2026-12-22T18:00:00+01:00",
+   "published": "2026-12-22T16:00:00+01:00",
+   "from": "2026-12-22T16:00:00+01:00",
+   "until": "2026-12-23T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
