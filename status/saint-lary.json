@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-22T16:44:00+01:00",
+ "updated": "2026-12-22T17:00:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -26,7 +26,7 @@
   {
    "name": "Bouleaux",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -68,13 +68,13 @@
   {
    "name": "Baby Merlan",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Col",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "Gentianes",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -104,19 +104,19 @@
   {
    "name": "Lac",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Sabourès",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Tourette",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -128,25 +128,25 @@
   {
    "name": "Lita",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Soumaye",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Télécabine Espiaube",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
    "name": "Forêt",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   }
  ],
@@ -173,7 +173,7 @@
   {
    "name": "Cabane",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -197,7 +197,7 @@
   {
    "name": "Corniche 2",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -269,7 +269,7 @@
   {
    "name": "Violette",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -287,7 +287,7 @@
   {
    "name": "Baby Merlans",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -311,7 +311,7 @@
   {
    "name": "Combe Sabourès",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -329,7 +329,7 @@
   {
    "name": "Isard",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -365,7 +365,7 @@
   {
    "name": "Mur Merlans",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-22T15:47:34+00:00"
+ "checked": "2026-12-22T16:07:21+00:00"
 }

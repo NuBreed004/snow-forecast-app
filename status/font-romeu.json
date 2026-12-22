@@ -2,19 +2,19 @@
  "resort": "Font-Romeu Pyrénées 2000",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/font-romeu-pyrenees-2000/info-pistes",
- "updated": "2026-12-22T16:45:00+01:00",
+ "updated": "2026-12-22T17:00:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "TK Ecole",
    "sector": "Pistes Ludiques",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "TK Isard",
    "sector": "Pistes Ludiques",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -32,7 +32,7 @@
   {
    "name": "Tapis Axurit",
    "sector": "Pistes Ludiques",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Magic carpet"
   },
   {
@@ -44,7 +44,7 @@
   {
    "name": "TSD Airelles",
    "sector": "Gallinera",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
@@ -56,7 +56,7 @@
   {
    "name": "TSF Col del Pam",
    "sector": "Gallinera",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -116,7 +116,7 @@
   {
    "name": "TK Baby P2000",
    "sector": "Pyrenees 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -134,13 +134,13 @@
   {
    "name": "TSF Gentianes",
    "sector": "Pyrenees 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "Tapis P2000",
    "sector": "Pyrenees 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Magic carpet"
   }
  ],
@@ -149,7 +149,7 @@
   {
    "name": "Dual Slalom",
    "sector": "Pistes Ludiques",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -161,7 +161,7 @@
   {
    "name": "Gliss pas perso",
    "sector": "Pistes Ludiques",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -173,13 +173,13 @@
   {
    "name": "Piste Ecole Baby",
    "sector": "Pistes Ludiques",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Piste Ecole Tapis",
    "sector": "Pistes Ludiques",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -203,7 +203,7 @@
   {
    "name": "Piste Ecole Axurit",
    "sector": "Pistes Ludiques",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -215,7 +215,7 @@
   {
    "name": "Poule au Pot",
    "sector": "Gallinera",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -227,7 +227,7 @@
   {
    "name": "Tremplin",
    "sector": "Gallinera",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -245,7 +245,7 @@
   {
    "name": "Grand Tétras haut",
    "sector": "Gallinera",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -293,7 +293,7 @@
   {
    "name": "Fornells",
    "sector": "Gallinera",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -329,7 +329,7 @@
   {
    "name": "Perdrix",
    "sector": "La Calme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -341,13 +341,13 @@
   {
    "name": "Ski Plan du Roc",
    "sector": "La Calme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Stade de slalom Loïc Aribaud",
    "sector": "La Calme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -371,19 +371,19 @@
   {
    "name": "Retour Airelles",
    "sector": "La Calme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Baby Tapis P2000",
    "sector": "Pyrenees 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Bois Joli",
    "sector": "Pyrenees 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -401,7 +401,7 @@
   {
    "name": "Gentianes",
    "sector": "Pyrenees 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -429,5 +429,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-22T15:47:34+00:00"
+ "checked": "2026-12-22T16:07:21+00:00"
 }

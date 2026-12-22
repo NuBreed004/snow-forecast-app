@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T15:50:12+00:00",
+ "checked": "2026-12-22T16:09:56+00:00",
  "resorts": {
   "Chamonix": {
    "level": 3,
@@ -1144,6 +1144,36 @@
    ],
    "problems": [
     {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "SW",
+      "E",
+      "W",
+      "NW",
+      "N",
+      "SE",
+      "NE",
+      "S"
+     ]
+    },
+    {
+     "type": "new_snow",
+     "above": 1500,
+     "below": null,
+     "aspects": [
+      "SW",
+      "E",
+      "W",
+      "NW",
+      "N",
+      "SE",
+      "NE",
+      "S"
+     ]
+    },
+    {
      "type": "persistent_weak_layers",
      "above": 2200,
      "below": null,
@@ -1154,58 +1184,22 @@
       "N",
       "NE"
      ]
-    },
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "SW",
-      "E",
-      "W",
-      "NW",
-      "N",
-      "SE",
-      "NE",
-      "S"
-     ]
-    },
-    {
-     "type": "new_snow",
-     "above": 1800,
-     "below": null,
-     "aspects": [
-      "SW",
-      "E",
-      "W",
-      "NW",
-      "N",
-      "SE",
-      "NE",
-      "S"
-     ]
     }
    ],
-   "published": "2026-12-21T16:00:00+00:00",
-   "from": "2026-12-21T16:00:00+00:00",
-   "until": "2026-12-22T16:00:00+00:00",
+   "published": "2026-12-22T16:00:00+00:00",
+   "from": "2026-12-22T16:00:00+00:00",
+   "until": "2026-12-23T16:00:00+00:00",
    "provider": "Centre de Lauegi d'Aran",
    "link": "https://lauegi.report/en",
    "kind": "forecast",
    "region": "ES-CT-L-01"
   },
   "Formigal": {
-   "level": 4,
+   "level": 3,
    "ratings": [
     {
      "level": 3,
      "above": null,
-     "below": 2200,
-     "period": "all_day"
-    },
-    {
-     "level": 4,
-     "above": 2200,
      "below": null,
      "period": "all_day"
     }
@@ -1213,7 +1207,7 @@
    "problems": [
     {
      "type": "wind_slab",
-     "above": 2200,
+     "above": 1800,
      "below": null,
      "aspects": [
       "N",
@@ -1242,26 +1236,20 @@
      ]
     }
    ],
-   "published": "2026-12-21T19:08:10+00:00",
-   "from": "2026-12-21T16:00:00+00:00",
-   "until": "2026-12-22T16:00:00+00:00",
+   "published": "2026-12-22T16:00:00+00:00",
+   "from": "2026-12-22T16:00:00+00:00",
+   "until": "2026-12-23T16:00:00+00:00",
    "provider": "Aludes Aragón, Gobierno Aragón",
    "link": "https://aludes.aragon.es/",
    "kind": "forecast",
    "region": "ES-AR-05"
   },
   "Panticosa": {
-   "level": 4,
+   "level": 3,
    "ratings": [
     {
      "level": 3,
      "above": null,
-     "below": 2200,
-     "period": "all_day"
-    },
-    {
-     "level": 4,
-     "above": 2200,
      "below": null,
      "period": "all_day"
     }
@@ -1269,7 +1257,7 @@
    "problems": [
     {
      "type": "wind_slab",
-     "above": 2200,
+     "above": 1800,
      "below": null,
      "aspects": [
       "N",
@@ -1298,9 +1286,9 @@
      ]
     }
    ],
-   "published": "2026-12-21T19:08:10+00:00",
-   "from": "2026-12-21T16:00:00+00:00",
-   "until": "2026-12-22T16:00:00+00:00",
+   "published": "2026-12-22T16:00:00+00:00",
+   "from": "2026-12-22T16:00:00+00:00",
+   "until": "2026-12-23T16:00:00+00:00",
    "provider": "Aludes Aragón, Gobierno Aragón",
    "link": "https://aludes.aragon.es/",
    "kind": "forecast",
@@ -1334,26 +1322,11 @@
       "E",
       "NW"
      ]
-    },
-    {
-     "type": "gliding_snow",
-     "above": null,
-     "below": 2000,
-     "aspects": [
-      "W",
-      "SE",
-      "NE",
-      "N",
-      "E",
-      "SW",
-      "NW",
-      "S"
-     ]
     }
    ],
-   "published": "2026-12-21T16:00:00+00:00",
-   "from": "2026-12-21T16:00:00+00:00",
-   "until": "2026-12-22T16:00:00+00:00",
+   "published": "2026-12-22T16:00:00+00:00",
+   "from": "2026-12-22T16:00:00+00:00",
+   "until": "2026-12-23T16:00:00+00:00",
    "provider": "LWD Salzburg",
    "link": "https://lawine.salzburg.at/en",
    "kind": "forecast",
@@ -1363,8 +1336,14 @@
    "level": 2,
    "ratings": [
     {
-     "level": 2,
+     "level": 1,
      "above": null,
+     "below": 2000,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": 2000,
      "below": null,
      "period": "all_day"
     }
@@ -1376,65 +1355,38 @@
      "below": null,
      "aspects": [
       "W",
-      "NE",
+      "E",
       "NW",
-      "N",
-      "E"
-     ]
-    },
-    {
-     "type": "gliding_snow",
-     "above": null,
-     "below": 2400,
-     "aspects": [
-      "SE",
-      "W",
       "NE",
-      "SW",
-      "S",
-      "NW",
-      "N",
-      "E"
+      "N"
      ]
     }
    ],
-   "published": "2026-12-21T16:00:00+00:00",
-   "from": "2026-12-21T16:00:00+00:00",
-   "until": "2026-12-22T16:00:00+00:00",
+   "published": "2026-12-22T16:00:00+00:00",
+   "from": "2026-12-22T16:00:00+00:00",
+   "until": "2026-12-23T16:00:00+00:00",
    "provider": "LWD Tirol",
    "link": "https://avalanche.report/bulletin/latest",
    "kind": "forecast",
    "region": "AT-07-07"
   },
   "Krvavec": {
-   "level": 4,
+   "level": 3,
    "ratings": [
     {
-     "level": 3,
+     "level": 2,
      "above": null,
      "below": 2200,
      "period": "all_day"
     },
     {
-     "level": 4,
+     "level": 3,
      "above": 2200,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [
-    {
-     "type": "wet_snow",
-     "above": null,
-     "below": 2200,
-     "aspects": [
-      "NE",
-      "E",
-      "NW",
-      "W",
-      "N"
-     ]
-    },
     {
      "type": "wind_slab",
      "above": 2200,
@@ -1451,9 +1403,9 @@
      ]
     }
    ],
-   "published": "2026-12-21T16:00:00+00:00",
-   "from": "2026-12-21T16:00:00+00:00",
-   "until": "2026-12-22T16:00:00+00:00",
+   "published": "2026-12-22T16:00:00+00:00",
+   "from": "2026-12-22T16:00:00+00:00",
+   "until": "2026-12-23T16:00:00+00:00",
    "provider": "ARSO METEO",
    "link": "https://meteo.arso.gov.si/met/en/weather/bulletin/mountain/avalanche/bulletin/",
    "kind": "forecast",
@@ -1495,9 +1447,9 @@
      ]
     }
    ],
-   "published": "2026-12-22T07:00:00Z",
-   "from": "2026-12-22T07:00:00Z",
-   "until": "2026-12-22T16:00:00Z",
+   "published": "2026-12-22T16:00:00Z",
+   "from": "2026-12-22T16:00:00Z",
+   "until": "2026-12-23T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",

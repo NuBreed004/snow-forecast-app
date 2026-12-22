@@ -2,14 +2,14 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-22T16:45:00+01:00",
+ "updated": "2026-12-22T17:06:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "TK Col",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TSF4 Brousset",
@@ -99,7 +99,7 @@
    "name": "TK Clot",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "TSF4 Col Boeuf",
@@ -117,7 +117,7 @@
    "name": "Tp la Butte",
    "sector": "Montgenèvre",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tmx Chalmettes",
@@ -144,7 +144,7 @@
    "name": "Le Lac",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "La Durance",
@@ -168,19 +168,19 @@
    "name": "Suffin",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sagnes",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Bois",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Place des Neiges",
@@ -192,13 +192,13 @@
    "name": "Les Melezes",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Col",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sentier",
@@ -216,13 +216,13 @@
    "name": "Poussins",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Pre Chare",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Pharo bleue",
@@ -246,7 +246,7 @@
    "name": "Chenaillet",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Citadelle",
@@ -276,13 +276,13 @@
    "name": "Reservoir",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Querelay",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Pharo rouge",
@@ -294,7 +294,7 @@
    "name": "Sources",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Doire",
@@ -312,7 +312,7 @@
    "name": "Chauvet rouge (réservée compétition)",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Marmottes",
@@ -324,7 +324,7 @@
    "name": "Envers",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Chamois",
@@ -366,7 +366,7 @@
    "name": "Mandarine",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Pres",
@@ -408,7 +408,7 @@
    "name": "Chauvet noire (réservée compétition)",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Trois Scies",
@@ -435,5 +435,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-22T15:47:34+00:00"
+ "checked": "2026-12-22T16:07:21+00:00"
 }
