@@ -50,7 +50,7 @@
   {
    "name": "TSF Cote 2000",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "TSF Jardin",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -80,7 +80,7 @@
   {
    "name": "TK Lanchettes",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -92,7 +92,7 @@
   {
    "name": "TK Rochefort",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -152,7 +152,7 @@
   {
    "name": "TK Grand Vorasset",
    "sector": "Mont d'Arbois",
-   "status": "OUT_OF_PERIOD",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -383,7 +383,7 @@
   {
    "name": "Raverette",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -413,7 +413,7 @@
   {
    "name": "Variante Chamois",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -425,7 +425,7 @@
   {
    "name": "Combe Allais",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -611,9 +611,9 @@
   {
    "name": "Voltigeurs",
    "sector": "Mont d'Arbois",
-   "status": "OUT_OF_PERIOD",
+   "status": "OPEN",
    "level": "black"
   }
  ],
- "checked": "2026-12-22T08:27:21+00:00"
+ "checked": "2026-12-22T08:47:34+00:00"
 }
