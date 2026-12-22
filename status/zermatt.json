@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-22T08:45:00+01:00",
+ "updated": "2026-12-22T09:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -168,6 +168,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Plan Maison",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Breuil-Cervinia - Plan Maison",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -180,16 +186,22 @@
    "status": "OPEN"
   },
   {
-   "name": "Pancheron",
+   "name": "Fornet",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "Plan Maison",
+   "name": "Cretaz",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "OPEN"
+  },
+  {
+   "name": "Pancheron",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "OPEN"
   },
   {
    "name": "Cime Bianche Laghi - Plateau Rosa",
@@ -198,19 +210,7 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "Fornet",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Bontadini",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Cretaz",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "UNKNOWN"
@@ -226,6 +226,12 @@
  "runs": [
   {
    "name": "85.2 Matterhorn Glacier Paradise",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "50 Blatten",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
    "status": "OPEN"
@@ -339,16 +345,16 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "50 Blatten",
+   "name": "81 Fiererpiste",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
    "status": "CLOSED"
   },
   {
-   "name": "81 Fiererpiste",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "CLOSED"
+   "name": "6a Adlerpiste",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "OPEN"
   },
   {
    "name": "4 Brunnjeschbord",
@@ -360,6 +366,18 @@
    "name": "5 Eisfluh",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Easy run",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Easy run",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -397,24 +415,6 @@
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "OPEN"
-  },
-  {
-   "name": "6a Adlerpiste",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "6 Easy run",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "6 Easy run",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "CLOSED"
   },
   {
    "name": "26 Grünsee",
@@ -483,6 +483,30 @@
    "status": "OPEN"
   },
   {
+   "name": "4 Plan Torrette",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "6bis Theodulo - Plan Maison",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "8bis Baby la Vieille 2",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "10 Alpe Giomein 2",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "11 Gran Roc - Pre de Veau",
    "sector": "Breuil-Cervinia",
    "level": "red",
@@ -531,6 +555,24 @@
    "status": "OPEN"
   },
   {
+   "name": "6.0 Fornet 1",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "6.00 Plan Maison 1",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "8 Baby la Vieille 1",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "14 Baby Cretaz",
    "sector": "Breuil-Cervinia",
    "level": "blue",
@@ -567,51 +609,21 @@
    "status": "OPEN"
   },
   {
+   "name": "47 Fornet 2",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "6a Testa-Bontadini",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "UNKNOWN"
   },
   {
-   "name": "4 Plan Torrette",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "6bis Theodulo - Plan Maison",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "8bis Baby la Vieille 2",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "10 Alpe Giomein 2",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "6 Plateau Rosa - Bontadini",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "6.0 Fornet 1",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "6.00 Plan Maison 1",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
    "status": "UNKNOWN"
   },
   {
@@ -630,12 +642,6 @@
    "name": "7.00 Ventina Bardoney 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "8 Baby la Vieille 1",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
    "status": "UNKNOWN"
   },
   {
@@ -675,12 +681,6 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "47 Fornet 2",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "27 Snowpark",
    "sector": "Breuil-Cervinia",
    "level": "black",
@@ -693,63 +693,81 @@
    "status": "CLOSED"
   },
   {
+   "name": "1m Raine Blanche Media",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "1 Reine Blanche",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "1a Chateau",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "2 Campetto",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "4 Motta",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "5 S. Canestrini",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Rientro 1",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "8b Salette",
    "sector": "Valtournenche",
    "level": "red",
    "status": "OPEN"
   },
   {
-   "name": "1m Raine Blanche Media",
+   "name": "9 Baracon",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "14 Tunnel",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "15 E. Noussan",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Canalino",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
   },
   {
    "name": "1 Raine Blanche - Pistone",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "1 Reine Blanche",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "1a Chateau",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "2 Campetto",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "4 Motta",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "5 S. Canestrini",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "7 Rientro 1",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "9 Baracon",
-   "sector": "Valtournenche",
-   "level": "blue",
    "status": "UNKNOWN"
   },
   {
@@ -769,25 +787,7 @@
    "sector": "Valtournenche",
    "level": "red",
    "status": "UNKNOWN"
-  },
-  {
-   "name": "14 Tunnel",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "15 E. Noussan",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "6 Canalino",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-22T07:47:19+00:00"
+ "checked": "2026-12-22T08:07:20+00:00"
 }

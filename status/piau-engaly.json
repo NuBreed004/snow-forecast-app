@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-22T07:40:00+01:00",
+ "updated": "2026-12-22T08:00:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -12,19 +12,19 @@
    "name": "Campbielh",
    "sector": "Remontees Mecaniques",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tapis école",
    "sector": "Remontees Mecaniques",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Engaly",
    "sector": "Remontees Mecaniques",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Pic de Piau",
@@ -69,7 +69,7 @@
    "name": "Ecole",
    "sector": "Pistes",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Edelweiss",
@@ -81,37 +81,37 @@
    "name": "Isards",
    "sector": "Pistes",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Marmottes",
    "sector": "Pistes",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "ESF",
    "sector": "Pistes",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "3 Ruisseaux",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Badet",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Boulevard Skieurs",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Canyon",
@@ -129,7 +129,7 @@
    "name": "Col",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Combe du Piau",
@@ -141,7 +141,7 @@
    "name": "Combe Engaly",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Fontaine",
@@ -189,7 +189,7 @@
    "name": "Lys",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Perce-Neige",
@@ -261,7 +261,7 @@
    "name": "Sarrous",
    "sector": "Pistes",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Mephisto",
@@ -312,5 +312,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-22T07:47:19+00:00"
+ "checked": "2026-12-22T08:07:20+00:00"
 }
