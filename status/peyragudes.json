@@ -2,7 +2,7 @@
  "resort": "Peyragudes",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
- "updated": "2026-12-22T07:25:00+01:00",
+ "updated": "2026-12-22T07:45:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -18,19 +18,19 @@
    "name": "Flamme",
    "sector": "Agudes Bas",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Lac",
    "sector": "Agudes Bas",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Barbioules Ad 1",
    "sector": "Agudes Bas",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Soulas",
@@ -78,13 +78,13 @@
    "name": "Cabanou",
    "sector": "Peyresourde Bas",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Carrousel.",
    "sector": "Peyresourde Bas",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Plateau",
@@ -102,7 +102,7 @@
    "name": "Blanche Neige.",
    "sector": "Peyresourde Bas",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Serre Doumenge",
@@ -402,5 +402,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-22T07:27:18+00:00"
+ "checked": "2026-12-22T07:47:19+00:00"
 }

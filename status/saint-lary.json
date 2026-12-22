@@ -2,13 +2,13 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-22T08:00:00+01:00",
+ "updated": "2026-12-22T08:44:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Télécabine Village",
    "sector": "Village/Station",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -20,7 +20,7 @@
   {
    "name": "Adet",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -44,13 +44,13 @@
   {
    "name": "Kid Park",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Ludette",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -128,7 +128,7 @@
   {
    "name": "Lita",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -245,7 +245,7 @@
   {
    "name": "Ludette",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -275,7 +275,7 @@
   {
    "name": "Kidpark",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -413,7 +413,7 @@
   {
    "name": "Balcon Lita",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -425,7 +425,7 @@
   {
    "name": "Balcon Mouscades 2",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -497,7 +497,7 @@
   {
    "name": "Terrenère",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-22T07:07:34+00:00"
+ "checked": "2026-12-22T07:47:19+00:00"
 }

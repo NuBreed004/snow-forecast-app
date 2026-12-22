@@ -26,7 +26,7 @@
   {
    "name": "Mont Blanc.",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "kind": "Detachable chairlift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "Villards",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -110,7 +110,7 @@
   {
    "name": "Jardin Alpin",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -194,13 +194,13 @@
   {
    "name": "Lac des Combes",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Rhodos",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -230,13 +230,13 @@
   {
    "name": "Cabriolet",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "Televillage",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -629,7 +629,7 @@
   {
    "name": "Lac des Combes",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1011,5 +1011,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-22T07:27:18+00:00"
+ "checked": "2026-12-22T07:47:19+00:00"
 }
