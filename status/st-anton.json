@@ -18,6 +18,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Albonagratbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Angerlift",
    "sector": null,
    "kind": "Drag lift",
@@ -220,12 +226,6 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
-  },
-  {
-   "name": "Albonagratbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
   },
   {
    "name": "Nasserein-Kinderpark (Übungslift)",
@@ -573,6 +573,12 @@
    "status": "OPEN"
   },
   {
+   "name": "107 Sonnleiten",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "Piste Walchlift",
    "sector": null,
    "level": "blue",
@@ -699,12 +705,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "107 Sonnleiten",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "Piste Angerlift",
    "sector": null,
    "level": "blue",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-22T10:47:19+00:00"
+ "checked": "2026-12-22T11:07:21+00:00"
 }
