@@ -2,7 +2,7 @@
  "resort": "La Pierre Saint-Martin",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/pierre-saint-martin/infos-neige",
- "updated": "2026-12-22T14:45:00+01:00",
+ "updated": "2026-12-22T15:00:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -12,7 +12,7 @@
    "name": "Arlas.",
    "sector": "Contrebandiers",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Contrebandier",
@@ -42,13 +42,13 @@
    "name": "Family",
    "sector": "Coté Horizon",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Panoramique",
    "sector": "Coté Horizon",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sapins.",
@@ -60,7 +60,7 @@
    "name": "Les Marmottes",
    "sector": "Découverte",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Oursons",
@@ -72,7 +72,7 @@
    "name": "Télécorde La Combe",
    "sector": "Pescamou",
    "kind": "Rope tow",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   }
  ],
  "tz": "Europe/Paris",
@@ -81,7 +81,7 @@
    "name": "Arlas",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Coccinelles",
@@ -99,7 +99,7 @@
    "name": "Réglisse",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Roncal",
@@ -123,7 +123,7 @@
    "name": "Gypaete",
    "sector": "Contrebandiers",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Isaba",
@@ -135,43 +135,43 @@
    "name": "Bd des Myrtilles",
    "sector": "Coté Horizon",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Bd des Pyrenees",
    "sector": "Coté Horizon",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Grand Tetras",
    "sector": "Coté Horizon",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Palombes",
    "sector": "Coté Horizon",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Lagopedes",
    "sector": "Coté Horizon",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Les Ifs",
    "sector": "Coté Horizon",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Noire",
    "sector": "Coté Horizon",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Family Park",
@@ -219,13 +219,13 @@
    "name": "Ibéris",
    "sector": "Pescamou",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pescamou",
    "sector": "Pescamou",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "La Combe",
@@ -234,5 +234,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-22T14:47:20+00:00"
+ "checked": "2026-12-22T15:07:20+00:00"
 }
