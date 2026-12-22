@@ -2,7 +2,7 @@
  "resort": "Luz Ardiden",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/luz-ardiden/infos-neige",
- "updated": "2026-12-22T17:25:00+01:00",
+ "updated": "2026-12-22T17:40:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -24,7 +24,7 @@
    "name": "Bederet Express",
    "sector": "Secteur BEDERET EXPRESS",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Caperette",
@@ -69,7 +69,7 @@
    "name": "Belle Bleue",
    "sector": "Secteur AULIAN EXPRESS",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Chardons Bleus",
@@ -81,7 +81,7 @@
    "name": "NPY Moov Source",
    "sector": "Secteur AULIAN EXPRESS",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Picot",
@@ -99,13 +99,13 @@
    "name": "Banila 2",
    "sector": "Secteur AULIAN EXPRESS",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Bruyères",
    "sector": "Secteur AULIAN EXPRESS",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Château d'eau",
@@ -135,25 +135,25 @@
    "name": "Bergères",
    "sector": "Secteur BEDERET EXPRESS",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Mur du Gay",
    "sector": "Secteur BEDERET EXPRESS",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Myrtilles",
    "sector": "Secteur BEDERET EXPRESS",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Aulheres",
    "sector": "Secteur BEDERET EXPRESS",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Banila 1",
@@ -240,5 +240,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-22T17:27:19+00:00"
+ "checked": "2026-12-22T17:47:20+00:00"
 }
