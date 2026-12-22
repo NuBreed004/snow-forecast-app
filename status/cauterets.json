@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2026-12-22T16:15:00+01:00",
+ "updated": "2026-12-22T16:40:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -19,19 +19,19 @@
    "name": "Crêtes",
    "sector": "Cirque du Lys",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Breche",
    "sector": "Cirque du Lys",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Grand-Barbat",
    "sector": "Cirque du Lys",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Touyarolles",
@@ -43,7 +43,7 @@
    "name": "Baumes",
    "sector": "Cirque du Lys",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Source",
@@ -124,37 +124,37 @@
    "name": "Aconit",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Chardon",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Crêtes",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Dryade",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Gentiane",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Gentiane Variante",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Nouvelle Piste des Crêtes",
@@ -166,13 +166,13 @@
    "name": "Sacca",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Ancolie",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Asphodele",
@@ -202,13 +202,13 @@
    "name": "Martagon",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Stade de Slalom",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Combe du Barbat",
@@ -232,7 +232,7 @@
    "name": "Jonction Stade",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Laquet",
@@ -259,5 +259,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-22T16:27:21+00:00"
+ "checked": "2026-12-22T16:47:19+00:00"
 }
