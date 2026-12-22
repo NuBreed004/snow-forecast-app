@@ -2,7 +2,7 @@
  "resort": "La Pierre Saint-Martin",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/pierre-saint-martin/infos-neige",
- "updated": "2026-12-22T08:35:00+01:00",
+ "updated": "2026-12-22T09:00:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -42,13 +42,13 @@
    "name": "Family",
    "sector": "Coté Horizon",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Panoramique",
    "sector": "Coté Horizon",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Sapins.",
@@ -60,7 +60,7 @@
    "name": "Les Marmottes",
    "sector": "Découverte",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Les Oursons",
@@ -72,7 +72,7 @@
    "name": "Télécorde La Combe",
    "sector": "Pescamou",
    "kind": "Rope tow",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Paris",
@@ -141,7 +141,7 @@
    "name": "Bd des Pyrenees",
    "sector": "Coté Horizon",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Grand Tetras",
@@ -159,7 +159,7 @@
    "name": "Lagopedes",
    "sector": "Coté Horizon",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Les Ifs",
@@ -219,13 +219,13 @@
    "name": "Ibéris",
    "sector": "Pescamou",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Pescamou",
    "sector": "Pescamou",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "La Combe",
@@ -234,5 +234,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-22T08:47:34+00:00"
+ "checked": "2026-12-22T09:07:25+00:00"
 }

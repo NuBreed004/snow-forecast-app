@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-22T09:38:00+01:00",
+ "updated": "2026-12-22T09:46:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -68,7 +68,7 @@
   {
    "name": "Baby Merlan",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -104,19 +104,19 @@
   {
    "name": "Lac",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
    "name": "Sabourès",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
    "name": "Tourette",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -128,25 +128,25 @@
   {
    "name": "Lita",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
    "name": "Soumaye",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
    "name": "Télécabine Espiaube",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
    "name": "Forêt",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   }
  ],
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-22T08:47:34+00:00"
+ "checked": "2026-12-22T09:07:25+00:00"
 }
