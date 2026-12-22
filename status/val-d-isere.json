@@ -32,7 +32,7 @@
   {
    "name": "TSD Borsat",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -44,7 +44,7 @@
   {
    "name": "TSD Loyes",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -56,13 +56,13 @@
   {
    "name": "TS Grand Pre",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "TS Mont Blanc",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "Tapis Carpe Diem",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -110,25 +110,25 @@
   {
    "name": "TK Signal",
    "sector": "Fornet/Iseran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TSD Cascade",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS Cema",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "TK Montets",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -146,7 +146,7 @@
   {
    "name": "TSD Glacier",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -158,13 +158,13 @@
   {
    "name": "TSD Leissieres",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD Madeleine",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -182,7 +182,7 @@
   {
    "name": "TS Datcha",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -200,7 +200,7 @@
   {
    "name": "TK 3000",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -212,19 +212,19 @@
   {
    "name": "TK Savonette",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Tapis Pim Pam",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "Tapis Poum",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   }
  ],
@@ -365,7 +365,7 @@
   {
    "name": "Raye",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -479,7 +479,7 @@
   {
    "name": "Lac Cema",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -503,37 +503,37 @@
   {
    "name": "Pays Desert",
    "sector": "Pisaillas",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Pisaillas",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Trav.des Arses",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Cascade",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Combe du Geant",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Moraine",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -705,5 +705,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-22T08:07:20+00:00"
+ "checked": "2026-12-22T08:27:21+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-22T09:09:00+01:00",
+ "updated": "2026-12-22T09:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -15,7 +15,7 @@
    "name": "TSF4 Brousset",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TSD4 Gondrans",
@@ -27,19 +27,19 @@
    "name": "TSF4 Prarial",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TSF4 Montquitaine",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TK Durance",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TK Querelay",
@@ -57,13 +57,13 @@
    "name": "TSF4 Tremplin",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TSF4 Observatoire",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TSF2 Rocher Rouge",
@@ -75,7 +75,7 @@
    "name": "TK Alpet",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tmx Serre Thibaud",
@@ -123,19 +123,19 @@
    "name": "Tmx Chalmettes",
    "sector": "Montgenèvre",
    "kind": "Lift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "TC10 Chalvet",
    "sector": "Montgenèvre",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TC10 Fourneous",
    "sector": "Montgenèvre",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Paris",
@@ -144,7 +144,7 @@
    "name": "Le Lac",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La Durance",
@@ -168,13 +168,13 @@
    "name": "Suffin",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Sagnes",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Bois",
@@ -228,7 +228,7 @@
    "name": "Pharo bleue",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Traversee",
@@ -240,13 +240,13 @@
    "name": "Vallon",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chenaillet",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Citadelle",
@@ -270,13 +270,13 @@
    "name": "Alpet",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Reservoir",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Querelay",
@@ -306,7 +306,7 @@
    "name": "Jauffret",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chauvet rouge (réservée compétition)",
@@ -324,7 +324,7 @@
    "name": "Envers",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chamois",
@@ -366,7 +366,7 @@
    "name": "Mandarine",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Pres",
@@ -435,5 +435,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-22T08:07:20+00:00"
+ "checked": "2026-12-22T08:27:21+00:00"
 }

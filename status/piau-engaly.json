@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-22T08:00:00+01:00",
+ "updated": "2026-12-22T08:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -42,7 +42,7 @@
    "name": "Lac",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Telecorde Mouscades",
@@ -54,13 +54,13 @@
    "name": "Marmottes 1",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Marmottes 2",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Paris",
@@ -75,7 +75,7 @@
    "name": "Edelweiss",
    "sector": "Pistes",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Isards",
@@ -171,7 +171,7 @@
    "name": "Laquette",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Liaison Cantoural",
@@ -309,8 +309,8 @@
    "name": "La Vidoni",
    "sector": "Pistes",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
- "checked": "2026-12-22T08:07:20+00:00"
+ "checked": "2026-12-22T08:27:21+00:00"
 }
