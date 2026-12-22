@@ -2,32 +2,32 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-22T17:05:00+01:00",
+ "updated": "2026-12-22T17:25:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Zermatt - Furi (Matterhorn-Express)",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Furi - Schwarzsee",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Schwarzsee - Furgg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Furgg - Trockener Steg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Furi - Riffelberg",
@@ -69,7 +69,7 @@
    "name": "Zermatt - Sunnegga",
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sunnegga - Blauherd",
@@ -228,121 +228,103 @@
    "name": "85.2 Matterhorn Glacier Paradise",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "50 Blatten",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "51 Weisse Perle",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "52 Stafelalp",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "53 Oberer Tiefbach",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "54 Hörnli",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "57 Aroleid",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "61 Skiweg",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "63 Sandiger Boden",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "64 Garten",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "65 Rennstrecke/Skimovie",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "66 Theodulsee",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "70 Schusspiste",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "71 Theodulgletscher",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "72 Furggsattel",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "73 Gandegg",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "80 Testa Grigia",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "85.1 Matterhorn Glacier Paradise",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "88 Testa II",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "80.1 Testa Grigia",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "81 Fiererpiste",
@@ -351,52 +333,22 @@
    "status": "CLOSED"
   },
   {
-   "name": "4 Brunnjeschbord",
-   "sector": "Sunnegga – Rothorn",
+   "name": "85.1 Matterhorn Glacier Paradise",
+   "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
-   "name": "5 Eisfluh",
-   "sector": "Sunnegga – Rothorn",
+   "name": "88 Testa II",
+   "sector": "Glacier Paradise – Schwarzsee",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
-   "name": "7 Standard",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "9 Tuftern",
-   "sector": "Sunnegga – Rothorn",
+   "name": "80.1 Testa Grigia",
+   "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "11 Rotweng oben",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "11 Rotweng unten",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "14 Kumme",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "19 Fluhalp",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "6a Adlerpiste",
@@ -405,6 +357,18 @@
    "status": "CLOSED"
   },
   {
+   "name": "4 Brunnjeschbord",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5 Eisfluh",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "6 Easy run",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
@@ -412,6 +376,42 @@
   },
   {
    "name": "6 Easy run",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7 Standard",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "9 Tuftern",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "11 Rotweng oben",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "11 Rotweng unten",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14 Kumme",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "19 Fluhalp",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "CLOSED"
@@ -795,5 +795,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-22T16:07:21+00:00"
+ "checked": "2026-12-22T16:27:21+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-22T17:00:00+01:00",
+ "updated": "2026-12-22T17:06:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Adet",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -32,7 +32,7 @@
   {
    "name": "Ecole",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -44,13 +44,13 @@
   {
    "name": "Kid Park",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Ludette",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -167,7 +167,7 @@
   {
    "name": "Bouleaux",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -185,7 +185,7 @@
   {
    "name": "Chemin du Garlitz",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -209,7 +209,7 @@
   {
    "name": "Desman",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "Ecole",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -245,13 +245,13 @@
   {
    "name": "Ludette",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Mickeys",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -275,7 +275,7 @@
   {
    "name": "Kidpark",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -413,7 +413,7 @@
   {
    "name": "Balcon Lita",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -503,9 +503,9 @@
   {
    "name": "Tortes",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   }
  ],
- "checked": "2026-12-22T16:07:21+00:00"
+ "checked": "2026-12-22T16:27:21+00:00"
 }
