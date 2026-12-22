@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2026-12-22T12:05:00+01:00",
+ "updated": "2026-12-22T12:40:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -66,7 +66,7 @@
    "name": "Tapis Laquette",
    "sector": "Barèges",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "TPH Pic du Midi",
@@ -183,7 +183,7 @@
    "name": "Laquette Verte",
    "sector": "Barèges",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Tournaboup Verte",
@@ -480,5 +480,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-22T12:07:21+00:00"
+ "checked": "2026-12-22T12:47:17+00:00"
 }
