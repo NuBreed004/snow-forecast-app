@@ -2,7 +2,7 @@
  "resort": "Hakuba Happo-one",
  "operator": "Happo-one",
  "source": "https://www.happo-one.jp/en/gelande/lift-report/",
- "updated": "2026-12-22T15:13:00+09:00",
+ "updated": "2026-12-22T15:31:00+09:00",
  "station": null,
  "lifts": [
   {
@@ -45,7 +45,7 @@
    "name": "ADAM Gondola",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Shirakaba 1",
@@ -63,7 +63,7 @@
    "name": "Panorama",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Kokusai 1",
@@ -121,5 +121,5 @@
   }
  ],
  "tz": "Asia/Tokyo",
- "checked": "2026-12-22T06:27:18+00:00"
+ "checked": "2026-12-22T07:27:18+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Pal Arinsal",
  "operator": "Pal Arinsal",
  "source": "https://www.palarinsal.com/ca/estacio/comunicat-neu",
- "updated": "2026-12-22T08:09:00+01:00",
+ "updated": "2026-12-22T08:21:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -209,7 +209,7 @@
   {
    "name": "El Besurt II",
    "sector": "Pal",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -383,25 +383,25 @@
   {
    "name": "Port Vell",
    "sector": "Arinsal",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Salador",
    "sector": "Arinsal",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Bony",
    "sector": "Arinsal",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Estadi",
    "sector": "Arinsal",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -441,5 +441,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-22T07:07:34+00:00"
+ "checked": "2026-12-22T07:27:18+00:00"
 }

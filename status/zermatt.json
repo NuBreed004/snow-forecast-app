@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-22T08:05:00+01:00",
+ "updated": "2026-12-22T08:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -15,25 +15,31 @@
    "name": "Furi - Schwarzsee",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Schwarzsee - Furgg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Furgg - Trockener Steg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Furi - Riffelberg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "OPEN"
+  },
+  {
+   "name": "Furgg - Sandiger Boden",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Chairlift",
+   "status": "OPEN"
   },
   {
    "name": "Matterhorn Glacier Ride I",
@@ -45,12 +51,6 @@
    "name": "Matterhorn Glacier Ride II",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Cable car",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Furgg - Sandiger Boden",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Chairlift",
    "status": "UNKNOWN"
   },
   {
@@ -75,13 +75,19 @@
    "name": "Sunnegga - Blauherd",
    "sector": "Sunnegga – Rothorn",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Blauherd - Rothorn",
    "sector": "Sunnegga – Rothorn",
    "kind": "Cable car",
-   "status": "UNKNOWN"
+   "status": "OPEN"
+  },
+  {
+   "name": "Patrullarve",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "OPEN"
   },
   {
    "name": "Tuftern - Tufternkumme",
@@ -120,12 +126,6 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "Patrullarve",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Leisee-Shuttle",
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
@@ -138,34 +138,34 @@
    "status": "OPEN"
   },
   {
+   "name": "Riffelalp - Riffelberg",
+   "sector": "Gornergrat",
+   "kind": "Train",
+   "status": "OPEN"
+  },
+  {
+   "name": "Riffelberg - Rotenboden",
+   "sector": "Gornergrat",
+   "kind": "Train",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rotenboden - Gornergrat",
+   "sector": "Gornergrat",
+   "kind": "Train",
+   "status": "OPEN"
+  },
+  {
    "name": "Gifthittli",
    "sector": "Gornergrat",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Gant - Hohtälli",
    "sector": "Gornergrat",
    "kind": "Cable car",
    "status": "UNKNOWN"
-  },
-  {
-   "name": "Riffelalp - Riffelberg",
-   "sector": "Gornergrat",
-   "kind": "Train",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Riffelberg - Rotenboden",
-   "sector": "Gornergrat",
-   "kind": "Train",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Rotenboden - Gornergrat",
-   "sector": "Gornergrat",
-   "kind": "Train",
-   "status": "CLOSED"
   },
   {
    "name": "Plan Maison",
@@ -789,5 +789,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-22T07:07:34+00:00"
+ "checked": "2026-12-22T07:27:18+00:00"
 }

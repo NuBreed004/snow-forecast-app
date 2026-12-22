@@ -2,7 +2,7 @@
  "resort": "Formigal",
  "operator": "Aramón",
  "source": "https://www.aramon.com/formigal-panticosa/partes/parteNieve",
- "updated": "2026-12-21T15:16:00+01:00",
+ "updated": "2026-12-22T08:11:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -14,7 +14,7 @@
   {
    "name": "Crestas",
    "sector": "Sextas-Tres Hombres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "Pico Royo",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "Escarra",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -128,13 +128,13 @@
   {
    "name": "Batallero",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
    "name": "Espelunciecha",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   }
  ],
@@ -161,7 +161,7 @@
   {
    "name": "Entrenamientos",
    "sector": "Sextas-Tres Hombres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -215,7 +215,7 @@
   {
    "name": "Estadium",
    "sector": "Sextas-Tres Hombres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -227,13 +227,13 @@
   {
    "name": "Pala del Furco",
    "sector": "Sextas-Tres Hombres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Pista del Agua",
    "sector": "Sextas-Tres Hombres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -245,7 +245,7 @@
   {
    "name": "Tres Hombres",
    "sector": "Sextas-Tres Hombres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -257,7 +257,7 @@
   {
    "name": "Las Lomas",
    "sector": "Sextas-Tres Hombres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -311,7 +311,7 @@
   {
    "name": "Arandanos",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -329,19 +329,19 @@
   {
    "name": "Collado II",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Escarra",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Estadium Huegas",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -371,13 +371,13 @@
   {
    "name": "Minutar",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Pala Escarra",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -389,7 +389,7 @@
   {
    "name": "Tobogán Huegas",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -401,13 +401,13 @@
   {
    "name": "El tubo",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "La Canal",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -425,13 +425,13 @@
   {
    "name": "Tubo Escarra Inf.",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "Tubo Escarra Sup.",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -509,7 +509,7 @@
   {
    "name": "El Garmet",
    "sector": "Anayet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -653,37 +653,37 @@
   {
    "name": "Batallero",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Rinconada",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Rododendros",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Corona",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Espelunciecha",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Vacarizal",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -695,7 +695,7 @@
   {
    "name": "Canal Roya",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -707,7 +707,7 @@
   {
    "name": "El Ibon",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -719,13 +719,13 @@
   {
    "name": "El Petruso",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "Grallera",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -743,10 +743,9 @@
   {
    "name": "Las Corbas",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   }
  ],
- "plan_for": "2026-12-22",
- "checked": "2026-12-21T19:15:04+00:00"
+ "checked": "2026-12-22T07:27:18+00:00"
 }

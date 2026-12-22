@@ -2,7 +2,7 @@
  "resort": "Grandvalira",
  "operator": "Grandvalira",
  "source": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
- "updated": "2026-12-22T07:43:00+01:00",
+ "updated": "2026-12-22T08:30:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -32,7 +32,7 @@
   {
    "name": "TSD6 Pla de les Pedres",
    "sector": "Encamp",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -308,7 +308,7 @@
   {
    "name": "TK Llac del Cubil",
    "sector": "Grau Roig",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -338,7 +338,7 @@
   {
    "name": "TK Valira",
    "sector": "Grau Roig",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -368,7 +368,7 @@
   {
    "name": "TSF4 Llac del Cubil",
    "sector": "Grau Roig",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -545,19 +545,19 @@
   {
    "name": "Escola",
    "sector": "Canillo",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Forn I",
    "sector": "Canillo",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Forn II",
    "sector": "Canillo",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -581,7 +581,7 @@
   {
    "name": "Daina",
    "sector": "Canillo",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -605,7 +605,7 @@
   {
    "name": "Rossinyol",
    "sector": "Canillo",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -911,7 +911,7 @@
   {
    "name": "Serra de les Solanelles",
    "sector": "Soldeu",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -995,13 +995,13 @@
   {
    "name": "Valira 1",
    "sector": "Grau Roig",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Valira 2",
    "sector": "Grau Roig",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -1287,5 +1287,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-22T06:47:18+00:00"
+ "checked": "2026-12-22T07:27:18+00:00"
 }

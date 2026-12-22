@@ -2,7 +2,7 @@
  "resort": "Panticosa",
  "operator": "Aramón",
  "source": "https://www.aramon.com/formigal-panticosa/partes/parteNieve",
- "updated": "2026-12-21T15:16:00+01:00",
+ "updated": "2026-12-22T08:11:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -44,7 +44,7 @@
   {
    "name": "Petrosos",
    "sector": "Petrosos",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "Fobas II",
    "sector": "Petrosos",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "Alimoche",
    "sector": "Petrosos",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Magic carpet"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "Selva Verde",
    "sector": "Petrosos",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Magic carpet"
   },
   {
@@ -375,6 +375,5 @@
    "level": "route"
   }
  ],
- "plan_for": "2026-12-22",
- "checked": "2026-12-21T19:52:28+00:00"
+ "checked": "2026-12-22T07:27:18+00:00"
 }

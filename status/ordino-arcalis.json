@@ -2,13 +2,13 @@
  "resort": "Ordino Arcalís",
  "operator": "Ordino Arcalís",
  "source": "https://www.ordinoarcalis.com/ca/estacio/estat-de-pistes",
- "updated": "2026-12-22T08:06:00+01:00",
+ "updated": "2026-12-22T08:26:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Abarsetar",
    "sector": "Ordino Arcalís",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -26,25 +26,25 @@
   {
    "name": "Els Marrecs",
    "sector": "Ordino Arcalís",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Els Vailets",
    "sector": "Ordino Arcalís",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "Jardí de Neu",
    "sector": "Ordino Arcalís",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "L'Abarsetar",
    "sector": "Ordino Arcalís",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "Pla de la coma 3",
    "sector": "Ordino Arcalís",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Rope tow"
   },
   {
@@ -113,7 +113,7 @@
   {
    "name": "El Tunel",
    "sector": "Ordino Arcalís",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -125,7 +125,7 @@
   {
    "name": "Jardí de Neu",
    "sector": "Ordino Arcalís",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -155,7 +155,7 @@
   {
    "name": "Ecoa",
    "sector": "Ordino Arcalís",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -179,19 +179,19 @@
   {
    "name": "La Font",
    "sector": "Ordino Arcalís",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Les Canals",
    "sector": "Ordino Arcalís",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "El Bosc",
    "sector": "Ordino Arcalís",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -209,7 +209,7 @@
   {
    "name": "L'Avetar",
    "sector": "Ordino Arcalís",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "L'Hortell",
    "sector": "Ordino Arcalís",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -233,7 +233,7 @@
   {
    "name": "La Canaleta",
    "sector": "Ordino Arcalís",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -267,5 +267,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-22T07:07:34+00:00"
+ "checked": "2026-12-22T07:27:18+00:00"
 }
