@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-22T16:09:00+01:00",
+ "updated": "2026-12-22T16:24:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -135,7 +135,7 @@
    "name": "TC10 Fourneous",
    "sector": "Montgenèvre",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Paris",
@@ -252,7 +252,7 @@
    "name": "Citadelle",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Baisses",
@@ -264,7 +264,7 @@
    "name": "Montquitaine",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Alpet",
@@ -336,7 +336,7 @@
    "name": "Combe du Loup",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Office",
@@ -435,5 +435,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-22T15:07:20+00:00"
+ "checked": "2026-12-22T15:27:18+00:00"
 }

@@ -26,7 +26,7 @@
   {
    "name": "TSD Bellevarde",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -44,7 +44,7 @@
   {
    "name": "TSD Loyes",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -56,13 +56,13 @@
   {
    "name": "TS Grand Pre",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "TS Mont Blanc",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -74,19 +74,19 @@
   {
    "name": "TK Slalom",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK Snowpark",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "Tapis Carpe Diem",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Magic carpet"
   },
   {
@@ -98,19 +98,19 @@
   {
    "name": "TC Vallon",
    "sector": "Fornet/Iseran",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
    "name": "TSD Pyramides",
    "sector": "Fornet/Iseran",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TK Signal",
    "sector": "Fornet/Iseran",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -122,7 +122,7 @@
   {
    "name": "TS Cema",
    "sector": "Pisaillas",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "TK Pays Desert",
    "sector": "Pisaillas",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -146,31 +146,31 @@
   {
    "name": "TSD Glacier",
    "sector": "Solaise",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD Laisinant",
    "sector": "Solaise",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD Leissieres",
    "sector": "Solaise",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD Madeleine",
    "sector": "Solaise",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD Manchet",
    "sector": "Solaise",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -365,7 +365,7 @@
   {
    "name": "Raye",
    "sector": "Bellevarde",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -635,7 +635,7 @@
   {
    "name": "Arcelle",
    "sector": "Solaise",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -705,5 +705,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-22T15:07:20+00:00"
+ "checked": "2026-12-22T15:27:18+00:00"
 }
