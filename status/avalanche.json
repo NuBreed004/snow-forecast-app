@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T21:07:21+00:00",
+ "checked": "2026-12-22T23:07:32+00:00",
  "resorts": {
   "Chamonix": {
    "level": 3,
@@ -1456,12 +1456,12 @@
    "region": "CH-4222"
   },
   "Whistler Blackcomb": {
-   "level": 2,
+   "level": 3,
    "ratings": [],
    "bands": [
     {
      "name": "Alpine",
-     "level": 2
+     "level": 3
     },
     {
      "name": "Treeline",
@@ -1474,17 +1474,17 @@
    ],
    "problems": [
     {
-     "type": "windslab"
+     "type": "stormslab"
     },
     {
      "type": "persistentslab"
     }
    ],
-   "published": "2026-12-21T23:00:00Z",
-   "from": "2026-12-21T23:00:00Z",
-   "until": "2026-12-22T23:00:00Z",
+   "published": "2026-12-22T23:00:00Z",
+   "from": "2026-12-22T23:00:00Z",
+   "until": "2026-12-23T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/ce0e597f-6ee0-4913-abef-544771aca05c_6832021ccd53924459d6723ac8ec1fb45577deff7f5fef50b2c8ebd0b66e671d",
+   "link": "https://avalanche.ca/forecasts/7c923880-ef1a-45c5-bb24-baaf09ef44b1_b265b1642c6184aabe3ce5cab103bb7abeee9cfc0833e82898ecb7eca50b2ef7",
    "kind": "forecast",
    "region": null
   },
