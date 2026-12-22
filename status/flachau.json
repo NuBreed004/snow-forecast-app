@@ -366,12 +366,6 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "Tauernkar Lift",
-   "sector": "Zauchensee",
-   "status": "IN_PREVISION",
-   "kind": "Lift"
-  },
-  {
    "name": "Schwarzwandbahn",
    "sector": "Zauchensee",
    "status": "OPEN",
@@ -427,6 +421,12 @@
   },
   {
    "name": "Seekar Lift",
+   "sector": "Zauchensee",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Tauernkar Lift",
    "sector": "Zauchensee",
    "status": "OPEN",
    "kind": "Lift"
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-22T11:47:18+00:00"
+ "checked": "2026-12-22T12:07:21+00:00"
 }
