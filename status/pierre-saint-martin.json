@@ -2,7 +2,7 @@
  "resort": "La Pierre Saint-Martin",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/pierre-saint-martin/infos-neige",
- "updated": "2026-12-22T10:20:00+01:00",
+ "updated": "2026-12-22T10:40:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -42,7 +42,7 @@
    "name": "Family",
    "sector": "Coté Horizon",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Panoramique",
@@ -135,7 +135,7 @@
    "name": "Bd des Myrtilles",
    "sector": "Coté Horizon",
    "level": "blue",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Bd des Pyrenees",
@@ -147,13 +147,13 @@
    "name": "Grand Tetras",
    "sector": "Coté Horizon",
    "level": "blue",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Palombes",
    "sector": "Coté Horizon",
    "level": "blue",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Lagopedes",
@@ -165,13 +165,13 @@
    "name": "Les Ifs",
    "sector": "Coté Horizon",
    "level": "red",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Noire",
    "sector": "Coté Horizon",
    "level": "black",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Family Park",
@@ -234,5 +234,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-22T10:27:22+00:00"
+ "checked": "2026-12-22T10:47:19+00:00"
 }
