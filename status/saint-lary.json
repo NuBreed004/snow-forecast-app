@@ -2,13 +2,13 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-23T08:00:00+01:00",
+ "updated": "2026-12-23T08:35:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Télécabine Village",
    "sector": "Village/Station",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -155,7 +155,7 @@
   {
    "name": "Balcon Cabane",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -209,13 +209,13 @@
   {
    "name": "Desman",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Echarpe",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -227,7 +227,7 @@
   {
    "name": "Escalette",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -251,13 +251,13 @@
   {
    "name": "Mickeys",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Soum",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -305,7 +305,7 @@
   {
    "name": "Col",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -383,7 +383,7 @@
   {
    "name": "Palombes",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -419,7 +419,7 @@
   {
    "name": "Balcon Mouscades 1",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -443,7 +443,7 @@
   {
    "name": "Forêt",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -461,19 +461,19 @@
   {
    "name": "Mirabelle 1",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Mirabelle 2",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Peyramède",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -491,13 +491,13 @@
   {
    "name": "Sorbiers",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Terrenère",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-23T07:07:18+00:00"
+ "checked": "2026-12-23T07:47:19+00:00"
 }

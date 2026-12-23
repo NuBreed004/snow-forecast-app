@@ -2,7 +2,7 @@
  "resort": "Grandvalira",
  "operator": "Grandvalira",
  "source": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
- "updated": "2026-12-23T08:27:00+01:00",
+ "updated": "2026-12-23T08:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -68,7 +68,7 @@
   {
    "name": "TK Encampadana",
    "sector": "Canillo",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -236,7 +236,7 @@
   {
    "name": "TLC Solana",
    "sector": "Soldeu",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Rope tow"
   },
   {
@@ -254,7 +254,7 @@
   {
    "name": "TSD6 Soldeu",
    "sector": "Soldeu",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -575,7 +575,7 @@
   {
    "name": "Cadernera",
    "sector": "Canillo",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -587,19 +587,19 @@
   {
    "name": "Geneta",
    "sector": "Canillo",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Perdiu",
    "sector": "Canillo",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Picot",
    "sector": "Canillo",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -725,7 +725,7 @@
   {
    "name": "Miquel Baró",
    "sector": "El Tarter",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -821,7 +821,7 @@
   {
    "name": "Marmota",
    "sector": "Soldeu",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -851,7 +851,7 @@
   {
    "name": "Solana",
    "sector": "Soldeu",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -863,7 +863,7 @@
   {
    "name": "Cucut",
    "sector": "Soldeu",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -905,7 +905,7 @@
   {
    "name": "Salvans",
    "sector": "Soldeu",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1073,7 +1073,7 @@
   {
    "name": "Tortuga",
    "sector": "Grau Roig",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1133,7 +1133,7 @@
   {
    "name": "Pala Nova",
    "sector": "Grau Roig",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1287,5 +1287,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-23T07:27:18+00:00"
+ "checked": "2026-12-23T07:47:19+00:00"
 }

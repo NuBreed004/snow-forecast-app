@@ -443,7 +443,7 @@
   {
    "name": "Eterlou",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -491,7 +491,7 @@
   {
    "name": "Grande Rosière",
    "sector": null,
-   "status": "OUT_OF_PERIOD",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -767,7 +767,7 @@
   {
    "name": "Stade de Slalom",
    "sector": null,
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -807,5 +807,5 @@
    "level": "green"
   }
  ],
- "checked": "2026-12-23T07:07:18+00:00"
+ "checked": "2026-12-23T07:47:19+00:00"
 }
