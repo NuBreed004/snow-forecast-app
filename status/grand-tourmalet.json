@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2026-12-23T08:20:00+01:00",
+ "updated": "2026-12-23T08:40:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -72,13 +72,13 @@
    "name": "TPH Pic du Midi",
    "sector": "Mongie",
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TPH Taoulet",
    "sector": "Mongie",
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TSD Espade",
@@ -108,13 +108,13 @@
    "name": "TS Béarnais",
    "sector": "Mongie",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TS Chapelle",
    "sector": "Mongie",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TS Panoramic",
@@ -369,7 +369,7 @@
    "name": "Béarnais",
    "sector": "Mongie",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Espade Bleue",
@@ -387,7 +387,7 @@
    "name": "Maintenon",
    "sector": "Mongie",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Panoramic Bleue",
@@ -399,7 +399,7 @@
    "name": "Pourteilh Bleue",
    "sector": "Mongie",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Sapins Bleue",
@@ -417,7 +417,7 @@
    "name": "Tour de France",
    "sector": "Mongie",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Coume",
@@ -480,5 +480,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-23T08:27:21+00:00"
+ "checked": "2026-12-23T08:47:17+00:00"
 }

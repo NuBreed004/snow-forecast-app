@@ -128,7 +128,7 @@
   {
    "name": "Aiguille Rouge..",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Cable car"
   },
   {
@@ -176,7 +176,7 @@
   {
    "name": "Grand Col.",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -194,7 +194,7 @@
   {
    "name": "Lac des Combes",
    "sector": "Arc 2000",
-   "status": "HOLD",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -707,13 +707,13 @@
   {
    "name": "Arandelieres 2",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Grand Col",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -755,7 +755,7 @@
   {
    "name": "Aiguille Rouge",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -809,7 +809,7 @@
   {
    "name": "Refuge",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -1011,5 +1011,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-23T08:27:21+00:00"
+ "checked": "2026-12-23T08:47:17+00:00"
 }

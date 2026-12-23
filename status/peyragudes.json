@@ -2,7 +2,7 @@
  "resort": "Peyragudes",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
- "updated": "2026-12-23T08:20:00+01:00",
+ "updated": "2026-12-23T08:40:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -102,7 +102,7 @@
    "name": "Blanche Neige.",
    "sector": "Peyresourde Bas",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Serre Doumenge",
@@ -153,7 +153,7 @@
    "name": "L'Alouette",
    "sector": "Agudes Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "La Perdrix",
@@ -183,7 +183,7 @@
    "name": "Aigles",
    "sector": "Cimes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Aiglons",
@@ -195,7 +195,7 @@
    "name": "Belvedere",
    "sector": "Cimes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Descente",
@@ -279,7 +279,7 @@
    "name": "Retour Privilège",
    "sector": "Peyresourde Bas",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Traverse Vive",
@@ -321,7 +321,7 @@
    "name": "Crete de Boum",
    "sector": "Serre Doumenge",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Gourgs Blancs",
@@ -402,5 +402,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-23T08:27:21+00:00"
+ "checked": "2026-12-23T08:47:17+00:00"
 }
