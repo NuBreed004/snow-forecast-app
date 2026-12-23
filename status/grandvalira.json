@@ -2,7 +2,7 @@
  "resort": "Grandvalira",
  "operator": "Grandvalira",
  "source": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
- "updated": "2026-12-23T09:49:00+01:00",
+ "updated": "2026-12-23T10:07:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -68,7 +68,7 @@
   {
    "name": "TK Encampadana",
    "sector": "Canillo",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "TSF4 Clots",
    "sector": "Canillo",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -575,7 +575,7 @@
   {
    "name": "Cadernera",
    "sector": "Canillo",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -587,19 +587,19 @@
   {
    "name": "Geneta",
    "sector": "Canillo",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Perdiu",
    "sector": "Canillo",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Picot",
    "sector": "Canillo",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1287,5 +1287,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-23T08:47:17+00:00"
+ "checked": "2026-12-23T09:07:20+00:00"
 }
