@@ -114,12 +114,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Osthangbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Rauzlift",
    "sector": null,
    "kind": "Drag lift",
@@ -231,6 +225,12 @@
    "name": "Nasserein-Kinderpark (Übungslift)",
    "sector": null,
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Osthangbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   }
  ],
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-23T07:07:18+00:00"
+ "checked": "2026-12-23T08:07:19+00:00"
 }

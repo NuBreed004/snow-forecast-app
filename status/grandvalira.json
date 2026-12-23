@@ -2,7 +2,7 @@
  "resort": "Grandvalira",
  "operator": "Grandvalira",
  "source": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
- "updated": "2026-12-23T08:45:00+01:00",
+ "updated": "2026-12-23T09:08:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -68,7 +68,7 @@
   {
    "name": "TK Encampadana",
    "sector": "Canillo",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "TSF4 Clots",
    "sector": "Canillo",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -254,7 +254,7 @@
   {
    "name": "TSD6 Soldeu",
    "sector": "Soldeu",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
@@ -497,7 +497,7 @@
   {
    "name": "Neret",
    "sector": "Encamp",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1211,7 +1211,7 @@
   {
    "name": "Fletxa",
    "sector": "El Pas de la Casa",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1287,5 +1287,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-23T07:47:19+00:00"
+ "checked": "2026-12-23T08:07:19+00:00"
 }

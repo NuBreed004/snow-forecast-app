@@ -14,7 +14,7 @@
   {
    "name": "Aigle",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -68,13 +68,13 @@
   {
    "name": "Combes 1",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Combes 2",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -98,7 +98,7 @@
   {
    "name": "Doron",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -146,7 +146,7 @@
   {
    "name": "Morel",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -176,13 +176,13 @@
   {
    "name": "Ourson",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Pas du Lac 1",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -200,7 +200,7 @@
   {
    "name": "Plattières",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -623,7 +623,7 @@
   {
    "name": "Ourson",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -755,7 +755,7 @@
   {
    "name": "Speedy Run - Bump'N'Jump",
    "sector": null,
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -807,5 +807,5 @@
    "level": "green"
   }
  ],
- "checked": "2026-12-23T07:47:19+00:00"
+ "checked": "2026-12-23T08:07:19+00:00"
 }

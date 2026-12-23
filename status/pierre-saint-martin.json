@@ -2,7 +2,7 @@
  "resort": "La Pierre Saint-Martin",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/pierre-saint-martin/infos-neige",
- "updated": "2026-12-23T07:40:00+01:00",
+ "updated": "2026-12-23T08:00:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -30,13 +30,13 @@
    "name": "Massare 2",
    "sector": "Contrebandiers",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pluviometre",
    "sector": "Contrebandiers",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Family",
@@ -87,13 +87,13 @@
    "name": "Coccinelles",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "La Junte",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Réglisse",
@@ -234,5 +234,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-23T07:47:19+00:00"
+ "checked": "2026-12-23T08:07:19+00:00"
 }

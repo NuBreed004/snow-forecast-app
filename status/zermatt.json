@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-23T08:45:00+01:00",
+ "updated": "2026-12-23T09:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -69,67 +69,67 @@
    "name": "Zermatt - Sunnegga",
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Sunnegga - Blauherd",
    "sector": "Sunnegga – Rothorn",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Blauherd - Rothorn",
    "sector": "Sunnegga – Rothorn",
    "kind": "Cable car",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Tuftern - Tufternkumme",
    "sector": "Sunnegga – Rothorn",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Tufternkumme - Rothorn",
    "sector": "Sunnegga – Rothorn",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Hublot-Express: Gant - Blauherd",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Eisfluh",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Eja - Sunnegga",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Eja - Breitenboden",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Patrullarve",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Leisee-Shuttle",
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Zermatt - Riffelalp",
@@ -180,6 +180,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Cretaz",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Pancheron",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -210,12 +216,6 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "Cretaz",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Gran Sometta",
    "sector": "Valtournenche",
    "kind": "Gondola",
@@ -226,6 +226,12 @@
  "runs": [
   {
    "name": "85.2 Matterhorn Glacier Paradise",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "50 Blatten",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
    "status": "OPEN"
@@ -345,76 +351,70 @@
    "status": "OPEN"
   },
   {
-   "name": "50 Blatten",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "4 Brunnjeschbord",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "5 Eisfluh",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "7 Standard",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "9 Tuftern",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "11 Rotweng oben",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "11 Rotweng unten",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "14 Kumme",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "19 Fluhalp",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "6a Adlerpiste",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "6 Easy run",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "6 Easy run",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "26 Grünsee",
@@ -432,6 +432,12 @@
    "name": "29 Kelle",
    "sector": "Gornergrat",
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "29 Umfahrung Kelle",
+   "sector": "Gornergrat",
+   "level": "black",
    "status": "OPEN"
   },
   {
@@ -699,63 +705,81 @@
    "status": "CLOSED"
   },
   {
+   "name": "1m Raine Blanche Media",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "1 Reine Blanche",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "1a Chateau",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "2 Campetto",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "4 Motta",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "5 S. Canestrini",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Rientro 1",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "8b Salette",
    "sector": "Valtournenche",
    "level": "red",
    "status": "OPEN"
   },
   {
-   "name": "1m Raine Blanche Media",
+   "name": "9 Baracon",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "14 Tunnel",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "15 E. Noussan",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Canalino",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
   },
   {
    "name": "1 Raine Blanche - Pistone",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "1 Reine Blanche",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "1a Chateau",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "2 Campetto",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "4 Motta",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "5 S. Canestrini",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "7 Rientro 1",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "9 Baracon",
-   "sector": "Valtournenche",
-   "level": "blue",
    "status": "UNKNOWN"
   },
   {
@@ -775,25 +799,7 @@
    "sector": "Valtournenche",
    "level": "red",
    "status": "UNKNOWN"
-  },
-  {
-   "name": "14 Tunnel",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "15 E. Noussan",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "6 Canalino",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-23T07:47:19+00:00"
+ "checked": "2026-12-23T08:07:19+00:00"
 }
