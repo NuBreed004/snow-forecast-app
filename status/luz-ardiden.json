@@ -2,7 +2,7 @@
  "resort": "Luz Ardiden",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/luz-ardiden/infos-neige",
- "updated": "2026-12-23T17:40:00+01:00",
+ "updated": "2026-12-23T18:05:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -24,13 +24,13 @@
    "name": "Bederet Express",
    "sector": "Secteur BEDERET EXPRESS",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Caperette",
    "sector": "Secteur CAPERETTE",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Cloze",
@@ -135,19 +135,19 @@
    "name": "Bergères",
    "sector": "Secteur BEDERET EXPRESS",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Mur du Gay",
    "sector": "Secteur BEDERET EXPRESS",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Myrtilles",
    "sector": "Secteur BEDERET EXPRESS",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Aulheres",
@@ -165,7 +165,7 @@
    "name": "Riou",
    "sector": "Secteur BEDERET EXPRESS",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Toy",
@@ -177,13 +177,13 @@
    "name": "Badette",
    "sector": "Secteur CAPERETTE",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Lagopèdes",
    "sector": "Secteur CAPERETTE",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Marmottes",
@@ -240,5 +240,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-23T17:47:18+00:00"
+ "checked": "2026-12-23T18:07:21+00:00"
 }
