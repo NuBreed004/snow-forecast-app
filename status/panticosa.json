@@ -2,19 +2,19 @@
  "resort": "Panticosa",
  "operator": "Aramón",
  "source": "https://www.aramon.com/formigal-panticosa/partes/parteNieve",
- "updated": "2026-12-23T10:04:00+01:00",
+ "updated": "2026-12-23T12:07:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Sabocos",
    "sector": "Sabocos",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "Corona de Aragón",
    "sector": "Sabocos",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -32,7 +32,7 @@
   {
    "name": "O'Fonil",
    "sector": "Sabocos",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -113,13 +113,13 @@
   {
    "name": "Marmotas",
    "sector": "Sabocos",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Martín Belio",
    "sector": "Sabocos",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -131,7 +131,7 @@
   {
    "name": "O'fonil",
    "sector": "Sabocos",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -149,7 +149,7 @@
   {
    "name": "Senderos",
    "sector": "Sabocos",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -167,7 +167,7 @@
   {
    "name": "Los Asnos",
    "sector": "Sabocos",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -375,5 +375,5 @@
    "level": "route"
   }
  ],
- "checked": "2026-12-23T09:07:20+00:00"
+ "checked": "2026-12-23T11:07:21+00:00"
 }
