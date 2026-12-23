@@ -56,13 +56,13 @@
   {
    "name": "GLACIERS 1 - Vers Live3000",
    "sector": "Live 3000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
    "name": "Glaciers 2",
    "sector": "Live 3000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -224,7 +224,7 @@
   {
    "name": "Cretes",
    "sector": "Plagne Aime 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -290,7 +290,7 @@
   {
    "name": "Inversens.",
    "sector": "Plagne Bellecote",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -404,7 +404,7 @@
   {
    "name": "France",
    "sector": "Plagne Centre",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -593,19 +593,19 @@
   {
    "name": "Frete",
    "sector": "Live 3000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Combe",
    "sector": "Live 3000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Lanche Ronde",
    "sector": "Live 3000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -737,7 +737,7 @@
   {
    "name": "Marmottes",
    "sector": "Montchavin - les Coches",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -857,7 +857,7 @@
   {
    "name": "Gavotte",
    "sector": "Plagne Aime 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1025,7 +1025,7 @@
   {
    "name": "Inversens",
    "sector": "Plagne Bellecote",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1305,5 +1305,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-23T14:07:21+00:00"
+ "checked": "2026-12-23T14:27:20+00:00"
 }

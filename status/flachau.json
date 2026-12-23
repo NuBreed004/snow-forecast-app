@@ -6,6 +6,12 @@
  "station": null,
  "lifts": [
   {
+   "name": "Achterjet",
+   "sector": "Flachau",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
    "name": "Spacejet 3",
    "sector": "Flachau",
    "status": "OPEN",
@@ -75,12 +81,6 @@
    "name": "5f Minijet",
    "sector": "Flachau",
    "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
-   "name": "Achterjet",
-   "sector": "Flachau",
-   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-23T13:27:19+00:00"
+ "checked": "2026-12-23T14:27:20+00:00"
 }
