@@ -2,25 +2,25 @@
  "resort": "Panticosa",
  "operator": "Aramón",
  "source": "https://www.aramon.com/formigal-panticosa/partes/parteNieve",
- "updated": "2026-12-22T15:38:00+01:00",
+ "updated": "2026-12-23T08:00:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Sabocos",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "Corona de Aragón",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "Javier Escartín",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -32,7 +32,7 @@
   {
    "name": "O'Fonil",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -44,7 +44,7 @@
   {
    "name": "Petrosos",
    "sector": "Petrosos",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -101,43 +101,43 @@
   {
    "name": "Cuartalé",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Faceras",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Marmotas",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Martín Belio",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Napazal",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "O'fonil",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Pista del Bolo",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -149,7 +149,7 @@
   {
    "name": "Senderos",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -167,13 +167,13 @@
   {
    "name": "Los Asnos",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Peña Blanca",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -185,7 +185,7 @@
   {
    "name": "Surferos",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -281,7 +281,7 @@
   {
    "name": "Estrimal",
    "sector": "Petrosos",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -329,7 +329,7 @@
   {
    "name": "Selva Verde",
    "sector": "Petrosos",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -375,6 +375,5 @@
    "level": "route"
   }
  ],
- "plan_for": "2026-12-23",
- "checked": "2026-12-22T14:47:20+00:00"
+ "checked": "2026-12-23T07:07:18+00:00"
 }

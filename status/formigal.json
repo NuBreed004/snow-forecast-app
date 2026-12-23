@@ -2,7 +2,7 @@
  "resort": "Formigal",
  "operator": "Aramón",
  "source": "https://www.aramon.com/formigal-panticosa/partes/parteNieve",
- "updated": "2026-12-22T15:38:00+01:00",
+ "updated": "2026-12-23T08:00:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -26,7 +26,7 @@
   {
    "name": "Tramacastilla",
    "sector": "Sextas-Tres Hombres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "Pico Royo",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -341,7 +341,7 @@
   {
    "name": "Estadium Huegas",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -371,7 +371,7 @@
   {
    "name": "Minutar",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -389,7 +389,7 @@
   {
    "name": "Tobogán Huegas",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -747,6 +747,5 @@
    "level": "black"
   }
  ],
- "plan_for": "2026-12-23",
- "checked": "2026-12-22T14:47:20+00:00"
+ "checked": "2026-12-23T07:07:18+00:00"
 }
