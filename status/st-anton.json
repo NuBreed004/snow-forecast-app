@@ -60,12 +60,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Maassbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Maienseelift I + II",
    "sector": null,
    "kind": "Drag lift",
@@ -228,6 +222,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Maassbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Nasserein-Kinderpark (Übungslift)",
    "sector": null,
    "kind": "Drag lift",
@@ -274,18 +274,6 @@
   },
   {
    "name": "9 Übungswiese",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "10 Maass",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "11 Salzböden",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -633,6 +621,18 @@
    "status": "CLOSED"
   },
   {
+   "name": "10 Maass",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "11 Salzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "12 Stanton Speed",
    "sector": null,
    "level": "red",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-23T08:47:17+00:00"
+ "checked": "2026-12-23T12:47:18+00:00"
 }

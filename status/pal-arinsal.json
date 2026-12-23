@@ -2,7 +2,7 @@
  "resort": "Pal Arinsal",
  "operator": "Pal Arinsal",
  "source": "https://www.palarinsal.com/ca/estacio/comunicat-neu",
- "updated": "2026-12-23T13:07:00+01:00",
+ "updated": "2026-12-23T13:49:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -175,6 +175,12 @@
    "sector": "Pal",
    "status": "OPEN",
    "level": "green"
+  },
+  {
+   "name": "Bosc de Solanyó",
+   "sector": "Pal",
+   "status": "CLOSED",
+   "level": "blue"
   },
   {
    "name": "Camí del mig",
@@ -441,5 +447,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-23T12:07:18+00:00"
+ "checked": "2026-12-23T12:47:18+00:00"
 }
