@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-23T08:59:00+01:00",
+ "updated": "2026-12-23T09:11:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -20,19 +20,19 @@
   {
    "name": "Adet",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Bouleaux",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Ecole",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -44,13 +44,13 @@
   {
    "name": "Kid Park",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Ludette",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -110,13 +110,13 @@
   {
    "name": "Sabourès",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Tourette",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -173,7 +173,7 @@
   {
    "name": "Cabane",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -185,7 +185,7 @@
   {
    "name": "Chemin du Garlitz",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "Ecole",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -245,7 +245,7 @@
   {
    "name": "Ludette",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -275,7 +275,7 @@
   {
    "name": "Kidpark",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -287,7 +287,7 @@
   {
    "name": "Baby Merlans",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -311,7 +311,7 @@
   {
    "name": "Combe Sabourès",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -461,7 +461,7 @@
   {
    "name": "Mirabelle 1",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-23T08:07:19+00:00"
+ "checked": "2026-12-23T08:27:21+00:00"
 }

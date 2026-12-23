@@ -2,7 +2,7 @@
  "resort": "Peyragudes",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
- "updated": "2026-12-23T07:55:00+01:00",
+ "updated": "2026-12-23T08:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -147,7 +147,7 @@
    "name": "Combe de la Flamme",
    "sector": "Agudes Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "L'Alouette",
@@ -159,7 +159,7 @@
    "name": "La Perdrix",
    "sector": "Agudes Bas",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Val des Agudes",
@@ -171,7 +171,7 @@
    "name": "Cap de Pales",
    "sector": "Agudes Bas",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Traverse Rouge",
@@ -402,5 +402,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-23T08:07:19+00:00"
+ "checked": "2026-12-23T08:27:21+00:00"
 }

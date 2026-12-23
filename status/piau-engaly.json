@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-23T08:00:00+01:00",
+ "updated": "2026-12-23T08:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -18,7 +18,7 @@
    "name": "Tapis école",
    "sector": "Remontees Mecaniques",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Engaly",
@@ -42,7 +42,7 @@
    "name": "Lac",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Telecorde Mouscades",
@@ -135,7 +135,7 @@
    "name": "Combe du Piau",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Combe Engaly",
@@ -159,7 +159,7 @@
    "name": "Grande Bleue Haut",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Grives",
@@ -183,7 +183,7 @@
    "name": "Ludette",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lys",
@@ -225,7 +225,7 @@
    "name": "Coume Longue",
    "sector": "Pistes",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Kamikaze",
@@ -312,5 +312,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-23T08:07:19+00:00"
+ "checked": "2026-12-23T08:27:21+00:00"
 }

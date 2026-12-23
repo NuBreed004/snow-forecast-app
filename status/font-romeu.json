@@ -2,7 +2,7 @@
  "resort": "Font-Romeu Pyrénées 2000",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/font-romeu-pyrenees-2000/info-pistes",
- "updated": "2026-12-23T09:00:00+01:00",
+ "updated": "2026-12-23T09:30:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -26,7 +26,7 @@
   {
    "name": "Tapis Airelles",
    "sector": "Pistes Ludiques",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Magic carpet"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "TSF Col Rouge",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -98,7 +98,7 @@
   {
    "name": "TSD Carlit Express",
    "sector": "La Calme",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -263,13 +263,13 @@
   {
    "name": "Compétition",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "Grand Tétras bas",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -281,7 +281,7 @@
   {
    "name": "Record",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -299,7 +299,7 @@
   {
    "name": "Belvédère Bas",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -335,7 +335,7 @@
   {
    "name": "Pradeilles",
    "sector": "La Calme",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -353,7 +353,7 @@
   {
    "name": "Paul Ribeill / CNN",
    "sector": "La Calme",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -429,5 +429,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-23T08:07:19+00:00"
+ "checked": "2026-12-23T08:27:21+00:00"
 }
