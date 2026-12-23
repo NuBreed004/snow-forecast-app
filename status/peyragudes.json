@@ -2,7 +2,7 @@
  "resort": "Peyragudes",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
- "updated": "2026-12-23T09:40:00+01:00",
+ "updated": "2026-12-23T10:00:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -153,7 +153,7 @@
    "name": "L'Alouette",
    "sector": "Agudes Bas",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La Perdrix",
@@ -351,19 +351,19 @@
    "name": "Ardoisiere",
    "sector": "Serre Doumenge",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Estives",
    "sector": "Serre Doumenge",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Marmottes",
    "sector": "Serre Doumenge",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Prat",
@@ -375,7 +375,7 @@
    "name": "Traverse des Estives",
    "sector": "Serre Doumenge",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Cap de Hittes",
@@ -402,5 +402,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-23T09:47:19+00:00"
+ "checked": "2026-12-23T10:07:19+00:00"
 }

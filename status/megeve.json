@@ -146,7 +146,7 @@
   {
    "name": "TK Etudiants",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -305,7 +305,7 @@
   {
    "name": "Retour Jardin",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -605,7 +605,7 @@
   {
    "name": "Sanglier",
    "sector": "Mont d'Arbois",
-   "status": "OUT_OF_PERIOD",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -615,5 +615,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-23T09:27:20+00:00"
+ "checked": "2026-12-23T10:07:19+00:00"
 }
