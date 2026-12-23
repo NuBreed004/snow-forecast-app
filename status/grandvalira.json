@@ -2,7 +2,7 @@
  "resort": "Grandvalira",
  "operator": "Grandvalira",
  "source": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
- "updated": "2026-12-23T08:10:00+01:00",
+ "updated": "2026-12-23T08:27:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -308,7 +308,7 @@
   {
    "name": "TK Llac del Cubil",
    "sector": "Grau Roig",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -368,7 +368,7 @@
   {
    "name": "TSF4 Llac del Cubil",
    "sector": "Grau Roig",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -497,7 +497,7 @@
   {
    "name": "Neret",
    "sector": "Encamp",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -1211,7 +1211,7 @@
   {
    "name": "Fletxa",
    "sector": "El Pas de la Casa",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1287,5 +1287,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-23T07:07:18+00:00"
+ "checked": "2026-12-23T07:27:18+00:00"
 }
