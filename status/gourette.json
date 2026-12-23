@@ -2,7 +2,7 @@
  "resort": "Gourette",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/gourette/infos-neige",
- "updated": "2026-12-23T09:20:00+01:00",
+ "updated": "2026-12-23T09:40:00+01:00",
  "station": {
   "open": true,
   "hours": "Ley 08:00–18:00 · Station 09:00–17:30"
@@ -10,49 +10,49 @@
  "lifts": [
   {
    "name": "Ley",
-   "sector": "Acces Station",
+   "sector": "Accès Station",
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
    "name": "Cotch",
-   "sector": "Cotch",
+   "sector": "Secteur Cotch",
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
    "name": "Sarriere",
-   "sector": "Cotch",
+   "sector": "Secteur Cotch",
    "kind": "Detachable chairlift",
    "status": "OPEN"
   },
   {
    "name": "Bosses",
-   "sector": "Espace Débutant Plus",
+   "sector": "Secteur Débutant",
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
    "name": "Bezou",
-   "sector": "Plateau Débutant Bézou",
+   "sector": "Secteur Initiation Bézou",
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
    "name": "Pitchouns",
-   "sector": "Plateau Débutant Bézou",
+   "sector": "Secteur Initiation Bézou",
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
    "name": "Lievre",
-   "sector": "Plateau Débutant Bézou",
+   "sector": "Secteur Initiation Bézou",
    "kind": "Magic carpet",
    "status": "OPEN"
   },
   {
    "name": "Tétras",
-   "sector": "Plateau Débutant Bézou",
+   "sector": "Secteur Initiation Bézou",
    "kind": "Magic carpet",
    "status": "OPEN"
   }
@@ -61,76 +61,76 @@
  "runs": [
   {
    "name": "La Foret",
-   "sector": "Cotch",
+   "sector": "Secteur Cotch",
    "level": "blue",
    "status": "OPEN"
   },
   {
    "name": "Les Rhododendrons",
-   "sector": "Cotch",
+   "sector": "Secteur Cotch",
    "level": "blue",
    "status": "OPEN"
   },
   {
    "name": "Prehistoire",
-   "sector": "Cotch",
+   "sector": "Secteur Cotch",
    "level": "blue",
    "status": "OPEN"
   },
   {
    "name": "Cotch rouge",
-   "sector": "Cotch",
+   "sector": "Secteur Cotch",
    "level": "red",
    "status": "IN_PREVISION"
   },
   {
    "name": "Los Biroulets",
-   "sector": "Espace Débutant Plus",
+   "sector": "Secteur Débutant",
    "level": "blue",
    "status": "OPEN"
   },
   {
    "name": "Pamplona",
-   "sector": "Espace Débutant Plus",
+   "sector": "Secteur Débutant",
    "level": "blue",
    "status": "OPEN"
   },
   {
    "name": "Bouy",
-   "sector": "Plateau Débutant Bézou",
+   "sector": "Secteur Initiation Bézou",
    "level": "green",
    "status": "OPEN"
   },
   {
    "name": "Hakuna Matata",
-   "sector": "Plateau Débutant Bézou",
+   "sector": "Secteur Initiation Bézou",
    "level": "green",
    "status": "OPEN"
   },
   {
    "name": "La Balade",
-   "sector": "Plateau Débutant Bézou",
+   "sector": "Secteur Initiation Bézou",
    "level": "green",
    "status": "OPEN"
   },
   {
    "name": "La Cabane",
-   "sector": "Plateau Débutant Bézou",
+   "sector": "Secteur Initiation Bézou",
    "level": "green",
    "status": "OPEN"
   },
   {
    "name": "Les Iris",
-   "sector": "Plateau Débutant Bézou",
+   "sector": "Secteur Initiation Bézou",
    "level": "green",
    "status": "OPEN"
   },
   {
    "name": "Bleue Pitchouns",
-   "sector": "Plateau Débutant Bézou",
+   "sector": "Secteur Initiation Bézou",
    "level": "blue",
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-23T09:27:20+00:00"
+ "checked": "2026-12-23T09:47:19+00:00"
 }
