@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-23T15:20:00+01:00",
+ "updated": "2026-12-23T15:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -36,28 +36,28 @@
    "status": "OPEN"
   },
   {
+   "name": "Hirli",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Matterhorn Glacier Ride I",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Matterhorn Glacier Ride II",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Furgg - Sandiger Boden",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Hirli",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Furggsattel",
@@ -75,30 +75,6 @@
    "name": "Sunnegga - Blauherd",
    "sector": "Sunnegga – Rothorn",
    "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Blauherd - Rothorn",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Cable car",
-   "status": "OPEN"
-  },
-  {
-   "name": "Tuftern - Tufternkumme",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Tufternkumme - Rothorn",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Hublot-Express: Gant - Blauherd",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -124,6 +100,30 @@
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
    "status": "OPEN"
+  },
+  {
+   "name": "Blauherd - Rothorn",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tuftern - Tufternkumme",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tufternkumme - Rothorn",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hublot-Express: Gant - Blauherd",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
   },
   {
    "name": "Eja - Breitenboden",
@@ -159,7 +159,7 @@
    "name": "Gifthittli",
    "sector": "Gornergrat",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gant - Hohtälli",
@@ -801,5 +801,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-23T14:27:20+00:00"
+ "checked": "2026-12-23T14:47:19+00:00"
 }
