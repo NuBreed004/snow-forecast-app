@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T21:07:19+00:00",
+ "checked": "2026-12-23T22:27:41+00:00",
  "resorts": {
   "Chamonix": {
    "level": 3,
@@ -1259,50 +1259,6 @@
    "kind": "forecast",
    "region": "SI-3"
   },
-  "Zermatt": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "wind_slab",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-23T16:00:00Z",
-   "from": "2026-12-23T16:00:00Z",
-   "until": "2026-12-24T16:00:00Z",
-   "provider": "SLF",
-   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-   "kind": "forecast",
-   "region": "CH-4222"
-  },
   "Whistler Blackcomb": {
    "level": 3,
    "ratings": [],
@@ -1350,7 +1306,7 @@
     },
     {
      "name": "Below treeline",
-     "level": 1
+     "level": 2
     }
    ],
    "problems": [],
@@ -1387,6 +1343,50 @@
    "link": "https://data.nadare.jp/avalanche_informations/11629",
    "kind": "current",
    "region": null
+  },
+  "Zermatt": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "wind_slab",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-23T16:00:00Z",
+   "from": "2026-12-23T16:00:00Z",
+   "until": "2026-12-24T16:00:00Z",
+   "provider": "SLF",
+   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
+   "kind": "forecast",
+   "region": "CH-4222"
   }
  }
 }
