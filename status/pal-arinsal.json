@@ -2,7 +2,7 @@
  "resort": "Pal Arinsal",
  "operator": "Pal Arinsal",
  "source": "https://www.palarinsal.com/ca/estacio/comunicat-neu",
- "updated": "2026-12-22T08:39:00+01:00",
+ "updated": "2026-12-23T06:23:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -179,7 +179,7 @@
   {
    "name": "Camí del mig",
    "sector": "Pal",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -191,7 +191,7 @@
   {
    "name": "Camí superior",
    "sector": "Pal",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -251,13 +251,13 @@
   {
    "name": "Cóms",
    "sector": "Pal",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Corpalanca",
    "sector": "Pal",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -275,7 +275,7 @@
   {
    "name": "Eslàlom",
    "sector": "Pal",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -299,7 +299,7 @@
   {
    "name": "Fontanals de les roques",
    "sector": "Pal",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -317,7 +317,7 @@
   {
    "name": "Comellada",
    "sector": "Pal",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -413,7 +413,7 @@
   {
    "name": "La Tossa",
    "sector": "Arinsal",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -441,5 +441,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-22T07:47:19+00:00"
+ "checked": "2026-12-23T06:07:19+00:00"
 }
