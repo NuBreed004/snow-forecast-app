@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-23T16:25:00+01:00",
+ "updated": "2026-12-23T16:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -15,19 +15,19 @@
    "name": "Furi - Schwarzsee",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Schwarzsee - Furgg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Furgg - Trockener Steg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Furi - Riffelberg",
@@ -168,13 +168,13 @@
    "status": "CLOSED"
   },
   {
-   "name": "Breuil-Cervinia - Plan Maison",
+   "name": "Plan Maison",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
-   "name": "Plan Maison",
+   "name": "Breuil-Cervinia - Plan Maison",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "CLOSED"
@@ -351,60 +351,24 @@
    "status": "OPEN"
   },
   {
-   "name": "4 Brunnjeschbord",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "5 Eisfluh",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "7 Standard",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "9 Tuftern",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "11 Rotweng oben",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "11 Rotweng unten",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "14 Kumme",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "19 Fluhalp",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "6a Adlerpiste",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
    "status": "CLOSED"
   },
   {
+   "name": "4 Brunnjeschbord",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5 Eisfluh",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "6 Easy run",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
@@ -412,6 +376,42 @@
   },
   {
    "name": "6 Easy run",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7 Standard",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "9 Tuftern",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "11 Rotweng oben",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "11 Rotweng unten",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14 Kumme",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "19 Fluhalp",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "CLOSED"
@@ -420,133 +420,67 @@
    "name": "26 Grünsee",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "28 White Hare",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "29 Kelle",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "29 Umfahrung Kelle",
    "sector": "Gornergrat",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "35 Gifthittli",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "36 Gornergrat",
    "sector": "Gornergrat",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "39 Riffelalp",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "41 Landtunnel",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "42 Schweigmatten",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "44 Hohtälli",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "45 Iglupiste",
    "sector": "Gornergrat",
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "5a Plan Maison - Plan Torrette",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "8bis Baby la Vieille 2",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "11 Gran Roc - Pre de Veau",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "2 Cretaz",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "3 Plan Torrette - Pre de Veau",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "3.0 Pre de Veau - Pirovano",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "3.00 Pirovano - Cervinia",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "3bis Falliniere",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "5 Plan Maison - Cervinia",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "8 Baby la Vieille 1",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "14 Baby Cretaz",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "6a Testa-Bontadini",
@@ -573,6 +507,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "5a Plan Maison - Plan Torrette",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "4 Plan Torrette",
    "sector": "Breuil-Cervinia",
    "level": "blue",
@@ -585,15 +525,63 @@
    "status": "CLOSED"
   },
   {
+   "name": "8bis Baby la Vieille 2",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "10 Alpe Giomein 2",
    "sector": "Breuil-Cervinia",
    "level": "blue",
    "status": "CLOSED"
   },
   {
+   "name": "11 Gran Roc - Pre de Veau",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "29bis Alpe Giomein 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "2 Cretaz",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3 Plan Torrette - Pre de Veau",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3.0 Pre de Veau - Pirovano",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3.00 Pirovano - Cervinia",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3bis Falliniere",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5 Plan Maison - Cervinia",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -633,9 +621,21 @@
    "status": "CLOSED"
   },
   {
+   "name": "8 Baby la Vieille 1",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "13 Ventina - Cieloalto",
    "sector": "Breuil-Cervinia",
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14 Baby Cretaz",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -705,51 +705,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "1m Raine Blanche Media",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "1 Raine Blanche - Pistone",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "1 Reine Blanche",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "1a Chateau",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "2 Campetto",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "4 Motta",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "5 S. Canestrini",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "7 Rientro 1",
-   "sector": "Valtournenche",
-   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -759,25 +717,55 @@
    "status": "OPEN"
   },
   {
-   "name": "10 Du Col",
+   "name": "1m Raine Blanche Media",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "1 Reine Blanche",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "1a Chateau",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "2 Campetto",
    "sector": "Valtournenche",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
-   "name": "15 E. Noussan",
+   "name": "4 Motta",
    "sector": "Valtournenche",
-   "level": "red",
-   "status": "OPEN"
+   "level": "blue",
+   "status": "CLOSED"
   },
   {
-   "name": "6 Canalino",
+   "name": "5 S. Canestrini",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
+  },
+  {
+   "name": "7 Rientro 1",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "CLOSED"
   },
   {
    "name": "9 Baracon",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "10 Du Col",
    "sector": "Valtournenche",
    "level": "blue",
    "status": "CLOSED"
@@ -799,7 +787,19 @@
    "sector": "Valtournenche",
    "level": "blue",
    "status": "CLOSED"
+  },
+  {
+   "name": "15 E. Noussan",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6 Canalino",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "CLOSED"
   }
  ],
- "checked": "2026-12-23T15:27:21+00:00"
+ "checked": "2026-12-23T15:47:17+00:00"
 }

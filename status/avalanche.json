@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T15:10:03+00:00",
+ "checked": "2026-12-23T15:50:40+00:00",
  "resorts": {
   "Chamonix": {
    "level": 3,
@@ -455,22 +455,16 @@
    "level": 3,
    "ratings": [
     {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "earlier"
-    },
-    {
      "level": 3,
      "above": null,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-22T16:00:00+01:00",
-   "from": "2026-12-22T16:00:00+01:00",
-   "until": "2026-12-23T18:00:00+01:00",
+   "published": "2026-12-23T16:00:00+01:00",
+   "from": "2026-12-23T16:00:00+01:00",
+   "until": "2026-12-24T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -480,22 +474,16 @@
    "level": 3,
    "ratings": [
     {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "earlier"
-    },
-    {
      "level": 3,
      "above": null,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-22T16:00:00+01:00",
-   "from": "2026-12-22T16:00:00+01:00",
-   "until": "2026-12-23T18:00:00+01:00",
+   "published": "2026-12-23T16:00:00+01:00",
+   "from": "2026-12-23T16:00:00+01:00",
+   "until": "2026-12-24T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
