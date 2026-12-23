@@ -2,9 +2,9 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-23T16:45:00+01:00",
+ "updated": "2026-12-23T16:55:00+01:00",
  "station": {
-  "open": false,
+  "open": true,
   "hours": "09:00–17:00"
  },
  "lifts": [
@@ -310,7 +310,13 @@
    "sector": "Pistes",
    "level": "green",
    "status": "CLOSED"
+  },
+  {
+   "name": "Test.",
+   "sector": "Pistes",
+   "level": "not_handled",
+   "status": "OPEN"
   }
  ],
- "checked": "2026-12-23T16:47:27+00:00"
+ "checked": "2026-12-23T17:07:19+00:00"
 }
