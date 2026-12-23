@@ -2,7 +2,7 @@
  "resort": "La Pierre Saint-Martin",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/pierre-saint-martin/infos-neige",
- "updated": "2026-12-23T12:55:00+01:00",
+ "updated": "2026-12-23T13:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -48,7 +48,7 @@
    "name": "Panoramique",
    "sector": "Coté Horizon",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sapins.",
@@ -141,7 +141,7 @@
    "name": "Bd des Pyrenees",
    "sector": "Coté Horizon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Grand Tetras",
@@ -159,7 +159,7 @@
    "name": "Lagopedes",
    "sector": "Coté Horizon",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Les Ifs",
@@ -234,5 +234,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-23T13:07:19+00:00"
+ "checked": "2026-12-23T13:27:19+00:00"
 }
