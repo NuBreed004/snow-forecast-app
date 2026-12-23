@@ -2,9 +2,33 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-23T07:05:00+01:00",
+ "updated": "2026-12-23T07:25:00+01:00",
  "station": null,
  "lifts": [
+  {
+   "name": "Zermatt - Furi (Matterhorn-Express)",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Gondola",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Furi - Schwarzsee",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Gondola",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Schwarzsee - Furgg",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Gondola",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Furgg - Trockener Steg",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Gondola",
+   "status": "UNKNOWN"
+  },
   {
    "name": "Furi - Riffelberg",
    "sector": "Glacier Paradise – Schwarzsee",
@@ -13,6 +37,12 @@
   },
   {
    "name": "Matterhorn Glacier Ride I",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Cable car",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Matterhorn Glacier Ride II",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Cable car",
    "status": "UNKNOWN"
@@ -34,36 +64,6 @@
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
    "status": "UNKNOWN"
-  },
-  {
-   "name": "Zermatt - Furi (Matterhorn-Express)",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Furi - Schwarzsee",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Schwarzsee - Furgg",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Furgg - Trockener Steg",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Matterhorn Glacier Ride II",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Cable car",
-   "status": "CLOSED"
   },
   {
    "name": "Zermatt - Sunnegga",
@@ -93,6 +93,12 @@
    "name": "Tufternkumme - Rothorn",
    "sector": "Sunnegga – Rothorn",
    "kind": "Gondola",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Hublot-Express: Gant - Blauherd",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
    "status": "UNKNOWN"
   },
   {
@@ -126,15 +132,15 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "Hublot-Express: Gant - Blauherd",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Gifthittli",
    "sector": "Gornergrat",
    "kind": "Chairlift",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Gant - Hohtälli",
+   "sector": "Gornergrat",
+   "kind": "Cable car",
    "status": "UNKNOWN"
   },
   {
@@ -159,12 +165,6 @@
    "name": "Rotenboden - Gornergrat",
    "sector": "Gornergrat",
    "kind": "Train",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Gant - Hohtälli",
-   "sector": "Gornergrat",
-   "kind": "Cable car",
    "status": "CLOSED"
   },
   {
@@ -795,5 +795,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-23T06:07:19+00:00"
+ "checked": "2026-12-23T06:27:19+00:00"
 }
