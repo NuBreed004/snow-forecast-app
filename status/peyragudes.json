@@ -2,7 +2,7 @@
  "resort": "Peyragudes",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
- "updated": "2026-12-23T15:40:00+01:00",
+ "updated": "2026-12-23T16:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -48,7 +48,7 @@
    "name": "Privilege",
    "sector": "Cimes",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Cimes",
@@ -114,13 +114,13 @@
    "name": "Boum",
    "sector": "Serre Doumenge",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "des 1000",
    "sector": "Serre Doumenge",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   }
  ],
  "tz": "Europe/Paris",
@@ -243,13 +243,13 @@
    "name": "Grande Traverse Haut",
    "sector": "Peyresourde Bas",
    "level": "green",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "007",
    "sector": "Peyresourde Bas",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Circuit Palombes",
@@ -327,7 +327,7 @@
    "name": "Gourgs Blancs",
    "sector": "Serre Doumenge",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La Cabane",
@@ -339,13 +339,13 @@
    "name": "Sources",
    "sector": "Serre Doumenge",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Traverse Isards",
    "sector": "Serre Doumenge",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Ardoisiere",
@@ -381,7 +381,7 @@
    "name": "Cap de Hittes",
    "sector": "Serre Doumenge",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pene Nere",
@@ -393,7 +393,7 @@
    "name": "Val de Montsegu 1",
    "sector": "Serre Doumenge",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Vallee Blanche",
@@ -402,5 +402,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-23T15:47:17+00:00"
+ "checked": "2026-12-23T16:27:19+00:00"
 }
