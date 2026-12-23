@@ -14,7 +14,7 @@
   {
    "name": "Aigle",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "Côtes",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -176,7 +176,7 @@
   {
    "name": "Ourson",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -206,7 +206,7 @@
   {
    "name": "Rhodos",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -236,7 +236,7 @@
   {
    "name": "Table Verte",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -257,19 +257,19 @@
   {
    "name": "Aigle",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Alouette",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Bartavelle",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -353,19 +353,19 @@
   {
    "name": "Chardonneret Bleue",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Chardonneret Rouge",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Chatelet",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -395,7 +395,7 @@
   {
    "name": "Coqs",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -419,7 +419,7 @@
   {
    "name": "Dahu",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -467,7 +467,7 @@
   {
    "name": "Fouine",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -527,19 +527,19 @@
   {
    "name": "Julie",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Lac de la Chambre Bleue",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Lac de la Chambre Rouge",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -551,7 +551,7 @@
   {
    "name": "Little Himalaya",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -563,7 +563,7 @@
   {
    "name": "Marcassin",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -575,7 +575,7 @@
   {
    "name": "Martre",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -599,31 +599,31 @@
   {
    "name": "Mouflon",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Mûres Rouges",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Niverolle",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Ours",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Ourson",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -653,7 +653,7 @@
   {
    "name": "Pouillard",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -689,13 +689,13 @@
   {
    "name": "Rossignol",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Sanglier",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -707,7 +707,7 @@
   {
    "name": "Sittelle",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -719,7 +719,7 @@
   {
    "name": "Snowpark - Boardercross",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -731,7 +731,7 @@
   {
    "name": "Snowpark - Parcours bleu",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -743,13 +743,13 @@
   {
    "name": "Snowpark - Parcours rouge",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Snowpark - Turn & Run",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -767,7 +767,7 @@
   {
    "name": "Stade de Slalom",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -791,7 +791,7 @@
   {
    "name": "Venturon",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -803,9 +803,9 @@
   {
    "name": "Yéti Park",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   }
  ],
- "checked": "2026-12-23T15:47:17+00:00"
+ "checked": "2026-12-23T16:07:19+00:00"
 }

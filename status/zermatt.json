@@ -2,14 +2,14 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-23T16:45:00+01:00",
+ "updated": "2026-12-23T17:05:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Zermatt - Furi (Matterhorn-Express)",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Furi - Schwarzsee",
@@ -231,12 +231,6 @@
    "status": "OPEN"
   },
   {
-   "name": "50 Blatten",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "51 Weisse Perle",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
@@ -349,6 +343,12 @@
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
    "status": "OPEN"
+  },
+  {
+   "name": "50 Blatten",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
   },
   {
    "name": "6a Adlerpiste",
@@ -705,19 +705,13 @@
    "status": "CLOSED"
   },
   {
-   "name": "1 Raine Blanche - Pistone",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "8b Salette",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "1m Raine Blanche Media",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "1 Raine Blanche - Pistone",
    "sector": "Valtournenche",
    "level": "red",
    "status": "CLOSED"
@@ -756,6 +750,12 @@
    "name": "7 Rientro 1",
    "sector": "Valtournenche",
    "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "8b Salette",
+   "sector": "Valtournenche",
+   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-23T15:47:17+00:00"
+ "checked": "2026-12-23T16:07:19+00:00"
 }

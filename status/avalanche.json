@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T15:50:40+00:00",
+ "checked": "2026-12-23T16:10:35+00:00",
  "resorts": {
   "Chamonix": {
    "level": 3,
@@ -593,327 +593,297 @@
    "level": 3,
    "ratings": [
     {
-     "level": 3,
+     "level": 2,
      "above": null,
+     "below": 1800,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": 1800,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-22T16:00:00+01:00",
-   "from": "2026-12-22T16:00:00+01:00",
-   "until": "2026-12-23T18:00:00+01:00",
+   "published": "2026-12-23T17:00:00+01:00",
+   "from": "2026-12-23T17:00:00+01:00",
+   "until": "2026-12-24T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
    "region": "FR-64"
   },
   "Gourette": {
-   "level": 4,
+   "level": 3,
    "ratings": [
     {
-     "level": 4,
+     "level": 2,
      "above": null,
-     "below": null,
-     "period": "earlier"
+     "below": 1800,
+     "period": "all_day"
     },
     {
      "level": 3,
-     "above": null,
+     "above": 1800,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-22T16:00:00+01:00",
-   "from": "2026-12-22T16:00:00+01:00",
-   "until": "2026-12-23T18:00:00+01:00",
+   "published": "2026-12-23T17:00:00+01:00",
+   "from": "2026-12-23T17:00:00+01:00",
+   "until": "2026-12-24T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
    "region": "FR-65"
   },
   "Cauterets": {
-   "level": 4,
+   "level": 3,
    "ratings": [
     {
-     "level": 4,
+     "level": 2,
      "above": null,
-     "below": null,
-     "period": "earlier"
+     "below": 1600,
+     "period": "all_day"
     },
     {
      "level": 3,
-     "above": null,
+     "above": 1600,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-22T16:00:00+01:00",
-   "from": "2026-12-22T16:00:00+01:00",
-   "until": "2026-12-23T18:00:00+01:00",
+   "published": "2026-12-23T17:00:00+01:00",
+   "from": "2026-12-23T17:00:00+01:00",
+   "until": "2026-12-24T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
    "region": "FR-66"
   },
   "Luz Ardiden": {
-   "level": 4,
+   "level": 3,
    "ratings": [
     {
-     "level": 4,
+     "level": 2,
      "above": null,
-     "below": null,
-     "period": "earlier"
+     "below": 1600,
+     "period": "all_day"
     },
     {
      "level": 3,
-     "above": null,
+     "above": 1600,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-22T16:00:00+01:00",
-   "from": "2026-12-22T16:00:00+01:00",
-   "until": "2026-12-23T18:00:00+01:00",
+   "published": "2026-12-23T17:00:00+01:00",
+   "from": "2026-12-23T17:00:00+01:00",
+   "until": "2026-12-24T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
    "region": "FR-66"
   },
   "Grand Tourmalet (La Mongie)": {
-   "level": 4,
+   "level": 3,
    "ratings": [
     {
-     "level": 4,
+     "level": 2,
      "above": null,
-     "below": null,
-     "period": "earlier"
+     "below": 1600,
+     "period": "all_day"
     },
     {
      "level": 3,
-     "above": null,
+     "above": 1600,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-22T16:00:00+01:00",
-   "from": "2026-12-22T16:00:00+01:00",
-   "until": "2026-12-23T18:00:00+01:00",
+   "published": "2026-12-23T17:00:00+01:00",
+   "from": "2026-12-23T17:00:00+01:00",
+   "until": "2026-12-24T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
    "region": "FR-66"
   },
   "Piau-Engaly": {
-   "level": 4,
+   "level": 3,
    "ratings": [
     {
-     "level": 4,
+     "level": 2,
      "above": null,
-     "below": null,
-     "period": "earlier"
+     "below": 1600,
+     "period": "all_day"
     },
     {
      "level": 3,
-     "above": null,
+     "above": 1600,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-22T16:00:00+01:00",
-   "from": "2026-12-22T16:00:00+01:00",
-   "until": "2026-12-23T18:00:00+01:00",
+   "published": "2026-12-23T17:00:00+01:00",
+   "from": "2026-12-23T17:00:00+01:00",
+   "until": "2026-12-24T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
    "region": "FR-66"
   },
   "Saint-Lary-Soulan": {
-   "level": 4,
+   "level": 3,
    "ratings": [
     {
-     "level": 4,
+     "level": 2,
      "above": null,
-     "below": null,
-     "period": "earlier"
+     "below": 1800,
+     "period": "all_day"
     },
     {
      "level": 3,
-     "above": null,
+     "above": 1800,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-22T16:00:00+01:00",
-   "from": "2026-12-22T16:00:00+01:00",
-   "until": "2026-12-23T18:00:00+01:00",
+   "published": "2026-12-23T17:00:00+01:00",
+   "from": "2026-12-23T17:00:00+01:00",
+   "until": "2026-12-24T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
    "region": "FR-67"
   },
   "Peyragudes": {
-   "level": 4,
+   "level": 3,
    "ratings": [
     {
-     "level": 4,
+     "level": 2,
      "above": null,
-     "below": null,
-     "period": "earlier"
+     "below": 1800,
+     "period": "all_day"
     },
     {
      "level": 3,
-     "above": null,
+     "above": 1800,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-22T16:00:00+01:00",
-   "from": "2026-12-22T16:00:00+01:00",
-   "until": "2026-12-23T18:00:00+01:00",
+   "published": "2026-12-23T17:00:00+01:00",
+   "from": "2026-12-23T17:00:00+01:00",
+   "until": "2026-12-24T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
    "region": "FR-67"
   },
   "Superbagnères": {
-   "level": 4,
+   "level": 3,
    "ratings": [
     {
-     "level": 4,
+     "level": 2,
      "above": null,
-     "below": null,
-     "period": "earlier"
+     "below": 1800,
+     "period": "all_day"
     },
     {
      "level": 3,
-     "above": null,
+     "above": 1800,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-22T16:00:00+01:00",
-   "from": "2026-12-22T16:00:00+01:00",
-   "until": "2026-12-23T18:00:00+01:00",
+   "published": "2026-12-23T17:00:00+01:00",
+   "from": "2026-12-23T17:00:00+01:00",
+   "until": "2026-12-24T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
    "region": "FR-68"
   },
   "Ax 3 Domaines": {
-   "level": 4,
+   "level": 3,
    "ratings": [
     {
-     "level": 3,
+     "level": 2,
      "above": null,
-     "below": 2000,
-     "period": "later"
-    },
-    {
-     "level": 4,
-     "above": 2000,
-     "below": null,
-     "period": "earlier"
+     "below": 1800,
+     "period": "all_day"
     },
     {
      "level": 3,
-     "above": null,
-     "below": 2000,
-     "period": "later"
-    },
-    {
-     "level": 3,
-     "above": 2000,
+     "above": 1800,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-22T16:00:00+01:00",
-   "from": "2026-12-22T16:00:00+01:00",
-   "until": "2026-12-23T18:00:00+01:00",
+   "published": "2026-12-23T17:00:00+01:00",
+   "from": "2026-12-23T17:00:00+01:00",
+   "until": "2026-12-24T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
    "region": "FR-70"
   },
   "Les Angles": {
-   "level": 4,
+   "level": 3,
    "ratings": [
     {
      "level": 2,
      "above": null,
-     "below": 2200,
-     "period": "later"
-    },
-    {
-     "level": 4,
-     "above": 2200,
-     "below": null,
-     "period": "earlier"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": 2200,
-     "period": "later"
+     "below": 1800,
+     "period": "all_day"
     },
     {
      "level": 3,
-     "above": 2200,
+     "above": 1800,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-22T16:00:00+01:00",
-   "from": "2026-12-22T16:00:00+01:00",
-   "until": "2026-12-23T18:00:00+01:00",
+   "published": "2026-12-23T17:00:00+01:00",
+   "from": "2026-12-23T17:00:00+01:00",
+   "until": "2026-12-24T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
    "region": "FR-73"
   },
   "Font-Romeu Pyrénées 2000": {
-   "level": 4,
+   "level": 3,
    "ratings": [
     {
      "level": 2,
      "above": null,
-     "below": 2200,
-     "period": "later"
-    },
-    {
-     "level": 4,
-     "above": 2200,
-     "below": null,
-     "period": "earlier"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": 2200,
-     "period": "later"
+     "below": 1800,
+     "period": "all_day"
     },
     {
      "level": 3,
-     "above": 2200,
+     "above": 1800,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-22T16:00:00+01:00",
-   "from": "2026-12-22T16:00:00+01:00",
-   "until": "2026-12-23T18:00:00+01:00",
+   "published": "2026-12-23T17:00:00+01:00",
+   "from": "2026-12-23T17:00:00+01:00",
+   "until": "2026-12-24T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -1062,23 +1032,19 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
-     "above": 1800,
+     "type": "wet_snow",
+     "above": null,
      "below": null,
      "aspects": [
-      "N",
-      "E",
-      "NW",
       "SE",
       "SW",
-      "NE",
       "S",
       "W"
      ]
     },
     {
-     "type": "new_snow",
-     "above": null,
+     "type": "wind_slab",
+     "above": 2000,
      "below": null,
      "aspects": [
       "N",
@@ -1092,9 +1058,9 @@
      ]
     }
    ],
-   "published": "2026-12-22T16:00:00+00:00",
-   "from": "2026-12-22T16:00:00+00:00",
-   "until": "2026-12-23T16:00:00+00:00",
+   "published": "2026-12-23T16:00:00+00:00",
+   "from": "2026-12-23T16:00:00+00:00",
+   "until": "2026-12-24T16:00:00+00:00",
    "provider": "Aludes Aragón, Gobierno Aragón",
    "link": "https://aludes.aragon.es/",
    "kind": "forecast",
@@ -1112,23 +1078,19 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
-     "above": 1800,
+     "type": "wet_snow",
+     "above": null,
      "below": null,
      "aspects": [
-      "N",
-      "E",
-      "NW",
       "SE",
       "SW",
-      "NE",
       "S",
       "W"
      ]
     },
     {
-     "type": "new_snow",
-     "above": null,
+     "type": "wind_slab",
+     "above": 2000,
      "below": null,
      "aspects": [
       "N",
@@ -1142,15 +1104,111 @@
      ]
     }
    ],
-   "published": "2026-12-22T16:00:00+00:00",
-   "from": "2026-12-22T16:00:00+00:00",
-   "until": "2026-12-23T16:00:00+00:00",
+   "published": "2026-12-23T16:00:00+00:00",
+   "from": "2026-12-23T16:00:00+00:00",
+   "until": "2026-12-24T16:00:00+00:00",
    "provider": "Aludes Aragón, Gobierno Aragón",
    "link": "https://aludes.aragon.es/",
    "kind": "forecast",
    "region": "ES-AR-08"
   },
   "Flachau": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "N",
+      "NW",
+      "E",
+      "NE",
+      "SE",
+      "S"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 1800,
+     "below": null,
+     "aspects": [
+      "N",
+      "W",
+      "NW",
+      "E",
+      "NE"
+     ]
+    }
+   ],
+   "published": "2026-12-23T16:00:00+00:00",
+   "from": "2026-12-23T16:00:00+00:00",
+   "until": "2026-12-24T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-08"
+  },
+  "St. Anton am Arlberg": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "E",
+      "S",
+      "NW",
+      "SE",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "W",
+      "E",
+      "NW",
+      "NE",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-23T16:00:00+00:00",
+   "from": "2026-12-23T16:00:00+00:00",
+   "until": "2026-12-24T16:00:00+00:00",
+   "provider": "LWD Tirol",
+   "link": "https://avalanche.report/bulletin/latest",
+   "kind": "forecast",
+   "region": "AT-07-07"
+  },
+  "Krvavec": {
    "level": 2,
    "ratings": [
     {
@@ -1168,100 +1226,34 @@
    ],
    "problems": [
     {
-     "type": "persistent_weak_layers",
+     "type": "wind_slab",
      "above": 1800,
      "below": null,
      "aspects": [
-      "W",
-      "NE",
       "N",
-      "E",
-      "NW"
+      "S",
+      "NW",
+      "NE",
+      "SE",
+      "SW",
+      "W",
+      "E"
      ]
-    }
-   ],
-   "published": "2026-12-22T16:00:00+00:00",
-   "from": "2026-12-22T16:00:00+00:00",
-   "until": "2026-12-23T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-08"
-  },
-  "St. Anton am Arlberg": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": 2000,
-     "period": "all_day"
     },
-    {
-     "level": 2,
-     "above": 2000,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
     {
      "type": "persistent_weak_layers",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "W",
-      "E",
-      "NW",
-      "NE",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-22T16:00:00+00:00",
-   "from": "2026-12-22T16:00:00+00:00",
-   "until": "2026-12-23T16:00:00+00:00",
-   "provider": "LWD Tirol",
-   "link": "https://avalanche.report/bulletin/latest",
-   "kind": "forecast",
-   "region": "AT-07-07"
-  },
-  "Krvavec": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
      "above": null,
-     "below": 2200,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": 2200,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2200,
      "below": null,
      "aspects": [
-      "SE",
-      "NE",
-      "S",
-      "E",
+      "N",
       "NW",
-      "W",
-      "SW",
-      "N"
+      "NE"
      ]
     }
    ],
-   "published": "2026-12-22T16:00:00+00:00",
-   "from": "2026-12-22T16:00:00+00:00",
-   "until": "2026-12-23T16:00:00+00:00",
+   "published": "2026-12-23T16:00:00+00:00",
+   "from": "2026-12-23T16:00:00+00:00",
+   "until": "2026-12-24T16:00:00+00:00",
    "provider": "ARSO METEO",
    "link": "https://meteo.arso.gov.si/met/en/weather/bulletin/mountain/avalanche/bulletin/",
    "kind": "forecast",
@@ -1303,9 +1295,9 @@
      ]
     }
    ],
-   "published": "2026-12-23T07:00:00Z",
-   "from": "2026-12-23T07:00:00Z",
-   "until": "2026-12-23T16:00:00Z",
+   "published": "2026-12-23T16:00:00Z",
+   "from": "2026-12-23T16:00:00Z",
+   "until": "2026-12-24T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
