@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2026-12-23T16:15:00+01:00",
+ "updated": "2026-12-23T16:35:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -30,19 +30,19 @@
    "name": "TS Castillon",
    "sector": "Barèges",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TS Piquette",
    "sector": "Barèges",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TK Campana",
    "sector": "Barèges",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "TK Etoile 1 - 2",
@@ -60,7 +60,7 @@
    "name": "Tapis Granges",
    "sector": "Barèges",
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Tapis Laquette",
@@ -84,7 +84,7 @@
    "name": "TSD Espade",
    "sector": "Mongie",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TSD Pourteilh",
@@ -177,7 +177,7 @@
    "name": "Granges 1 et 2",
    "sector": "Barèges",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Laquette Verte",
@@ -207,7 +207,7 @@
    "name": "Castillon Bleue",
    "sector": "Barèges",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Col",
@@ -237,13 +237,13 @@
    "name": "Laquette bleue",
    "sector": "Barèges",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Piquette Bleue",
    "sector": "Barèges",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Toue",
@@ -267,13 +267,13 @@
    "name": "Campana",
    "sector": "Barèges",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Caoubère Rouge",
    "sector": "Barèges",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Castillon Rouge",
@@ -375,7 +375,7 @@
    "name": "Espade Bleue",
    "sector": "Mongie",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Grenouilles",
@@ -480,5 +480,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-23T16:27:19+00:00"
+ "checked": "2026-12-23T16:47:27+00:00"
 }
