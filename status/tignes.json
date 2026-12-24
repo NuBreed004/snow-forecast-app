@@ -14,13 +14,13 @@
   {
    "name": "Tp de Grande Motte",
    "sector": "Grande Motte",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Cable car"
   },
   {
    "name": "TSD de la Vanoise",
    "sector": "Grande Motte",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "TK de Combe Folle",
    "sector": "Toviere",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
@@ -777,5 +777,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-24T11:07:21+00:00"
+ "checked": "2026-12-24T11:27:17+00:00"
 }
