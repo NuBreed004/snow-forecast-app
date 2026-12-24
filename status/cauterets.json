@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2026-12-24T16:40:00+01:00",
+ "updated": "2026-12-24T17:05:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -37,7 +37,7 @@
    "name": "Touyarolles",
    "sector": "Cirque du Lys",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Baumes",
@@ -85,19 +85,19 @@
    "name": "Gaube",
    "sector": "Pont d'Espagne",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Clot Court",
    "sector": "Pont d'Espagne",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Clot Long",
    "sector": "Pont d'Espagne",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   }
  ],
  "tz": "Europe/Paris",
@@ -178,7 +178,7 @@
    "name": "Asphodele",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Campanule",
@@ -190,13 +190,13 @@
    "name": "Edelweiss",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Mahl Blanc",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Martagon",
@@ -244,20 +244,20 @@
    "name": "Clot",
    "sector": "Pont d'Espagne",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Gaube",
    "sector": "Pont d'Espagne",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tremplin",
    "sector": "Pont d'Espagne",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-24T16:47:16+00:00"
+ "checked": "2026-12-24T17:07:20+00:00"
 }
