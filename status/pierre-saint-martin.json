@@ -2,7 +2,7 @@
  "resort": "La Pierre Saint-Martin",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/pierre-saint-martin/infos-neige",
- "updated": "2026-12-24T09:20:00+01:00",
+ "updated": "2026-12-24T09:40:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -72,7 +72,7 @@
    "name": "Télécorde La Combe",
    "sector": "Pescamou",
    "kind": "Rope tow",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Paris",
@@ -159,7 +159,7 @@
    "name": "Lagopedes",
    "sector": "Coté Horizon",
    "level": "red",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Les Ifs",
@@ -219,13 +219,13 @@
    "name": "Ibéris",
    "sector": "Pescamou",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Pescamou",
    "sector": "Pescamou",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La Combe",
@@ -234,5 +234,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T09:27:18+00:00"
+ "checked": "2026-12-24T09:47:18+00:00"
 }

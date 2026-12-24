@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-24T10:07:00+01:00",
+ "updated": "2026-12-24T10:39:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -86,7 +86,7 @@
   {
    "name": "Gentianes",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -233,7 +233,7 @@
   {
    "name": "François Vignole",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -323,7 +323,7 @@
   {
    "name": "Gentianes",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -371,7 +371,7 @@
   {
    "name": "Ours",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-24T09:27:18+00:00"
+ "checked": "2026-12-24T09:47:18+00:00"
 }

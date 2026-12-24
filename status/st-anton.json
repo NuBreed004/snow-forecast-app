@@ -102,6 +102,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Osthangbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Rauzlift",
    "sector": null,
    "kind": "Drag lift",
@@ -114,9 +120,33 @@
    "status": "OPEN"
   },
   {
+   "name": "Riffelbahn I",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Riffelbahn II",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Salzbödenlift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "St. Christophbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tanzbödenbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
    "status": "OPEN"
   },
   {
@@ -144,6 +174,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Zammermoosbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Arlenmähderbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -162,24 +198,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Osthangbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Riffelbahn I",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Riffelbahn II",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Schindlergratbahn",
    "sector": null,
    "kind": "Gondola",
@@ -189,18 +207,6 @@
    "name": "Schöngrabenlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "St. Christophbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Tanzbödenbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
    "status": "CLOSED"
   },
   {
@@ -225,12 +231,6 @@
    "name": "Vallugalift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Zammermoosbahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "CLOSED"
   }
  ],
@@ -292,6 +292,18 @@
   },
   {
    "name": "13 Wasserloch",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "14 Riffel 1",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "15 Riffelkar",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -369,9 +381,63 @@
    "status": "OPEN"
   },
   {
+   "name": "53 Seichböden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "54 Oberloch",
    "sector": null,
    "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "55 Steissbachtal",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "56 Steissbachtal Zufahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "57 Steissbachtal Arlenrain",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "58 Arlensattel",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "60 Skiweg Tanzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "61 Tanzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "62 Tanzböden Direkte",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "63 Osthang Einfahrt",
+   "sector": null,
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -384,6 +450,12 @@
    "name": "65 Maiensee",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "66 Arlbergpassroute",
+   "sector": null,
+   "level": "route",
    "status": "OPEN"
   },
   {
@@ -471,18 +543,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "14 Riffel 1",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "15 Riffelkar",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "30 Platti Standard",
    "sector": null,
    "level": "black",
@@ -525,69 +585,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "53 Seichböden",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "55 Steissbachtal",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "56 Steissbachtal Zufahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "57 Steissbachtal Arlenrain",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "58 Arlensattel",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "59 Schwarze Wand",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "60 Skiweg Tanzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "61 Tanzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "62 Tanzböden Direkte",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "63 Osthang Einfahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "66 Arlbergpassroute",
-   "sector": null,
-   "level": "route",
    "status": "CLOSED"
   },
   {
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T08:47:18+00:00"
+ "checked": "2026-12-24T09:47:18+00:00"
 }
