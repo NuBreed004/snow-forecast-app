@@ -96,12 +96,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Riffelbahn I",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Salzbödenlift",
    "sector": null,
    "kind": "Drag lift",
@@ -169,6 +163,12 @@
   },
   {
    "name": "Osthangbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Riffelbahn I",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -268,24 +268,6 @@
   },
   {
    "name": "11 Salzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "13 Wasserloch",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "14 Riffel 1",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "15 Riffelkar",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -462,6 +444,24 @@
    "name": "12 Stanton Speed",
    "sector": null,
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "13 Wasserloch",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14 Riffel 1",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "15 Riffelkar",
+   "sector": null,
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T11:47:17+00:00"
+ "checked": "2026-12-24T12:47:19+00:00"
 }
