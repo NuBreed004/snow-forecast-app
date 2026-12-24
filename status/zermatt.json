@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-24T08:25:00+01:00",
+ "updated": "2026-12-24T08:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -78,9 +78,33 @@
    "status": "OPEN"
   },
   {
+   "name": "Hublot-Express: Gant - Blauherd",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eisfluh",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eja - Sunnegga",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Patrullarve",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Leisee-Shuttle",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Train",
    "status": "OPEN"
   },
   {
@@ -102,33 +126,9 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "Hublot-Express: Gant - Blauherd",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Eisfluh",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Eja - Sunnegga",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Eja - Breitenboden",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Leisee-Shuttle",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Train",
    "status": "UNKNOWN"
   },
   {
@@ -159,7 +159,7 @@
    "name": "Gifthittli",
    "sector": "Gornergrat",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Gant - Hohtälli",
@@ -351,6 +351,30 @@
    "status": "CLOSED"
   },
   {
+   "name": "4 Brunnjeschbord",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "5 Eisfluh",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Standard",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "9 Tuftern",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "1 Untere National",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
@@ -358,30 +382,6 @@
   },
   {
    "name": "2a Riedweg",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "4 Brunnjeschbord",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "5 Eisfluh",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "7 Standard",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "9 Tuftern",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "UNKNOWN"
@@ -432,52 +432,58 @@
    "name": "26 Grünsee",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "28 White Hare",
-   "sector": "Gornergrat",
-   "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "29 Kelle",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "29 Umfahrung Kelle",
    "sector": "Gornergrat",
    "level": "black",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "35 Gifthittli",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "36 Gornergrat",
    "sector": "Gornergrat",
    "level": "blue",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "39 Riffelalp",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "41 Landtunnel",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "42 Schweigmatten",
+   "sector": "Gornergrat",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "45 Iglupiste",
+   "sector": "Gornergrat",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "28 White Hare",
    "sector": "Gornergrat",
    "level": "red",
    "status": "UNKNOWN"
@@ -489,10 +495,16 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "45 Iglupiste",
-   "sector": "Gornergrat",
+   "name": "2 Cretaz",
+   "sector": "Breuil-Cervinia",
    "level": "blue",
-   "status": "UNKNOWN"
+   "status": "OPEN"
+  },
+  {
+   "name": "14 Baby Cretaz",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
   },
   {
    "name": "6a Testa-Bontadini",
@@ -558,12 +570,6 @@
    "name": "29bis Alpe Giomein 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "2 Cretaz",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
    "status": "UNKNOWN"
   },
   {
@@ -642,12 +648,6 @@
    "name": "13 Ventina - Cieloalto",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "14 Baby Cretaz",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
    "status": "UNKNOWN"
   },
   {
@@ -813,5 +813,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-24T07:27:19+00:00"
+ "checked": "2026-12-24T07:47:18+00:00"
 }

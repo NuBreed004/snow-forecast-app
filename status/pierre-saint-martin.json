@@ -2,7 +2,7 @@
  "resort": "La Pierre Saint-Martin",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/pierre-saint-martin/infos-neige",
- "updated": "2026-12-24T07:20:00+01:00",
+ "updated": "2026-12-24T07:40:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -12,7 +12,7 @@
    "name": "Arlas.",
    "sector": "Contrebandiers",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Contrebandier",
@@ -36,7 +36,7 @@
    "name": "Pluviometre",
    "sector": "Contrebandiers",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Family",
@@ -81,7 +81,7 @@
    "name": "Arlas",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Coccinelles",
@@ -93,19 +93,19 @@
    "name": "La Junte",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Réglisse",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Roncal",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Colchiques",
@@ -123,13 +123,13 @@
    "name": "Gypaete",
    "sector": "Contrebandiers",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Isaba",
    "sector": "Contrebandiers",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Bd des Myrtilles",
@@ -234,5 +234,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T07:27:19+00:00"
+ "checked": "2026-12-24T07:47:18+00:00"
 }

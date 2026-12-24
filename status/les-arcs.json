@@ -68,7 +68,7 @@
   {
    "name": "Dahu",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Cable car"
   },
   {
@@ -110,7 +110,7 @@
   {
    "name": "Jardin Alpin",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -194,13 +194,13 @@
   {
    "name": "Lac des Combes",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Rhodos",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -230,13 +230,13 @@
   {
    "name": "Cabriolet",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "Televillage",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -629,7 +629,7 @@
   {
    "name": "Lac des Combes",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -767,7 +767,7 @@
   {
    "name": "Combes",
    "sector": "Arc 2000",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -803,7 +803,7 @@
   {
    "name": "Lanches",
    "sector": "Arc 2000",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -1011,5 +1011,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-24T06:47:22+00:00"
+ "checked": "2026-12-24T07:47:18+00:00"
 }

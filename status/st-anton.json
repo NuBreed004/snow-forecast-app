@@ -12,6 +12,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Albonabahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Albonagratbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Angerlift",
    "sector": null,
    "kind": "Drag lift",
@@ -33,12 +45,6 @@
    "name": "Galzigbahn",
    "sector": null,
    "kind": "Cable car",
-   "status": "OPEN"
-  },
-  {
-   "name": "Gampbergbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
    "status": "OPEN"
   },
   {
@@ -102,36 +108,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Rendlbahn",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Riffelbahn I",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Riffelbahn II",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Salzbödenlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Schindlergratbahn",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "St. Christophbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -162,24 +138,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Vallugabahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Vallugabahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Vallugalift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Walchlift",
    "sector": null,
    "kind": "Drag lift",
@@ -192,15 +150,9 @@
    "status": "OPEN"
   },
   {
-   "name": "Albonabahn II",
+   "name": "Gampbergbahn",
    "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Albonagratbahn",
-   "sector": null,
-   "kind": "Chairlift",
+   "kind": "Detachable chairlift",
    "status": "CLOSED"
   },
   {
@@ -222,6 +174,36 @@
    "status": "CLOSED"
   },
   {
+   "name": "Rendlbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Riffelbahn I",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Riffelbahn II",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Salzbödenlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Schindlergratbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
    "name": "Schöngrabenlift",
    "sector": null,
    "kind": "Drag lift",
@@ -231,6 +213,24 @@
    "name": "Valfagehrbahn",
    "sector": null,
    "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vallugabahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vallugabahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vallugalift",
+   "sector": null,
+   "kind": "Drag lift",
    "status": "CLOSED"
   }
  ],
@@ -369,81 +369,9 @@
    "status": "OPEN"
   },
   {
-   "name": "53 Seichböden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "54 Oberloch",
    "sector": null,
    "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "55 Steissbachtal",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "56 Steissbachtal Zufahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "57 Steissbachtal Arlenrain",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "58 Arlensattel",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "59 Schwarze Wand",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "60 Skiweg Tanzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "61 Tanzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "62 Tanzböden Direkte",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "63 Osthang Einfahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "64 St. Christoph",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "65 Maiensee",
-   "sector": null,
-   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -459,69 +387,9 @@
    "status": "OPEN"
   },
   {
-   "name": "76 Arlenmähder",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "78 Ulmerhütte",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "79 Schindlerhänge",
    "sector": null,
    "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "80 Innere Schweinströge",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "85 Valfagehrjoch",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "86 Schindlerkar",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "87 Schindlerkar Steilhang",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "88 Untere Schweinströge",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "90 Mattunjoch",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "91 Knoppenkar",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "92 Vallugagrat",
-   "sector": null,
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -532,6 +400,18 @@
   },
   {
    "name": "103 Mittelstation–Rauz-Stuben",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "106 Albona",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "107 Sonnleiten",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -550,12 +430,6 @@
   },
   {
    "name": "Piste Rauzlift",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "Piste Fun Slope",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -663,7 +537,139 @@
    "status": "CLOSED"
   },
   {
+   "name": "53 Seichböden",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "55 Steissbachtal",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "56 Steissbachtal Zufahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "57 Steissbachtal Arlenrain",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "58 Arlensattel",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "59 Schwarze Wand",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "60 Skiweg Tanzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "61 Tanzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "62 Tanzböden Direkte",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "63 Osthang Einfahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "64 St. Christoph",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "65 Maiensee",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "76 Arlenmähder",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "77 Pfannenbach",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "78 Ulmerhütte",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "80 Innere Schweinströge",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "85 Valfagehrjoch",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "86 Schindlerkar",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "87 Schindlerkar Steilhang",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "88 Untere Schweinströge",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "90 Mattunjoch",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "91 Knoppenkar",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "92 Vallugagrat",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
@@ -699,15 +705,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "106 Albona",
+   "name": "Piste Fun Slope",
    "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "107 Sonnleiten",
-   "sector": null,
-   "level": "red",
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T07:27:19+00:00"
+ "checked": "2026-12-24T07:47:18+00:00"
 }
