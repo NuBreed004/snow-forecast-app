@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-24T12:50:00+01:00",
+ "updated": "2026-12-24T13:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -363,6 +363,12 @@
    "status": "OPEN"
   },
   {
+   "name": "2a Riedweg",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "4 Brunnjeschbord",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
@@ -415,12 +421,6 @@
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "OPEN"
-  },
-  {
-   "name": "2a Riedweg",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "UNKNOWN"
   },
   {
    "name": "14 Kumme",
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T11:53:09+00:00"
+ "checked": "2026-12-24T12:07:17+00:00"
 }
