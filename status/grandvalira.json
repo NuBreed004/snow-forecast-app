@@ -2,7 +2,7 @@
  "resort": "Grandvalira",
  "operator": "Grandvalira",
  "source": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
- "updated": "2026-12-24T11:03:00+01:00",
+ "updated": "2026-12-24T11:22:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -98,7 +98,7 @@
   {
    "name": "TSF4 Seig",
    "sector": "Canillo",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -563,7 +563,7 @@
   {
    "name": "Jardí Forn",
    "sector": "Canillo",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -947,7 +947,7 @@
   {
    "name": "Estadi Creand",
    "sector": "Soldeu",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -1287,5 +1287,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-24T10:07:20+00:00"
+ "checked": "2026-12-24T10:27:19+00:00"
 }
