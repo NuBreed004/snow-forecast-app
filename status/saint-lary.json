@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-24T08:00:00+01:00",
+ "updated": "2026-12-24T08:11:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -233,13 +233,13 @@
   {
    "name": "François Vignole",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Garlitz",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -353,7 +353,7 @@
   {
    "name": "Marmotte",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -371,7 +371,7 @@
   {
    "name": "Ours",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-24T07:07:34+00:00"
+ "checked": "2026-12-24T07:27:19+00:00"
 }

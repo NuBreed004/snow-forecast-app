@@ -2,7 +2,7 @@
  "resort": "Niseko United",
  "operator": "Niseko United",
  "source": "https://www.niseko.ne.jp/en/niseko-lift-status/",
- "updated": "2026-12-24T06:48:09+00:00",
+ "updated": "2026-12-24T07:22:51+00:00",
  "station": null,
  "lifts": [
   {
@@ -111,7 +111,7 @@
    "name": "Banzai Chair",
    "sector": "Niseko Village",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Shin Mori No Gondola",
@@ -147,7 +147,7 @@
    "name": "Jumbo Quad #1",
    "sector": "Annupuri",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "HOLD"
   },
   {
    "name": "Jumbo Pair #2",
@@ -169,5 +169,5 @@
   }
  ],
  "tz": "Asia/Tokyo",
- "checked": "2026-12-24T06:47:22+00:00"
+ "checked": "2026-12-24T07:27:19+00:00"
 }

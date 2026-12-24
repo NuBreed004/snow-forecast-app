@@ -2,7 +2,7 @@
  "resort": "Grandvalira",
  "operator": "Grandvalira",
  "source": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
- "updated": "2026-12-24T08:09:00+01:00",
+ "updated": "2026-12-24T08:28:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -98,13 +98,13 @@
   {
    "name": "TSF4 Seig",
    "sector": "Canillo",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "Tapís Escola Riba",
    "sector": "El Tarter",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -122,13 +122,13 @@
   {
    "name": "TK Font Roges",
    "sector": "El Tarter",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Llosada",
    "sector": "El Tarter",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -140,7 +140,7 @@
   {
    "name": "TK Riba",
    "sector": "El Tarter",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -917,7 +917,7 @@
   {
    "name": "Serrat de la Posa",
    "sector": "Soldeu",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1287,5 +1287,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-24T07:07:34+00:00"
+ "checked": "2026-12-24T07:27:19+00:00"
 }

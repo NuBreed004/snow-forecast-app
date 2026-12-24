@@ -48,12 +48,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Kapallbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Kindlisfeldlift",
    "sector": null,
    "kind": "Drag lift",
@@ -138,12 +132,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Schöngrabenlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "St. Christophbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -216,6 +204,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Kapallbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Maassbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -223,6 +217,12 @@
   },
   {
    "name": "Nasserein-Kinderpark (Übungslift)",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Schöngrabenlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "CLOSED"
@@ -348,18 +348,6 @@
    "name": "40 Mattun",
    "sector": null,
    "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "43 Fasch",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "44 Gstans",
-   "sector": null,
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -663,6 +651,18 @@
    "status": "CLOSED"
   },
   {
+   "name": "43 Fasch",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "44 Gstans",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "77 Pfannenbach",
    "sector": null,
    "level": "red",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T07:07:34+00:00"
+ "checked": "2026-12-24T07:27:19+00:00"
 }

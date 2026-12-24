@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2026-12-24T06:55:00+01:00",
+ "updated": "2026-12-24T07:20:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -160,7 +160,7 @@
    "name": "Nouvelle Piste des Crêtes",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sacca",
@@ -220,7 +220,7 @@
    "name": "Orchis",
    "sector": "Cirque du Lys",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Génépi",
@@ -259,5 +259,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T07:07:34+00:00"
+ "checked": "2026-12-24T07:27:19+00:00"
 }
