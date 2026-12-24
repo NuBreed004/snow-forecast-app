@@ -1149,12 +1149,6 @@
    "level": "blue"
   },
   {
-   "name": "Kogelalm Easy",
-   "sector": "Zauchensee",
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
    "name": "Rosskopfabfahrt",
    "sector": "Zauchensee",
    "status": "OPEN",
@@ -1215,12 +1209,6 @@
    "level": "red"
   },
   {
-   "name": "Kogelalm",
-   "sector": "Zauchensee",
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
    "name": "Kuchlberg Rinne",
    "sector": "Zauchensee",
    "status": "OPEN",
@@ -1263,6 +1251,12 @@
    "level": "blue"
   },
   {
+   "name": "Kogelalm Easy",
+   "sector": "Zauchensee",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
    "name": "Rosskopf-Slope",
    "sector": "Zauchensee",
    "status": "CLOSED",
@@ -1282,6 +1276,12 @@
   },
   {
    "name": "Gamskogel Ostabfahrt",
+   "sector": "Zauchensee",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Kogelalm",
    "sector": "Zauchensee",
    "status": "CLOSED",
    "level": "red"
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-24T15:07:18+00:00"
+ "checked": "2026-12-24T15:27:17+00:00"
 }
