@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-24T10:08:00+01:00",
+ "updated": "2026-12-24T10:29:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -69,7 +69,7 @@
    "name": "TSF2 Rocher Rouge",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "UNKNOWN"
   },
   {
    "name": "TK Alpet",
@@ -81,7 +81,7 @@
    "name": "Tmx Serre Thibaud",
    "sector": "Montgenèvre",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "TK Alp",
@@ -435,5 +435,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-24T09:07:17+00:00"
+ "checked": "2026-12-24T09:27:18+00:00"
 }

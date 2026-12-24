@@ -2,7 +2,7 @@
  "resort": "Gourette",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/gourette/infos-neige",
- "updated": "2026-12-24T09:05:00+01:00",
+ "updated": "2026-12-24T09:20:00+01:00",
  "station": {
   "open": true,
   "hours": "Ley 08:00–18:00 · Station 09:00–17:30"
@@ -90,6 +90,12 @@
    "status": "OPEN"
   },
   {
+   "name": "L'Abreuvoir",
+   "sector": "Secteur Débutant",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "Los Biroulets",
    "sector": "Secteur Débutant",
    "level": "blue",
@@ -144,11 +150,17 @@
    "status": "OPEN"
   },
   {
+   "name": "Serpentin",
+   "sector": "Secteur Initiation Bézou",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "Pene Medaa",
    "sector": "Secteur Pene Blanque",
    "level": "red",
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-24T09:07:17+00:00"
+ "checked": "2026-12-24T09:27:18+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-24T10:05:00+01:00",
+ "updated": "2026-12-24T10:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -165,7 +165,7 @@
    "name": "Gant - Hohtälli",
    "sector": "Gornergrat",
    "kind": "Cable car",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Breuil-Cervinia - Plan Maison",
@@ -435,6 +435,12 @@
    "status": "OPEN"
   },
   {
+   "name": "28 White Hare",
+   "sector": "Gornergrat",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "29 Kelle",
    "sector": "Gornergrat",
    "level": "red",
@@ -477,22 +483,16 @@
    "status": "OPEN"
   },
   {
+   "name": "44 Hohtälli",
+   "sector": "Gornergrat",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "45 Iglupiste",
    "sector": "Gornergrat",
    "level": "blue",
    "status": "OPEN"
-  },
-  {
-   "name": "28 White Hare",
-   "sector": "Gornergrat",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "44 Hohtälli",
-   "sector": "Gornergrat",
-   "level": "red",
-   "status": "UNKNOWN"
   },
   {
    "name": "34 Raccordo Cielalto-Bardoney",
@@ -813,5 +813,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-24T09:07:17+00:00"
+ "checked": "2026-12-24T09:27:18+00:00"
 }
