@@ -12,12 +12,6 @@
    "kind": "Lift"
   },
   {
-   "name": "Spacejet 3",
-   "sector": "Flachau",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
    "name": "Starjet 3",
    "sector": "Flachau",
    "status": "OPEN",
@@ -81,6 +75,12 @@
    "name": "5f Minijet",
    "sector": "Flachau",
    "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Spacejet 3",
+   "sector": "Flachau",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -368,7 +368,7 @@
   {
    "name": "Schwarzwandbahn",
    "sector": "Zauchensee",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-24T10:27:19+00:00"
+ "checked": "2026-12-24T13:07:19+00:00"
 }
