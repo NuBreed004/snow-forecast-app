@@ -2,7 +2,7 @@
  "resort": "Peyragudes",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
- "updated": "2026-12-24T08:40:00+01:00",
+ "updated": "2026-12-24T09:00:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -207,7 +207,7 @@
    "name": "Lumieres",
    "sector": "Cimes",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Eperviers",
@@ -333,7 +333,7 @@
    "name": "La Cabane",
    "sector": "Serre Doumenge",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Sources",
@@ -402,5 +402,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T08:47:18+00:00"
+ "checked": "2026-12-24T09:07:17+00:00"
 }
