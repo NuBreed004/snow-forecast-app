@@ -156,12 +156,6 @@
    "kind": "Lift"
   },
   {
-   "name": "14 Topliner - Mulde",
-   "sector": "Wagrain",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
    "name": "13a Wagrainis Schnurlift",
    "sector": "Wagrain",
    "status": "OPEN",
@@ -219,6 +213,12 @@
    "name": "23b Übungslift Grafenberg",
    "sector": "Wagrain",
    "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "14 Topliner - Mulde",
+   "sector": "Wagrain",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-23T14:27:20+00:00"
+ "checked": "2026-12-24T08:47:18+00:00"
 }

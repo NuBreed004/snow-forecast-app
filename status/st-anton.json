@@ -36,6 +36,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Galzigbahn",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
    "name": "Gampbergbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -141,12 +147,6 @@
    "name": "Arlenmähderbahn",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Galzigbahn",
-   "sector": null,
-   "kind": "Cable car",
    "status": "CLOSED"
   },
   {
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T08:27:20+00:00"
+ "checked": "2026-12-24T08:47:18+00:00"
 }
