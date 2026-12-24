@@ -368,7 +368,7 @@
   {
    "name": "Schwarzwandbahn",
    "sector": "Zauchensee",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -414,6 +414,12 @@
    "kind": "Lift"
   },
   {
+   "name": "Kogelalm Lift",
+   "sector": "Zauchensee",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
    "name": "Seekar Lift",
    "sector": "Zauchensee",
    "status": "OPEN",
@@ -451,12 +457,6 @@
   },
   {
    "name": "Weltcup Express",
-   "sector": "Zauchensee",
-   "status": "CLOSED",
-   "kind": "Lift"
-  },
-  {
-   "name": "Kogelalm Lift",
    "sector": "Zauchensee",
    "status": "CLOSED",
    "kind": "Lift"
@@ -1149,6 +1149,12 @@
    "level": "blue"
   },
   {
+   "name": "Kogelalm Easy",
+   "sector": "Zauchensee",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
    "name": "Rosskopfabfahrt",
    "sector": "Zauchensee",
    "status": "OPEN",
@@ -1209,6 +1215,12 @@
    "level": "red"
   },
   {
+   "name": "Kogelalm",
+   "sector": "Zauchensee",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
    "name": "Kuchlberg Rinne",
    "sector": "Zauchensee",
    "status": "OPEN",
@@ -1251,12 +1263,6 @@
    "level": "blue"
   },
   {
-   "name": "Kogelalm Easy",
-   "sector": "Zauchensee",
-   "status": "CLOSED",
-   "level": "blue"
-  },
-  {
    "name": "Rosskopf-Slope",
    "sector": "Zauchensee",
    "status": "CLOSED",
@@ -1276,12 +1282,6 @@
   },
   {
    "name": "Gamskogel Ostabfahrt",
-   "sector": "Zauchensee",
-   "status": "CLOSED",
-   "level": "red"
-  },
-  {
-   "name": "Kogelalm",
    "sector": "Zauchensee",
    "status": "CLOSED",
    "level": "red"
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-24T13:07:19+00:00"
+ "checked": "2026-12-24T15:07:18+00:00"
 }

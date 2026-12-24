@@ -2,17 +2,11 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-24T15:45:00+01:00",
+ "updated": "2026-12-24T16:05:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Zermatt - Furi (Matterhorn-Express)",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Furi - Riffelberg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
    "status": "OPEN"
@@ -31,6 +25,12 @@
   },
   {
    "name": "Furgg - Trockener Steg",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Furi - Riffelberg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
    "status": "CLOSED"
@@ -75,37 +75,7 @@
    "name": "Sunnegga - Blauherd",
    "sector": "Sunnegga – Rothorn",
    "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Eisfluh",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Eja - Sunnegga",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Eja - Breitenboden",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Patrullarve",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Leisee-Shuttle",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Train",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Blauherd - Rothorn",
@@ -129,6 +99,36 @@
    "name": "Hublot-Express: Gant - Blauherd",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eisfluh",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eja - Sunnegga",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eja - Breitenboden",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Patrullarve",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Leisee-Shuttle",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Train",
    "status": "CLOSED"
   },
   {
@@ -159,7 +159,7 @@
    "name": "Gifthittli",
    "sector": "Gornergrat",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gant - Hohtälli",
@@ -351,12 +351,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "6a Adlerpiste",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "1 Untere National",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
@@ -378,18 +372,6 @@
    "name": "5 Eisfluh",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "6 Easy run",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "6 Easy run",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -421,6 +403,24 @@
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "OPEN"
+  },
+  {
+   "name": "6a Adlerpiste",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6 Easy run",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6 Easy run",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
   },
   {
    "name": "14 Kumme",
@@ -561,61 +561,25 @@
    "status": "OPEN"
   },
   {
-   "name": "27 Snowpark",
-   "sector": "Breuil-Cervinia",
-   "level": "black",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "34 Raccordo Cielalto-Bardoney",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "29bis Alpe Giomein 1",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "16 Cieloalto - Cervinia",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "21 Cieloalto 1",
-   "sector": "Breuil-Cervinia",
-   "level": "black",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "24 Pancheron",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "26 Rocce Nere 1",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "29 Rocce Bianche",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "6a Testa-Bontadini",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "CLOSED"
   },
   {
+   "name": "27 Snowpark",
+   "sector": "Breuil-Cervinia",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
    "name": "7a Ventina Alto",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "34 Raccordo Cielalto-Bardoney",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "CLOSED"
@@ -636,6 +600,12 @@
    "name": "10 Alpe Giomein 2",
    "sector": "Breuil-Cervinia",
    "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "29bis Alpe Giomein 1",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -676,6 +646,36 @@
   },
   {
    "name": "13 Ventina - Cieloalto",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "16 Cieloalto - Cervinia",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "21 Cieloalto 1",
+   "sector": "Breuil-Cervinia",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "24 Pancheron",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "26 Rocce Nere 1",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "29 Rocce Bianche",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "CLOSED"
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T14:47:21+00:00"
+ "checked": "2026-12-24T15:07:18+00:00"
 }

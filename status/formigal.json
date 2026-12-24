@@ -2,13 +2,13 @@
  "resort": "Formigal",
  "operator": "Aramón",
  "source": "https://www.aramon.com/formigal-panticosa/partes/parteNieve",
- "updated": "2026-12-24T14:07:00+01:00",
+ "updated": "2026-12-24T15:51:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Sallent",
    "sector": "Sextas-Tres Hombres",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "Peña Blanca",
    "sector": "Izas - Sarrios",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Rope tow"
   },
   {
@@ -167,7 +167,7 @@
   {
    "name": "Peñablanca",
    "sector": "Sextas-Tres Hombres",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -197,7 +197,7 @@
   {
    "name": "Descenso",
    "sector": "Sextas-Tres Hombres",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -581,7 +581,7 @@
   {
    "name": "El Paco",
    "sector": "Anayet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -695,7 +695,7 @@
   {
    "name": "Canal Roya",
    "sector": "Portalet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -725,7 +725,7 @@
   {
    "name": "Grallera",
    "sector": "Portalet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -743,9 +743,10 @@
   {
    "name": "Las Corbas",
    "sector": "Portalet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   }
  ],
- "checked": "2026-12-24T13:07:19+00:00"
+ "plan_for": "2026-12-25",
+ "checked": "2026-12-24T15:07:18+00:00"
 }
