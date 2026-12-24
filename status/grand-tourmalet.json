@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2026-12-24T16:20:00+01:00",
+ "updated": "2026-12-24T16:40:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -24,7 +24,7 @@
    "name": "TSD Tourmalet",
    "sector": "Barèges",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "TS Castillon",
@@ -120,7 +120,7 @@
    "name": "TS Panoramic",
    "sector": "Mongie",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TS Sapins",
@@ -213,7 +213,7 @@
    "name": "Col",
    "sector": "Barèges",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Colonque",
@@ -225,7 +225,7 @@
    "name": "Coueyla",
    "sector": "Barèges",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Labach",
@@ -255,7 +255,7 @@
    "name": "Tourmalet Bleue",
    "sector": "Barèges",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Tournaboup Bleue",
@@ -393,7 +393,7 @@
    "name": "Panoramic Bleue",
    "sector": "Mongie",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pourteilh Bleue",
@@ -429,7 +429,7 @@
    "name": "Coume Lounque",
    "sector": "Mongie",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Gentianes",
@@ -480,5 +480,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T16:27:20+00:00"
+ "checked": "2026-12-24T16:47:16+00:00"
 }
