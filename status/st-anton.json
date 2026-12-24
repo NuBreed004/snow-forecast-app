@@ -36,6 +36,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Gampbergbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Gampenbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -45,6 +51,12 @@
    "name": "Kindlisfeldlift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Maassbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -90,6 +102,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Rendlbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Salzbödenlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Übungslift Gampen I",
    "sector": null,
    "kind": "Drag lift",
@@ -126,21 +150,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "Gampbergbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Kapallbahn",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Maassbahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -156,12 +168,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Rendlbahn",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
    "name": "Riffelbahn I",
    "sector": null,
    "kind": "Chairlift",
@@ -171,12 +177,6 @@
    "name": "Riffelbahn II",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Salzbödenlift",
-   "sector": null,
-   "kind": "Drag lift",
    "status": "CLOSED"
   },
   {
@@ -279,19 +279,19 @@
    "status": "OPEN"
   },
   {
+   "name": "10 Maass",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Salzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "13 Wasserloch",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "14 Riffel 1",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "15 Riffelkar",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -465,21 +465,21 @@
    "status": "CLOSED"
   },
   {
-   "name": "10 Maass",
+   "name": "12 Stanton Speed",
    "sector": null,
-   "level": "route",
+   "level": "red",
    "status": "CLOSED"
   },
   {
-   "name": "11 Salzböden",
+   "name": "14 Riffel 1",
    "sector": null,
    "level": "blue",
    "status": "CLOSED"
   },
   {
-   "name": "12 Stanton Speed",
+   "name": "15 Riffelkar",
    "sector": null,
-   "level": "red",
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T08:07:42+00:00"
+ "checked": "2026-12-24T08:27:20+00:00"
 }
