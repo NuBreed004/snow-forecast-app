@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-24T10:45:00+01:00",
+ "updated": "2026-12-24T11:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -357,6 +357,12 @@
    "status": "OPEN"
   },
   {
+   "name": "1 Untere National",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "4 Brunnjeschbord",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
@@ -409,12 +415,6 @@
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "OPEN"
-  },
-  {
-   "name": "1 Untere National",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "UNKNOWN"
   },
   {
    "name": "2a Riedweg",
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T09:47:18+00:00"
+ "checked": "2026-12-24T10:07:20+00:00"
 }

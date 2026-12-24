@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-24T10:39:00+01:00",
+ "updated": "2026-12-24T10:54:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -62,7 +62,7 @@
   {
    "name": "Arrouyes",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -161,7 +161,7 @@
   {
    "name": "Bassia",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -239,7 +239,7 @@
   {
    "name": "Garlitz",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-24T09:47:18+00:00"
+ "checked": "2026-12-24T10:07:20+00:00"
 }

@@ -26,7 +26,7 @@
   {
    "name": "Bouchet",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -116,7 +116,7 @@
   {
    "name": "Peyron",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -275,7 +275,7 @@
   {
    "name": "Bouchet",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -371,7 +371,7 @@
   {
    "name": "Coraia",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -395,7 +395,7 @@
   {
    "name": "Croix d'Antide",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -563,7 +563,7 @@
   {
    "name": "Peyron",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -705,5 +705,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-24T09:07:17+00:00"
+ "checked": "2026-12-24T10:07:20+00:00"
 }
