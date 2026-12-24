@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-24T11:48:00+01:00",
+ "updated": "2026-12-24T12:08:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -69,19 +69,19 @@
    "name": "TSF2 Rocher Rouge",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "TK Alpet",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tmx Serre Thibaud",
    "sector": "Montgenèvre",
    "kind": "Lift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "TK Alp",
@@ -135,7 +135,7 @@
    "name": "TC10 Fourneous",
    "sector": "Montgenèvre",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Paris",
@@ -435,5 +435,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-24T10:47:33+00:00"
+ "checked": "2026-12-24T11:07:21+00:00"
 }

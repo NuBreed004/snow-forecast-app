@@ -30,6 +30,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Arlenmähderbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Fangbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -168,6 +174,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Valfagehrbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Walchlift",
    "sector": null,
    "kind": "Drag lift",
@@ -178,12 +190,6 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
-  },
-  {
-   "name": "Arlenmähderbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
   },
   {
    "name": "Kapallbahn",
@@ -207,12 +213,6 @@
    "name": "Schöngrabenlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Valfagehrbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
    "status": "CLOSED"
   },
   {
@@ -459,6 +459,36 @@
    "status": "OPEN"
   },
   {
+   "name": "75 Arlbergfilmrinne",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "76 Arlenmähder",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "78 Ulmerhütte",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "80 Innere Schweinströge",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "100 Valfagehr",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "102 Rauztobel",
    "sector": null,
    "level": "blue",
@@ -496,6 +526,12 @@
   },
   {
    "name": "Piste Rauzlift",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste Fun Slope",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -591,39 +627,15 @@
    "status": "CLOSED"
   },
   {
-   "name": "75 Arlbergfilmrinne",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "76 Arlenmähder",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "77 Pfannenbach",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
   },
   {
-   "name": "78 Ulmerhütte",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "79 Schindlerhänge",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "80 Innere Schweinströge",
-   "sector": null,
-   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -669,12 +681,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "100 Valfagehr",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "101 Pfannenköpfe",
    "sector": null,
    "level": "route",
@@ -699,12 +705,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Piste Fun Slope",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "Piste Nasserein-Kinderpark",
    "sector": null,
    "level": "blue",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T09:47:18+00:00"
+ "checked": "2026-12-24T11:07:21+00:00"
 }
