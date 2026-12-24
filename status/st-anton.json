@@ -30,21 +30,9 @@
    "status": "OPEN"
   },
   {
-   "name": "Arlenmähderbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Fangbahn",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Galzigbahn",
-   "sector": null,
-   "kind": "Cable car",
    "status": "OPEN"
   },
   {
@@ -96,27 +84,9 @@
    "status": "OPEN"
   },
   {
-   "name": "Osthangbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Rauzlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "St. Christophbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Tanzbödenbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
    "status": "OPEN"
   },
   {
@@ -144,10 +114,16 @@
    "status": "OPEN"
   },
   {
-   "name": "Zammermoosbahn",
+   "name": "Arlenmähderbahn",
    "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Galzigbahn",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "CLOSED"
   },
   {
    "name": "Gampbergbahn",
@@ -171,6 +147,12 @@
    "name": "Nasserein-Kinderpark (Übungslift)",
    "sector": null,
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Osthangbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -210,6 +192,18 @@
    "status": "CLOSED"
   },
   {
+   "name": "St. Christophbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tanzbödenbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Valfagehrbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -231,6 +225,12 @@
    "name": "Vallugalift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zammermoosbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   }
  ],
@@ -375,21 +375,15 @@
    "status": "OPEN"
   },
   {
-   "name": "66 Arlbergpassroute",
+   "name": "64 St. Christoph",
    "sector": null,
-   "level": "route",
+   "level": "blue",
    "status": "OPEN"
   },
   {
-   "name": "75 Arlbergfilmrinne",
+   "name": "65 Maiensee",
    "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "79 Schindlerhänge",
-   "sector": null,
-   "level": "route",
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -456,12 +450,6 @@
    "name": "Piste Übungslifte Gampen I + II",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "67 Bachseite",
-   "sector": null,
-   "level": "route",
    "status": "OPEN"
   },
   {
@@ -597,15 +585,15 @@
    "status": "CLOSED"
   },
   {
-   "name": "64 St. Christoph",
+   "name": "66 Arlbergpassroute",
    "sector": null,
-   "level": "blue",
+   "level": "route",
    "status": "CLOSED"
   },
   {
-   "name": "65 Maiensee",
+   "name": "75 Arlbergfilmrinne",
    "sector": null,
-   "level": "blue",
+   "level": "route",
    "status": "CLOSED"
   },
   {
@@ -624,6 +612,12 @@
    "name": "78 Ulmerhütte",
    "sector": null,
    "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "79 Schindlerhänge",
+   "sector": null,
+   "level": "route",
    "status": "CLOSED"
   },
   {
@@ -721,7 +715,13 @@
    "sector": null,
    "level": "red",
    "status": "CLOSED"
+  },
+  {
+   "name": "67 Bachseite",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T07:47:18+00:00"
+ "checked": "2026-12-24T08:07:42+00:00"
 }
