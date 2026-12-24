@@ -18,12 +18,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Arlenmähderbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Fangbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -33,12 +27,6 @@
    "name": "Galzigbahn",
    "sector": null,
    "kind": "Cable car",
-   "status": "OPEN"
-  },
-  {
-   "name": "Gampbergbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
    "status": "OPEN"
   },
   {
@@ -96,12 +84,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Osthangbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Rauzlift",
    "sector": null,
    "kind": "Drag lift",
@@ -123,18 +105,6 @@
    "name": "Salzbödenlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "St. Christophbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Tanzbödenbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
    "status": "OPEN"
   },
   {
@@ -162,12 +132,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Zammermoosbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Albonabahn II",
    "sector": null,
    "kind": "Gondola",
@@ -180,6 +144,18 @@
    "status": "CLOSED"
   },
   {
+   "name": "Arlenmähderbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gampbergbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Kapallbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -189,6 +165,12 @@
    "name": "Nasserein-Kinderpark (Übungslift)",
    "sector": null,
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Osthangbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -207,6 +189,18 @@
    "name": "Schöngrabenlift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "St. Christophbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tanzbödenbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
    "status": "CLOSED"
   },
   {
@@ -232,6 +226,12 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "CLOSED"
+  },
+  {
+   "name": "Zammermoosbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
@@ -249,27 +249,9 @@
    "status": "OPEN"
   },
   {
-   "name": "5 Gampberg Direkte",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "6 Gampberg",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "7 Restauranthang",
    "sector": null,
    "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "8 Gampbergloch",
-   "sector": null,
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -375,63 +357,9 @@
    "status": "OPEN"
   },
   {
-   "name": "53 Seichböden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "54 Oberloch",
    "sector": null,
    "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "55 Steissbachtal",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "56 Steissbachtal Zufahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "57 Steissbachtal Arlenrain",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "58 Arlensattel",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "60 Skiweg Tanzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "61 Tanzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "62 Tanzböden Direkte",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "63 Osthang Einfahrt",
-   "sector": null,
-   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -442,36 +370,6 @@
   },
   {
    "name": "65 Maiensee",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "66 Arlbergpassroute",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "75 Arlbergfilmrinne",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "76 Arlenmähder",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "78 Ulmerhütte",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "80 Innere Schweinströge",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -502,12 +400,6 @@
   },
   {
    "name": "Piste Rauzlift",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "Piste Fun Slope",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -546,6 +438,24 @@
    "name": "4 Tobelroute",
    "sector": null,
    "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5 Gampberg Direkte",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6 Gampberg",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "8 Gampbergloch",
+   "sector": null,
+   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -603,7 +513,79 @@
    "status": "CLOSED"
   },
   {
+   "name": "53 Seichböden",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "55 Steissbachtal",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "56 Steissbachtal Zufahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "57 Steissbachtal Arlenrain",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "58 Arlensattel",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
    "name": "59 Schwarze Wand",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "60 Skiweg Tanzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "61 Tanzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "62 Tanzböden Direkte",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "63 Osthang Einfahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "66 Arlbergpassroute",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "75 Arlbergfilmrinne",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "76 Arlenmähder",
    "sector": null,
    "level": "blue",
    "status": "CLOSED"
@@ -615,9 +597,21 @@
    "status": "CLOSED"
   },
   {
+   "name": "78 Ulmerhütte",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "79 Schindlerhänge",
    "sector": null,
    "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "80 Innere Schweinströge",
+   "sector": null,
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -705,6 +699,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Piste Fun Slope",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "Piste Nasserein-Kinderpark",
    "sector": null,
    "level": "blue",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T11:27:17+00:00"
+ "checked": "2026-12-24T11:47:17+00:00"
 }
