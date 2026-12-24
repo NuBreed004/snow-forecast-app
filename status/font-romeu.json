@@ -2,7 +2,7 @@
  "resort": "Font-Romeu Pyrénées 2000",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/font-romeu-pyrenees-2000/info-pistes",
- "updated": "2026-12-24T10:30:00+01:00",
+ "updated": "2026-12-24T11:33:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -263,7 +263,7 @@
   {
    "name": "Compétition",
    "sector": "Gallinera",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "black"
   },
   {
@@ -305,7 +305,7 @@
   {
    "name": "Championnat",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -347,7 +347,7 @@
   {
    "name": "Stade de slalom Loïc Aribaud",
    "sector": "La Calme",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -429,5 +429,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-24T09:47:18+00:00"
+ "checked": "2026-12-24T10:47:33+00:00"
 }
