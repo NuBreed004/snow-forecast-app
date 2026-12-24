@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-24T15:25:00+01:00",
+ "updated": "2026-12-24T15:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -78,18 +78,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Blauherd - Rothorn",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Cable car",
-   "status": "OPEN"
-  },
-  {
-   "name": "Hublot-Express: Gant - Blauherd",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Eisfluh",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
@@ -120,6 +108,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Blauherd - Rothorn",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
    "name": "Tuftern - Tufternkumme",
    "sector": "Sunnegga – Rothorn",
    "kind": "Gondola",
@@ -129,6 +123,12 @@
    "name": "Tufternkumme - Rothorn",
    "sector": "Sunnegga – Rothorn",
    "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hublot-Express: Gant - Blauherd",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -174,18 +174,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Cretaz",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Pancheron",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Plan Maison",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -211,6 +199,18 @@
   },
   {
    "name": "Bontadini",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cretaz",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pancheron",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "CLOSED"
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T14:27:32+00:00"
+ "checked": "2026-12-24T14:47:21+00:00"
 }
