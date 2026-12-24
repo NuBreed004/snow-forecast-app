@@ -174,12 +174,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Valfagehrbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Vallugabahn I",
    "sector": null,
    "kind": "Gondola",
@@ -231,6 +225,12 @@
    "name": "Nasserein-Kinderpark (Übungslift)",
    "sector": null,
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Valfagehrbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
    "status": "CLOSED"
   }
  ],
@@ -537,12 +537,6 @@
    "status": "OPEN"
   },
   {
-   "name": "100 Valfagehr",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "102 Rauztobel",
    "sector": null,
    "level": "blue",
@@ -675,6 +669,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "100 Valfagehr",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "101 Pfannenköpfe",
    "sector": null,
    "level": "route",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-23T12:47:18+00:00"
+ "checked": "2026-12-24T07:07:34+00:00"
 }

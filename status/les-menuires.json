@@ -116,7 +116,7 @@
   {
    "name": "Preyerand",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -323,7 +323,7 @@
   {
    "name": "Bettex Haut",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -347,7 +347,7 @@
   {
    "name": "Bruyères",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -395,7 +395,7 @@
   {
    "name": "David Douillet Bas",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -753,5 +753,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-24T06:07:39+00:00"
+ "checked": "2026-12-24T07:07:34+00:00"
 }
