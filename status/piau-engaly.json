@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-24T15:40:00+01:00",
+ "updated": "2026-12-24T16:05:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -30,7 +30,7 @@
    "name": "Pic de Piau",
    "sector": "Remontees Mecaniques",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mouscades",
@@ -54,13 +54,13 @@
    "name": "Marmottes 1",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Marmottes 2",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Paris",
@@ -225,13 +225,13 @@
    "name": "Coume Longue",
    "sector": "Pistes",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Kamikaze",
    "sector": "Pistes",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Lucifer",
@@ -267,25 +267,25 @@
    "name": "Mephisto",
    "sector": "Pistes",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Myrtilles",
    "sector": "Pistes",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Perdreaux",
    "sector": "Pistes",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Piau",
    "sector": "Pistes",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Samba",
@@ -312,5 +312,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-24T15:47:18+00:00"
+ "checked": "2026-12-24T16:07:26+00:00"
 }
