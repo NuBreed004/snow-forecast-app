@@ -2,17 +2,11 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-25T12:45:00+01:00",
+ "updated": "2026-12-25T13:05:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Zermatt - Furi (Matterhorn-Express)",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Furi - Schwarzsee",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
    "status": "OPEN"
@@ -40,6 +34,12 @@
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
    "status": "OPEN"
+  },
+  {
+   "name": "Furi - Schwarzsee",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Gondola",
+   "status": "UNKNOWN"
   },
   {
    "name": "Hirli",
@@ -819,5 +819,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-25T11:47:33+00:00"
+ "checked": "2026-12-25T12:07:17+00:00"
 }

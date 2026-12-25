@@ -479,7 +479,7 @@
   {
    "name": "Lac Cema",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -503,37 +503,37 @@
   {
    "name": "Pays Desert",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Pisaillas",
    "sector": "Pisaillas",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Trav.des Arses",
    "sector": "Pisaillas",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Cascade",
    "sector": "Pisaillas",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Combe du Geant",
    "sector": "Pisaillas",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Moraine",
    "sector": "Pisaillas",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -705,5 +705,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-25T11:47:33+00:00"
+ "checked": "2026-12-25T12:07:17+00:00"
 }
