@@ -86,7 +86,7 @@
   {
    "name": "Mont de la Chambre",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -617,13 +617,13 @@
   {
    "name": "Pixel Area Boarder Hoops",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Pixel Area Snowpark",
    "sector": null,
-   "status": "OUT_OF_PERIOD",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -683,7 +683,7 @@
   {
    "name": "Rocher Noir",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -753,5 +753,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-25T08:47:20+00:00"
+ "checked": "2026-12-25T09:07:17+00:00"
 }

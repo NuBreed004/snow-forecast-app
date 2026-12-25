@@ -2,7 +2,7 @@
  "resort": "Grandvalira",
  "operator": "Grandvalira",
  "source": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
- "updated": "2026-12-25T09:49:00+01:00",
+ "updated": "2026-12-25T10:06:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -98,7 +98,7 @@
   {
    "name": "TSF4 Seig",
    "sector": "Canillo",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -122,7 +122,7 @@
   {
    "name": "TK Font Roges",
    "sector": "El Tarter",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -623,7 +623,7 @@
   {
    "name": "Seig",
    "sector": "Canillo",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1287,5 +1287,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-25T08:47:20+00:00"
+ "checked": "2026-12-25T09:07:17+00:00"
 }

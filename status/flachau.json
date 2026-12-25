@@ -228,25 +228,13 @@
    "kind": "Lift"
   },
   {
-   "name": "Strassalmbahn",
-   "sector": "St. Johann",
-   "status": "IN_PREVISION",
-   "kind": "Lift"
-  },
-  {
-   "name": "Hirschkogelbahn",
-   "sector": "St. Johann",
-   "status": "IN_PREVISION",
-   "kind": "Lift"
-  },
-  {
-   "name": "Sonntagskogelbahn 3",
-   "sector": "St. Johann",
-   "status": "IN_PREVISION",
-   "kind": "Lift"
-  },
-  {
    "name": "Buchaubahn",
+   "sector": "St. Johann",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Strassalmbahn",
    "sector": "St. Johann",
    "status": "OPEN",
    "kind": "Lift"
@@ -264,7 +252,19 @@
    "kind": "Lift"
   },
   {
+   "name": "Hirschkogelbahn",
+   "sector": "St. Johann",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
    "name": "Obergassalmbahn",
+   "sector": "St. Johann",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Sonntagskogelbahn 3",
    "sector": "St. Johann",
    "status": "OPEN",
    "kind": "Lift"
@@ -366,12 +366,6 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "Gamskogelbahn II",
-   "sector": "Zauchensee",
-   "status": "IN_PREVISION",
-   "kind": "Lift"
-  },
-  {
    "name": "Unterbergbahn I",
    "sector": "Zauchensee",
    "status": "IN_PREVISION",
@@ -403,6 +397,12 @@
   },
   {
    "name": "Gamskogelbahn I",
+   "sector": "Zauchensee",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Gamskogelbahn II",
    "sector": "Zauchensee",
    "status": "OPEN",
    "kind": "Lift"
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-25T08:47:20+00:00"
+ "checked": "2026-12-25T09:07:17+00:00"
 }
