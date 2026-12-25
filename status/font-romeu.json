@@ -2,7 +2,7 @@
  "resort": "Font-Romeu Pyrénées 2000",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/font-romeu-pyrenees-2000/info-pistes",
- "updated": "2026-12-25T08:28:00+01:00",
+ "updated": "2026-12-25T08:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -38,7 +38,7 @@
   {
    "name": "TC Airelles Express",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -329,7 +329,7 @@
   {
    "name": "Perdrix",
    "sector": "La Calme",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -429,5 +429,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-25T07:27:38+00:00"
+ "checked": "2026-12-25T07:47:17+00:00"
 }

@@ -6,13 +6,19 @@
  "station": null,
  "lifts": [
   {
-   "name": "Achterjet",
+   "name": "Spacejet 3",
    "sector": "Flachau",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
-   "name": "Spacejet 3",
+   "name": "Starjet 2",
+   "sector": "Flachau",
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Achterjet",
    "sector": "Flachau",
    "status": "OPEN",
    "kind": "Lift"
@@ -37,12 +43,6 @@
   },
   {
    "name": "Starjet 1",
-   "sector": "Flachau",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
-   "name": "Starjet 2",
    "sector": "Flachau",
    "status": "OPEN",
    "kind": "Lift"
@@ -228,13 +228,25 @@
    "kind": "Lift"
   },
   {
-   "name": "Buchaubahn",
+   "name": "Strassalmbahn",
    "sector": "St. Johann",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
-   "name": "Strassalmbahn",
+   "name": "Hirschkogelbahn",
+   "sector": "St. Johann",
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Sonntagskogelbahn 3",
+   "sector": "St. Johann",
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Buchaubahn",
    "sector": "St. Johann",
    "status": "OPEN",
    "kind": "Lift"
@@ -252,19 +264,7 @@
    "kind": "Lift"
   },
   {
-   "name": "Hirschkogelbahn",
-   "sector": "St. Johann",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
    "name": "Obergassalmbahn",
-   "sector": "St. Johann",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
-   "name": "Sonntagskogelbahn 3",
    "sector": "St. Johann",
    "status": "OPEN",
    "kind": "Lift"
@@ -368,7 +368,25 @@
   {
    "name": "Schwarzwandbahn",
    "sector": "Zauchensee",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Gamskogelbahn II",
+   "sector": "Zauchensee",
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Unterbergbahn I",
+   "sector": "Zauchensee",
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Unterbergbahn II",
+   "sector": "Zauchensee",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -385,12 +403,6 @@
   },
   {
    "name": "Gamskogelbahn I",
-   "sector": "Zauchensee",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
-   "name": "Gamskogelbahn II",
    "sector": "Zauchensee",
    "status": "OPEN",
    "kind": "Lift"
@@ -445,18 +457,6 @@
   },
   {
    "name": "Weltcup Express",
-   "sector": "Zauchensee",
-   "status": "CLOSED",
-   "kind": "Lift"
-  },
-  {
-   "name": "Unterbergbahn I",
-   "sector": "Zauchensee",
-   "status": "CLOSED",
-   "kind": "Lift"
-  },
-  {
-   "name": "Unterbergbahn II",
    "sector": "Zauchensee",
    "status": "CLOSED",
    "kind": "Lift"
@@ -1149,6 +1149,12 @@
    "level": "blue"
   },
   {
+   "name": "Kogelalm Easy",
+   "sector": "Zauchensee",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
    "name": "Rosskopfabfahrt",
    "sector": "Zauchensee",
    "status": "OPEN",
@@ -1209,6 +1215,12 @@
    "level": "red"
   },
   {
+   "name": "Kogelalm",
+   "sector": "Zauchensee",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
    "name": "Kuchlberg Rinne",
    "sector": "Zauchensee",
    "status": "OPEN",
@@ -1251,12 +1263,6 @@
    "level": "blue"
   },
   {
-   "name": "Kogelalm Easy",
-   "sector": "Zauchensee",
-   "status": "CLOSED",
-   "level": "blue"
-  },
-  {
    "name": "Rosskopf-Slope",
    "sector": "Zauchensee",
    "status": "CLOSED",
@@ -1276,12 +1282,6 @@
   },
   {
    "name": "Gamskogel Ostabfahrt",
-   "sector": "Zauchensee",
-   "status": "CLOSED",
-   "level": "red"
-  },
-  {
-   "name": "Kogelalm",
    "sector": "Zauchensee",
    "status": "CLOSED",
    "level": "red"
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-25T07:27:38+00:00"
+ "checked": "2026-12-25T07:47:17+00:00"
 }

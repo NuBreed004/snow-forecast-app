@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2026-12-25T07:20:00+01:00",
+ "updated": "2026-12-25T07:40:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -85,7 +85,7 @@
    "name": "Gaube",
    "sector": "Pont d'Espagne",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Clot Court",
@@ -97,7 +97,7 @@
    "name": "Clot Long",
    "sector": "Pont d'Espagne",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Paris",
@@ -250,14 +250,14 @@
    "name": "Gaube",
    "sector": "Pont d'Espagne",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Tremplin",
    "sector": "Pont d'Espagne",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   }
  ],
- "checked": "2026-12-25T07:27:38+00:00"
+ "checked": "2026-12-25T07:47:17+00:00"
 }
