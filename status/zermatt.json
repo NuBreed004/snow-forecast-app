@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-25T16:25:00+01:00",
+ "updated": "2026-12-25T16:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -501,18 +501,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "2 Cretaz",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "14 Baby Cretaz",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "6a Testa-Bontadini",
    "sector": "Breuil-Cervinia",
    "level": "red",
@@ -576,6 +564,12 @@
    "name": "29bis Alpe Giomein 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "2 Cretaz",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -654,6 +648,12 @@
    "name": "13 Ventina - Cieloalto",
    "sector": "Breuil-Cervinia",
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14 Baby Cretaz",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -819,5 +819,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-25T15:27:20+00:00"
+ "checked": "2026-12-25T15:47:18+00:00"
 }
