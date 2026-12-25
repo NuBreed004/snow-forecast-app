@@ -50,7 +50,7 @@
   {
    "name": "TSF Cote 2000",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "TSF Jardin",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -80,7 +80,7 @@
   {
    "name": "TK Lanchettes",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -92,7 +92,7 @@
   {
    "name": "TK Rochefort",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -140,7 +140,7 @@
   {
    "name": "TK Debutants",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -158,7 +158,7 @@
   {
    "name": "TK la Cry",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -176,7 +176,7 @@
   {
    "name": "TK Petit Vorasset",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -251,13 +251,13 @@
   {
    "name": "Tour Bis",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Airelles",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -281,7 +281,7 @@
   {
    "name": "Jardin",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -317,19 +317,19 @@
   {
    "name": "Tour",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Variante Mouillettes",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Village",
    "sector": "Rochebrune",
-   "status": "CLOSED",
+   "status": "OUT_OF_PERIOD",
    "level": "blue"
   },
   {
@@ -407,7 +407,7 @@
   {
    "name": "Stade Slalom",
    "sector": "Rochebrune",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -437,7 +437,7 @@
   {
    "name": "Soleil",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -455,7 +455,7 @@
   {
    "name": "Alpage",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -527,7 +527,7 @@
   {
    "name": "Oratoire",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -611,9 +611,9 @@
   {
    "name": "Voltigeurs",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   }
  ],
- "checked": "2026-12-25T08:27:17+00:00"
+ "checked": "2026-12-25T08:47:20+00:00"
 }

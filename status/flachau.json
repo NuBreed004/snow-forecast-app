@@ -270,12 +270,6 @@
    "kind": "Lift"
   },
   {
-   "name": "35b Übungslift Obergassalm",
-   "sector": "St. Johann",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
    "name": "Tellerlift Kreistenalm",
    "sector": "St. Johann",
    "status": "OPEN",
@@ -289,6 +283,12 @@
   },
   {
    "name": "32 Stegbachlift",
+   "sector": "St. Johann",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "35b Übungslift Obergassalm",
    "sector": "St. Johann",
    "status": "CLOSED",
    "kind": "Lift"
@@ -366,12 +366,6 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "Schwarzwandbahn",
-   "sector": "Zauchensee",
-   "status": "IN_PREVISION",
-   "kind": "Lift"
-  },
-  {
    "name": "Gamskogelbahn II",
    "sector": "Zauchensee",
    "status": "IN_PREVISION",
@@ -387,6 +381,12 @@
    "name": "Unterbergbahn II",
    "sector": "Zauchensee",
    "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "Schwarzwandbahn",
+   "sector": "Zauchensee",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-25T07:47:17+00:00"
+ "checked": "2026-12-25T08:47:20+00:00"
 }

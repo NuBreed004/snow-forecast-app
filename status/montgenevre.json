@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-25T09:26:00+01:00",
+ "updated": "2026-12-25T09:47:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -21,7 +21,7 @@
    "name": "TSD4 Gondrans",
    "sector": "Montgenèvre",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TSF4 Prarial",
@@ -87,13 +87,13 @@
    "name": "TK Alp",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TC10 Rocher de l Aigle",
    "sector": "Montgenèvre",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TK Clot",
@@ -156,7 +156,7 @@
    "name": "Obelisque",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "La Crete",
@@ -186,7 +186,7 @@
    "name": "Place des Neiges",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Les Melezes",
@@ -204,7 +204,7 @@
    "name": "Sentier",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Ch. du Rocher Rouge",
@@ -216,13 +216,13 @@
    "name": "Poussins",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Pre Chare",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Pharo bleue",
@@ -234,7 +234,7 @@
    "name": "Traversee",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Vallon",
@@ -264,7 +264,7 @@
    "name": "Montquitaine",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Alpet",
@@ -282,7 +282,7 @@
    "name": "Querelay",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Pharo rouge",
@@ -294,7 +294,7 @@
    "name": "Sources",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Doire",
@@ -336,7 +336,7 @@
    "name": "Combe du Loup",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Office",
@@ -348,13 +348,13 @@
    "name": "Barral",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Club Geant",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chalvet",
@@ -372,19 +372,19 @@
    "name": "Pres",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Soureou",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "3 Fourneous",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tremplin",
@@ -396,13 +396,13 @@
    "name": "Rhodos",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Observatoire",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chauvet noire (réservée compétition)",
@@ -435,5 +435,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-25T08:27:17+00:00"
+ "checked": "2026-12-25T08:47:20+00:00"
 }

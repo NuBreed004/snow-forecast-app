@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-25T09:14:00+01:00",
+ "updated": "2026-12-25T09:41:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -38,13 +38,13 @@
   {
    "name": "Garlitz",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Kid Park",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "Arrouyes",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "Col",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -98,19 +98,19 @@
   {
    "name": "Isard",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Lac",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Sabourès",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -353,7 +353,7 @@
   {
    "name": "Marmotte",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-25T08:27:17+00:00"
+ "checked": "2026-12-25T08:47:20+00:00"
 }

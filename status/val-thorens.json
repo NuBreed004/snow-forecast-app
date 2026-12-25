@@ -26,7 +26,7 @@
   {
    "name": "Bouchet",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "Cime Caron",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -74,13 +74,13 @@
   {
    "name": "Face Nord",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Grand Fond",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -110,13 +110,13 @@
   {
    "name": "Orelle Caron",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Peyron",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -128,7 +128,7 @@
   {
    "name": "Plan de l'Eau",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -158,25 +158,25 @@
   {
    "name": "Rosaël",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Tapis des Marmottons",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "Thorens",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Télécabine d'Orelle",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   }
  ],
@@ -191,7 +191,7 @@
   {
    "name": "Accès UCPA",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -233,7 +233,7 @@
   {
    "name": "Bd Goitschel",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -275,13 +275,13 @@
   {
    "name": "Bouchet",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Cairn",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -311,7 +311,7 @@
   {
    "name": "Chardons",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -371,7 +371,7 @@
   {
    "name": "Coraia",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -395,7 +395,7 @@
   {
    "name": "Croix d'Antide",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -455,7 +455,7 @@
   {
    "name": "Fond Bas",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -467,19 +467,19 @@
   {
    "name": "Gentiane",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Gentianes",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Génépi",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -521,19 +521,19 @@
   {
    "name": "Marielle Goitschel",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "Mauriennaise",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Moraine",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -557,13 +557,13 @@
   {
    "name": "Ours",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Peyron",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -575,13 +575,13 @@
   {
    "name": "Plan de l'Eau",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Plateau",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -593,13 +593,13 @@
   {
    "name": "Pluviomètre",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Portette",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -611,7 +611,7 @@
   {
    "name": "Rhodos",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -641,13 +641,13 @@
   {
    "name": "Tourbière",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Traversée Montaulever VT",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -659,7 +659,7 @@
   {
    "name": "Tétras",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -705,5 +705,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-25T08:27:17+00:00"
+ "checked": "2026-12-25T08:47:20+00:00"
 }

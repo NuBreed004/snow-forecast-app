@@ -2,7 +2,7 @@
  "resort": "Grandvalira",
  "operator": "Grandvalira",
  "source": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
- "updated": "2026-12-25T09:21:00+01:00",
+ "updated": "2026-12-25T09:49:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -56,7 +56,7 @@
   {
    "name": "Tapís Jardí Forn",
    "sector": "Canillo",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -623,7 +623,7 @@
   {
    "name": "Seig",
    "sector": "Canillo",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -893,7 +893,7 @@
   {
    "name": "Pinet",
    "sector": "Soldeu",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -947,7 +947,7 @@
   {
    "name": "Estadi Creand",
    "sector": "Soldeu",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -1109,7 +1109,7 @@
   {
    "name": "Menera",
    "sector": "Grau Roig",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1259,7 +1259,7 @@
   {
    "name": "Llac",
    "sector": "El Pas de la Casa",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -1287,5 +1287,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-25T08:27:17+00:00"
+ "checked": "2026-12-25T08:47:20+00:00"
 }
