@@ -181,6 +181,9 @@ body.guideview .place,body.guideview .hero,body.homeview .place,body.homeview .h
 .lifts li .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .lifts li small{color:var(--mute)}
 .lifts li.off .nm{color:var(--mute)}
+.lifts li .ago{display:block;font-style:normal;font-size:.75rem;color:var(--mute);white-space:normal;line-height:1.3;padding-bottom:4px}
+.lifts li .ago.held{color:#c46a00}.lifts li .ago.ran{color:#1e8e45}
+@media (prefers-color-scheme:dark){.lifts li .ago.ran{color:#4cc777}}
 .lifts .st{font-size:.75rem;font-weight:600;white-space:nowrap}
 .lifts .st.OPEN{color:#1e8e45}.lifts .st.CLOSED,.lifts .st.OUT_OF_PERIOD{color:var(--mute)}.lifts .st.DELAYED,.lifts .st.HOLD,.lifts .st.IN_PREVISION{color:#c46a00}
 .lifts .lv{width:12px;height:12px;border-radius:3px;flex:none;background:var(--mute)}
@@ -1255,13 +1258,33 @@ function liftHours(d,when){
   const span=[...String(d.station&&d.station.hours||"").matchAll(/(\d{1,2})[:h.](\d{2})\s*[–-]\s*(\d{1,2})[:h.](\d{2})/g)];
   const from=span.length?Math.min(...span.map(m=>m[1]*60+ +m[2])):480,to=span.length?Math.max(...span.map(m=>m[3]*60+ +m[4])):(/^Asia\/Tokyo/.test(tz)?1260:1080);
   const now=new Date(),n=mins(now),dayOf=w=>w.toLocaleDateString("sv",{timeZone:tz});
-  // A resort's opening plan for a later day (Aramón publishes tomorrow's in the afternoon).
-  if(d.plan_for&&d.plan_for>dayOf(now))return "plan";
-  if(d.plan_for===dayOf(now)&&n<from)return "";
+  // A resort's opening plan for a later day. Aramón switches its page to tomorrow's plan
+  // around midday, while the lifts still run: "planday" then, "plan" once they close.
+  if(d.plan_for&&d.plan_for>dayOf(now))return n>=from&&n<to?"planday":"plan";
+  if(d.station&&d.station.open===false)return "closed";
   if(n>=to)return "after";
-  // Before opening, a report made this morning is the day's plan: show it as it is.
-  if(n<from)return when&&dayOf(when)===dayOf(now)?"":"before";
+  // Before opening every lift reads Closed; a report made this morning (or a plan for today)
+  // marks the lifts expected to open.
+  if(n<from)return "before";
   return "";
+}
+// The keys tools/lift_history.py gives lifts: the name, case and accents ignored, with the
+// sector only where two lifts of the resort share a name.
+const liftNorm=t=>String(t||"").normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+function liftKeys(lifts){const n=lifts.map(x=>liftNorm(x.name));return n.map((k,i)=>n.filter(m=>m===k).length>1?k+"|"+liftNorm(lifts[i].sector):k)}
+// "Ran today", "Last open 3 days ago (22 Dec)", "Not open since 20 Dec": from the days a lift was seen running.
+function liftAgo(days,since,today,mode,status,fresh){
+  if(!since)return null;
+  const diff=(a,b)=>Math.round((Date.parse(a)-Date.parse(b))/864e5),short=x=>new Date(x+"T12:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",timeZone:"UTC"});
+  const last=days&&days.length?days[days.length-1]:null,ranToday=last===today,running=status==="OPEN"&&!mode;
+  if(running)return null;
+  if(mode==="plan"&&status==="OPEN")return {t:"Planned for tomorrow",c:"ran"};
+  if(mode==="before"&&fresh&&status==="OPEN")return {t:"Expected today",c:"ran"};
+  if(ranToday)return mode==="after"||mode==="closed"||mode==="planday"?{t:"Ran today",c:"ran"}:{t:"Open earlier today",c:""};
+  // A lift held while the resort runs is what this is for: mark it.
+  const held=!mode;
+  if(last){const n=diff(today,last);return {t:`Last open ${n===1?"yesterday":`${n} days ago (${short(last)})`}`,c:held?"held":""}}
+  return since<today?{t:`Not open since ${short(since)}`,c:held?"held":""}:null;
 }
 async function liftsUpdate(){
   const p=place,box=$("lifts"),id=++liftReq,live=LIVE[p.n];
@@ -1277,9 +1300,10 @@ async function liftsUpdate(){
   $("lsub").textContent="Loading what is open…";$("lbody").innerHTML="";
   let d;
   try{
-    const t=Math.floor(Date.now()/300000),[r,c]=await Promise.all([`status/${live}.json?t=${t}`,`status/checked.json?t=${t}`].map(u=>fetch(u,{cache:"no-cache"}).catch(()=>null)));
+    const t=Math.floor(Date.now()/300000),[r,c,h]=await Promise.all([`status/${live}.json?t=${t}`,`status/checked.json?t=${t}`,`status/lift-history.json?t=${t}`].map(u=>fetch(u,{cache:"no-cache"}).catch(()=>null)));
     if(!r||!r.ok)throw new Error("HTTP "+(r&&r.status));d=await r.json();
     d.lastRead=c&&c.ok?(await c.json().catch(()=>({})))[live]:null;
+    d.history=h&&h.ok?(await h.json().catch(()=>({})))[live]||null:null;
   }catch(e){if(id===liftReq)$("lsub").textContent="Lift status unavailable right now";return}
   if(id!==liftReq)return;
   // "runs" missing: this source never lists runs. null: the resort withholds them right now.
@@ -1291,22 +1315,33 @@ async function liftsUpdate(){
   const day=w=>todayStr()===w.toLocaleDateString("sv")?`today ${hhmm(w)}`:w.toLocaleDateString("en-GB",{day:"numeric",month:"short"})+" "+hhmm(w);
   const said=when?day(when):"",read=d.lastRead?new Date(d.lastRead):null;
   const shut=!old&&liftHours(d,when);  // outside the resort's lift hours: the list is the last report, not what runs now
+  const H=d.history,today=new Date().toLocaleDateString("sv",{timeZone:d.tz||"Europe/Paris"}),lk=liftKeys(lifts);
+  const fresh=d.plan_for?d.plan_for===today:!!(when&&when.toLocaleDateString("sv",{timeZone:d.tz||"Europe/Paris"})===today);
+  const notes=new Map(lifts.map((x,i)=>[x,H?liftAgo(H.lifts[lk[i]],H.since,today,shut,x.status,fresh):(shut==="before"&&fresh&&x.status==="OPEN"?{t:"Expected today",c:"ran"}:null)]));
+  const ranOn=x=>{const i=lifts.indexOf(x),days=H&&H.lifts[lk[i]];return !!(days&&days[days.length-1]===today)};
+  const ran=H?lifts.filter(ranOn).length:null;
   $("lsub").innerHTML=old?`<span>Last report ${esc(said||"unknown")}</span>`
-    :shut==="plan"?`<span>Plan for tomorrow</span><span>issued ${esc(said||"unknown")}</span>`
-    :shut?`<span>${shut==="before"?"Not open yet":"Closed for the day"}</span><span>last report ${esc(said||"unknown")}</span>`
+    :shut==="plan"?`<span>Closed now · plan for tomorrow</span><span>issued ${esc(said||"unknown")}</span>`
+    :shut==="planday"?`<span>Open today${ran!=null?` · ${ran}/${lifts.length} lifts ran today`:""}</span><span>page shows tomorrow's plan</span>`
+    :shut?`<span>${{before:"Not open yet",closed:"Resort closed today"}[shut]||"Closed for the day"}${ran!=null&&shut==="after"?` · ${ran}/${lifts.length} lifts ran today`:""}</span><span>updated ${esc(said||"unknown")}</span>`
     :`<span>${d.station&&!d.station.open?"Resort closed · ":""}${d.lifts?`${open(lifts)}/${lifts.length} lifts open`:"Lifts not reported"}</span>${hasRuns?`<span>${d.runs?`${open(runs)}/${runs.length} runs open`:"Runs not reported"}</span>`:""}`;
   const sectors=[...new Set([...lifts,...runs].map(x=>x.sector||""))];
   const byOpen=(a,b)=>(b.status==="OPEN")-(a.status==="OPEN");
-  const st=x=>`<span class="st ${esc(x.status)}">${LSTAT[x.status]||esc(x.status)}</span>`;
-  const lift=x=>`<li class="${x.status==="OPEN"&&!shut?"":"off"}"><span class="nm">${esc(x.name)} ${x.kind&&x.kind!=="Lift"?`<small>${esc(x.kind)}</small>`:""}</span>${x.status==="OPEN"&&!shut&&x.wait!=null?`<small>${x.wait} min wait</small>`:""}${st(x)}</li>`;
+  // Outside the lift hours, or with the resort closed, every lift and run reads Closed.
+  const st=x=>shut==="planday"?(x.status==="OPEN"?`<span class="st IN_PREVISION">Planned</span>`:`<span class="st CLOSED">Not planned</span>`)
+    :shut?`<span class="st CLOSED">Closed</span>`:`<span class="st ${esc(x.status)}">${LSTAT[x.status]||esc(x.status)}</span>`;
+  const ago=x=>{const n=notes.get(x);return n?`<em class="ago ${n.c}">${esc(n.t)}</em>`:""};
+  const lift=x=>`<li class="${x.status==="OPEN"&&!shut?"":"off"}"><span class="nm">${esc(x.name)} ${x.kind&&x.kind!=="Lift"?`<small>${esc(x.kind)}</small>`:""}${ago(x)}</span>${x.status==="OPEN"&&!shut&&x.wait!=null?`<small>${x.wait} min wait</small>`:""}${st(x)}</li>`;
   const run=x=>`<li class="${x.status==="OPEN"&&!shut?"":"off"}"><span class="lv ${esc(x.level||"")}" title="${esc(x.level||"")}" aria-label="${esc(x.level||"")} run"></span><span class="nm">${esc(x.name)}</span>${st(x)}</li>`;
   $("lbody").classList.toggle("shut",!!shut);
   $("lbody").innerHTML=`<p class="lmeta${old?" old":""}">${d.station?`Resort ${d.station.open?"open":"closed"}${d.station.hours?(/[a-z]/i.test(d.station.hours)?` (${esc(d.station.hours)})`:" "+esc(d.station.hours)):""} · `:""}${own?`Reported by ${esc(d.operator)} ${esc(said)}`:`${esc(d.operator)} · status since ${esc(said)}`}${read&&own?` · checked ${esc(day(read))}`:""}${old?" — no newer report, check before you go":""} · <a href="${esc(d.source)}" target="_blank" rel="noopener">Source</a></p>`+
     (shut==="plan"?`<p class="lmeta old">Below is the resort's opening plan for tomorrow, issued ${esc(said)}. It can change by the morning.</p>`
-     :shut?`<p class="lmeta old">${shut==="before"?"The lifts are not open yet.":"The lifts are closed for the day."} Below is the last report, ${esc(said)}.</p>`:"")+
+     :shut==="planday"?`<p class="lmeta old">The resort has switched its page to the opening plan for tomorrow (issued ${esc(said)}) and no longer shows what runs now. Below: tomorrow's plan, and under each lift whether it ran today.</p>`
+     :shut?`<p class="lmeta old">${{before:"The lifts are not open yet.",closed:"The resort reports it is closed today."}[shut]||"The lifts are closed for the day."} Last update ${esc(said)}.${H?" Under each lift: when it last ran.":""}</p>`:"")+
+    (!shut&&H&&lifts.some(x=>x.status!=="OPEN")?`<p class="lmeta">Under a closed lift: when it last ran. Days are counted from ${esc(new Date(H.since+"T12:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",timeZone:"UTC"}))}, when tracking began.</p>`:"")+
     (d.lifts?"":`<p class="lmeta old">The resort is not reporting its lifts right now.</p>`)+(d.runs||!hasRuns?"":`<p class="lmeta old">The resort is not reporting its runs right now.</p>`)+
     sectors.map(s=>{const L=lifts.filter(x=>(x.sector||"")===s).sort(byOpen),R=runs.filter(x=>(x.sector||"")===s).sort(byOpen);
-      return `${sectors.length>1?`<h3 class="sec">${esc(s)}</h3>`:""}${L.length?`<h3>Lifts <small>${open(L)} of ${L.length} open</small></h3><ul>${L.map(lift).join("")}</ul>`:""}${R.length?`<h3>Runs <small>${open(R)} of ${R.length} open</small></h3><ul>${R.map(run).join("")}</ul>`:""}`}).join("");
+      return `${sectors.length>1?`<h3 class="sec">${esc(s)}</h3>`:""}${L.length?`<h3>Lifts <small>${shut==="planday"?`${open(L)} of ${L.length} planned tomorrow`:shut?(H&&(shut==="after"||shut==="closed")?`${L.filter(ranOn).length} of ${L.length} ran today`:"closed now"):`${open(L)} of ${L.length} open`}</small></h3><ul>${L.map(lift).join("")}</ul>`:""}${R.length?`<h3>Runs <small>${shut==="planday"?`${open(R)} of ${R.length} planned tomorrow`:shut?"closed now":`${open(R)} of ${R.length} open`}</small></h3><ul>${R.map(run).join("")}</ul>`:""}`}).join("");
 }
 if(store.wopen)$("where").open=true;
 

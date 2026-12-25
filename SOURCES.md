@@ -36,6 +36,8 @@ Last reviewed 20 Dec 2026. When a source is added, removed or changes its terms,
 The job runs from `.github/workflows/lift-status.yml`. It writes `status/<id>.json`, and the app reads that file.
 Each resort is read only from 07:00 to 19:30 in its own time zone.
 
+None of the sources keeps a history: each gives only the state now (N'PY also "Station: open/closed" and the hours, Aramón an issue time and, from about midday, the plan for the next day). "When a lift last ran" (`status/lift-history.json`) is therefore our own record, made from the readings taken during each resort's lift hours, from 20 Dec 2026.
+
 | Resorts | Operator / source | What the job reads | Gives |
 |---|---|---|---|
 | Cauterets, Gourette, Grand Tourmalet, Luz Ardiden, Piau-Engaly, Peyragudes, La Pierre Saint-Martin | N'PY | `https://www.n-py.com/fr/<slug>/infos-neige` (data embedded in the page) | lifts, runs, waiting times, resort hours, update time |

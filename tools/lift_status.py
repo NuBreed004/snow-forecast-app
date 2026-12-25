@@ -25,6 +25,8 @@ import time
 import urllib.request
 from zoneinfo import ZoneInfo
 
+import lift_history
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "status"
 UA = "Mozilla/5.0 (compatible; snow-forecast-status/1.0)"
@@ -581,6 +583,7 @@ def main():
     now = dt.datetime.now(dt.timezone.utc)
     pick = args.only.split(",") if args.only else list(SOURCES)
     failed, first, seen = [], True, {}
+    history, history_changed = lift_history.load(), False
     for rid in pick:
         src, path = SOURCES[rid], OUT / f"{rid}.json"
         if not args.all and not args.only and path.exists() and not in_hours(src, now):
@@ -606,6 +609,8 @@ def main():
             doc["plan_for"] = plan
 
         seen[rid] = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
+        if lift_history.update(history, rid, doc, dt.datetime.now(dt.timezone.utc), doc["tz"]):
+            history_changed = True
         old = json.loads(path.read_text()) if path.exists() else None
         if old and {k: v for k, v in old.items() if k != "checked"} == doc:
             print(f"{rid}: no change")
@@ -615,6 +620,8 @@ def main():
         path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
         said = lambda a, what: f"{sum(x['status'] == 'OPEN' for x in a)}/{len(a)} {what} open" if a else f"no {what} report"
         print(f"{rid}: {said(lifts, 'lifts')}, {said(runs, 'runs') if runs != NONE else 'no run list'}, updated {updated}")
+    if history_changed:
+        lift_history.save(history)
     # When we last read each source: the app shows it beside the resort's own report time.
     if seen:
         cpath = OUT / "checked.json"

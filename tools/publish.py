@@ -4,7 +4,8 @@
 Two runs can overlap (cron-job.org, the backup schedule, a manual run): the later one then
 starts from an older commit, and a plain rebase conflicts on status/*.json. So this keeps
 only the files the run itself changed, moves to the latest origin/main, writes them back
-(status/checked.json merged: the later check time of each resort wins), appends the run's
+(status/checked.json merged: the later check time of each resort wins; status/lift-history.json
+merged: every date either run saw), appends the run's
 log line and pushes, trying again if another run pushed in between.
 """
 import json
@@ -13,7 +14,7 @@ import subprocess
 import sys
 import time
 
-LOG, KEEP, CHECKED = pathlib.Path("logs/runs.jsonl"), 1000, "status/checked.json"
+LOG, KEEP, CHECKED, HISTORY = pathlib.Path("logs/runs.jsonl"), 1000, "status/checked.json", "status/lift-history.json"
 
 
 def git(*a, check=True):
@@ -32,6 +33,11 @@ def main():
             if p == CHECKED and pathlib.Path(p).exists():
                 theirs, ours = json.loads(pathlib.Path(p).read_text()), json.loads(text)
                 text = json.dumps(dict(sorted({k: max(theirs.get(k, ""), ours.get(k, "")) for k in theirs.keys() | ours.keys()}.items())), indent=1) + "\n"
+            elif p == HISTORY and pathlib.Path(p).exists():
+                sys.path.insert(0, str(pathlib.Path(__file__).parent))
+                import lift_history
+                text = json.dumps(dict(sorted(lift_history.merge(json.loads(pathlib.Path(p).read_text()), json.loads(text)).items())),
+                                  ensure_ascii=False, indent=1) + "\n"
             pathlib.Path(p).write_text(text)
         if line:
             LOG.parent.mkdir(exist_ok=True)
