@@ -2,7 +2,7 @@
  "resort": "Peyragudes",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
- "updated": "2026-12-25T09:20:00+01:00",
+ "updated": "2026-12-25T09:40:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -30,7 +30,7 @@
    "name": "Barbioules Ad 1",
    "sector": "Agudes Bas",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Soulas",
@@ -129,13 +129,13 @@
    "name": "Barbioules Adultes",
    "sector": "Agudes Bas",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Barbioules Enfants",
    "sector": "Agudes Bas",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Col",
@@ -201,7 +201,7 @@
    "name": "Descente",
    "sector": "Cimes",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lumieres",
@@ -291,13 +291,13 @@
    "name": "Faucon Bas",
    "sector": "Peyresourde Bas",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Stade de Slalom",
    "sector": "Peyresourde Bas",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Val des Lumieres",
@@ -402,5 +402,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-25T09:27:19+00:00"
+ "checked": "2026-12-25T09:47:21+00:00"
 }

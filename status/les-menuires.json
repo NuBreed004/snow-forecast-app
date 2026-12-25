@@ -86,7 +86,7 @@
   {
    "name": "Mont de la Chambre",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -158,7 +158,7 @@
   {
    "name": "Saint Martin Express",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -753,5 +753,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-25T09:27:19+00:00"
+ "checked": "2026-12-25T09:47:21+00:00"
 }
