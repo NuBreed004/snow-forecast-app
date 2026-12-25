@@ -2,14 +2,14 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-25T16:45:00+01:00",
+ "updated": "2026-12-25T17:05:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Zermatt - Furi (Matterhorn-Express)",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Furi - Schwarzsee",
@@ -225,12 +225,6 @@
  "tz": "Europe/Zurich",
  "runs": [
   {
-   "name": "50 Blatten",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "62 Furgg - Furi",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "black",
@@ -262,6 +256,12 @@
   },
   {
    "name": "85.2 Matterhorn Glacier Paradise",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "50 Blatten",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
    "status": "CLOSED"
@@ -357,48 +357,36 @@
    "status": "CLOSED"
   },
   {
-   "name": "1 Untere National",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "2a Riedweg",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "4 Brunnjeschbord",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "5 Eisfluh",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "7 Standard",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "9 Tuftern",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "6a Adlerpiste",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
    "status": "CLOSED"
   },
   {
+   "name": "1 Untere National",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "2a Riedweg",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "4 Brunnjeschbord",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5 Eisfluh",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "6 Easy run",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
@@ -406,6 +394,18 @@
   },
   {
    "name": "6 Easy run",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7 Standard",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "9 Tuftern",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "CLOSED"
@@ -433,30 +433,6 @@
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "CLOSED"
-  },
-  {
-   "name": "39 Riffelalp",
-   "sector": "Gornergrat",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "41 Landtunnel",
-   "sector": "Gornergrat",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "42 Schweigmatten",
-   "sector": "Gornergrat",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "45 Iglupiste",
-   "sector": "Gornergrat",
-   "level": "blue",
-   "status": "OPEN"
   },
   {
    "name": "26 Grünsee",
@@ -495,9 +471,33 @@
    "status": "CLOSED"
   },
   {
+   "name": "39 Riffelalp",
+   "sector": "Gornergrat",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "41 Landtunnel",
+   "sector": "Gornergrat",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "42 Schweigmatten",
+   "sector": "Gornergrat",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "44 Hohtälli",
    "sector": "Gornergrat",
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "45 Iglupiste",
+   "sector": "Gornergrat",
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -819,5 +819,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-25T15:47:18+00:00"
+ "checked": "2026-12-25T16:07:18+00:00"
 }

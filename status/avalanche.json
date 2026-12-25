@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T15:50:09+00:00",
+ "checked": "2026-12-25T16:09:51+00:00",
  "resorts": {
   "Chamonix": {
    "level": 2,
@@ -861,9 +861,9 @@
      ]
     }
    ],
-   "published": "2026-12-24T16:00:00+00:00",
-   "from": "2026-12-24T16:00:00+00:00",
-   "until": "2026-12-25T16:00:00+00:00",
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T16:00:00+00:00",
+   "until": "2026-12-26T16:00:00+00:00",
    "provider": "Aludes Aragón, Gobierno Aragón",
    "link": "https://aludes.aragon.es/",
    "kind": "forecast",
@@ -910,9 +910,9 @@
      ]
     }
    ],
-   "published": "2026-12-24T16:00:00+00:00",
-   "from": "2026-12-24T16:00:00+00:00",
-   "until": "2026-12-25T16:00:00+00:00",
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T16:00:00+00:00",
+   "until": "2026-12-26T16:00:00+00:00",
    "provider": "Aludes Aragón, Gobierno Aragón",
    "link": "https://aludes.aragon.es/",
    "kind": "forecast",
@@ -940,14 +940,14 @@
      "above": 1800,
      "below": null,
      "aspects": [
-      "N",
       "W",
+      "SW",
       "NW",
       "E",
-      "NE",
-      "SW",
       "SE",
-      "S"
+      "NE",
+      "S",
+      "N"
      ]
     },
     {
@@ -955,32 +955,32 @@
      "above": 1800,
      "below": null,
      "aspects": [
-      "N",
       "W",
       "NW",
       "E",
-      "NE"
+      "NE",
+      "N"
      ]
     },
     {
      "type": "wet_snow",
      "above": null,
-     "below": 1600,
+     "below": 1800,
      "aspects": [
-      "N",
       "W",
+      "SW",
       "NW",
       "E",
-      "NE",
-      "SW",
       "SE",
-      "S"
+      "NE",
+      "S",
+      "N"
      ]
     }
    ],
-   "published": "2026-12-24T16:00:00+00:00",
-   "from": "2026-12-24T16:00:00+00:00",
-   "until": "2026-12-25T16:00:00+00:00",
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T16:00:00+00:00",
+   "until": "2026-12-26T16:00:00+00:00",
    "provider": "LWD Salzburg",
    "link": "https://lawine.salzburg.at/en",
    "kind": "forecast",
@@ -992,12 +992,12 @@
     {
      "level": 3,
      "above": null,
-     "below": 1800,
+     "below": 2000,
      "period": "all_day"
     },
     {
      "level": 4,
-     "above": 1800,
+     "above": 2000,
      "below": null,
      "period": "all_day"
     }
@@ -1005,7 +1005,7 @@
    "problems": [
     {
      "type": "new_snow",
-     "above": 1800,
+     "above": 2000,
      "below": null,
      "aspects": [
       "W",
@@ -1031,24 +1031,21 @@
      ]
     },
     {
-     "type": "wet_snow",
+     "type": "gliding_snow",
      "above": null,
-     "below": 1800,
+     "below": 2400,
      "aspects": [
       "W",
       "E",
       "S",
-      "NW",
       "SW",
-      "SE",
-      "NE",
-      "N"
+      "SE"
      ]
     }
    ],
-   "published": "2026-12-25T06:14:32+00:00",
-   "from": "2026-12-24T16:00:00+00:00",
-   "until": "2026-12-25T16:00:00+00:00",
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T16:00:00+00:00",
+   "until": "2026-12-26T16:00:00+00:00",
    "provider": "LWD Tirol",
    "link": "https://avalanche.report/bulletin/latest",
    "kind": "forecast",
@@ -1060,12 +1057,12 @@
     {
      "level": 1,
      "above": null,
-     "below": 1800,
+     "below": 2000,
      "period": "all_day"
     },
     {
      "level": 2,
-     "above": 1800,
+     "above": 2000,
      "below": null,
      "period": "all_day"
     }
@@ -1073,17 +1070,17 @@
    "problems": [
     {
      "type": "wind_slab",
-     "above": 1800,
+     "above": 2000,
      "below": null,
      "aspects": [
+      "E",
+      "SW",
       "N",
+      "NE",
+      "W",
       "S",
       "NW",
-      "NE",
-      "SE",
-      "SW",
-      "W",
-      "E"
+      "SE"
      ]
     },
     {
@@ -1092,24 +1089,24 @@
      "below": null,
      "aspects": [
       "N",
-      "NW",
-      "NE"
+      "NE",
+      "NW"
      ]
     }
    ],
-   "published": "2026-12-24T16:00:00+00:00",
-   "from": "2026-12-24T16:00:00+00:00",
-   "until": "2026-12-25T16:00:00+00:00",
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T16:00:00+00:00",
+   "until": "2026-12-26T16:00:00+00:00",
    "provider": "ARSO METEO",
    "link": "https://meteo.arso.gov.si/met/en/weather/bulletin/mountain/avalanche/bulletin/",
    "kind": "forecast",
    "region": "SI-3"
   },
   "Zermatt": {
-   "level": 3,
+   "level": 2,
    "ratings": [
     {
-     "level": 3,
+     "level": 2,
      "above": null,
      "below": null,
      "period": "all_day"
@@ -1117,8 +1114,8 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
-     "above": 2000,
+     "type": "persistent_weak_layers",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
@@ -1132,8 +1129,8 @@
      ]
     },
     {
-     "type": "persistent_weak_layers",
-     "above": 2000,
+     "type": "wind_slab",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
@@ -1147,9 +1144,9 @@
      ]
     }
    ],
-   "published": "2026-12-25T07:00:00Z",
-   "from": "2026-12-25T07:00:00Z",
-   "until": "2026-12-25T16:00:00Z",
+   "published": "2026-12-25T16:00:00Z",
+   "from": "2026-12-25T16:00:00Z",
+   "until": "2026-12-26T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
