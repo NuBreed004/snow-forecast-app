@@ -2,14 +2,14 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-25T08:45:00+01:00",
+ "updated": "2026-12-25T09:05:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "TK Col",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TSF4 Brousset",
@@ -99,7 +99,7 @@
    "name": "TK Clot",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TSF4 Col Boeuf",
@@ -117,7 +117,7 @@
    "name": "Tp la Butte",
    "sector": "Montgenèvre",
    "kind": "Lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tmx Chalmettes",
@@ -150,7 +150,7 @@
    "name": "La Durance",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Obelisque",
@@ -162,7 +162,7 @@
    "name": "La Crete",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Suffin",
@@ -180,7 +180,7 @@
    "name": "Bois",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Place des Neiges",
@@ -192,13 +192,13 @@
    "name": "Les Melezes",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Col",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Sentier",
@@ -210,7 +210,7 @@
    "name": "Ch. du Rocher Rouge",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Poussins",
@@ -312,7 +312,7 @@
    "name": "Chauvet rouge (réservée compétition)",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Marmottes",
@@ -342,7 +342,7 @@
    "name": "Office",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Barral",
@@ -408,7 +408,7 @@
    "name": "Chauvet noire (réservée compétition)",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Trois Scies",
@@ -432,8 +432,8 @@
    "name": "Chaberton",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   }
  ],
- "checked": "2026-12-25T07:47:17+00:00"
+ "checked": "2026-12-25T08:07:28+00:00"
 }
