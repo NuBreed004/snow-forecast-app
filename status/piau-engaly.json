@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-25T15:55:00+01:00",
+ "updated": "2026-12-25T16:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -12,19 +12,19 @@
    "name": "Campbielh",
    "sector": "Remontees Mecaniques",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tapis école",
    "sector": "Remontees Mecaniques",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Engaly",
    "sector": "Remontees Mecaniques",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Pic de Piau",
@@ -36,13 +36,13 @@
    "name": "Mouscades",
    "sector": "Remontees Mecaniques",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Lac",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Telecorde Mouscades",
@@ -54,13 +54,13 @@
    "name": "Marmottes 1",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Marmottes 2",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Paris",
@@ -99,13 +99,13 @@
    "name": "3 Ruisseaux",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Badet",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Boulevard Skieurs",
@@ -117,13 +117,13 @@
    "name": "Canyon",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Chardons",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Col",
@@ -135,7 +135,7 @@
    "name": "Combe du Piau",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Combe Engaly",
@@ -147,7 +147,7 @@
    "name": "Fontaine",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Grande Bleue Bas",
@@ -159,13 +159,13 @@
    "name": "Grande Bleue Haut",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Grives",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Laquette",
@@ -177,7 +177,7 @@
    "name": "Liaison Cantoural",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ludette",
@@ -207,25 +207,25 @@
    "name": "Crêtes",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Arnica",
    "sector": "Pistes",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Auroise",
    "sector": "Pistes",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Coume Longue",
    "sector": "Pistes",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Kamikaze",
@@ -237,13 +237,13 @@
    "name": "Lucifer",
    "sector": "Pistes",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Parc",
    "sector": "Pistes",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ramondia",
@@ -255,7 +255,7 @@
    "name": "Rhodos",
    "sector": "Pistes",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sarrous",
@@ -285,7 +285,7 @@
    "name": "Piau",
    "sector": "Pistes",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Samba",
@@ -312,5 +312,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-25T16:07:18+00:00"
+ "checked": "2026-12-25T16:27:19+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Gourette",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/gourette/infos-neige",
- "updated": "2026-12-25T15:55:00+01:00",
+ "updated": "2026-12-25T16:20:00+01:00",
  "station": {
   "open": true,
   "hours": "Ley 08:00–18:00 · Station 09:00–17:30"
@@ -72,7 +72,7 @@
    "name": "Anglas",
    "sector": "Secteur Pene Blanque",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Paris",
@@ -192,11 +192,17 @@
    "status": "OPEN"
   },
   {
+   "name": "Pene Blanque",
+   "sector": "Secteur Pene Blanque",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "Pene Medaa",
    "sector": "Secteur Pene Blanque",
    "level": "red",
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-25T16:07:18+00:00"
+ "checked": "2026-12-25T16:27:19+00:00"
 }
