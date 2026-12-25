@@ -2,7 +2,7 @@
  "resort": "Luz Ardiden",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/luz-ardiden/infos-neige",
- "updated": "2026-12-25T16:55:00+01:00",
+ "updated": "2026-12-25T17:15:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -168,10 +168,10 @@
    "status": "OPEN"
   },
   {
-   "name": "Toy",
+   "name": "Toy (stade de compétition)",
    "sector": "Secteur BEDERET EXPRESS",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Badette",
@@ -189,7 +189,7 @@
    "name": "Marmottes",
    "sector": "Secteur CAPERETTE",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Vallons",
@@ -201,13 +201,13 @@
    "name": "Aulian",
    "sector": "Secteur CAPERETTE",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pique",
    "sector": "Secteur CAPERETTE",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Cîmes",
@@ -240,5 +240,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-25T17:07:17+00:00"
+ "checked": "2026-12-25T17:27:29+00:00"
 }
