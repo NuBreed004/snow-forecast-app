@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-25T10:19:00+01:00",
+ "updated": "2026-12-25T10:47:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -104,7 +104,7 @@
   {
    "name": "Lac",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -263,7 +263,7 @@
   {
    "name": "Tétras",
    "sector": "Pla d'Adet",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-25T09:47:21+00:00"
+ "checked": "2026-12-25T10:07:19+00:00"
 }

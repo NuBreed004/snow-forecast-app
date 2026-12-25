@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-25T10:49:00+01:00",
+ "updated": "2026-12-25T11:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -360,7 +360,7 @@
    "name": "Chalvet",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Mandarine",
@@ -420,7 +420,7 @@
    "name": "Tetras",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Reserve",
@@ -435,5 +435,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-25T09:47:21+00:00"
+ "checked": "2026-12-25T10:07:19+00:00"
 }

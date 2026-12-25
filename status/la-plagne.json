@@ -50,19 +50,19 @@
   {
    "name": "GLACIERS 1 - Retour Roche de Mio",
    "sector": "Live 3000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "GLACIERS 1 - Vers Live3000",
    "sector": "Live 3000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "Glaciers 2",
    "sector": "Live 3000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -605,7 +605,7 @@
   {
    "name": "Lanche Ronde",
    "sector": "Live 3000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1305,5 +1305,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-25T09:47:21+00:00"
+ "checked": "2026-12-25T10:07:19+00:00"
 }

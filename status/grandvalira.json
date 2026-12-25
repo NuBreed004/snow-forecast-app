@@ -2,7 +2,7 @@
  "resort": "Grandvalira",
  "operator": "Grandvalira",
  "source": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
- "updated": "2026-12-25T10:42:00+01:00",
+ "updated": "2026-12-25T10:58:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -893,7 +893,7 @@
   {
    "name": "Pinet",
    "sector": "Soldeu",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -947,7 +947,7 @@
   {
    "name": "Estadi Creand",
    "sector": "Soldeu",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -1287,5 +1287,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-25T09:47:21+00:00"
+ "checked": "2026-12-25T10:07:19+00:00"
 }
