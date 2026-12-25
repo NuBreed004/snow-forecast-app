@@ -57,7 +57,9 @@ SOURCES = {
     "krvavec": {"resort": "Krvavec", "provider": "krvavec", "operator": "RTC Krvavec", "url": "https://www.rtc-krvavec.si/krvavec-live", "tz": "Europe/Ljubljana"},
     "zermatt": {"resort": "Zermatt", "provider": "zermatt", "operator": "Zermatt Bergbahnen", "url": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes", "tz": "Europe/Zurich",
                 "tabs": {"3000416": "Glacier Paradise – Schwarzsee", "3000415": "Sunnegga – Rothorn", "3000412": "Gornergrat", "3000414": "Breuil-Cervinia", "3000413": "Valtournenche"}},
-    "hakuba-happo": {"resort": "Hakuba Happo-one", "provider": "happo", "operator": "Happo-one", "url": "https://www.happo-one.jp/en/gelande/lift-report/", "tz": "Asia/Tokyo"},
+    # Since 23 Dec 2026 the resort's lift page embeds a gelandemap.com map fed by yukiyama (ski area 229).
+    "hakuba-happo": {"resort": "Hakuba Happo-one", "provider": "yukiyama", "operator": "Happo-one", "url": "https://www.happo-one.jp/en/gelande/lift-report/", "tz": "Asia/Tokyo",
+                     "areas": {"229": None}},
     "niseko": {"resort": "Niseko United", "provider": "yukiyama", "operator": "Niseko United", "url": "https://www.niseko.ne.jp/en/niseko-lift-status/", "tz": "Asia/Tokyo",
                "areas": {"390": "Grand Hirafu", "379": "Hanazono", "394": "Niseko Village", "393": "Annupuri"}},
     # French Alps: Lumiplan's public interactive map, the one the resorts' own sites embed
@@ -337,23 +339,6 @@ def p_zermatt(src):
     return lifts, runs, max(stamps) if stamps else None, None
 
 
-def p_happo(src):
-    page = fetch(src["url"])
-    table = re.search(r'<table[^>]*lift-table.*?</table>', page, re.S).group(0)
-    icons = {"circle": "OPEN", "bar": "CLOSED", "cross": "CLOSED", "triangle": "HOLD", "hold": "HOLD"}
-    lifts = []
-    for row in re.findall(r"<tr><td>(.*?)</tr>", table, re.S):
-        icon = re.search(r"icon_([a-z_]+)\.svg", row)
-        note = clean(row.split("</td>")[-2]) if row.count("</td>") >= 5 else ""
-        st = icons.get(icon.group(1), "UNKNOWN") if icon else "UNKNOWN"
-        if st == "CLOSED" and "preparation" in note.lower():
-            st = "IN_PREVISION"
-        name = clean(row.split("</td>")[0])
-        lifts.append({"name": name, "sector": None, "kind": kind_of(name), "status": st})
-    m = re.search(r"(\d{4})\.(\d{2})\.(\d{2}) (\d{1,2}):(\d{2})", page)
-    return lifts, NONE, local_iso(*m.groups(), src["tz"]) if m else None, None
-
-
 def p_yukiyama(src):
     lifts, stamps = [], []
     status = {"OPERATING": "OPEN", "OPEN": "OPEN", "RUNNING": "OPEN", "TODAY_CLOSED": "CLOSED", "CLOSED": "CLOSED",
@@ -365,6 +350,9 @@ def p_yukiyama(src):
         data = json.loads(gzip.decompress(body) if body[:2] == b"\x1f\x8b" else body)
         for r in data["results"]:
             st = status.get(r.get("status"), "UNKNOWN")
+            # A lift left "suspended" for more than a day is not running at all, not briefly held.
+            if st == "HOLD" and r.get("updateDate") and dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(r["updateDate"].replace("Z", "+00:00")) > dt.timedelta(days=1):
+                st = "CLOSED"
             if st == "UNKNOWN":
                 print(f"  yukiyama: unseen status {r.get('status')!r}", file=sys.stderr)
             lifts.append({"name": clean(r["name"]), "sector": sector, "kind": kind_of(r["name"]), "status": st})
@@ -564,7 +552,7 @@ def p_aramon(src):
 
 
 PROVIDERS = {"npy": p_npy, "mta": p_mta, "snowspace": p_snowspace, "arlberg": p_arlberg, "krvavec": p_krvavec,
-             "zermatt": p_zermatt, "happo": p_happo, "yukiyama": p_yukiyama, "lumiplay": p_lumiplay, "3v": p_3v,
+             "zermatt": p_zermatt, "yukiyama": p_yukiyama, "lumiplay": p_lumiplay, "3v": p_3v,
              "montgenevre": p_montgenevre, "altiservice": p_altiservice, "nevasa": p_nevasa,
              "aramon": p_aramon}
 

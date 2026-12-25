@@ -52,7 +52,7 @@ None of the sources keeps a history: each gives only the state now (N'PY also "S
 | St. Anton am Arlberg | Ski Arlberg | `https://www.skiarlberg.at/de/live-info/table/{lifts,slopes}?regionId=164` | lifts, runs; no update time |
 | Krvavec | RTC Krvavec | `https://www.rtc-krvavec.si/krvavec-data.json` (the data of its live page) | lifts, runs, update time |
 | Zermatt | Zermatt Bergbahnen (Matterhorn Paradise) | `https://www.matterhornparadise.ch/en/facility-tab?tab=<id>` for 5 areas | lifts, runs, update time |
-| Hakuba (Happo-one) | Happo-one | `https://www.happo-one.jp/en/gelande/lift-report/` | lifts only |
+| Hakuba (Happo-one) | Happo-one, through the gelandemap.com map its lift page embeds, fed by yukiyama | `https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=lift&lang=en&skiareaId=229` (page: `https://www.happo-one.jp/en/gelande/lift-report/`) | lifts only |
 | Niseko | Niseko United (Yukiyama) | `https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=lift&skiareaId=<390,379,394,393>` | lifts only, 4 areas |
 
 **No lift status, and why.** The app shows the reason and a link to the resort's own page, from `NOLIVE` and `NOLIVE_URL` in `index.html`.
