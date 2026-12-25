@@ -366,12 +366,6 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "Unterbergbahn II",
-   "sector": "Zauchensee",
-   "status": "IN_PREVISION",
-   "kind": "Lift"
-  },
-  {
    "name": "Schwarzwandbahn",
    "sector": "Zauchensee",
    "status": "OPEN",
@@ -433,6 +427,12 @@
   },
   {
    "name": "Tauernkar Lift",
+   "sector": "Zauchensee",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Unterbergbahn II",
    "sector": "Zauchensee",
    "status": "OPEN",
    "kind": "Lift"
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-25T10:47:17+00:00"
+ "checked": "2026-12-25T11:47:33+00:00"
 }
