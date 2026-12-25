@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-25T12:05:00+01:00",
+ "updated": "2026-12-25T12:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -45,7 +45,7 @@
    "name": "Hirli",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Furggsattel",
@@ -69,6 +69,12 @@
    "name": "Zermatt - Sunnegga",
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunnegga - Blauherd",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Gondola",
    "status": "OPEN"
   },
   {
@@ -106,12 +112,6 @@
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
    "status": "OPEN"
-  },
-  {
-   "name": "Sunnegga - Blauherd",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
   },
   {
    "name": "Blauherd - Rothorn",
@@ -255,6 +255,12 @@
    "status": "OPEN"
   },
   {
+   "name": "62 Furgg - Furi",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "63 Sandiger Boden",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
@@ -279,21 +285,21 @@
    "status": "OPEN"
   },
   {
+   "name": "85.2 Matterhorn Glacier Paradise",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "53 Oberer Tiefbach",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "54 Hörnli",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "black",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "85.2 Matterhorn Glacier Paradise",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -813,5 +819,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-25T11:07:16+00:00"
+ "checked": "2026-12-25T11:27:17+00:00"
 }
