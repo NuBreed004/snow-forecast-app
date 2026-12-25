@@ -2,23 +2,11 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-25T14:25:00+01:00",
+ "updated": "2026-12-25T14:45:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Zermatt - Furi (Matterhorn-Express)",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Schwarzsee - Furgg",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Furgg - Trockener Steg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
    "status": "OPEN"
@@ -30,10 +18,16 @@
    "status": "OPEN"
   },
   {
-   "name": "Furgg - Sandiger Boden",
+   "name": "Schwarzsee - Furgg",
    "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Chairlift",
-   "status": "OPEN"
+   "kind": "Gondola",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Furgg - Trockener Steg",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Gondola",
+   "status": "UNKNOWN"
   },
   {
    "name": "Hirli",
@@ -63,6 +57,12 @@
    "name": "Matterhorn Glacier Ride II",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Furgg - Sandiger Boden",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -819,5 +819,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-25T13:27:17+00:00"
+ "checked": "2026-12-25T13:47:19+00:00"
 }
