@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2026-12-25T16:20:00+01:00",
+ "updated": "2026-12-25T16:40:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -54,7 +54,7 @@
    "name": "TK Toue",
    "sector": "Barèges",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tapis Granges",
@@ -132,7 +132,7 @@
    "name": "TS Sud",
    "sector": "Mongie",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TK Baby",
@@ -249,7 +249,7 @@
    "name": "Toue",
    "sector": "Barèges",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tourmalet Bleue",
@@ -297,7 +297,7 @@
    "name": "Tourmalet Rouge",
    "sector": "Barèges",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Coume l'Ayse",
@@ -435,7 +435,7 @@
    "name": "Gentianes",
    "sector": "Mongie",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Goni",
@@ -459,7 +459,7 @@
    "name": "Sud Rouge",
    "sector": "Mongie",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Espade Noire",
@@ -480,5 +480,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-25T16:27:19+00:00"
+ "checked": "2026-12-25T16:47:18+00:00"
 }
