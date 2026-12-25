@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-25T16:10:00+01:00",
+ "updated": "2026-12-25T16:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -12,31 +12,19 @@
    "status": "OPEN"
   },
   {
+   "name": "Furi - Schwarzsee",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
    "name": "Schwarzsee - Furgg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Furgg - Trockener Steg",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Hirli",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Furggsattel",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Furi - Schwarzsee",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
    "status": "CLOSED"
@@ -66,27 +54,33 @@
    "status": "CLOSED"
   },
   {
+   "name": "Hirli",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Furggsattel",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Zermatt - Sunnegga",
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
-   "status": "OPEN"
-  },
-  {
-   "name": "Eja - Breitenboden",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Blauherd - Rothorn",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Cable car",
    "status": "CLOSED"
   },
   {
    "name": "Sunnegga - Blauherd",
    "sector": "Sunnegga – Rothorn",
    "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blauherd - Rothorn",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Cable car",
    "status": "CLOSED"
   },
   {
@@ -115,6 +109,12 @@
   },
   {
    "name": "Eja - Sunnegga",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eja - Breitenboden",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -231,18 +231,6 @@
    "status": "OPEN"
   },
   {
-   "name": "51 Weisse Perle",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "52 Stafelalp",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "62 Furgg - Furi",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "black",
@@ -274,6 +262,18 @@
   },
   {
    "name": "85.2 Matterhorn Glacier Paradise",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "51 Weisse Perle",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "52 Stafelalp",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
    "status": "CLOSED"
@@ -435,36 +435,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "26 Grünsee",
-   "sector": "Gornergrat",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "29 Kelle",
-   "sector": "Gornergrat",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "29 Umfahrung Kelle",
-   "sector": "Gornergrat",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "35 Gifthittli",
-   "sector": "Gornergrat",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "36 Gornergrat",
-   "sector": "Gornergrat",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "39 Riffelalp",
    "sector": "Gornergrat",
    "level": "red",
@@ -489,9 +459,39 @@
    "status": "OPEN"
   },
   {
+   "name": "26 Grünsee",
+   "sector": "Gornergrat",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "28 White Hare",
    "sector": "Gornergrat",
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "29 Kelle",
+   "sector": "Gornergrat",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "29 Umfahrung Kelle",
+   "sector": "Gornergrat",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "35 Gifthittli",
+   "sector": "Gornergrat",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "36 Gornergrat",
+   "sector": "Gornergrat",
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -819,5 +819,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-25T15:10:07+00:00"
+ "checked": "2026-12-25T15:27:20+00:00"
 }

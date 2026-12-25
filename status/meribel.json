@@ -56,7 +56,7 @@
   {
    "name": "Chatelet",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -80,7 +80,7 @@
   {
    "name": "Cote Brune",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -152,7 +152,7 @@
   {
    "name": "Mûres Rouges",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -170,7 +170,7 @@
   {
    "name": "Olympic",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -182,7 +182,7 @@
   {
    "name": "Pas du Lac 1",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -200,7 +200,7 @@
   {
    "name": "Plattières",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -383,7 +383,7 @@
   {
    "name": "Combe du Vallon",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -515,13 +515,13 @@
   {
    "name": "Ibex",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
    "name": "Jn'Bee",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -807,5 +807,5 @@
    "level": "green"
   }
  ],
- "checked": "2026-12-25T15:10:07+00:00"
+ "checked": "2026-12-25T15:27:20+00:00"
 }
