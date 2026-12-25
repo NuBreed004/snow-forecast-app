@@ -2,7 +2,7 @@
  "resort": "Gourette",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/gourette/infos-neige",
- "updated": "2026-12-25T10:40:00+01:00",
+ "updated": "2026-12-25T11:00:00+01:00",
  "station": {
   "open": true,
   "hours": "Ley 08:00–18:00 · Station 09:00–17:30"
@@ -25,6 +25,12 @@
    "sector": "Secteur Cotch",
    "kind": "Detachable chairlift",
    "status": "OPEN"
+  },
+  {
+   "name": "Cinto.",
+   "sector": "Secteur Cotch",
+   "kind": "Drag lift",
+   "status": "OUT_OF_PERIOD"
   },
   {
    "name": "Bosses",
@@ -61,6 +67,12 @@
    "sector": "Secteur Pene Blanque",
    "kind": "Detachable chairlift",
    "status": "OPEN"
+  },
+  {
+   "name": "Anglas",
+   "sector": "Secteur Pene Blanque",
+   "kind": "Chairlift",
+   "status": "OUT_OF_PERIOD"
   }
  ],
  "tz": "Europe/Paris",
@@ -138,6 +150,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Front de Neige",
+   "sector": "Secteur Initiation Bézou",
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
    "name": "Hakuna Matata",
    "sector": "Secteur Initiation Bézou",
    "level": "green",
@@ -180,5 +198,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-25T10:47:17+00:00"
+ "checked": "2026-12-25T11:07:16+00:00"
 }
