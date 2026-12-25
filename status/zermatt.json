@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-25T13:05:00+01:00",
+ "updated": "2026-12-25T13:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -117,7 +117,7 @@
    "name": "Blauherd - Rothorn",
    "sector": "Sunnegga – Rothorn",
    "kind": "Cable car",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Tuftern - Tufternkumme",
@@ -243,18 +243,6 @@
    "status": "OPEN"
   },
   {
-   "name": "57 Aroleid",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "61 Skiweg",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "62 Furgg - Furi",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "black",
@@ -300,6 +288,18 @@
    "name": "54 Hörnli",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "57 Aroleid",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "61 Skiweg",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -414,22 +414,22 @@
    "name": "11 Rotweng oben",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "11 Rotweng unten",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "19 Fluhalp",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "14 Kumme",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "19 Fluhalp",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "CLOSED"
@@ -819,5 +819,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-25T12:07:17+00:00"
+ "checked": "2026-12-25T12:27:17+00:00"
 }
