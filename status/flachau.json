@@ -6,19 +6,13 @@
  "station": null,
  "lifts": [
   {
-   "name": "Spacejet 3",
-   "sector": "Flachau",
-   "status": "IN_PREVISION",
-   "kind": "Lift"
-  },
-  {
-   "name": "Starjet 2",
-   "sector": "Flachau",
-   "status": "IN_PREVISION",
-   "kind": "Lift"
-  },
-  {
    "name": "Achterjet",
+   "sector": "Flachau",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Spacejet 3",
    "sector": "Flachau",
    "status": "OPEN",
    "kind": "Lift"
@@ -43,6 +37,12 @@
   },
   {
    "name": "Starjet 1",
+   "sector": "Flachau",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Starjet 2",
    "sector": "Flachau",
    "status": "OPEN",
    "kind": "Lift"
@@ -144,12 +144,6 @@
    "kind": "Detachable chairlift"
   },
   {
-   "name": "Sonntagskogelbahn 1",
-   "sector": "Wagrain",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
    "name": "13a Wagrainis Schnurlift",
    "sector": "Wagrain",
    "status": "OPEN",
@@ -214,6 +208,12 @@
    "sector": "Wagrain",
    "status": "CLOSED",
    "kind": "Gondola"
+  },
+  {
+   "name": "Sonntagskogelbahn 1",
+   "sector": "Wagrain",
+   "status": "CLOSED",
+   "kind": "Lift"
   },
   {
    "name": "14 Topliner - Mulde",
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-25T09:47:21+00:00"
+ "checked": "2026-12-25T10:27:19+00:00"
 }

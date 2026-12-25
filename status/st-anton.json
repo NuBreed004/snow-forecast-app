@@ -30,15 +30,33 @@
    "status": "OPEN"
   },
   {
+   "name": "Gampbergbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Gampenbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
+   "name": "Kapallbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Kindlisfeldlift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Maassbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -78,9 +96,51 @@
    "status": "OPEN"
   },
   {
+   "name": "Osthangbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Rauzlift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rendlbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Riffelbahn I",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Salzbödenlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schöngrabenlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "St. Christophbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tanzbödenbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
    "status": "OPEN"
   },
   {
@@ -108,6 +168,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Zammermoosbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Albonabahn II",
    "sector": null,
    "kind": "Gondola",
@@ -126,45 +192,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "Gampbergbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Kapallbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Maassbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Nasserein-Kinderpark (Übungslift)",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Osthangbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Rendlbahn",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Riffelbahn I",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -174,33 +204,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "Salzbödenlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Schindlergratbahn",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Schöngrabenlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "St. Christophbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Tanzbödenbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
    "status": "CLOSED"
   },
   {
@@ -226,16 +232,70 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "CLOSED"
-  },
-  {
-   "name": "Zammermoosbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
  "runs": [
+  {
+   "name": "1 Rendl - Talabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 Wannele",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "5 Gampberg Direkte",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Gampberg",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Restauranthang",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "9 Übungswiese",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "10 Maass",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Salzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "13 Wasserloch",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "14 Riffel 1",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
   {
    "name": "25 Hinterer Stock",
    "sector": null,
@@ -279,9 +339,15 @@
    "status": "OPEN"
   },
   {
-   "name": "40 Mattun",
+   "name": "43 Fasch",
    "sector": null,
-   "level": "route",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "44 Gstans",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -303,9 +369,33 @@
    "status": "OPEN"
   },
   {
+   "name": "53 Seichböden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "54 Oberloch",
    "sector": null,
    "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "61 Tanzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "62 Tanzböden Direkte",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "63 Osthang Einfahrt",
+   "sector": null,
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -375,43 +465,13 @@
    "status": "OPEN"
   },
   {
-   "name": "1 Rendl - Talabfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "2 Tobel",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
   },
   {
-   "name": "3 Wannele",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
    "name": "4 Tobelroute",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "5 Gampberg Direkte",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "6 Gampberg",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "7 Restauranthang",
    "sector": null,
    "level": "route",
    "status": "CLOSED"
@@ -423,39 +483,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "9 Übungswiese",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "10 Maass",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "11 Salzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "12 Stanton Speed",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "13 Wasserloch",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "14 Riffel 1",
-   "sector": null,
-   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -489,6 +519,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "40 Mattun",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
    "name": "41 Kapall",
    "sector": null,
    "level": "route",
@@ -498,24 +534,6 @@
    "name": "42 Kandahar - Kapall",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "43 Fasch",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "44 Gstans",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "53 Seichböden",
-   "sector": null,
-   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -550,24 +568,6 @@
   },
   {
    "name": "60 Skiweg Tanzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "61 Tanzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "62 Tanzböden Direkte",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "63 Osthang Einfahrt",
    "sector": null,
    "level": "blue",
    "status": "CLOSED"
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-24T14:27:32+00:00"
+ "checked": "2026-12-25T10:27:19+00:00"
 }
