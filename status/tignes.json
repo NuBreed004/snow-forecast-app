@@ -14,13 +14,13 @@
   {
    "name": "Tp de Grande Motte",
    "sector": "Grande Motte",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Cable car"
   },
   {
    "name": "TSD de la Vanoise",
    "sector": "Grande Motte",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -56,7 +56,7 @@
   {
    "name": "TSD du Bollin",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "TS du Rosset",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -92,19 +92,19 @@
   {
    "name": "TK du Lavachet",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "Tapis du Centre",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Magic carpet"
   },
   {
    "name": "Tapis du Claret",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Magic carpet"
   },
   {
@@ -146,7 +146,7 @@
   {
    "name": "TC Brevieres",
    "sector": "Aiguille Percee",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
@@ -182,7 +182,7 @@
   {
    "name": "TSD du Marais",
    "sector": "Aiguille Percee",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
@@ -194,7 +194,7 @@
   {
    "name": "TS des Almes",
    "sector": "Aiguille Percee",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -206,19 +206,19 @@
   {
    "name": "TK Parei",
    "sector": "Aiguille Percee",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "Tapis 1 Tignes 1800",
    "sector": "Aiguille Percee",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Magic carpet"
   },
   {
    "name": "Tapis 2 Tignes 1800",
    "sector": "Aiguille Percee",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Magic carpet"
   },
   {
@@ -771,5 +771,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-24T17:07:20+00:00"
+ "checked": "2026-12-25T07:27:38+00:00"
 }
