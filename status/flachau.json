@@ -126,6 +126,12 @@
    "kind": "Cable car"
   },
   {
+   "name": "Rote 8er Gondel 1",
+   "sector": "Wagrain",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
    "name": "Sonntagskogelbahn 2",
    "sector": "Wagrain",
    "status": "OPEN",
@@ -202,12 +208,6 @@
    "sector": "Wagrain",
    "status": "OPEN",
    "kind": "Lift"
-  },
-  {
-   "name": "Rote 8er Gondel 1",
-   "sector": "Wagrain",
-   "status": "CLOSED",
-   "kind": "Gondola"
   },
   {
    "name": "Rote 8er Gondel 2",
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-25T09:07:17+00:00"
+ "checked": "2026-12-25T09:27:19+00:00"
 }

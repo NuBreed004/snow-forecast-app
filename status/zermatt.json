@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-25T10:05:00+01:00",
+ "updated": "2026-12-25T10:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -123,13 +123,13 @@
    "name": "Tuftern - Tufternkumme",
    "sector": "Sunnegga – Rothorn",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Tufternkumme - Rothorn",
    "sector": "Sunnegga – Rothorn",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Zermatt - Riffelalp",
@@ -417,16 +417,16 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "14 Kumme",
+   "name": "19 Fluhalp",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "UNKNOWN"
   },
   {
-   "name": "19 Fluhalp",
+   "name": "14 Kumme",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "26 Grünsee",
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-25T09:07:17+00:00"
+ "checked": "2026-12-25T09:27:19+00:00"
 }
