@@ -144,6 +144,12 @@
    "kind": "Detachable chairlift"
   },
   {
+   "name": "Sonntagskogelbahn 1",
+   "sector": "Wagrain",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
    "name": "13a Wagrainis Schnurlift",
    "sector": "Wagrain",
    "status": "OPEN",
@@ -208,12 +214,6 @@
    "sector": "Wagrain",
    "status": "CLOSED",
    "kind": "Gondola"
-  },
-  {
-   "name": "Sonntagskogelbahn 1",
-   "sector": "Wagrain",
-   "status": "CLOSED",
-   "kind": "Lift"
   },
   {
    "name": "14 Topliner - Mulde",
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-25T10:27:19+00:00"
+ "checked": "2026-12-25T10:47:17+00:00"
 }
