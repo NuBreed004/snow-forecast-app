@@ -2,14 +2,14 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-25T07:50:00+01:00",
+ "updated": "2026-12-25T08:05:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Zermatt - Furi (Matterhorn-Express)",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Furi - Schwarzsee",
@@ -69,7 +69,7 @@
    "name": "Zermatt - Sunnegga",
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Sunnegga - Blauherd",
@@ -132,6 +132,12 @@
    "status": "UNKNOWN"
   },
   {
+   "name": "Zermatt - Riffelalp",
+   "sector": "Gornergrat",
+   "kind": "Train",
+   "status": "OPEN"
+  },
+  {
    "name": "Gifthittli",
    "sector": "Gornergrat",
    "kind": "Chairlift",
@@ -142,12 +148,6 @@
    "sector": "Gornergrat",
    "kind": "Cable car",
    "status": "UNKNOWN"
-  },
-  {
-   "name": "Zermatt - Riffelalp",
-   "sector": "Gornergrat",
-   "kind": "Train",
-   "status": "CLOSED"
   },
   {
    "name": "Riffelalp - Riffelberg",
@@ -171,55 +171,55 @@
    "name": "Plan Maison",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Breuil-Cervinia - Plan Maison",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Plan Maison - Cime Bianche Laghi",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Cime Bianche Laghi - Plateau Rosa",
    "sector": "Breuil-Cervinia",
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Fornet",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Bontadini",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Cretaz",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Pancheron",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Gran Sometta",
    "sector": "Valtournenche",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   }
  ],
  "tz": "Europe/Zurich",
@@ -498,320 +498,320 @@
    "name": "6a Testa-Bontadini",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "27 Snowpark",
    "sector": "Breuil-Cervinia",
    "level": "black",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "7a Ventina Alto",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "34 Raccordo Cielalto-Bardoney",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "5a Plan Maison - Plan Torrette",
    "sector": "Breuil-Cervinia",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "4 Plan Torrette",
    "sector": "Breuil-Cervinia",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "6bis Theodulo - Plan Maison",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "8bis Baby la Vieille 2",
    "sector": "Breuil-Cervinia",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "10 Alpe Giomein 2",
    "sector": "Breuil-Cervinia",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "11 Gran Roc - Pre de Veau",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "29bis Alpe Giomein 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "2 Cretaz",
    "sector": "Breuil-Cervinia",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "3 Plan Torrette - Pre de Veau",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "3.0 Pre de Veau - Pirovano",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "3.00 Pirovano - Cervinia",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "3bis Falliniere",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "5 Plan Maison - Cervinia",
    "sector": "Breuil-Cervinia",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "6 Plateau Rosa - Bontadini",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "6.0 Fornet 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "6.00 Plan Maison 1",
    "sector": "Breuil-Cervinia",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "7 Ventina Ghiacciaio",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "7.0 Ventina Goillet",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "7.00 Ventina Bardoney 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "8 Baby la Vieille 1",
    "sector": "Breuil-Cervinia",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "13 Ventina - Cieloalto",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "14 Baby Cretaz",
    "sector": "Breuil-Cervinia",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "16 Cieloalto - Cervinia",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "21 Cieloalto 1",
    "sector": "Breuil-Cervinia",
    "level": "black",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "24 Pancheron",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "26 Rocce Nere 1",
    "sector": "Breuil-Cervinia",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "29 Rocce Bianche",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "36 Gran Sometta 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "37 Gran Sometta 3",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "38 Gran Sometta 2",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "39 Gaspard",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "46 Bontadini 2",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "47 Fornet 2",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "1m Raine Blanche Media",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "1 Raine Blanche - Pistone",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "1 Reine Blanche",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "1a Chateau",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "2 Campetto",
    "sector": "Valtournenche",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "4 Motta",
    "sector": "Valtournenche",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "5 S. Canestrini",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "7 Rientro 1",
    "sector": "Valtournenche",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "8b Salette",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "9 Baracon",
    "sector": "Valtournenche",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "10 Du Col",
    "sector": "Valtournenche",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "11 Gran Sometta",
    "sector": "Valtournenche",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "12 Gran Lago",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "14 Tunnel",
    "sector": "Valtournenche",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "15 E. Noussan",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "6 Canalino",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-25T06:53:30+00:00"
+ "checked": "2026-12-25T07:07:19+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Grandvalira",
  "operator": "Grandvalira",
  "source": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
- "updated": "2026-12-24T16:36:00+01:00",
+ "updated": "2026-12-25T08:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -350,7 +350,7 @@
   {
    "name": "TSD4 Les Antenes",
    "sector": "Grau Roig",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -404,13 +404,13 @@
   {
    "name": "TLC Riberal I",
    "sector": "El Pas de la Casa",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Rope tow"
   },
   {
    "name": "TLC Riberal II",
    "sector": "El Pas de la Casa",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Rope tow"
   },
   {
@@ -434,7 +434,7 @@
   {
    "name": "TSF4 Costa Rodona",
    "sector": "El Pas de la Casa",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -1055,7 +1055,7 @@
   {
    "name": "Pastora",
    "sector": "Grau Roig",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1085,7 +1085,7 @@
   {
    "name": "Diagonal",
    "sector": "Grau Roig",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1109,7 +1109,7 @@
   {
    "name": "Menera",
    "sector": "Grau Roig",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -1127,7 +1127,7 @@
   {
    "name": "Pala central",
    "sector": "Grau Roig",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1151,7 +1151,7 @@
   {
    "name": "Serrat Pinós",
    "sector": "Grau Roig",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1229,7 +1229,7 @@
   {
    "name": "Port",
    "sector": "El Pas de la Casa",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1287,5 +1287,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-24T15:47:18+00:00"
+ "checked": "2026-12-25T07:07:19+00:00"
 }

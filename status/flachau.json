@@ -126,18 +126,6 @@
    "kind": "Cable car"
   },
   {
-   "name": "Rote 8er Gondel 1",
-   "sector": "Wagrain",
-   "status": "OPEN",
-   "kind": "Gondola"
-  },
-  {
-   "name": "Rote 8er Gondel 2",
-   "sector": "Wagrain",
-   "status": "OPEN",
-   "kind": "Gondola"
-  },
-  {
    "name": "Sonntagskogelbahn 2",
    "sector": "Wagrain",
    "status": "OPEN",
@@ -151,12 +139,6 @@
   },
   {
    "name": "Sonntagskogelbahn 1",
-   "sector": "Wagrain",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
-   "name": "14 Topliner - Mulde",
    "sector": "Wagrain",
    "status": "OPEN",
    "kind": "Lift"
@@ -219,6 +201,24 @@
    "name": "23b Übungslift Grafenberg",
    "sector": "Wagrain",
    "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Rote 8er Gondel 1",
+   "sector": "Wagrain",
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Rote 8er Gondel 2",
+   "sector": "Wagrain",
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
+   "name": "14 Topliner - Mulde",
+   "sector": "Wagrain",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-25T06:47:17+00:00"
+ "checked": "2026-12-25T07:07:19+00:00"
 }
