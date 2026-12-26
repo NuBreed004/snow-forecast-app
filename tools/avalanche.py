@@ -4,7 +4,8 @@
 Run by .github/workflows/lift-status.yml after the lift status. Standard library only.
 Sources, all official and keyless:
   - EAWS bulletins as re-published by avalanche.report (CAAML v6), one file per warning service and day:
-    Meteo-France (FR), Andorra (AD), Lauegi / Val d'Aran (ES-CT-L), Aludes Aragón (ES-AR), Salzburg (AT-05), Tyrol (AT-07), ARSO Slovenia (SI)
+    Meteo-France (FR), Andorra (AD), Lauegi / Val d'Aran (ES-CT-L), Aludes Aragón (ES-AR), Salzburg (AT-05), Tyrol (AT-07), Vorarlberg (AT-08),
+    Lombardy (IT-25), Trentino (IT-32-TN), ARSO Slovenia (SI)
   - SLF, Switzerland (its own CAAML v6 API)
   - Avalanche Canada (point forecast API)
   - Japan Avalanche Network (its public list page; level and link only: the text is theirs)
@@ -54,6 +55,11 @@ RESORTS = {
     "Panticosa": ("ES-AR", "ES-AR-08"),  # Balneario de Panticosa-Bachimaña: the ski area's own region
     "Flachau": ("AT-05", "AT-05-08"), "St. Anton am Arlberg": ("AT-07", "AT-07-07"), "Krvavec": ("SI", "SI-3"),
     "Zermatt": ("SLF", "CH-4222"),
+    "Verbier (4 Vallées)": ("SLF", "CH-4115"), "Saas-Fee": ("SLF", "CH-4223"), "Davos Klosters": ("SLF", "CH-5123"),
+    "St. Moritz (Corviglia)": ("SLF", "CH-7114"),
+    "Lech Zürs": ("AT-08", "AT-08-03-01"), "Saalbach Hinterglemm": ("AT-05", "AT-05-14"),
+    "Sölden": ("AT-07", "AT-07-20"), "Obergurgl-Hochgurgl": ("AT-07", "AT-07-21"),
+    "Livigno": ("IT-25", "IT-25-SO-03"), "Bormio": ("IT-25", "IT-25-SO-03"), "Madonna di Campiglio": ("IT-32-TN", "IT-32-TN-04"),
     "Whistler Blackcomb": ("AVCAN", (50.06, -122.95)),
     "Niseko": ("JAN", 6), "Hakuba (Happo-one)": ("JAN", 2),
 }

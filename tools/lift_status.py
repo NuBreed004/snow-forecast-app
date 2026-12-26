@@ -110,6 +110,22 @@ SOURCES = {
     "valdezcaray": {"resort": "Valdezcaray", "provider": "valdezcaray", "operator": "Valdezcaray", "url": "https://www.valdezcaray.es/parte-de-nieve/", "tz": "Europe/Madrid"},
     "valdesqui": {"resort": "Valdesquí", "provider": "valdesqui", "operator": "Valdesquí", "url": "https://valdesqui.es/valdesqui-hoy/", "tz": "Europe/Madrid"},
     "manzaneda": {"resort": "Manzaneda", "provider": "manzaneda", "operator": "Estación de Montaña Manzaneda", "url": "https://www.manzaneda.com/parte-de-nieve-webcams", "tz": "Europe/Madrid"},
+    # Swiss Alps: each resort's own live page
+    "verbier": {"resort": "Verbier 4 Vallées", "provider": "verbier", "operator": "Téléverbier", "url": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter", "tz": "Europe/Zurich"},
+    "saas-fee": {"resort": "Saas-Fee", "provider": "saasfee", "operator": "Saastal Bergbahnen", "url": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee", "tz": "Europe/Zurich"},
+    "davos-klosters": {"resort": "Davos Klosters", "provider": "davos", "operator": "Davos Klosters Bergbahnen", "url": "https://www.davos.ch/entdecken/berge-in-davos-klosters/wintersportbericht/anlagen-und-pistenbericht", "tz": "Europe/Zurich"},
+    # The page carries iNFOSNOW data for each area: 41 Corviglia, 44 Muottas Muragl (a funicular, no skiing)
+    "st-moritz": {"resort": "St. Moritz (Corviglia)", "provider": "mountains", "operator": "Engadin St. Moritz Mountains", "url": "https://www.mountains.ch/de/anlagen", "tz": "Europe/Zurich",
+                  "areas": {"41": "Corviglia"}},
+    # Austrian Alps
+    "lech-zuers": {"resort": "Lech Zürs am Arlberg", "provider": "arlberg", "operator": "Ski Arlberg", "url": "https://www.skiarlberg.at/de/lech-zuers/live-infos/anlagen", "region": 4, "tz": "Europe/Vienna"},
+    "saalbach": {"resort": "Saalbach Hinterglemm", "provider": "saalbach", "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn", "url": "https://www.saalbach.com/de/live-info/lifte-und-pisten", "tz": "Europe/Vienna"},
+    "soelden": {"resort": "Sölden", "provider": "oetztal", "operator": "Ötztal Tourismus", "url": "https://www.soelden.com/de/live-infos/status?card=lifts", "tz": "Europe/Vienna"},
+    "obergurgl": {"resort": "Obergurgl-Hochgurgl", "provider": "oetztal", "operator": "Ötztal Tourismus", "url": "https://www.gurgl.com/de/live-infos/status?card=lifts", "tz": "Europe/Vienna"},
+    # Italian Alps
+    "livigno": {"resort": "Livigno", "provider": "livigno", "operator": "Skipass Livigno", "url": "https://www.skipasslivigno.com/it/impianti-e-piste/", "tz": "Europe/Rome"},
+    "bormio": {"resort": "Bormio", "provider": "bormio", "operator": "Bormio Ski", "url": "https://www.bormioski.eu/info-impianti-e-piste/", "tz": "Europe/Rome"},
+    "madonna-di-campiglio": {"resort": "Madonna di Campiglio", "provider": "skiit", "operator": "Funivie Madonna di Campiglio", "url": "https://www.ski.it/it/live/impianti-aperti", "tz": "Europe/Rome"},
 }
 
 
@@ -870,10 +886,261 @@ def p_manzaneda(src):
     return lifts, runs, None, station
 
 
+# ---------- Swiss, Austrian and Italian Alps: each resort's own live page ----------
+def it_kind(text):
+    """A lift kind from an Italian type word or name (Seggiovia, Sciovia, Cabinovia...); else kind_of."""
+    t = (text or "").lower()
+    for words, kind in [(("funivia",), "Cable car"), (("funicolare",), "Train"), (("cabinovia", "telecabina", "ovovia", "telemix"), "Gondola"),
+                        (("seggiovia",), "Chairlift"), (("tappeto", "tapis"), "Magic carpet"), (("sciovia", "skilift", "ski lift", "manovia"), "Drag lift")]:
+        if any(w in t for w in words):
+            return kind
+    return kind_of(text)
+
+
+def de_kind(code_or_name):
+    """Austrian lift codes as the operators write them: '8EUB Gaislachkogl I', '4SB Plattachbahn', 'SL Gipfellift'."""
+    t = (code_or_name or "").strip()
+    m = re.match(r"\d*\s*(EUB|GUB|KSB|SB|SL|PB|3SK|3S|KB|DSB|FB|TB)\b", t, re.I)
+    if m:
+        return {"EUB": "Gondola", "GUB": "Gondola", "KB": "Gondola", "SB": "Chairlift", "KSB": "Detachable chairlift", "DSB": "Chairlift",
+                "SL": "Drag lift", "PB": "Cable car", "3SK": "Cable car", "3S": "Cable car", "FB": "Magic carpet", "TB": "Drag lift"}[m.group(1).upper()]
+    return kind_of(t)
+
+
+def p_verbier(src):
+    """Téléverbier's live page: lifts and slopes per area (Verbier, La Tzoumaz, Bruson, 4 Vallées), with its own update time."""
+    page = fetch(src["url"])
+    a, b, c = page.find('id="facility-facilities"'), page.find('id="facility-slopes"'), page.find('id="facility-miscellaneous"')
+    if a < 0 or b < 0:
+        raise ValueError("no facilities")
+    kinds = {"gondola": "Gondola", "cablecar": "Cable car", "teleski": "Drag lift", "carpet": "Magic carpet", "gondola-chairlift-combi": "Gondola"}
+    levels = {"blue": "blue", "red": "red", "black": "black", "yellow": "route", "green": "green"}
+    status = {"open": "OPEN", "closed": "CLOSED", "in preparation": "IN_PREVISION"}
+
+    def items(part):
+        out = []
+        for sec in re.split(r'<h2 class="title-block__title facility-item__title[^>]*>', part)[1:]:
+            sector = clean(re.sub(r"^(Lifts|Slopes) in\s+", "", clean(sec[:sec.find("</h2>")])))
+            for it in re.findall(r'<section class="facility-item .*?</section>', sec, re.S):
+                icon = re.search(r'facility-item__circle-icon[^"]*">\s*<span[^>]*>\s*<span class="circle-icon__icon icon icon-([\w-]+)"', it)
+                name = re.search(r'facility-item__title">(.*?)</h3>', it, re.S)
+                sub = re.search(r'facility-item__subtitle">(.*?)</div>', it, re.S)
+                st = re.search(r'facility-item__status-text">(.*?)</span>', it, re.S)
+                if name:
+                    out.append((sector, icon.group(1) if icon else "", clean(name.group(1)), clean(sub.group(1)) if sub else "",
+                                status.get(clean(st.group(1)).lower() if st else "", "UNKNOWN")))
+        return out
+
+    lifts = [{"name": n, "sector": s, "kind": kinds.get(i) or ("Chairlift" if i.startswith("chairlift") else kind_of(sub)), "status": st}
+             for s, i, n, sub, st in items(page[a:b])]
+    runs = [{"name": n, "sector": s, "level": levels.get(sub.lower()), "status": st}
+            for s, i, n, sub, st in items(page[b:c if c > b else None]) if i == "slope"]
+    t = re.search(r"Last update (\d{1,2})\.(\d{1,2})\.(\d{4}) (\d{1,2}):(\d{2})", page)
+    updated = local_iso(t.group(3), t.group(2), t.group(1), t.group(4), t.group(5), src["tz"]) if t else None
+    return lifts, runs, updated, None
+
+
+def p_saalbach(src):
+    """The Skicircus's live page: lifts grouped by type, runs by number and colour, and 'Letztes Update: Heute, 11:19'."""
+    page = fetch(src["url"])
+    a, b = page.find('id="lifte"'), page.find('id="pisten"')
+    if a < 0 or b < 0:
+        raise ValueError("no lifts")
+    status = lambda cls: {"open": "OPEN", "close": "CLOSED", "inactive": "CLOSED"}.get(cls, "UNKNOWN")
+    kinds = {"kabinenbahnen": "Gondola", "sesselbahnen": "Chairlift", "schlepplifte": "Drag lift", "standseilbahnen": "Train", "förderbänder": "Magic carpet"}
+    lifts = []
+    for grp in page[a:b].split('<div class="info-row--head info-row--head-lift">')[1:]:
+        kind = kinds.get(clean(re.search(r"<h4[^>]*>(.*?)</h4>", grp, re.S).group(1)).lower(), "Lift")
+        for st, code, name in re.findall(r'state state-([\w-]+)[^>]*></span>\s*</div>\s*<div class="col-xs-10">\s*'
+                                         r'<span class="fz16 mr10">(.*?)</span>(.*?)</div>', grp, re.S):
+            lifts.append({"name": clean(f"{clean(code)} {clean(name)}"), "sector": None, "kind": kind, "status": status(st)})
+    levels = {"easy": "blue", "medium": "red", "difficult": "black"}
+    runs = [{"name": f"Run {clean(num)}", "sector": None, "level": levels.get(lv), "status": status(st)}
+            for st, lv, num in re.findall(r'state state-([\w-]+)[^>]*></span>\s*</div>\s*<div class="col-xs-8">\s*'
+                                          r'<span class="fz16 mr10 text-state-(\w+)">(.*?)</span>', page[b:], re.S)]
+    updated = None
+    t = re.search(r"Letztes Update: (Heute|Gestern|(\d{1,2})\.(\d{1,2})\.(\d{4})),? (\d{1,2}):(\d{2})", page)
+    if t:
+        today = dt.datetime.now(ZoneInfo(src["tz"])).date()
+        day = today if t.group(1) == "Heute" else today - dt.timedelta(days=1) if t.group(1) == "Gestern" \
+            else dt.date(int(t.group(4)), int(t.group(3)), int(t.group(2)))
+        updated = local_iso(day.year, day.month, day.day, t.group(5), t.group(6), src["tz"])
+    return lifts, runs, updated, None
+
+
+def p_davos(src):
+    """Davos Klosters' lift report (server-rendered): one accordion per ski area, each lift with its status."""
+    page = fetch(src["url"])
+    icons = {"tow": "Drag lift", "cablecar": "Cable car", "cablecars": "Gondola", "funicular": "Train", "carpet": "Magic carpet"}
+    status = {"open": "OPEN", "closed": "CLOSED", "preparation": "IN_PREVISION", "inpreparation": "IN_PREVISION"}
+    lifts, sector = [], None
+    for m in re.finditer(r'<p class="text-md-bold">([^<]*)</p></div><span class="text-md-regular _summaryStatus'
+                         r'|_pisteStatus_\w+ _status(\w+?)_\w+"><span[^>]*Icons/Lift/([\w-]+)\.svg.*?_pisteName_[^>]*>(.*?)</h4>', page, re.S):
+        if m.group(1) is not None:
+            sector = clean(m.group(1))
+            continue
+        icon, full = m.group(3), clean(m.group(4))
+        name = full.split(" | ")[0]  # 'Davos – Höhenweg | 1. Sektion Standseilbahn': the part after the bar is the type
+        lifts.append({"name": name, "sector": sector, "kind": "Chairlift" if icon.startswith("chair") else icons.get(icon) or kind_of(full),
+                      "status": status.get(m.group(2).lower(), "UNKNOWN")})
+    return lifts, NONE, None, None
+
+
+def p_mountains(src):
+    """Engadin St. Moritz Mountains (mountains.ch): the page's own data, iNFOSNOW states per area (Corviglia = 41)."""
+    page = fetch(src["url"])
+    rsc = "".join(json.loads('"' + c + '"') for c in re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)</script>', page, re.S))
+    key = '"initialFacilitiesByResortId":'
+    i = rsc.find(key)
+    if i < 0:
+        raise ValueError("no facilities")
+    areas = json.JSONDecoder().raw_decode(rsc, i + len(key))[0]
+    kinds = {1: "Drag lift", 2: "Drag lift", 65: "Drag lift", 3: "Chairlift", 4: "Chairlift", 5: "Chairlift", 6: "Chairlift", 7: "Chairlift",
+             41: "Chairlift", 55: "Chairlift", 8: "Train", 51: "Train", 57: "Train", 9: "Gondola", 122: "Gondola", 10: "Cable car",
+             39: "Cable car", 281: "Cable car", 58: "Magic carpet"}
+    levels = {13: "blue", 14: "red", 15: "black", 16: "route"}
+    status = lambda s: "OPEN" if s == 1 else "IN_PREVISION" if s in (2, 9) else "UNKNOWN" if s in (0, None) else "OUT_OF_PERIOD" if s == 18 else "CLOSED"
+    lifts, runs = [], []
+    for aid, sector in src["areas"].items():
+        area = areas.get(aid) or {}
+        for x in (area.get("lifts") or {}).get("items", []):
+            lifts.append({"name": clean(x["name"]), "sector": sector, "kind": kinds.get(x.get("type")) or kind_of(x["name"]), "status": status(x.get("state"))})
+        for x in (area.get("slopes") or {}).get("items", []):
+            name = clean(f"{x.get('initial') or ''} {x['name']}")
+            runs.append({"name": name, "sector": sector, "level": levels.get(x.get("type")), "status": status(x.get("state"))})
+    if not lifts:
+        raise ValueError("no lifts")
+    return lifts, runs, None, None
+
+
+def p_saasfee(src):
+    """Saas-Fee's open-facilities page: every lift and slope with Offen / Geschlossen / in preparation."""
+    page = fetch(src["url"])
+    kinds = {"standseilbahn": "Train", "pendelbahn": "Cable car", "gondelbahn": "Gondola", "sesselbahn": "Chairlift", "skilift": "Drag lift",
+             "förderband": "Magic carpet", "kinderlift": "Drag lift"}
+    status = {"open": "OPEN", "closed": "CLOSED", "preparations": "IN_PREVISION"}
+    lifts, runs = [], []
+    for st, typ, body in re.findall(r'<div class="anlage-item status-\d+ status-(\w+) type-(\w+)">(.*?)(?=<div class="anlage-item |<div id="c\d)', page, re.S):
+        name = re.search(r"<h6[^>]*>(.*?)(?:<div|</h6>)", body, re.S)
+        title = re.search(r"title='([^']*)'", body)
+        if not name:
+            continue
+        name, title = clean(name.group(1)), (title.group(1) if title else "").lower()
+        if typ == "lift":
+            kind = next((k for w, k in kinds.items() if w in title), None) or kind_of(title)
+            lifts.append({"name": name, "sector": None, "kind": kind, "status": status.get(st, "UNKNOWN")})
+        elif typ == "slope" and ("piste" in title or "route" in title):
+            runs.append({"name": name, "sector": None, "level": "route" if "skiroute" in title else None, "status": status.get(st, "UNKNOWN")})
+    return lifts, runs, None, None
+
+
+def p_oetztal(src):
+    """Ötztal Tourismus' live status (Sölden, Obergurgl-Hochgurgl): the JSON the page itself carries in its data-data attribute."""
+    page = fetch(src["url"])
+    m = re.search(r'data-data="(\{[^"]*?&quot;group_[^"]*)"', page)
+    if not m:
+        raise ValueError("no status data")
+    data = json.loads(html.unescape(m.group(1)))
+    icons = {"drag-lift": "Drag lift", "ski-conveyor-belt": "Magic carpet"}
+    levels = {"slope-easy": "blue", "slope-medium": "red", "slope-hard": "black"}
+    status = {"open": "OPEN", "closed": "CLOSED", "partial": "OPEN"}
+    lifts, runs = [], []
+    for card in data.get("items", []):
+        groups = ((card.get("detail") or {}).get("data") or {}).get("groups") or {}
+        for grp in (groups.values() if isinstance(groups, dict) else groups):
+            sector = re.sub(r"^Skigebiet,\s*|\s*\d+\s*/\s*\d+$", "", grp.get("headline") or "").strip() or None
+            for x in grp.get("items", []):
+                if x.get("type") == "lift" and x.get("icon") != "shuttle":
+                    icon = x.get("icon") or ""
+                    kind = "Chairlift" if icon.startswith("chairlift") else icons.get(icon) or de_kind(x["title"])
+                    lifts.append({"name": clean(x["title"]), "sector": sector, "kind": kind, "status": status.get(x.get("state"), "UNKNOWN")})
+                elif x.get("type") == "slope":
+                    diff = x.get("difficulty") or {}
+                    level = levels.get(diff.get("color")) or ("route" if "route" in (diff.get("label") or "").lower() else None)
+                    runs.append({"name": clean(x["title"]), "sector": sector, "level": level, "status": status.get(x.get("state"), "UNKNOWN")})
+    if not lifts:
+        raise ValueError("no lifts")
+    return lifts, runs, None, None
+
+
+def p_livigno(src):
+    """Skipass Livigno's lift table: number, type icon, name and opened / closed."""
+    page = fetch(src["url"])
+    icons = {"seggiovie": "Chairlift", "skilift": "Drag lift", "impianti": "Gondola", "telecabine": "Gondola"}
+    lifts = []
+    for body in page.split('<div class="one-col-title-text-resorts-table__resort">')[1:]:
+        num = re.search(r'resort-number bold">(.*?)</div>', body, re.S)
+        icon = re.search(r'resort-icon icon-([\w-]+)"', body)
+        name = re.search(r'resort-name[^"]*">(.*?)</div>', body, re.S)
+        st = re.search(r'resort-state--(\w+)', body)
+        if not name:
+            continue
+        name = clean(name.group(1))
+        lifts.append({"name": name, "sector": None, "kind": it_kind(name) if it_kind(name) != "Lift" else icons.get(icon.group(1) if icon else "", "Lift"),
+                      "status": {"opened": "OPEN", "closed": "CLOSED"}.get(st.group(1) if st else "", "UNKNOWN")})
+    if not lifts:
+        raise ValueError("no lifts")
+    return lifts, NONE, None, None
+
+
+def p_bormio(src):
+    """Bormio Ski's lift tables (Bormio, San Colombano) and its run table."""
+    page = fetch(src["url"])
+    sectors = {"Cima Piazzi-San Colombano": "San Colombano", "S. Colombano": "San Colombano"}
+    status = {"open": "OPEN", "closed": "CLOSED"}
+    lifts = []
+    for name, body in re.findall(r'data-gp-impianti-panel="([^"]+)">(.*?)</table>', page, re.S):
+        sector = sectors.get(clean(name), clean(name))
+        for row in re.findall(r"<tr>(.*?)</tr>", body, re.S):
+            st = re.search(r"gp-impianti__badge--(\w+)", row)
+            n = re.search(r'data-label="Nome impianto">(.*?)</td>', row, re.S)
+            typ = re.search(r'<img[^>]*alt="([^"]*)"', row)
+            if n:
+                lifts.append({"name": clean(n.group(1)), "sector": sector, "kind": it_kind(typ.group(1) if typ else n.group(1)),
+                              "status": status.get(st.group(1) if st else "", "UNKNOWN")})
+    levels = {"verde": "green", "blu": "blue", "rossa": "red", "nera": "black"}
+    runs = []
+    for comp, row in re.findall(r'<tr data-comprensorio="([^"]*)">(.*?)</tr>', page, re.S):
+        n = re.search(r'data-label="Nome Pista">(.*?)</td>', row, re.S)
+        lv = re.search(r'data-label="Difficolt[^"]*">.*?<span>([^<]*)</span>', row, re.S)
+        st = re.search(r'gp-badge gp-(\w+)', row)
+        if n:
+            runs.append({"name": clean(n.group(1)), "sector": sectors.get(clean(comp), clean(comp)),
+                         "level": levels.get(clean(lv.group(1)).lower()) if lv else None, "status": status.get(st.group(1) if st else "", "UNKNOWN")})
+    if not lifts:
+        raise ValueError("no lifts")
+    return lifts, runs, None, None
+
+
+def p_skiit(src):
+    """Funivie Madonna di Campiglio's live lift page (ski.it): one table per area (Campiglio, Pinzolo, Folgarida Marilleva)."""
+    page = fetch(src["url"])
+    names = {loc: clean(t) for t, loc in re.findall(r'title="([^"]+)" data-locality="(\w+)"', page)}
+    status = {"aperto": "OPEN", "chiuso": "CLOSED"}
+    lifts = []
+    for part in re.split(r'<div class="container [^"]*-container" data-locality="', page)[1:]:
+        loc = part[:part.find('"')]
+        for row in re.findall(r'<tr class="py-3 tr-data"[^>]*>(.*?)</tr>', part, re.S):
+            cells = re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)
+            st = re.search(r'td-state" data-state="\w*">\s*<span[^>]*>\s*<img[^>]*alt="([^"]*)"', row)
+            if len(cells) < 4:
+                continue
+            typ, name = clean(cells[1]), clean(cells[2])
+            if "zip" in typ.lower():  # the forest zip line is not a lift
+                continue
+            lifts.append({"name": name, "sector": names.get(loc, loc), "kind": it_kind(typ) if it_kind(typ) != "Lift" else it_kind(name),
+                          "status": status.get(st.group(1).lower() if st else "", "UNKNOWN")})
+    if not lifts:
+        raise ValueError("no lifts")
+    return lifts, NONE, None, None
+
+
 PROVIDERS = {"npy": p_npy, "mta": p_mta, "snowspace": p_snowspace, "arlberg": p_arlberg, "krvavec": p_krvavec,
              "zermatt": p_zermatt, "yukiyama": p_yukiyama, "lumiplay": p_lumiplay, "3v": p_3v,
              "montgenevre": p_montgenevre, "altiservice": p_altiservice, "nevasa": p_nevasa,
-             "aramon": p_aramon, "lumiplan_bulletin": p_lumiplan_bulletin}
+             "aramon": p_aramon, "lumiplan_bulletin": p_lumiplan_bulletin,
+             "verbier": p_verbier, "saalbach": p_saalbach, "davos": p_davos, "mountains": p_mountains, "saasfee": p_saasfee,
+             "oetztal": p_oetztal, "livigno": p_livigno, "bormio": p_bormio, "skiit": p_skiit}
 # Spanish mountains
 PROVIDERS.update({"dipuleon": p_dipuleon, "altocampoo": p_altocampoo, "valdesqui": p_valdesqui, "valgrande": p_valgrande,
                   "fuentes": p_fuentes, "valdezcaray": p_valdezcaray, "manzaneda": p_manzaneda})

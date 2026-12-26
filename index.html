@@ -657,12 +657,26 @@ const RESORTS=[
   {n:"Goderdzi",r:"Georgia",lat:41.6270,lon:42.5153,bot:1700,top:2390},
   {n:"Hatsvali (Mestia)",r:"Georgia",lat:43.0174,lon:42.7387,bot:1867,top:2348,cam:"https://www.skiresort.com/en/ski-resort/hatsvali-mestia/webcams/"},
   {n:"Tetnuldi",r:"Georgia",lat:43.0300,lon:42.9000,bot:2263,top:3165},
-  // Austria and Slovenia
-  {n:"Flachau",r:"Austria & Slovenia",lat:47.3441,lon:13.3915,bot:925,top:2188,cam:"https://www.skiresort.com/en/ski-resort/snow-space-salzburg-flachau-wagrain-st-johann-alpendorf/webcams/"},
-  {n:"Krvavec",r:"Austria & Slovenia",lat:46.3005,lon:14.5349,bot:1450,top:1971,cam:"https://www.skiresort.com/en/ski-resort/krvavec/webcams/"},
+  // Swiss Alps
+  {n:"Zermatt",r:"Swiss Alps",lat:46.0207,lon:7.7491,bot:1620,top:3883,cam:"https://www.skiresort.com/en/ski-resort/zermatt-breuil-cervinia-valtournenche-matterhorn/webcams/"},
+  {n:"Verbier (4 Vallées)",r:"Swiss Alps",lat:46.0964,lon:7.2283,bot:821,top:3330,note:"Verbier, La Tzoumaz, Bruson and the 4 Vallées"},
+  {n:"Saas-Fee",r:"Swiss Alps",lat:46.1086,lon:7.9292,bot:1800,top:3600},
+  {n:"Davos Klosters",r:"Swiss Alps",lat:46.8020,lon:9.8350,bot:1124,top:2844,note:"Parsenn, Jakobshorn, Rinerhorn, Madrisa, Pischa, Schatzalp"},
+  {n:"St. Moritz (Corviglia)",r:"Swiss Alps",lat:46.4985,lon:9.8410,bot:1737,top:3014,note:"Corviglia ski area above St. Moritz and Celerina"},
+  // Austrian Alps
+  {n:"St. Anton am Arlberg",r:"Austrian Alps",lat:47.1297,lon:10.2683,bot:1304,top:2811,cam:"https://www.skiresort.com/en/ski-resort/st-anton-st-christoph-stuben-lech-zuers-warth-schroecken-ski-arlberg/webcams/"},
+  {n:"Lech Zürs",r:"Austrian Alps",lat:47.2083,lon:10.1417,bot:1444,top:2450,note:"Lech, Oberlech and Zürs (Ski Arlberg)"},
+  {n:"Flachau",r:"Austrian Alps",lat:47.3441,lon:13.3915,bot:925,top:2188,cam:"https://www.skiresort.com/en/ski-resort/snow-space-salzburg-flachau-wagrain-st-johann-alpendorf/webcams/"},
+  {n:"Saalbach Hinterglemm",r:"Austrian Alps",lat:47.3911,lon:12.6364,bot:1003,top:2096,note:"Skicircus Saalbach Hinterglemm Leogang Fieberbrunn"},
+  {n:"Sölden",r:"Austrian Alps",lat:46.9658,lon:11.0075,bot:1350,top:3340},
+  {n:"Obergurgl-Hochgurgl",r:"Austrian Alps",lat:46.8697,lon:11.0283,bot:1793,top:3080},
+  // Italian Alps
+  {n:"Livigno",r:"Italian Alps",lat:46.5386,lon:10.1356,bot:1816,top:2798},
+  {n:"Bormio",r:"Italian Alps",lat:46.4669,lon:10.3703,bot:1200,top:3017,note:"Bormio and San Colombano"},
+  {n:"Madonna di Campiglio",r:"Italian Alps",lat:46.2297,lon:10.8267,bot:787,top:2513,note:"Campiglio, Pinzolo and Folgarida Marilleva"},
+  // Slovenia
+  {n:"Krvavec",r:"Slovenia",lat:46.3005,lon:14.5349,bot:1450,top:1971,cam:"https://www.skiresort.com/en/ski-resort/krvavec/webcams/"},
   // Elsewhere
-  {n:"Zermatt",r:"Elsewhere",lat:46.0207,lon:7.7491,bot:1620,top:3883,cam:"https://www.skiresort.com/en/ski-resort/zermatt-breuil-cervinia-valtournenche-matterhorn/webcams/"},
-  {n:"St. Anton am Arlberg",r:"Elsewhere",lat:47.1297,lon:10.2683,bot:1304,top:2811,cam:"https://www.skiresort.com/en/ski-resort/st-anton-st-christoph-stuben-lech-zuers-warth-schroecken-ski-arlberg/webcams/"},
   {n:"Rosa Khutor",r:"Elsewhere",lat:43.6466,lon:40.2988,bot:940,top:2320},
   {n:"Sheregesh",r:"Elsewhere",lat:52.9214,lon:87.9876,bot:560,top:1270},
   {n:"Hakuba (Happo-one)",r:"Elsewhere",lat:36.6975,lon:137.8330,bot:760,top:1831,cam:"https://www.skiresort.com/en/ski-resort/happo-one-hakuba/webcams/"},
@@ -724,7 +738,7 @@ const CAMS={
 "Zermatt":[{"t":"Matterhorn Glacier Paradise 3883 m (panorama)","src":"https://zermatt.roundshot.com/glacierparadise/","k":"roundshot"},{"t":"Schönegg (panorama)","src":"https://zermatt.roundshot.com/schonegg/","k":"roundshot"},{"t":"Zermatterhof (panorama)","src":"https://zermatt.roundshot.com/zermatterhof/","k":"roundshot"}],
 "St. Anton am Arlberg":[{"t":"St. Anton","src":"https://www.foto-webcam.eu/webcam/st-anton/?frame=1","k":"other","page":"https://www.stantonamarlberg.com/en/webcams"},{"t":"EWA","src":"https://www.foto-webcam.eu/webcam/ewa/?frame=1","k":"other","page":"https://www.stantonamarlberg.com/en/webcams"}],
 };
-const REGION_COLOR={"French Alps":"#2f7fd8","French Pyrenees":"#d0532f","Andorra":"#8b4fc4","Spanish Pyrenees":"#c2185b","Spanish mountains":"#c2185b","Georgia":"#0b7d72","Austria & Slovenia":"#8a6d1f","Elsewhere":"#7a8a99"};
+const REGION_COLOR={"French Alps":"#2f7fd8","French Pyrenees":"#d0532f","Andorra":"#8b4fc4","Spanish Pyrenees":"#c2185b","Spanish mountains":"#c2185b","Georgia":"#0b7d72","Swiss Alps":"#d32f2f","Austrian Alps":"#8a6d1f","Italian Alps":"#2e7d32","Slovenia":"#5c6bc0","Elsewhere":"#7a8a99"};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const VARS="temperature_2m,apparent_temperature,snowfall,rain,showers,freezing_level_height,wind_speed_10m,wind_gusts_10m,wind_direction_10m,cloud_cover,weather_code";
@@ -1203,6 +1217,17 @@ const PISTEMAP={"Chamonix":"https://www.montblancnaturalresort.com/fr/brochures"
   "St. Anton am Arlberg":"https://www.skiarlberg.at/en/live-info/map-navigation",
   "Krvavec":"https://www.rtc-krvavec.si/krvavec-live-en#panorama",
   "Zermatt":"https://www.matterhornparadise.ch/en/experience/skiing/piste-map",
+  "Verbier (4 Vallées)":"https://www.verbier4vallees.ch/en/useful-information/interactive-map-winter",
+  "Saas-Fee":"https://www.saas-fee.ch/de/winter-im-saastal/pistenplan",
+  "Davos Klosters":"https://api.davos.ch/fileadmin/user_upload/dokumente/informieren/Karte_Broschueren/Pistenplan-DKM.pdf",
+  "St. Moritz (Corviglia)":"https://www.datocms-assets.com/212367/1791292181-web_2026_panoramakarte_corviglia_winter_504x420_karte_vorne.pdf",
+  "Lech Zürs":"https://www.skiarlberg.at/de/lech-zuers/live-infos/karte-navigation",
+  "Saalbach Hinterglemm":"https://www.saalbach.com/de/winter/skigebiet/pistenplan",
+  "Sölden":"https://www.soelden.com/de/aktivitaeten/winter/skifahren-snowboarden/skigebietsinformationen/skigebietsplan-lifte-pisten",
+  "Obergurgl-Hochgurgl":"https://www.gurgl.com/de/aktivitaeten/winter/skifahren-snowboarden/skigebietsinformationen/skigebietsplan-lifte-pisten",
+  "Livigno":"https://www.skipasslivigno.com/app/uploads/2025/11/Skipass-Livigno-mappa-impianti-attivita-A3-2025_2026.pdf",
+  "Bormio":"https://www.bormioski.eu/wp-content/uploads/2025/11/Mappa_2025.pdf",
+  "Madonna di Campiglio":"https://www.ski.it/it/live/mappa-interattiva",
   "Rosa Khutor":"https://rosakhutor.ru/maps/",
   "Hakuba (Happo-one)":"https://www.happo-one.jp/en/gelande/#gelande02",
   "Niseko":"https://www.niseko.ne.jp/en/map/",
@@ -1241,7 +1266,10 @@ const LIVE={"Cauterets":"cauterets","Gourette":"gourette","Grand Tourmalet (La M
   "Megève":"megeve","La Clusaz":"la-clusaz","Val d'Isère":"val-d-isere","Tignes":"tignes","Les Arcs":"les-arcs","La Plagne":"la-plagne",
   "Courchevel":"courchevel","Méribel":"meribel","Les Menuires":"les-menuires","Val Thorens":"val-thorens","Montgenèvre":"montgenevre",
   "Gudauri":"gudauri","Bakuriani":"bakuriani","Goderdzi":"goderdzi","Hatsvali (Mestia)":"hatsvali","Tetnuldi":"tetnuldi",
-  "Flachau":"flachau","Krvavec":"krvavec","Zermatt":"zermatt","St. Anton am Arlberg":"st-anton","Hakuba (Happo-one)":"hakuba-happo","Niseko":"niseko"};
+  "Flachau":"flachau","Krvavec":"krvavec","Zermatt":"zermatt","St. Anton am Arlberg":"st-anton","Hakuba (Happo-one)":"hakuba-happo","Niseko":"niseko",
+  "Verbier (4 Vallées)":"verbier","Saas-Fee":"saas-fee","Davos Klosters":"davos-klosters","St. Moritz (Corviglia)":"st-moritz",
+  "Lech Zürs":"lech-zuers","Saalbach Hinterglemm":"saalbach","Sölden":"soelden","Obergurgl-Hochgurgl":"obergurgl",
+  "Livigno":"livigno","Bormio":"bormio","Madonna di Campiglio":"madonna-di-campiglio"};
 // Resorts with no lift status, and why. Anything not listed here or in LIVE: "not connected yet".
 const NOLIVE_WHY={
   app:"The resort publishes its lift status only through a live widget that needs its own login, so this app cannot read it.",
