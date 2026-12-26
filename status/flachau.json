@@ -228,12 +228,6 @@
    "kind": "Lift"
   },
   {
-   "name": "Hirschkogelbahn",
-   "sector": "St. Johann",
-   "status": "IN_PREVISION",
-   "kind": "Lift"
-  },
-  {
    "name": "Buchaubahn",
    "sector": "St. Johann",
    "status": "OPEN",
@@ -253,6 +247,12 @@
   },
   {
    "name": "Gernkogelbahn",
+   "sector": "St. Johann",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Hirschkogelbahn",
    "sector": "St. Johann",
    "status": "OPEN",
    "kind": "Lift"
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-26T08:47:17+00:00"
+ "checked": "2026-12-26T09:27:16+00:00"
 }

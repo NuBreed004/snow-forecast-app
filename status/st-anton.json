@@ -411,6 +411,42 @@
    "status": "OPEN"
   },
   {
+   "name": "55 Steissbachtal",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "56 Steissbachtal Zufahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "57 Steissbachtal Arlenrain",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "58 Arlensattel",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "59 Schwarze Wand",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "60 Skiweg Tanzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "61 Tanzböden",
    "sector": null,
    "level": "blue",
@@ -444,6 +480,36 @@
    "name": "66 Arlbergpassroute",
    "sector": null,
    "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "75 Arlbergfilmrinne",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "76 Arlenmähder",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "78 Ulmerhütte",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "79 Schindlerhänge",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "80 Innere Schweinströge",
+   "sector": null,
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -519,6 +585,12 @@
    "status": "OPEN"
   },
   {
+   "name": "67 Bachseite",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
    "name": "2 Tobel",
    "sector": null,
    "level": "red",
@@ -561,75 +633,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "55 Steissbachtal",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "56 Steissbachtal Zufahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "57 Steissbachtal Arlenrain",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "58 Arlensattel",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "59 Schwarze Wand",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "60 Skiweg Tanzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "75 Arlbergfilmrinne",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "76 Arlenmähder",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "77 Pfannenbach",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "78 Ulmerhütte",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "79 Schindlerhänge",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "80 Innere Schweinströge",
-   "sector": null,
-   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -715,13 +721,7 @@
    "sector": null,
    "level": "red",
    "status": "CLOSED"
-  },
-  {
-   "name": "67 Bachseite",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
   }
  ],
- "checked": "2026-12-26T09:07:19+00:00"
+ "checked": "2026-12-26T09:27:16+00:00"
 }
