@@ -80,12 +80,6 @@
    "kind": "Detachable chairlift"
   },
   {
-   "name": "TQ Sant Jordi",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Drag lift"
-  },
-  {
    "name": "TQ. Set Fonts",
    "sector": "La Molina",
    "status": "CLOSED",
@@ -93,6 +87,12 @@
   },
   {
    "name": "TQ Pedró",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TQ Sant Jordi",
    "sector": "La Molina",
    "status": "CLOSED",
    "kind": "Drag lift"
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-26T17:07:20+00:00"
+ "checked": "2026-12-26T17:27:24+00:00"
 }
