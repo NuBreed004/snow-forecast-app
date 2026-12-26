@@ -483,7 +483,7 @@ footer a{padding-block:12px}
     </div>
     <div class="col mapcol">
       <div class="maptop">
-        <div class="legend"><span><i style="background:#1f6fe0"></i>French Alps</span><span><i style="background:#d0532f"></i>Pyrenees</span><span><i style="background:#8b4fc4"></i>Andorra</span><span><i style="background:#c2185b"></i>Spain</span><span><i style="background:#0b7d72"></i>Georgia</span><span><i style="background:#8a6d1f"></i>Austria, Slovenia</span><span><i style="background:#7a8a99"></i>Elsewhere</span></div>
+        <div class="legend"><span><i style="background:#1f6fe0"></i>French Alps</span><span><i style="background:#d0532f"></i>Pyrenees</span><span><i style="background:#8b4fc4"></i>Andorra</span><span><i style="background:#c2185b"></i>Spain</span><span><i style="background:#0b7d72"></i>Georgia</span><span><i style="background:#8a6d1f"></i>Austria, Slovenia</span><span><i style="background:#3f8f3a"></i>Italy</span><span><i style="background:#7a8a99"></i>Elsewhere</span></div>
         <div class="seg" id="zoom" role="group" aria-label="Map area"><button data-z="alps">Alps</button><button data-z="pyr">Pyrenees</button><button data-z="geo">Georgia</button><button data-z="all">All</button></div>
       </div>
       <div id="map" aria-label="Map of ski resorts: tap a dot to choose it"></div>
@@ -603,6 +603,18 @@ const RESORTS=[
   {n:"Montgenèvre",r:"French Alps",lat:44.9306,lon:6.7247,bot:1860,top:2700,cam:"https://www.skiresort.com/en/ski-resort/via-lattea-sestriere-sauze-doulx-san-sicario-claviere-montgenevre/webcams/"},
   {n:"Vars",r:"French Alps",lat:44.5717,lon:6.6964,bot:1650,top:2750,cam:"https://www.skiresort.com/en/ski-resort/vars-risoul-la-foret-blanche/webcams/"},
   {n:"Isola 2000",r:"French Alps",lat:44.1872,lon:7.1561,bot:1800,top:2610,cam:"https://www.skiresort.com/en/ski-resort/isola-2000/webcams/"},
+  {n:"Saint-Gervais",r:"French Alps",lat:45.8929,lon:6.7113,bot:804,top:2374,note:"Saint-Gervais sectors of Évasion Mont-Blanc"},
+  {n:"Les Contamines",r:"French Alps",lat:45.8211,lon:6.7275,bot:1150,top:2450,note:"Contamines and Hauteluce"},
+  {n:"Combloux",r:"French Alps",lat:45.8949,lon:6.6448,bot:1120,top:1914,note:"Portes du Mont-Blanc: Combloux, La Giettaz, Cordon"},
+  {n:"Le Grand-Bornand",r:"French Alps",lat:45.9419,lon:6.4271,bot:935,top:2050},
+  {n:"Les Saisies",r:"French Alps",lat:45.7573,lon:6.5394,bot:1182,top:2048,note:"village 1650 m"},
+  {n:"Valloire",r:"French Alps",lat:45.1650,lon:6.4296,bot:1408,top:2525},
+  {n:"Valmeinier",r:"French Alps",lat:45.1757,lon:6.4935,bot:1500,top:2750},
+  {n:"Les Sybelles",r:"French Alps",lat:45.2402,lon:6.2682,bot:1100,top:2620,note:"Le Corbier, La Toussuire, Saint-Sorlin, Saint-Jean-d'Arves, Saint-Colomban"},
+  {n:"Puy-Saint-Vincent",r:"French Alps",lat:44.8280,lon:6.4926,bot:1410,top:2667},
+  {n:"Le Dévoluy",r:"French Alps",lat:44.6765,lon:5.9296,bot:1500,top:2510,note:"SuperDévoluy and La Joue du Loup"},
+  // Italian Alps
+  {n:"Courmayeur",r:"Italian Alps",lat:45.7874,lon:6.9731,bot:1224,top:2755,note:"Checrouit and Val Veny; Skyway Monte Bianco"},
   // French Pyrenees
   {n:"La Pierre Saint-Martin",r:"French Pyrenees",lat:42.9800,lon:-0.7500,bot:1500,top:2200},
   {n:"Gourette",r:"French Pyrenees",lat:42.9580,lon:-0.3330,bot:1350,top:2400,cam:"https://www.skiresort.com/en/ski-resort/gourette-eaux-bonnes/webcams/"},
@@ -1148,6 +1160,12 @@ const PISTEMAP={"Chamonix":"https://www.montblancnaturalresort.com/fr/brochures"
   "Megève":"https://forfait.megeve.com/hiver/plan-des-pistes-temps-reel/",
   "La Clusaz":"https://www.laclusaz.com/ski/plan-des-pistes/",
   "Flaine":"https://www.flaine.com/plan-des-pistes/",
+  "Saint-Gervais":"https://www.saintgervais.com/je-minforme/infos-station/plans-des-pistes/",
+  "Les Contamines":"https://www.lescontamines.com/hiver/skier/domaine-alpin/presentation-et-plan-des-pistes",
+  "Combloux":"https://www.combloux.com/profiter/ski/plan-pistes/",
+  "Valloire":"https://www.valloire.net/profiter-de-valloire/le-ski/sur-les-pistes/plan-des-pistes-valloire/",
+  "Valmeinier":"https://www.valmeinier.com/pratique/plan-pistes/",
+  "Courmayeur":"https://www.courmayeur-montblanc.com/piste-impianti/skirama/",
   "Les Gets":"https://www.lesgets.com/ski/plan-des-pistes-les-gets/",
   "Morzine":"https://www.morzine-avoriaz.com/decouvrir/hiver/plan-des-pistes/",
   "Avoriaz":"https://www.avoriaz.com/decouvrir/plans--guide/plans-du-domaine-skiable/",
@@ -1264,6 +1282,9 @@ const LIVE={"Cauterets":"cauterets","Gourette":"gourette","Grand Tourmalet (La M
   "Grandvalira":"grandvalira","Pal Arinsal":"pal-arinsal","Ordino Arcalís":"ordino-arcalis","Formigal":"formigal","Panticosa":"panticosa",
   "Alto Campoo":"alto-campoo","San Isidro":"san-isidro","Fuentes de Invierno":"fuentes-de-invierno","Valgrande-Pajares":"valgrande-pajares","Leitariegos":"leitariegos","Manzaneda":"manzaneda","Valdezcaray":"valdezcaray","Valdesquí":"valdesqui",
   "Megève":"megeve","La Clusaz":"la-clusaz","Val d'Isère":"val-d-isere","Tignes":"tignes","Les Arcs":"les-arcs","La Plagne":"la-plagne",
+  "Saint-Gervais":"saint-gervais","Les Contamines":"les-contamines","Combloux":"combloux","Le Grand-Bornand":"le-grand-bornand","Les Saisies":"les-saisies",
+  "Valloire":"valloire","Valmeinier":"valmeinier","Les Sybelles":"les-sybelles","Puy-Saint-Vincent":"puy-saint-vincent","Le Dévoluy":"le-devoluy",
+  "Flaine":"flaine","Courmayeur":"courmayeur",
   "Courchevel":"courchevel","Méribel":"meribel","Les Menuires":"les-menuires","Val Thorens":"val-thorens","Montgenèvre":"montgenevre",
   "Gudauri":"gudauri","Bakuriani":"bakuriani","Goderdzi":"goderdzi","Hatsvali (Mestia)":"hatsvali","Tetnuldi":"tetnuldi",
   "Flachau":"flachau","Krvavec":"krvavec","Zermatt":"zermatt","St. Anton am Arlberg":"st-anton","Hakuba (Happo-one)":"hakuba-happo","Niseko":"niseko",
@@ -1286,7 +1307,7 @@ const NOLIVE={"Serre Chevalier":"app","Vars":"app","Les Gets":"app","Morzine":"a
   "La Pinilla":"none","La Covatilla":"none"};
 // The resort's own page with today's lifts and runs, for resorts the app cannot read.
 const NOLIVE_URL={"Chamonix":"https://www.montblancnaturalresort.com/fr/info-live","La Rosière":"https://www.larosiere.ski/fr/ouvertures",
-  "Flaine":"https://www.flaine.com/meteo-ouverture/","Les Gets":"https://www.lesgets.com/fr/live/",
+  "Les Gets":"https://www.lesgets.com/fr/live/",
   "Morzine":"https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/","Avoriaz":"https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/",
   "Sainte-Foy-Tarentaise":"https://www.saintefoy-tarentaise.com/infos-live/ouverture-des-pistes/","Valmorel":"https://www.valmorel.com/pistes-et-remontees-mecaniques/",
   "Alpe d'Huez":"https://skipass.alpedhuez.com/hiver/meteo-et-ouvertures-en-direct/","Les Deux Alpes":"https://www.les2alpes.com/hiver/live/etat-des-pistes-en-live/",

@@ -47,6 +47,9 @@ None of the sources keeps a history: each gives only the state now (N'PY also "S
 | Les Angles, Val Louron, Formiguères, Cambre d'Aze, Porté-Puymorens | Lumiplan snow bulletin, the page the resorts embed (Trio Pyrénées for the last three; Les Angles links the older bulletin page of the same station) | `https://bulletinv3.lumiplan.pro/bulletin.php?station=<les-angles,val-louron,formigueres,le-cambre-daze,porte-puymorens>&lang=fr&isSoir=false` | lifts, runs by sector, each lift's hours (the resort hours are taken from them); no update time (the page's "Mis à jour" is its render time) |
 | Gavarnie-Gèdre | Lumiplan interactive map embedded on `https://www.ski-gavarnie.com/fr/bulletin-ouverture` | `https://public.lumiplay.link/interactive-map/v1/map/name/Gavarnie`, area "Gavarnie-Gèdre" | lifts, runs; no update time |
 | Val d'Isère, Tignes, Les Arcs, La Plagne, Megève, La Clusaz | Lumiplan interactive map, the one the resorts' sites embed | `https://public.lumiplay.link/interactive-map/v1/map/name/<map>`, then `/map/<id>/staticPoiData` and `/map/<id>/dynamicPoiData` (maps: `Val-d-isere-Tignes`, `Paradiski`, `evasion-mont-blanc`, `La-Clusaz-Manigod`) | lifts, runs by sector; no update time |
+| Saint-Gervais, Les Contamines, Combloux, Le Grand-Bornand, Valloire, Valmeinier, Les Sybelles, Puy-Saint-Vincent | Lumiplan interactive map, the one each resort's site embeds (Les Contamines: the Évasion Mont-Blanc map that Saint-Gervais and Megève embed; its own operator page has no embed) | Same endpoints; maps `evasion-mont-blanc` (areas Saint Gervais, Les Contamines), `le-grand-bornand`, `valmeinier-valloire` (area Valloire), `les-sybelles` (all four areas), `Puy-Saint-Vincent`, and by the id the resort embeds: Combloux `8bec5ac4-892a-4efc-8b18-49bd109b50ab` (Portes du Mont-Blanc), Valmeinier `7faeba8c-3285-422a-86b0-0f8d37c81c2e` | lifts, runs by sector; no update time |
+| Les Saisies, Le Dévoluy | Lumiplan snow bulletin, the iframe the resorts' sites embed | `https://bulletinv3.lumiplan.pro/bulletin.php?station={les-saisies,super-devoluy}&lang=fr&isSoir=false` (HTML) | lifts, runs by sector, lift hours; its "Mis à jour" line is the page's render time, so no update time |
+| Flaine, Courmayeur | Lumiplan report, the page the resorts' sites embed (`lumiplay.link/report/<uuid>`) | `https://public.lumiplay.link/bulletin/v1/bulletin/<uuid>?locale=fr_FR` (Flaine `0be0573e-cc49-441e-ad62-63f11ba5a4e6`; Courmayeur `8fc5b81c-4c03-4c9b-8af8-a475e6a990ab`, locale it_IT), the JSON the page itself loads | lifts, runs by sector; no update time |
 | Courchevel, Méribel, Les Menuires, Val Thorens | Les 3 Vallées | `https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees` (read once for all four) | lifts, runs; no update time, no lift types |
 | Montgenèvre | Montgenèvre resort | `https://montgenevre.com/hiver/en-direct/infos-neige` (Montgenèvre sector only) | lifts, runs, update time |
 | Gudauri, Bakuriani, Goderdzi, Hatsvali, Tetnuldi | Mountain Trails Agency (MTA) | `https://mta.ski/en/resorts/{gudauri-kobi,bakuriani,goderdzi,mestia}` | lifts, runs, last verification time |
@@ -83,7 +86,6 @@ None of the sources keeps a history: each gives only the state now (N'PY also "S
 - **No single official source:** Sheregesh; La Pinilla (only a totals widget, last generated in July 2024); La Covatilla (the report is published as images).
 - **Not connected yet:**
   - Chamonix and La Rosière: their pages are hard to parse reliably.
-  - Flaine: the Lumiplan bulletin works only over HTTP.
   - Isola 2000, Valmorel, Sainte-Foy: the pages could not be read from the build sandbox.
 
 ## 4. Avalanche bulletins (read by `tools/avalanche.py`, every 20 minutes)
@@ -94,9 +96,11 @@ The job writes `status/avalanche.json`. Each resort's warning region was found o
 |---|---|---|---|---|
 | 24 French Alps and 12 French Pyrenees resorts | Météo-France | EAWS copy: `https://static.avalanche.report/eaws_bulletins/<date>/<date>-FR.json` | level by elevation, validity time | Météo-France content, credited with a link |
 | Artouste, Gavarnie-Gèdre, Hautacam, Val Louron, Bourg d'Oueil, Le Mourtis, Guzet, Goulier, Monts d'Olmes, Ascou-Pailhères, Mijanès-Donezan, Camurac, Formiguères, Porté-Puymorens, Cambre d'Aze | Météo-France (massifs FR-65 to FR-74) | same `…/<date>-FR.json` | level by elevation, validity time | Météo-France content, credited with a link |
+| Saint-Gervais, Les Contamines, Combloux, Le Grand-Bornand, Les Saisies, Valloire, Valmeinier, Les Sybelles, Puy-Saint-Vincent, Le Dévoluy | Météo-France (massifs FR-02, FR-03, FR-05, FR-09, FR-16, FR-18) | `…/<date>-FR.json` | level by elevation, validity time | Météo-France content, credited with a link |
 | Grandvalira, Ordino Arcalís, Pal Arinsal | Servei Meteorològic d'Andorra | `…/<date>-AD.json` | one level | Credited with a link |
 | Baqueira Beret | Centre de Lauegi d'Aran | `…/<date>-ES-CT-L.json` | level by elevation, problems | Credited with a link |
 | Formigal, Panticosa | Aludes Aragón, Gobierno de Aragón (regions ES-AR-05 Canfranc-Formigal and ES-AR-08 Balneario de Panticosa-Bachimaña) | `…/<date>-ES-AR.json` | level by elevation, problems | Credited with a link |
+| Courmayeur | AINEVA Valle d'Aosta (region IT-23-AO-22 Val Veny, where the Checrouit ski area lies) | `…/<date>-IT-23.json` | level by elevation, problems | Credited with a link |
 | Flachau, Saalbach Hinterglemm (AT-05-14) | Lawinenwarndienst Salzburg | `…/<date>-AT-05.json` | level, problems | Credited with a link |
 | St. Anton am Arlberg, Sölden (AT-07-20), Obergurgl-Hochgurgl (AT-07-21) | Lawinenwarndienst Tirol (Euregio) | `…/<date>-AT-07.json` | level, problems | CC BY 4.0 (ALBINA) |
 | Krvavec | ARSO (Slovenia) | `…/<date>-SI.json` | level by elevation, problems | Credited with a link |

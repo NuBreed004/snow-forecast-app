@@ -5,7 +5,7 @@ Run by .github/workflows/lift-status.yml after the lift status. Standard library
 Sources, all official and keyless:
   - EAWS bulletins as re-published by avalanche.report (CAAML v6), one file per warning service and day:
     Meteo-France (FR), Andorra (AD), Lauegi / Val d'Aran (ES-CT-L), Aludes Aragón (ES-AR), Salzburg (AT-05), Tyrol (AT-07), Vorarlberg (AT-08),
-    Lombardy (IT-25), Trentino (IT-32-TN), ARSO Slovenia (SI)
+    Lombardy (IT-25), Trentino (IT-32-TN), AINEVA Valle d'Aosta (IT-23), ARSO Slovenia (SI)
   - SLF, Switzerland (its own CAAML v6 API)
   - Avalanche Canada (point forecast API)
   - Japan Avalanche Network (its public list page; level and link only: the text is theirs)
@@ -41,6 +41,10 @@ RESORTS = {
     "Les Menuires": ("FR", "FR-10"), "Val Thorens": ("FR", "FR-10"), "Valmorel": ("FR", "FR-10"),
     "Alpe d'Huez": ("FR", "FR-12"), "Les Deux Alpes": ("FR", "FR-15"), "Serre Chevalier": ("FR", "FR-16"),
     "Montgenèvre": ("FR", "FR-13"), "Vars": ("FR", "FR-20"), "Isola 2000": ("FR", "FR-23"),
+    "Saint-Gervais": ("FR", "FR-03"), "Les Contamines": ("FR", "FR-03"), "Combloux": ("FR", "FR-02"), "Le Grand-Bornand": ("FR", "FR-02"),
+    "Les Saisies": ("FR", "FR-05"), "Valloire": ("FR", "FR-09"), "Valmeinier": ("FR", "FR-09"), "Les Sybelles": ("FR", "FR-09"),
+    "Puy-Saint-Vincent": ("FR", "FR-16"), "Le Dévoluy": ("FR", "FR-18"),
+    "Courmayeur": ("IT-23", "IT-23-AO-22"),  # Val Veny: Plan and Col Checrouit, AINEVA Valle d'Aosta
     "La Pierre Saint-Martin": ("FR", "FR-64"), "Gourette": ("FR", "FR-65"), "Cauterets": ("FR", "FR-66"), "Luz Ardiden": ("FR", "FR-66"),
     "Grand Tourmalet (La Mongie)": ("FR", "FR-66"), "Piau-Engaly": ("FR", "FR-66"), "Saint-Lary-Soulan": ("FR", "FR-67"),
     "Peyragudes": ("FR", "FR-67"), "Superbagnères": ("FR", "FR-68"), "Ax 3 Domaines": ("FR", "FR-70"),
