@@ -8,12 +8,6 @@
  },
  "lifts": [
   {
-   "name": "TS Roc Blanc",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
    "name": "TSC Fontcanaleta",
    "sector": "La Molina",
    "status": "CLOSED",
@@ -44,10 +38,10 @@
    "kind": "Chairlift"
   },
   {
-   "name": "CT Debutants",
+   "name": "TS Roc Blanc",
    "sector": "La Molina",
-   "status": "OPEN",
-   "kind": "Magic carpet"
+   "status": "CLOSED",
+   "kind": "Chairlift"
   },
   {
    "name": "CT Comabella",
@@ -63,6 +57,12 @@
   },
   {
    "name": "CT Johan Cruyff",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "CT Debutants",
    "sector": "La Molina",
    "status": "OPEN",
    "kind": "Magic carpet"
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-26T14:47:18+00:00"
+ "checked": "2026-12-26T15:07:37+00:00"
 }

@@ -8,12 +8,6 @@
  },
  "lifts": [
   {
-   "name": "Cinta Marmota",
-   "sector": "Vallter",
-   "status": "CLOSED",
-   "kind": "Magic carpet"
-  },
-  {
    "name": "Cinta L'Isard",
    "sector": "Vallter",
    "status": "OPEN",
@@ -26,16 +20,16 @@
    "kind": "Magic carpet"
   },
   {
+   "name": "Cinta Marmota",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
    "name": "Telecadira J.Pujol Planella",
    "sector": "Vallter",
    "status": "OPEN",
    "kind": "Chairlift"
-  },
-  {
-   "name": "Bac de Barquins II",
-   "sector": "Vallter",
-   "status": "CLOSED",
-   "kind": "Drag lift"
   },
   {
    "name": "Bac de Barquins I",
@@ -57,6 +51,12 @@
   },
   {
    "name": "Xemeneies",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Bac de Barquins II",
    "sector": "Vallter",
    "status": "CLOSED",
    "kind": "Drag lift"
@@ -149,5 +149,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-26T14:47:18+00:00"
+ "checked": "2026-12-26T15:07:37+00:00"
 }
