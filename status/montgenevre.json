@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-26T14:09:00+01:00",
+ "updated": "2026-12-26T14:27:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -288,7 +288,7 @@
    "name": "Pharo rouge",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Sources",
@@ -318,7 +318,7 @@
    "name": "Marmottes",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Envers",
@@ -435,5 +435,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-26T13:07:19+00:00"
+ "checked": "2026-12-26T13:27:17+00:00"
 }
