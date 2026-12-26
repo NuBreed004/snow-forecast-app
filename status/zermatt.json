@@ -2,14 +2,14 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-26T16:55:00+01:00",
+ "updated": "2026-12-26T17:05:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Zermatt - Furi (Matterhorn-Express)",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Furi - Schwarzsee",
@@ -225,12 +225,6 @@
  "tz": "Europe/Zurich",
  "runs": [
   {
-   "name": "50 Blatten",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "51 Weisse Perle",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
@@ -274,6 +268,12 @@
   },
   {
    "name": "85.2 Matterhorn Glacier Paradise",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "50 Blatten",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
    "status": "CLOSED"
@@ -825,5 +825,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-26T15:56:56+00:00"
+ "checked": "2026-12-26T16:07:19+00:00"
 }

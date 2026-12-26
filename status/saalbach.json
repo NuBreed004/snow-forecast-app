@@ -2,7 +2,7 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-26T17:01:00+01:00",
+ "updated": "2026-12-26T17:11:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -72,12 +72,6 @@
    "status": "OPEN"
   },
   {
-   "name": "A2 Schattberg X-press II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "E2 Reckmoos Nord II",
    "sector": null,
    "kind": "Gondola",
@@ -109,6 +103,12 @@
   },
   {
    "name": "H2 Kohlmaisbahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "A2 Schattberg X-press II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -168,13 +168,13 @@
    "status": "OPEN"
   },
   {
-   "name": "E6 TirolS II",
+   "name": "A6 Schattberg Sprinter",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "A6 Schattberg Sprinter",
+   "name": "E6 TirolS II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -240,12 +240,6 @@
    "status": "OPEN"
   },
   {
-   "name": "I4 Polten 8er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "H4 Panorama 6er",
    "sector": null,
    "kind": "Chairlift",
@@ -258,7 +252,7 @@
    "status": "OPEN"
   },
   {
-   "name": "B5 Zehner 6er",
+   "name": "I4 Polten 8er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -283,6 +277,12 @@
   },
   {
    "name": "A5 Limberg 8er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B5 Zehner 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -384,13 +384,13 @@
    "status": "OPEN"
   },
   {
-   "name": "A11 Wieshoflift",
+   "name": "L11 Übungslift Kraller",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
   },
   {
-   "name": "L11 Übungslift Kraller",
+   "name": "A11 Wieshoflift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-26T15:56:56+00:00"
+ "checked": "2026-12-26T16:07:19+00:00"
 }
