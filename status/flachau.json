@@ -126,6 +126,18 @@
    "kind": "Cable car"
   },
   {
+   "name": "Rote 8er Gondel 1",
+   "sector": "Wagrain",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Rote 8er Gondel 2",
+   "sector": "Wagrain",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
    "name": "Sonntagskogelbahn 2",
    "sector": "Wagrain",
    "status": "OPEN",
@@ -202,18 +214,6 @@
    "sector": "Wagrain",
    "status": "OPEN",
    "kind": "Lift"
-  },
-  {
-   "name": "Rote 8er Gondel 1",
-   "sector": "Wagrain",
-   "status": "CLOSED",
-   "kind": "Gondola"
-  },
-  {
-   "name": "Rote 8er Gondel 2",
-   "sector": "Wagrain",
-   "status": "CLOSED",
-   "kind": "Gondola"
   },
   {
    "name": "14 Topliner - Mulde",
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-26T09:47:19+00:00"
+ "checked": "2026-12-26T10:07:17+00:00"
 }

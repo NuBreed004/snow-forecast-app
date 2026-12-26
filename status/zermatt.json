@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-26T10:45:00+01:00",
+ "updated": "2026-12-26T11:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -219,7 +219,7 @@
    "name": "Gran Sometta",
    "sector": "Valtournenche",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Zurich",
@@ -687,6 +687,30 @@
    "status": "OPEN"
   },
   {
+   "name": "36 Gran Sometta 1",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "37 Gran Sometta 3",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "38 Gran Sometta 2",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "39 Gaspard",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "46 Bontadini 2",
    "sector": "Breuil-Cervinia",
    "level": "red",
@@ -697,30 +721,6 @@
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "OPEN"
-  },
-  {
-   "name": "36 Gran Sometta 1",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "37 Gran Sometta 3",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "38 Gran Sometta 2",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "39 Gaspard",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
   },
   {
    "name": "7a Ventina Alto",
@@ -789,6 +789,24 @@
    "status": "OPEN"
   },
   {
+   "name": "10 Du Col",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Gran Sometta",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "12 Gran Lago",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "14 Tunnel",
    "sector": "Valtournenche",
    "level": "blue",
@@ -805,25 +823,7 @@
    "sector": "Valtournenche",
    "level": "red",
    "status": "OPEN"
-  },
-  {
-   "name": "10 Du Col",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "11 Gran Sometta",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "12 Gran Lago",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-26T09:47:19+00:00"
+ "checked": "2026-12-26T10:07:17+00:00"
 }
