@@ -52,6 +52,16 @@ None of the sources keeps a history: each gives only the state now (N'PY also "S
 | St. Anton am Arlberg | Ski Arlberg | `https://www.skiarlberg.at/de/live-info/table/{lifts,slopes}?regionId=164` | lifts, runs; no update time |
 | Krvavec | RTC Krvavec | `https://www.rtc-krvavec.si/krvavec-data.json` (the data of its live page) | lifts, runs, update time |
 | Zermatt | Zermatt Bergbahnen (Matterhorn Paradise) | `https://www.matterhornparadise.ch/en/facility-tab?tab=<id>` for 5 areas | lifts, runs, update time |
+| Verbier (4 Vallées) | Téléverbier | `https://www.verbier4vallees.ch/en/useful-information/live-information-winter` (server-rendered) | lifts, runs by area (Verbier, La Tzoumaz, Bruson, 4 Vallées), update time |
+| Saas-Fee | Saastal Bergbahnen | `https://www.saas-fee.ch/de/offene-anlagen/saas-fee` | lifts, runs; no update time, no run colours |
+| Davos Klosters | Davos Klosters (davos.ch) | `https://www.davos.ch/entdecken/berge-in-davos-klosters/wintersportbericht/anlagen-und-pistenbericht` | lifts by ski area; no runs, no update time |
+| St. Moritz (Corviglia) | Engadin St. Moritz Mountains | `https://www.mountains.ch/de/anlagen` (the iNFOSNOW data the page carries, area 41 Corviglia) | lifts, runs; no update time |
+| Lech Zürs | Ski Arlberg | `https://www.skiarlberg.at/de/live-info/table/{lifts,slopes}?regionId=4` | lifts, runs; no update time |
+| Saalbach Hinterglemm | Skicircus Saalbach Hinterglemm Leogang Fieberbrunn | `https://www.saalbach.com/de/live-info/lifte-und-pisten` | lifts, runs (by number and colour), update time |
+| Sölden, Obergurgl-Hochgurgl | Ötztal Tourismus | `https://www.soelden.com/de/live-infos/status?card=lifts`, `https://www.gurgl.com/de/live-infos/status?card=lifts` (data embedded in the page) | lifts, runs by area; no update time |
+| Livigno | Skipass Livigno | `https://www.skipasslivigno.com/it/impianti-e-piste/` | lifts only |
+| Bormio | Bormio Ski | `https://www.bormioski.eu/info-impianti-e-piste/` | lifts, runs (Bormio, San Colombano); no update time |
+| Madonna di Campiglio | Funivie Madonna di Campiglio | `https://www.ski.it/it/live/impianti-aperti` | lifts by area (Campiglio, Pinzolo, Folgarida Marilleva) |
 | Hakuba (Happo-one) | Happo-one, through the gelandemap.com map its lift page embeds, fed by yukiyama | `https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=lift&lang=en&skiareaId=229` (page: `https://www.happo-one.jp/en/gelande/lift-report/`) | lifts only |
 | Niseko | Niseko United (Yukiyama) | `https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=lift&skiareaId=<390,379,394,393>` | lifts only, 4 areas |
 
@@ -76,10 +86,13 @@ The job writes `status/avalanche.json`. Each resort's warning region was found o
 | Grandvalira, Ordino Arcalís, Pal Arinsal | Servei Meteorològic d'Andorra | `…/<date>-AD.json` | one level | Credited with a link |
 | Baqueira Beret | Centre de Lauegi d'Aran | `…/<date>-ES-CT-L.json` | level by elevation, problems | Credited with a link |
 | Formigal, Panticosa | Aludes Aragón, Gobierno de Aragón (regions ES-AR-05 Canfranc-Formigal and ES-AR-08 Balneario de Panticosa-Bachimaña) | `…/<date>-ES-AR.json` | level by elevation, problems | Credited with a link |
-| Flachau | Lawinenwarndienst Salzburg | `…/<date>-AT-05.json` | level, problems | Credited with a link |
-| St. Anton am Arlberg | Lawinenwarndienst Tirol (Euregio) | `…/<date>-AT-07.json` | level, problems | CC BY 4.0 (ALBINA) |
+| Flachau, Saalbach Hinterglemm (AT-05-14) | Lawinenwarndienst Salzburg | `…/<date>-AT-05.json` | level, problems | Credited with a link |
+| St. Anton am Arlberg, Sölden (AT-07-20), Obergurgl-Hochgurgl (AT-07-21) | Lawinenwarndienst Tirol (Euregio) | `…/<date>-AT-07.json` | level, problems | CC BY 4.0 (ALBINA) |
 | Krvavec | ARSO (Slovenia) | `…/<date>-SI.json` | level by elevation, problems | Credited with a link |
-| Zermatt | SLF (Switzerland) | `https://aws.slf.ch/api/bulletin/caaml/en/json` | level, problems | CC BY 4.0 |
+| Zermatt, Verbier, Saas-Fee, Davos Klosters, St. Moritz | SLF (Switzerland; regions CH-4222, CH-4115, CH-4223, CH-5123, CH-7114) | `https://aws.slf.ch/api/bulletin/caaml/en/json` | level, problems | CC BY 4.0 |
+| Lech Zürs | Lawinenwarndienst Vorarlberg (region AT-08-03-01) | `…/<date>-AT-08.json` | level, problems | Credited with a link |
+| Livigno, Bormio | AINEVA / Regione Lombardia (region IT-25-SO-03) | `…/<date>-IT-25.json` | level, problems | Credited with a link |
+| Madonna di Campiglio | Meteotrentino (region IT-32-TN-04) | `…/<date>-IT-32-TN.json` | level, problems | CC BY 4.0 (ALBINA) |
 | Whistler Blackcomb | Avalanche Canada | `https://api.avalanche.ca/forecasts/en/products/point?lat=50.06&long=-122.95` | level by terrain band, problems | Credited with a link |
 | Niseko, Hakuba | Japan Avalanche Network | `https://data.nadare.jp/avalanche_informations?area_id=<6,2>` (list page) | current level by terrain band | All rights reserved: the app takes only the level and links to the bulletin, no text |
 
