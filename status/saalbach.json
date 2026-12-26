@@ -2,27 +2,9 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-26T11:52:00+01:00",
+ "updated": "2026-12-26T12:13:00+01:00",
  "station": null,
  "lifts": [
-  {
-   "name": "D1b Reiterkogel II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "H1 Kohlmaisbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "B1 12er KOGEL I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
   {
    "name": "A1 Schattberg X-press I",
    "sector": null,
@@ -36,13 +18,13 @@
    "status": "OPEN"
   },
   {
-   "name": "L1 Asitzbahn I",
+   "name": "C1 Hochalmbahn",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "C1 Hochalmbahn",
+   "name": "L1 Asitzbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -72,7 +54,19 @@
    "status": "OPEN"
   },
   {
-   "name": "I2 Schönleitenbahn II",
+   "name": "D1b Reiterkogel II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "H1 Kohlmaisbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "B1 12er KOGEL I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -84,13 +78,13 @@
    "status": "OPEN"
   },
   {
-   "name": "H2 Kohlmaisbahn II",
+   "name": "B2 12er KOGEL II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "B2 12er KOGEL II",
+   "name": "H2 Kohlmaisbahn II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -114,7 +108,7 @@
    "status": "OPEN"
   },
   {
-   "name": "L3 Steinbergbahn I",
+   "name": "I2 Schönleitenbahn II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -138,7 +132,7 @@
    "status": "OPEN"
   },
   {
-   "name": "B4 12er NORD",
+   "name": "L3 Steinbergbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -157,6 +151,12 @@
   },
   {
    "name": "E4 Reckmoos Süd",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "B4 12er NORD",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -204,12 +204,6 @@
    "status": "OPEN"
   },
   {
-   "name": "G3 Wetterkreuz 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "C3 Hochalm 6er",
    "sector": null,
    "kind": "Chairlift",
@@ -240,7 +234,7 @@
    "status": "OPEN"
   },
   {
-   "name": "F4 Lärchfilzen 4er",
+   "name": "G3 Wetterkreuz 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -258,7 +252,7 @@
    "status": "OPEN"
   },
   {
-   "name": "D5 Sunliner 4er",
+   "name": "F4 Lärchfilzen 4er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -283,6 +277,12 @@
   },
   {
    "name": "H5 Magic 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D5 Sunliner 4er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -336,12 +336,6 @@
    "status": "OPEN"
   },
   {
-   "name": "I6 Übungslift Viehhofen",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "H6 Übungslift Kreuzkapelle",
    "sector": null,
    "kind": "Drag lift",
@@ -349,6 +343,12 @@
   },
   {
    "name": "F6 Zillstattlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "I6 Übungslift Viehhofen",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-26T10:47:25+00:00"
+ "checked": "2026-12-26T11:07:33+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-26T11:45:00+01:00",
+ "updated": "2026-12-26T12:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -369,6 +369,12 @@
    "status": "OPEN"
   },
   {
+   "name": "2 Ried",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "2a Riedweg",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
@@ -433,12 +439,6 @@
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "OPEN"
-  },
-  {
-   "name": "2 Ried",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "UNKNOWN"
   },
   {
    "name": "26 Grünsee",
@@ -825,5 +825,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-26T10:47:25+00:00"
+ "checked": "2026-12-26T11:07:33+00:00"
 }

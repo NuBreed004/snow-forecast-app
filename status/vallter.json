@@ -32,18 +32,6 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Bac de Barquins II",
-   "sector": "Vallter",
-   "status": "CLOSED",
-   "kind": "Drag lift"
-  },
-  {
-   "name": "Bac de Barquins I",
-   "sector": "Vallter",
-   "status": "CLOSED",
-   "kind": "Drag lift"
-  },
-  {
    "name": "Morens II",
    "sector": "Vallter",
    "status": "OPEN",
@@ -57,6 +45,18 @@
   },
   {
    "name": "Xemeneies",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Bac de Barquins II",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Bac de Barquins I",
    "sector": "Vallter",
    "status": "CLOSED",
    "kind": "Drag lift"
@@ -149,5 +149,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-26T10:47:25+00:00"
+ "checked": "2026-12-26T11:07:33+00:00"
 }

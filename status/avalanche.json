@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T10:54:15+00:00",
+ "checked": "2026-12-26T11:15:28+00:00",
  "resorts": {
   "Chamonix": {
    "level": 2,
@@ -1668,80 +1668,116 @@
    "kind": "forecast",
    "region": "ES-AR-03"
   },
-  "Zermatt": {
-   "level": 2,
+  "Flachau": {
+   "level": 4,
    "ratings": [
     {
-     "level": 2,
+     "level": 3,
      "above": null,
+     "below": 1800,
+     "period": "all_day"
+    },
+    {
+     "level": 4,
+     "above": 1800,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [
     {
-     "type": "persistent_weak_layers",
-     "above": 2200,
+     "type": "new_snow",
+     "above": 1800,
      "below": null,
      "aspects": [
-      "N",
-      "NE",
+      "W",
+      "SW",
+      "NW",
       "E",
       "SE",
+      "NE",
       "S",
-      "SW",
-      "W",
-      "NW"
+      "N"
      ]
     },
     {
-     "type": "wind_slab",
-     "above": 2200,
+     "type": "persistent_weak_layers",
+     "above": 1800,
      "below": null,
      "aspects": [
-      "N",
+      "W",
+      "NW",
+      "E",
       "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "wet_snow",
+     "above": null,
+     "below": 1800,
+     "aspects": [
+      "W",
+      "SW",
+      "NW",
       "E",
       "SE",
+      "NE",
       "S",
-      "SW",
-      "W",
-      "NW"
+      "N"
      ]
     }
    ],
-   "published": "2026-12-26T07:00:00Z",
-   "from": "2026-12-26T07:00:00Z",
-   "until": "2026-12-26T16:00:00Z",
-   "provider": "SLF",
-   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T16:00:00+00:00",
+   "until": "2026-12-26T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
    "kind": "forecast",
-   "region": "CH-4222"
+   "region": "AT-05-08"
   },
-  "Verbier (4 Vallées)": {
-   "level": 2,
+  "St. Anton am Arlberg": {
+   "level": 4,
    "ratings": [
     {
-     "level": 2,
+     "level": 3,
      "above": null,
+     "below": 2000,
+     "period": "all_day"
+    },
+    {
+     "level": 4,
+     "above": 2000,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [
     {
-     "type": "wind_slab",
+     "type": "new_snow",
      "above": 2000,
      "below": null,
      "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
       "W",
-      "NW"
+      "E",
+      "S",
+      "NW",
+      "SW",
+      "SE",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "W",
+      "E",
+      "NW",
+      "NE",
+      "N"
      ]
     },
     {
@@ -1749,101 +1785,105 @@
      "above": null,
      "below": 2400,
      "aspects": [
-      "N",
-      "NE",
+      "W",
       "E",
-      "SE",
       "S",
       "SW",
+      "SE"
+     ]
+    }
+   ],
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T16:00:00+00:00",
+   "until": "2026-12-26T16:00:00+00:00",
+   "provider": "LWD Tirol",
+   "link": "https://avalanche.report/bulletin/latest",
+   "kind": "forecast",
+   "region": "AT-07-07"
+  },
+  "Krvavec": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": 2000,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": 2000,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "E",
+      "SW",
+      "N",
+      "NE",
       "W",
-      "NW"
+      "S",
+      "NW",
+      "SE"
      ]
     },
     {
-     "type": "wet_snow",
+     "type": "persistent_weak_layers",
      "above": null,
-     "below": 2400,
+     "below": null,
      "aspects": [
       "N",
       "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
       "NW"
      ]
     }
    ],
-   "published": "2026-12-26T07:00:00Z",
-   "from": "2026-12-26T07:00:00Z",
-   "until": "2026-12-26T16:00:00Z",
-   "provider": "SLF",
-   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T16:00:00+00:00",
+   "until": "2026-12-26T16:00:00+00:00",
+   "provider": "ARSO METEO",
+   "link": "https://meteo.arso.gov.si/met/en/weather/bulletin/mountain/avalanche/bulletin/",
    "kind": "forecast",
-   "region": "CH-4115"
+   "region": "SI-3"
   },
-  "Saas-Fee": {
-   "level": 2,
+  "Lech Zürs": {
+   "level": 3,
    "ratings": [
     {
      "level": 2,
      "above": null,
-     "below": null,
+     "below": 1800,
      "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
     },
-    {
-     "type": "wind_slab",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-26T07:00:00Z",
-   "from": "2026-12-26T07:00:00Z",
-   "until": "2026-12-26T16:00:00Z",
-   "provider": "SLF",
-   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-   "kind": "forecast",
-   "region": "CH-4223"
-  },
-  "Davos Klosters": {
-   "level": 3,
-   "ratings": [
     {
      "level": 3,
-     "above": null,
+     "above": 1800,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [
+    {
+     "type": "wind_slab",
+     "above": 1800,
+     "below": null,
+     "aspects": [
+      "N",
+      "SW",
+      "SE",
+      "NE",
+      "NW",
+      "E",
+      "S",
+      "W"
+     ]
+    },
     {
      "type": "persistent_weak_layers",
      "above": 2000,
@@ -1851,117 +1891,34 @@
      "aspects": [
       "N",
       "NE",
+      "NW",
       "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "wind_slab",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
+      "W"
      ]
     },
     {
      "type": "gliding_snow",
      "above": null,
-     "below": 2400,
+     "below": null,
      "aspects": [
       "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
       "SW",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "wet_snow",
-     "above": null,
-     "below": 2400,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
       "SE",
+      "NE",
+      "NW",
+      "E",
       "S",
-      "SW",
-      "W",
-      "NW"
+      "W"
      ]
     }
    ],
-   "published": "2026-12-26T07:00:00Z",
-   "from": "2026-12-26T07:00:00Z",
-   "until": "2026-12-26T16:00:00Z",
-   "provider": "SLF",
-   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T16:00:00+00:00",
+   "until": "2026-12-26T16:00:00+00:00",
+   "provider": "LWD Vorarlberg",
+   "link": "https://warnung.vorarlberg.at/vtgdb/dist/index.html#//lwd_lagebericht_en.html",
    "kind": "forecast",
-   "region": "CH-5123"
-  },
-  "St. Moritz (Corviglia)": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 3,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "wind_slab",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-26T07:00:00Z",
-   "from": "2026-12-26T07:00:00Z",
-   "until": "2026-12-26T16:00:00Z",
-   "provider": "SLF",
-   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-   "kind": "forecast",
-   "region": "CH-7114"
+   "region": "AT-08-03-01"
   },
   "Saalbach Hinterglemm": {
    "level": 4,
@@ -2030,6 +1987,71 @@
    "link": "https://lawine.salzburg.at/en",
    "kind": "forecast",
    "region": "AT-05-14"
+  },
+  "Sölden": {
+   "level": 4,
+   "ratings": [
+    {
+     "level": 3,
+     "above": null,
+     "below": 2000,
+     "period": "all_day"
+    },
+    {
+     "level": 4,
+     "above": 2000,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "new_snow",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "W",
+      "E",
+      "S",
+      "NW",
+      "SW",
+      "SE",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "W",
+      "E",
+      "NW",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "gliding_snow",
+     "above": null,
+     "below": 2400,
+     "aspects": [
+      "W",
+      "E",
+      "S",
+      "SW",
+      "SE"
+     ]
+    }
+   ],
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T16:00:00+00:00",
+   "until": "2026-12-26T16:00:00+00:00",
+   "provider": "LWD Tirol",
+   "link": "https://avalanche.report/bulletin/latest",
+   "kind": "forecast",
+   "region": "AT-07-20"
   },
   "Obergurgl-Hochgurgl": {
    "level": 4,
@@ -2411,151 +2433,62 @@
    "kind": "forecast",
    "region": "ES-CT-L-01"
   },
-  "Flachau": {
-   "level": 4,
-   "ratings": [
-    {
-     "level": 3,
-     "above": null,
-     "below": 1800,
-     "period": "all_day"
-    },
-    {
-     "level": 4,
-     "above": 1800,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "new_snow",
-     "above": 1800,
-     "below": null,
-     "aspects": [
-      "W",
-      "SW",
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "S",
-      "N"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 1800,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "wet_snow",
-     "above": null,
-     "below": 1800,
-     "aspects": [
-      "W",
-      "SW",
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "S",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-25T16:00:00+00:00",
-   "from": "2026-12-25T16:00:00+00:00",
-   "until": "2026-12-26T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-08"
-  },
-  "St. Anton am Arlberg": {
-   "level": 4,
-   "ratings": [
-    {
-     "level": 3,
-     "above": null,
-     "below": 2000,
-     "period": "all_day"
-    },
-    {
-     "level": 4,
-     "above": 2000,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "new_snow",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "W",
-      "E",
-      "S",
-      "NW",
-      "SW",
-      "SE",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "W",
-      "E",
-      "NW",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "gliding_snow",
-     "above": null,
-     "below": 2400,
-     "aspects": [
-      "W",
-      "E",
-      "S",
-      "SW",
-      "SE"
-     ]
-    }
-   ],
-   "published": "2026-12-25T16:00:00+00:00",
-   "from": "2026-12-25T16:00:00+00:00",
-   "until": "2026-12-26T16:00:00+00:00",
-   "provider": "LWD Tirol",
-   "link": "https://avalanche.report/bulletin/latest",
-   "kind": "forecast",
-   "region": "AT-07-07"
-  },
-  "Krvavec": {
+  "Zermatt": {
    "level": 2,
    "ratings": [
     {
-     "level": 1,
+     "level": 2,
      "above": null,
-     "below": 2000,
+     "below": null,
      "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
     },
     {
+     "type": "wind_slab",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-26T07:00:00Z",
+   "from": "2026-12-26T07:00:00Z",
+   "until": "2026-12-26T16:00:00Z",
+   "provider": "SLF",
+   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
+   "kind": "forecast",
+   "region": "CH-4222"
+  },
+  "Verbier (4 Vallées)": {
+   "level": 2,
+   "ratings": [
+    {
      "level": 2,
-     "above": 2000,
+     "above": null,
      "below": null,
      "period": "all_day"
     }
@@ -2566,34 +2499,234 @@
      "above": 2000,
      "below": null,
      "aspects": [
-      "E",
-      "SW",
       "N",
       "NE",
-      "W",
+      "E",
+      "SE",
       "S",
-      "NW",
-      "SE"
+      "SW",
+      "W",
+      "NW"
      ]
     },
     {
-     "type": "persistent_weak_layers",
+     "type": "gliding_snow",
      "above": null,
-     "below": null,
+     "below": 2400,
      "aspects": [
       "N",
       "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "wet_snow",
+     "above": null,
+     "below": 2400,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
       "NW"
      ]
     }
    ],
-   "published": "2026-12-25T16:00:00+00:00",
-   "from": "2026-12-25T16:00:00+00:00",
-   "until": "2026-12-26T16:00:00+00:00",
-   "provider": "ARSO METEO",
-   "link": "https://meteo.arso.gov.si/met/en/weather/bulletin/mountain/avalanche/bulletin/",
+   "published": "2026-12-26T07:00:00Z",
+   "from": "2026-12-26T07:00:00Z",
+   "until": "2026-12-26T16:00:00Z",
+   "provider": "SLF",
+   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
-   "region": "SI-3"
+   "region": "CH-4115"
+  },
+  "Saas-Fee": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "wind_slab",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-26T07:00:00Z",
+   "from": "2026-12-26T07:00:00Z",
+   "until": "2026-12-26T16:00:00Z",
+   "provider": "SLF",
+   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
+   "kind": "forecast",
+   "region": "CH-4223"
+  },
+  "Davos Klosters": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 3,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "wind_slab",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "gliding_snow",
+     "above": null,
+     "below": 2400,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "wet_snow",
+     "above": null,
+     "below": 2400,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-26T07:00:00Z",
+   "from": "2026-12-26T07:00:00Z",
+   "until": "2026-12-26T16:00:00Z",
+   "provider": "SLF",
+   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
+   "kind": "forecast",
+   "region": "CH-5123"
+  },
+  "St. Moritz (Corviglia)": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 3,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "wind_slab",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-26T07:00:00Z",
+   "from": "2026-12-26T07:00:00Z",
+   "until": "2026-12-26T16:00:00Z",
+   "provider": "SLF",
+   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
+   "kind": "forecast",
+   "region": "CH-7114"
   }
  }
 }
