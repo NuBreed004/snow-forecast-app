@@ -2,7 +2,7 @@
  "resort": "Formigal",
  "operator": "Aramón",
  "source": "https://www.aramon.com/formigal-panticosa/partes/parteNieve",
- "updated": "2026-12-26T13:58:00+01:00",
+ "updated": "2026-12-26T15:32:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -62,7 +62,7 @@
   {
    "name": "Pico Royo",
    "sector": "Izas - Sarrios",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -407,7 +407,7 @@
   {
    "name": "La Canal",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -747,5 +747,6 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-26T13:07:19+00:00"
+ "plan_for": "2026-12-27",
+ "checked": "2026-12-26T14:47:18+00:00"
 }

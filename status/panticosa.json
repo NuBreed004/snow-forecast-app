@@ -2,7 +2,7 @@
  "resort": "Panticosa",
  "operator": "Aramón",
  "source": "https://www.aramon.com/formigal-panticosa/partes/parteNieve",
- "updated": "2026-12-26T13:58:00+01:00",
+ "updated": "2026-12-26T15:32:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -191,7 +191,7 @@
   {
    "name": "Valle de Tena",
    "sector": "Sabocos",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -375,5 +375,6 @@
    "level": "route"
   }
  ],
- "checked": "2026-12-26T13:07:19+00:00"
+ "plan_for": "2026-12-27",
+ "checked": "2026-12-26T14:47:18+00:00"
 }

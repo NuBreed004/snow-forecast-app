@@ -8,6 +8,18 @@
  },
  "lifts": [
   {
+   "name": "TS Roc Blanc",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSC Fontcanaleta",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
    "name": "TSC Pista Llarga",
    "sector": "La Molina",
    "status": "OPEN",
@@ -32,16 +44,16 @@
    "kind": "Chairlift"
   },
   {
-   "name": "TS Roc Blanc",
+   "name": "CT Debutants",
    "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Chairlift"
+   "status": "OPEN",
+   "kind": "Magic carpet"
   },
   {
-   "name": "TSC Fontcanaleta",
+   "name": "CT Comabella",
    "sector": "La Molina",
    "status": "CLOSED",
-   "kind": "Chairlift"
+   "kind": "Magic carpet"
   },
   {
    "name": "CT Pista Llarga - Jardí de Neu",
@@ -53,18 +65,6 @@
    "name": "CT Johan Cruyff",
    "sector": "La Molina",
    "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
-   "name": "CT Debutants",
-   "sector": "La Molina",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
-   "name": "CT Comabella",
-   "sector": "La Molina",
-   "status": "CLOSED",
    "kind": "Magic carpet"
   },
   {
@@ -80,6 +80,12 @@
    "kind": "Detachable chairlift"
   },
   {
+   "name": "TQ. Set Fonts",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
    "name": "TQ Pedró",
    "sector": "La Molina",
    "status": "CLOSED",
@@ -87,12 +93,6 @@
   },
   {
    "name": "TQ Sant Jordi",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Drag lift"
-  },
-  {
-   "name": "TQ. Set Fonts",
    "sector": "La Molina",
    "status": "CLOSED",
    "kind": "Drag lift"
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-26T14:27:20+00:00"
+ "checked": "2026-12-26T14:47:18+00:00"
 }
