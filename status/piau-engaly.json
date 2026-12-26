@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-26T13:35:00+01:00",
+ "updated": "2026-12-26T14:05:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -135,7 +135,7 @@
    "name": "Combe du Piau",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Combe Engaly",
@@ -177,7 +177,7 @@
    "name": "Liaison Cantoural",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ludette",
@@ -207,25 +207,25 @@
    "name": "Crêtes",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Arnica",
    "sector": "Pistes",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Auroise",
    "sector": "Pistes",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Coume Longue",
    "sector": "Pistes",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Kamikaze",
@@ -237,7 +237,7 @@
    "name": "Lucifer",
    "sector": "Pistes",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Parc",
@@ -285,7 +285,7 @@
    "name": "Piau",
    "sector": "Pistes",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Samba",
@@ -312,5 +312,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-26T13:47:18+00:00"
+ "checked": "2026-12-26T14:07:21+00:00"
 }
