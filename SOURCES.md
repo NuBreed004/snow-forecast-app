@@ -54,13 +54,20 @@ None of the sources keeps a history: each gives only the state now (N'PY also "S
 | Zermatt | Zermatt Bergbahnen (Matterhorn Paradise) | `https://www.matterhornparadise.ch/en/facility-tab?tab=<id>` for 5 areas | lifts, runs, update time |
 | Hakuba (Happo-one) | Happo-one, through the gelandemap.com map its lift page embeds, fed by yukiyama | `https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=lift&lang=en&skiareaId=229` (page: `https://www.happo-one.jp/en/gelande/lift-report/`) | lifts only |
 | Niseko | Niseko United (Yukiyama) | `https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=lift&skiareaId=<390,379,394,393>` | lifts only, 4 areas |
+| San Isidro, Leitariegos | Diputación de León (one template for both) | `https://www.nieveleonsanisidro.com/pistas_remontes/{cebolledo,requejines,riopinos,salencias}/`, `https://www.nieveleonleitariegos.com/pistas_remontes/sector/`, and each resort's `/informacion_general/estadoEstacion.html` | lifts, runs by sector, update time, resort open/closed |
+| Alto Campoo | Cantur (Gobierno de Cantabria) | the newest report post, found through the site's own list `https://altocampoo.com/wp-json/wp/v2/partes?per_page=1` | lifts, runs, update time, resort open/closed |
+| Valgrande-Pajares | Principado de Asturias | `https://www.valgrande-pajares.com/parte-de-nieve-meteo/` | lifts, runs by zone, update time, resort open/closed; from the afternoon the plan for the next day ("PREVISIÓN"), labelled as such |
+| Fuentes de Invierno | Principado de Asturias | `https://www.fuentesdeinvierno.com/es/2326/parte-meteorologico.html` | lifts, runs by sector, update time; the plan for the next day when the page says so |
+| Valdezcaray | Valdezcaray | `https://www.valdezcaray.es/parte-de-nieve/` | lifts, runs (no difficulty), report date (a time only sometimes), resort open/closed; "Previsión" = plan for that day |
+| Valdesquí | Valdesquí | `https://valdesqui.es/valdesqui-hoy/` | lifts, runs, update time, resort open/closed; the "open" icon is inferred, not yet seen on a running day |
+| Manzaneda | Estación de Montaña Manzaneda | `https://www.manzaneda.com/parte-de-nieve-webcams` | lifts, runs, resort open/closed from the headline; no update time |
 
 **No lift status, and why.** The app shows the reason and a link to the resort's own page, from `NOLIVE` and `NOLIVE_URL` in `index.html`.
 
 - **Live widget that needs its own credentials (Digisnow):** Serre Chevalier, Vars, Les Gets, Morzine, Avoriaz, Superbagnères.
 - **robots.txt forbids it:** Alpe d'Huez and Les Deux Alpes (ATEN Altitude), Baqueira Beret, Sierra Nevada.
 - **Anti-bot protection:** Rosa Khutor, Whistler Blackcomb.
-- **No single official source:** Sheregesh.
+- **No single official source:** Sheregesh; La Pinilla (only a totals widget, last generated in July 2024); La Covatilla (the report is published as images).
 - **Not connected yet:**
   - Chamonix and La Rosière: their pages are hard to parse reliably.
   - Flaine: the Lumiplan bulletin works only over HTTP.
@@ -85,7 +92,7 @@ The job writes `status/avalanche.json`. Each resort's warning region was found o
 
 The avalanche.report files are fetched for today and tomorrow, and the bulletin valid now is kept.
 
-**No official bulletin:** Gudauri, Bakuriani, Goderdzi, Hatsvali, Tetnuldi (Georgia's NEA issues only text warnings), Rosa Khutor, Sheregesh, Sierra Nevada. Météo-France's own API (DPBRA) needs a free key and is not used.
+**No official bulletin:** Gudauri, Bakuriani, Goderdzi, Hatsvali, Tetnuldi (Georgia's NEA issues only text warnings), Rosa Khutor, Sheregesh, Sierra Nevada, and the Spanish mountains outside the Pyrenees (AEMET publishes no EAWS bulletin on avalanche.report this season: no `ES` file for 23–26 Dec 2026). Météo-France's own API (DPBRA) needs a free key and is not used.
 
 ## 5. Webcams (players embedded in the browser)
 
@@ -102,6 +109,7 @@ Cameras play in their operators' own embeddable players, taken from each resort'
 | YouTube live | 3 |
 | feratel webtv | 16 |
 | foto-webcam.eu | 2 |
+| rtsp.me (Valgrande-Pajares, Manzaneda) | 9 |
 
 Resorts without embedded cameras open a webcam page on skiresort.com (OnTheSnow for Bakuriani) or a web search. These are links only.
 
