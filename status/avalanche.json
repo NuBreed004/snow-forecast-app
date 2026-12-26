@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T15:54:32+00:00",
+ "checked": "2026-12-26T16:03:13+00:00",
  "resorts": {
   "Chamonix": {
    "level": 2,
@@ -2521,7 +2521,6 @@
       "NE",
       "E",
       "SE",
-      "S",
       "SW",
       "W",
       "NW"
@@ -2536,16 +2535,15 @@
       "NE",
       "E",
       "SE",
-      "S",
       "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2026-12-26T07:00:00Z",
-   "from": "2026-12-26T07:00:00Z",
-   "until": "2026-12-26T16:00:00Z",
+   "published": "2026-12-26T16:00:00Z",
+   "from": "2026-12-26T16:00:00Z",
+   "until": "2026-12-27T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -2591,26 +2589,11 @@
       "W",
       "NW"
      ]
-    },
-    {
-     "type": "wet_snow",
-     "above": null,
-     "below": 2400,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
     }
    ],
-   "published": "2026-12-26T07:00:00Z",
-   "from": "2026-12-26T07:00:00Z",
-   "until": "2026-12-26T16:00:00Z",
+   "published": "2026-12-26T16:00:00Z",
+   "from": "2026-12-26T16:00:00Z",
+   "until": "2026-12-27T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -2636,7 +2619,6 @@
       "NE",
       "E",
       "SE",
-      "S",
       "SW",
       "W",
       "NW"
@@ -2651,26 +2633,25 @@
       "NE",
       "E",
       "SE",
-      "S",
       "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2026-12-26T07:00:00Z",
-   "from": "2026-12-26T07:00:00Z",
-   "until": "2026-12-26T16:00:00Z",
+   "published": "2026-12-26T16:00:00Z",
+   "from": "2026-12-26T16:00:00Z",
+   "until": "2026-12-27T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
    "region": "CH-4223"
   },
   "Davos Klosters": {
-   "level": 3,
+   "level": 2,
    "ratings": [
     {
-     "level": 3,
+     "level": 2,
      "above": null,
      "below": null,
      "period": "all_day"
@@ -2678,7 +2659,7 @@
    ],
    "problems": [
     {
-     "type": "persistent_weak_layers",
+     "type": "wind_slab",
      "above": 2000,
      "below": null,
      "aspects": [
@@ -2693,7 +2674,7 @@
      ]
     },
     {
-     "type": "wind_slab",
+     "type": "persistent_weak_layers",
      "above": 2000,
      "below": null,
      "aspects": [
@@ -2721,26 +2702,11 @@
       "W",
       "NW"
      ]
-    },
-    {
-     "type": "wet_snow",
-     "above": null,
-     "below": 2400,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
     }
    ],
-   "published": "2026-12-26T07:00:00Z",
-   "from": "2026-12-26T07:00:00Z",
-   "until": "2026-12-26T16:00:00Z",
+   "published": "2026-12-26T16:00:00Z",
+   "from": "2026-12-26T16:00:00Z",
+   "until": "2026-12-27T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -2758,39 +2724,37 @@
    ],
    "problems": [
     {
-     "type": "persistent_weak_layers",
-     "above": 2000,
+     "type": "wind_slab",
+     "above": 2400,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
-      "S",
       "SW",
       "W",
       "NW"
      ]
     },
     {
-     "type": "wind_slab",
-     "above": 2000,
+     "type": "persistent_weak_layers",
+     "above": 2400,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
-      "S",
       "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2026-12-26T07:00:00Z",
-   "from": "2026-12-26T07:00:00Z",
-   "until": "2026-12-26T16:00:00Z",
+   "published": "2026-12-26T16:00:00Z",
+   "from": "2026-12-26T16:00:00Z",
+   "until": "2026-12-27T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",

@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-26T15:40:00+01:00",
+ "updated": "2026-12-26T15:50:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -24,7 +24,7 @@
    "name": "Engaly",
    "sector": "Remontees Mecaniques",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Pic de Piau",
@@ -99,7 +99,7 @@
    "name": "3 Ruisseaux",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Badet",
@@ -159,13 +159,13 @@
    "name": "Grande Bleue Haut",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Grives",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Laquette",
@@ -183,7 +183,7 @@
    "name": "Ludette",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Lys",
@@ -201,7 +201,7 @@
    "name": "Tours",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Crêtes",
@@ -249,7 +249,7 @@
    "name": "Ramondia",
    "sector": "Pistes",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Rhodos",
@@ -279,7 +279,7 @@
    "name": "Perdreaux",
    "sector": "Pistes",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Piau",
@@ -312,5 +312,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-26T15:47:34+00:00"
+ "checked": "2026-12-26T15:56:56+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-26T16:48:00+01:00",
+ "updated": "2026-12-26T16:58:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -144,7 +144,7 @@
    "name": "Le Lac",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "La Durance",
@@ -156,7 +156,7 @@
    "name": "Obelisque",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "La Crete",
@@ -168,19 +168,19 @@
    "name": "Suffin",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sagnes",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Bois",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Place des Neiges",
@@ -216,13 +216,13 @@
    "name": "Poussins",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Pre Chare",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Pharo bleue",
@@ -246,7 +246,7 @@
    "name": "Chenaillet",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Citadelle",
@@ -276,7 +276,7 @@
    "name": "Reservoir",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Querelay",
@@ -294,7 +294,7 @@
    "name": "Sources",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Doire",
@@ -324,7 +324,7 @@
    "name": "Envers",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Chamois",
@@ -435,5 +435,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-26T15:47:34+00:00"
+ "checked": "2026-12-26T15:56:56+00:00"
 }

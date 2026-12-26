@@ -50,7 +50,7 @@
   {
    "name": "44-TSF Ourson",
    "sector": "Le Corbier",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -254,7 +254,7 @@
   {
    "name": "60-TSD Plan du Moulin Express",
    "sector": "Saint Sorlin d'Arves",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -941,7 +941,7 @@
   {
    "name": "Claforay",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -953,7 +953,7 @@
   {
    "name": "Pierre Aigue",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -1061,7 +1061,7 @@
   {
    "name": "Edelweiss",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1181,7 +1181,7 @@
   {
    "name": "Liaison Coin",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -1217,7 +1217,7 @@
   {
    "name": "Col de Bellard",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -1245,5 +1245,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-26T15:47:34+00:00"
+ "checked": "2026-12-26T15:56:56+00:00"
 }
