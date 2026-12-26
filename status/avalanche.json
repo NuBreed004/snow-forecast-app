@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T16:13:35+00:00",
+ "checked": "2026-12-26T16:33:39+00:00",
  "resorts": {
   "Chamonix": {
    "level": 2,
@@ -2674,6 +2674,74 @@
    "kind": "forecast",
    "region": "CH-7114"
   },
+  "Lech Zürs": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": 2000,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": 2000,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "N",
+      "SW",
+      "SE",
+      "NE",
+      "NW",
+      "E",
+      "S",
+      "W"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "NW",
+      "E",
+      "W"
+     ]
+    },
+    {
+     "type": "gliding_snow",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "N",
+      "SW",
+      "SE",
+      "NE",
+      "NW",
+      "E",
+      "S",
+      "W"
+     ]
+    }
+   ],
+   "published": "2026-12-26T16:00:00+00:00",
+   "from": "2026-12-26T16:00:00+00:00",
+   "until": "2026-12-27T16:00:00+00:00",
+   "provider": "LWD Vorarlberg",
+   "link": "https://warnung.vorarlberg.at/vtgdb/dist/index.html#//lwd_lagebericht_en.html",
+   "kind": "forecast",
+   "region": "AT-08-03-01"
+  },
   "Saalbach Hinterglemm": {
    "level": 3,
    "ratings": [
@@ -2967,74 +3035,6 @@
    "link": "https://lauegi.report/en",
    "kind": "forecast",
    "region": "ES-CT-L-01"
-  },
-  "Lech Zürs": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": 1800,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": 1800,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 1800,
-     "below": null,
-     "aspects": [
-      "N",
-      "SW",
-      "SE",
-      "NE",
-      "NW",
-      "E",
-      "S",
-      "W"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "NW",
-      "E",
-      "W"
-     ]
-    },
-    {
-     "type": "gliding_snow",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "N",
-      "SW",
-      "SE",
-      "NE",
-      "NW",
-      "E",
-      "S",
-      "W"
-     ]
-    }
-   ],
-   "published": "2026-12-25T16:00:00+00:00",
-   "from": "2026-12-25T16:00:00+00:00",
-   "until": "2026-12-26T16:00:00+00:00",
-   "provider": "LWD Vorarlberg",
-   "link": "https://warnung.vorarlberg.at/vtgdb/dist/index.html#//lwd_lagebericht_en.html",
-   "kind": "forecast",
-   "region": "AT-08-03-01"
   },
   "Livigno": {
    "level": 3,
