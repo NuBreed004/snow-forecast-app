@@ -37,6 +37,11 @@ def npy(slug, name):
     return {"resort": name, "provider": "npy", "operator": "N'PY", "url": f"https://www.n-py.com/fr/{slug}/infos-neige"}
 
 
+def fgc(station, name, slug):
+    return {"resort": name, "provider": "fgc", "operator": "FGC", "url": f"https://pirineu365.cat/{slug}/en-directe/infoneu/", "tz": "Europe/Madrid",
+            "api": f"https://api.pirineu365.cat/api/v1/web/stations/{station}/report?days_offset=0&format=json&language=ca"}
+
+
 # id -> source. index.html's LIVE table maps the app's resort names to these ids.
 SOURCES = {
     "cauterets": npy("cauterets", "Cauterets"),
@@ -83,6 +88,20 @@ SOURCES = {
                  "sectors": ["Sextas-Tres Hombres", "Izas - Sarrios", "Anayet", "Portalet"]},
     "panticosa": {"resort": "Panticosa", "provider": "aramon", "operator": "Aramón", "url": "https://www.aramon.com/formigal-panticosa/partes/parteNieve", "tz": "Europe/Madrid",
                   "sectors": ["Sabocos", "Petrosos"]},
+    # Spanish Pyrenees and Spanish mountains (lane spain-east). Each Aramón page is one resort.
+    "cerler": {"resort": "Cerler", "provider": "aramon", "operator": "Aramón", "url": "https://www.aramon.com/cerler/partes/parteNieve", "tz": "Europe/Madrid"},
+    "javalambre": {"resort": "Javalambre", "provider": "aramon", "operator": "Aramón", "url": "https://www.aramon.com/javalambre/partes/parteNieve", "tz": "Europe/Madrid"},
+    "valdelinares": {"resort": "Valdelinares", "provider": "aramon", "operator": "Aramón", "url": "https://www.aramon.com/valdelinares/partes/parteNieve", "tz": "Europe/Madrid"},
+    "candanchu": {"resort": "Candanchú", "provider": "candanchu", "operator": "Candanchú", "url": "https://candanchu.com/es/parte-de-nieve", "tz": "Europe/Madrid"},
+    # FGC's resorts: the JSON their own infoneu pages on pirineu365.cat load (station ids from the site's station list)
+    "la-molina": fgc(15, "La Molina", "lamolina"),
+    "vall-de-nuria": fgc(16, "Vall de Núria", "valldenuria"),
+    "vallter": fgc(17, "Vallter", "vallter"),
+    "espot": fgc(18, "Espot", "espotesqui"),
+    "port-aine": fgc(19, "Port Ainé", "portaine"),
+    "boi-taull": fgc(20, "Boí Taüll", "boitaull"),
+    "masella": {"resort": "Masella", "provider": "masella", "operator": "Masella", "url": "https://www.masella.com/ca/infoneu", "tz": "Europe/Madrid",
+                "lifts_url": "https://www.masella.com/ca/paginas/remuntadors"},
     "ordino-arcalis": {"resort": "Ordino Arcalís", "provider": "nevasa", "operator": "Ordino Arcalís", "url": "https://www.ordinoarcalis.com/ca/estacio/estat-de-pistes", "tz": "Europe/Andorra", "sectors": ["Ordino Arcalís"]},
 }
 
@@ -551,10 +570,88 @@ def p_aramon(src):
     return lifts, runs, updated, None
 
 
+FGC_KIND = {"telecadira cinta d'embarcament": "Chairlift", "boarding_chair_lift": "Chairlift", "telecadira": "Chairlift", "chairlift": "Chairlift",
+            "disengageable_chairlift": "Detachable chairlift", "telecadira desembragable": "Detachable chairlift",
+            "teleesquí": "Drag lift", "drag_lift": "Drag lift", "ski_lift": "Drag lift",
+            "telecabina": "Gondola", "gondola_lift": "Gondola", "telefèric": "Cable car",
+            "cinta transportadora": "Magic carpet", "carpet_lift": "Magic carpet"}
+FGC_LEVEL = {"verda": "green", "blava": "blue", "vermella": "red", "negra": "black"}
+
+
+def p_fgc(src):
+    """FGC's resorts (La Molina, Vall de Núria, Vallter, Espot, Port Ainé, Boí Taüll): one JSON per resort, no sectors."""
+    d = json.loads(fetch(src["api"], headers={"Accept": "application/json"}))["data"]
+    status = lambda x: {"open": "OPEN", "closed": "CLOSED"}.get(x.get("open_status"), "OPEN" if x.get("is_open") else "CLOSED")
+    lifts = [{"name": clean(x["name"]), "sector": src["resort"], "status": status(x),
+              "kind": FGC_KIND.get((x.get("type") or "").strip().lower()) or kind_of(x["name"])} for x in (d.get("skilifts") or {}).get("items", [])]
+    runs = [{"name": clean(x["name"]), "sector": src["resort"], "status": status(x), "level": FGC_LEVEL.get((x.get("type") or "").strip().lower())}
+            for x in (d.get("skislopes") or {}).get("items", [])]
+    t = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{4}) (\d{1,2}):(\d{2})", (d.get("updated") or "").strip())
+    updated = local_iso(t.group(3), t.group(2), t.group(1), t.group(4), t.group(5), src["tz"]) if t else None
+    # The resort's own open/closed flag; anything else ("pending") is left unsaid.
+    station = {"open": d["open_status"] == "open"} if d.get("open_status") in ("open", "closed") else None
+    return lifts, runs, updated, station
+
+
+CD_KIND = {"telesilla": "Chairlift", "telesquí": "Drag lift", "telesqui": "Drag lift", "cinta": "Magic carpet"}
+CD_LEVEL = {"verde": "green", "azul": "blue", "roja": "red", "negra": "black"}
+
+
+def p_candanchu(src):
+    """Candanchú's own JSON, the one its snow report page is drawn from (/data/estado.json; /api/ is robots-disallowed)."""
+    d = json.loads(fetch("https://candanchu.com/data/estado.json", headers={"Accept": "application/json"}))
+    lifts = [{"name": clean(r[1]), "sector": clean(r[4]), "status": "OPEN" if r[3] else "CLOSED",
+              "kind": CD_KIND.get(str(r[2]).strip().lower()) or kind_of(r[1])} for r in d.get("remontes", [])]
+    runs = [{"name": clean(p[1]), "sector": clean(s["nombre"]), "status": "OPEN" if p[3] else "CLOSED", "level": CD_LEVEL.get(str(p[2]).lower())}
+            for s in d.get("sectores", []) for p in s.get("pistas", [])]
+    # The report's own date and time: when the resort issues none for a day, the app flags this one as old.
+    f, e = re.fullmatch(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", d.get("fecha_parte") or ""), re.fullmatch(r"(\d{1,2}):(\d{2})", d.get("emitido") or "")
+    updated = local_iso(f.group(3), f.group(2), f.group(1), e.group(1) if e else 8, e.group(2) if e else 0, src["tz"]) if f else None
+    est = (d.get("estacion") or "").strip().lower()
+    station = {"open": est == "abierta"} if est else None
+    plan = d.get("tipo_parte") or {}
+    pf = re.fullmatch(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", plan.get("fecha") or "")
+    if plan.get("prevision") and pf:
+        src["_plan_for"] = dt.date(int(pf.group(3)), int(pf.group(2)), int(pf.group(1))).isoformat()
+    return lifts, runs, updated, station
+
+
+MS_KIND = {"ct": "Magic carpet", "tsc": "Chairlift", "ts": "Chairlift", "tq": "Drag lift", "tsd": "Detachable chairlift", "tcd": "Rope tow"}
+
+
+def p_masella(src):
+    """Masella's infoneu lists only the lifts running now; the full list comes from its lifts page.
+    It lists only the open runs too, so runs are left out. The page gives a date but no time."""
+    page, full = fetch(src["url"]), fetch(src["lifts_url"])
+    norm = lambda t: re.sub(r"\s+", " ", html.unescape(t)).strip().lower()
+    m = re.search(r"(\d+) remuntadors? en funcionament</p>(.*?)</div>", page, re.S)
+    if not m:
+        raise ValueError("no lift block")
+    text = re.sub(r"<[^>]+>", "\n", re.sub(r"<!--.*?-->", "", m.group(2), flags=re.S))
+    running = [norm(x) for x in re.split(r"[,\n]", text) if norm(x)]
+    if len(running) != int(m.group(1)):
+        raise ValueError(f"{m.group(1)} lifts said to run, {len(running)} names found")
+    table = full[full.find("Tipus | Places"):]
+    rows = re.findall(r"<td[^>]*>\s*([^<]+?)\s*</td>\s*<td[^>]*>\s*([A-Z]{2,3})\s*\|\s*\d+\s*</td>", table)
+    lifts = [{"name": clean(n), "sector": None, "kind": MS_KIND.get(k.lower()) or kind_of(n), "status": "CLOSED"} for n, k in rows]
+    names = [norm(x["name"]) for x in lifts]
+    for r in running:
+        # "TGV Masella" on the infoneu is "TGV" on the lifts page: an exact name first, else the longest prefix.
+        i = names.index(r) if r in names else max((j for j, n in enumerate(names) if r.startswith(n + " ")), key=lambda j: len(names[j]), default=None)
+        if i is None:
+            lifts.append({"name": clean(r.title()), "sector": None, "kind": "Lift", "status": "OPEN"})
+            print(f"masella: {r!r} is not on the lifts page", file=sys.stderr)
+        else:
+            lifts[i]["status"] = "OPEN"
+    h = re.search(r"HORARI DE REMUNTADORS:\s*(?:</strong>)?\s*DE (\d{1,2})[:.](\d{2}) A (\d{1,2})[:.](\d{2})", page)
+    station = {"open": bool(running), "hours": f"{int(h.group(1)):02d}:{h.group(2)}–{int(h.group(3)):02d}:{h.group(4)}"} if h else None
+    return lifts, NONE, None, station
+
+
 PROVIDERS = {"npy": p_npy, "mta": p_mta, "snowspace": p_snowspace, "arlberg": p_arlberg, "krvavec": p_krvavec,
              "zermatt": p_zermatt, "yukiyama": p_yukiyama, "lumiplay": p_lumiplay, "3v": p_3v,
              "montgenevre": p_montgenevre, "altiservice": p_altiservice, "nevasa": p_nevasa,
-             "aramon": p_aramon}
+             "aramon": p_aramon, "fgc": p_fgc, "candanchu": p_candanchu, "masella": p_masella}
 
 
 def in_hours(src, now):
