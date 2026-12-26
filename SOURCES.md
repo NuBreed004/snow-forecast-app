@@ -44,6 +44,8 @@ None of the sources keeps a history: each gives only the state now (N'PY also "S
 | Saint-Lary, Font-Romeu Pyrénées 2000 | Altiservice | `https://www.altiservice.com/{saint-lary,font-romeu-pyrenees-2000}/info-pistes` | lifts, runs by sector, update time |
 | Grandvalira, Pal Arinsal, Ordino Arcalís | Grandvalira Resorts | `https://www.grandvalira.com/ca/estacio/estat-de-pistes`, `https://www.palarinsal.com/ca/estacio/comunicat-neu`, `https://www.ordinoarcalis.com/ca/estacio/estat-de-pistes` | lifts, runs by sector, update time |
 | Formigal, Panticosa | Aramón | `https://www.aramon.com/formigal-panticosa/partes/parteNieve`, one report for both (read once): Formigal's four sectors, and Sabocos and Petrosos for Panticosa | lifts, runs by sector, issue time; in the afternoon the page becomes the opening plan for the next day, which the app labels as such |
+| Les Angles, Val Louron, Formiguères, Cambre d'Aze, Porté-Puymorens | Lumiplan snow bulletin, the page the resorts embed (Trio Pyrénées for the last three; Les Angles links the older bulletin page of the same station) | `https://bulletinv3.lumiplan.pro/bulletin.php?station=<les-angles,val-louron,formigueres,le-cambre-daze,porte-puymorens>&lang=fr&isSoir=false` | lifts, runs by sector, each lift's hours (the resort hours are taken from them); no update time (the page's "Mis à jour" is its render time) |
+| Gavarnie-Gèdre | Lumiplan interactive map embedded on `https://www.ski-gavarnie.com/fr/bulletin-ouverture` | `https://public.lumiplay.link/interactive-map/v1/map/name/Gavarnie`, area "Gavarnie-Gèdre" | lifts, runs; no update time |
 | Val d'Isère, Tignes, Les Arcs, La Plagne, Megève, La Clusaz | Lumiplan interactive map, the one the resorts' sites embed | `https://public.lumiplay.link/interactive-map/v1/map/name/<map>`, then `/map/<id>/staticPoiData` and `/map/<id>/dynamicPoiData` (maps: `Val-d-isere-Tignes`, `Paradiski`, `evasion-mont-blanc`, `La-Clusaz-Manigod`) | lifts, runs by sector; no update time |
 | Courchevel, Méribel, Les Menuires, Val Thorens | Les 3 Vallées | `https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees` (read once for all four) | lifts, runs; no update time, no lift types |
 | Montgenèvre | Montgenèvre resort | `https://montgenevre.com/hiver/en-direct/infos-neige` (Montgenèvre sector only) | lifts, runs, update time |
@@ -58,13 +60,14 @@ None of the sources keeps a history: each gives only the state now (N'PY also "S
 **No lift status, and why.** The app shows the reason and a link to the resort's own page, from `NOLIVE` and `NOLIVE_URL` in `index.html`.
 
 - **Live widget that needs its own credentials (Digisnow):** Serre Chevalier, Vars, Les Gets, Morzine, Avoriaz, Superbagnères.
-- **robots.txt forbids it:** Alpe d'Huez and Les Deux Alpes (ATEN Altitude), Baqueira Beret, Sierra Nevada.
+- **robots.txt forbids it:** Alpe d'Huez and Les Deux Alpes (ATEN Altitude), Baqueira Beret, Sierra Nevada; Ax 3 Domaines, Le Mourtis, Bourg d'Oueil, Guzet, Monts d'Olmes (their Digisnow widgets, `*.digisnow.app`: `Disallow: /`).
+- **Only open/closed and counts, no lift list:** Ascou-Pailhères, Mijanès-Donezan, Goulier (the Ariège tourist board's snow report), Hautacam, Artouste, Camurac.
 - **Anti-bot protection:** Rosa Khutor, Whistler Blackcomb.
 - **No single official source:** Sheregesh.
 - **Not connected yet:**
   - Chamonix and La Rosière: their pages are hard to parse reliably.
   - Flaine: the Lumiplan bulletin works only over HTTP.
-  - Isola 2000, Valmorel, Sainte-Foy, Ax 3 Domaines, Les Angles: the pages could not be read from the build sandbox.
+  - Isola 2000, Valmorel, Sainte-Foy: the pages could not be read from the build sandbox.
 
 ## 4. Avalanche bulletins (read by `tools/avalanche.py`, every 20 minutes)
 
@@ -73,6 +76,7 @@ The job writes `status/avalanche.json`. Each resort's warning region was found o
 | Resorts | Warning service | What the job reads | Gives | Terms |
 |---|---|---|---|---|
 | 24 French Alps and 12 French Pyrenees resorts | Météo-France | EAWS copy: `https://static.avalanche.report/eaws_bulletins/<date>/<date>-FR.json` | level by elevation, validity time | Météo-France content, credited with a link |
+| Artouste, Gavarnie-Gèdre, Hautacam, Val Louron, Bourg d'Oueil, Le Mourtis, Guzet, Goulier, Monts d'Olmes, Ascou-Pailhères, Mijanès-Donezan, Camurac, Formiguères, Porté-Puymorens, Cambre d'Aze | Météo-France (massifs FR-65 to FR-74) | same `…/<date>-FR.json` | level by elevation, validity time | Météo-France content, credited with a link |
 | Grandvalira, Ordino Arcalís, Pal Arinsal | Servei Meteorològic d'Andorra | `…/<date>-AD.json` | one level | Credited with a link |
 | Baqueira Beret | Centre de Lauegi d'Aran | `…/<date>-ES-CT-L.json` | level by elevation, problems | Credited with a link |
 | Formigal, Panticosa | Aludes Aragón, Gobierno de Aragón (regions ES-AR-05 Canfranc-Formigal and ES-AR-08 Balneario de Panticosa-Bachimaña) | `…/<date>-ES-AR.json` | level by elevation, problems | Credited with a link |
@@ -117,6 +121,7 @@ Examples:
 
 Resorts without an official map link:
 - Ax 3 Domaines: its site could not be checked.
+- Ascou-Pailhères, Goulier: no map found on their sites.
 - Sheregesh: no single operator.
 
 For these, the panel falls back to the resort's piste map on skiresort.com, labelled as such, or shows no link.
