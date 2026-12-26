@@ -44,6 +44,10 @@ RESORTS = {
     "Grand Tourmalet (La Mongie)": ("FR", "FR-66"), "Piau-Engaly": ("FR", "FR-66"), "Saint-Lary-Soulan": ("FR", "FR-67"),
     "Peyragudes": ("FR", "FR-67"), "Superbagnères": ("FR", "FR-68"), "Ax 3 Domaines": ("FR", "FR-70"),
     "Les Angles": ("FR", "FR-73"), "Font-Romeu Pyrénées 2000": ("FR", "FR-73"),
+    "Artouste": ("FR", "FR-65"), "Gavarnie-Gèdre": ("FR", "FR-66"), "Hautacam": ("FR", "FR-66"), "Val Louron": ("FR", "FR-67"),
+    "Bourg d'Oueil": ("FR", "FR-68"), "Le Mourtis": ("FR", "FR-69"), "Guzet": ("FR", "FR-69"), "Goulier": ("FR", "FR-70"),
+    "Monts d'Olmes": ("FR", "FR-72"), "Ascou-Pailhères": ("FR", "FR-72"), "Mijanès-Donezan": ("FR", "FR-72"), "Camurac": ("FR", "FR-72"),
+    "Formiguères": ("FR", "FR-73"), "Porté-Puymorens": ("FR", "FR-73"), "Cambre d'Aze": ("FR", "FR-74"),
     "Grandvalira": ("AD", "AD-01"), "Ordino Arcalís": ("AD", "AD-01"), "Pal Arinsal": ("AD", "AD-02"),
     "Baqueira Beret": ("ES-CT-L", "ES-CT-L-01"),
     "Formigal": ("ES-AR", "ES-AR-05"),  # Canfranc-Formigal, Aludes Aragón

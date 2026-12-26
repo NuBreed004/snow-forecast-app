@@ -76,6 +76,20 @@ SOURCES = {
     "montgenevre": {"resort": "Montgenèvre", "provider": "montgenevre", "operator": "Montgenèvre", "url": "https://montgenevre.com/hiver/en-direct/infos-neige", "sector": "MONTGENEVRE", "tz": "Europe/Paris"},
     "saint-lary": {"resort": "Saint-Lary", "provider": "altiservice", "operator": "Altiservice", "url": "https://www.altiservice.com/saint-lary/info-pistes", "tz": "Europe/Paris"},
     "font-romeu": {"resort": "Font-Romeu Pyrénées 2000", "provider": "altiservice", "operator": "Altiservice", "url": "https://www.altiservice.com/font-romeu-pyrenees-2000/info-pistes", "tz": "Europe/Paris"},
+    # French Pyrenees: Lumiplan's snow bulletin, as the resorts' own sites embed it (Trio Pyrénées runs the last three)
+    "les-angles": {"resort": "Les Angles", "provider": "lumiplan_bulletin", "operator": "Les Angles (Lumiplan)", "station": "les-angles", "tz": "Europe/Paris",
+                   "url": "https://bulletin.lumiplan.pro/bulletin.php?station=les-angles&region=pyrenees&pays=france&lang=fr"},
+    "val-louron": {"resort": "Val Louron", "provider": "lumiplan_bulletin", "operator": "Val Louron (Lumiplan)", "station": "val-louron", "tz": "Europe/Paris",
+                   "url": "https://www.station-vallouron.fr/"},
+    "formigueres": {"resort": "Formiguères", "provider": "lumiplan_bulletin", "operator": "Trio Pyrénées (Lumiplan)", "station": "formigueres", "tz": "Europe/Paris",
+                    "url": "https://www.trio-pyrenees.com/formigueres/infos-live/"},
+    "cambre-d-aze": {"resort": "Cambre d'Aze", "provider": "lumiplan_bulletin", "operator": "Trio Pyrénées (Lumiplan)", "station": "le-cambre-daze", "tz": "Europe/Paris",
+                     "url": "https://www.trio-pyrenees.com/cambre-aze/infos-live/"},
+    "porte-puymorens": {"resort": "Porté-Puymorens", "provider": "lumiplan_bulletin", "operator": "Trio Pyrénées (Lumiplan)", "station": "porte-puymorens", "tz": "Europe/Paris",
+                        "url": "https://www.trio-pyrenees.com/porte-puymorens/infos-live/"},
+    # The resort's bulletin page embeds this Lumiplan interactive map (and the bulletin, with the same lifts)
+    "gavarnie": {"resort": "Gavarnie-Gèdre", "provider": "lumiplay", "operator": "Gavarnie-Gèdre (Lumiplan)", "url": "https://www.ski-gavarnie.com/fr/bulletin-ouverture",
+                 "map": "Gavarnie", "area": "Gavarnie-Gèdre", "tz": "Europe/Paris"},
     "grandvalira": {"resort": "Grandvalira", "provider": "nevasa", "operator": "Grandvalira", "url": "https://www.grandvalira.com/ca/estacio/estat-de-pistes", "tz": "Europe/Andorra"},
     "pal-arinsal": {"resort": "Pal Arinsal", "provider": "nevasa", "operator": "Pal Arinsal", "url": "https://www.palarinsal.com/ca/estacio/comunicat-neu", "tz": "Europe/Andorra", "sectors": ["Pal", "Arinsal"]},
     "formigal": {"resort": "Formigal", "provider": "aramon", "operator": "Aramón", "url": "https://www.aramon.com/formigal-panticosa/partes/parteNieve", "tz": "Europe/Madrid",
@@ -407,6 +421,57 @@ def p_lumiplay(src):
             item["level"] = {"GREEN": "green", "BLUE": "blue", "RED": "red", "BLACK": "black"}.get(d.get("trailLevel"))
             runs.append(item)
     return lifts, runs, None, None
+
+
+LB_KIND = {**LP_KIND, "COMBINED_CHAIR_GONDOLA_LIFT": "Gondola", "CHAIR_GONDOLA": "Gondola", "CABLE_CAR": "Cable car"}
+LB_STATUS = {"opened": "OPEN", "closed": "CLOSED", "delayed": "DELAYED", "on_hold": "HOLD", "scheduled": "IN_PREVISION",
+             "out_period": "OUT_OF_PERIOD"}
+LB_LEVEL = {"GREEN": "green", "BLUE": "blue", "RED": "red", "BLACK": "black"}
+
+
+def p_lumiplan_bulletin(src):
+    """Lumiplan's snow bulletin (bulletinv3.lumiplan.pro), the HTML page resorts embed in an iframe.
+    Cards per sector, each with "Remontées Mécaniques" and "Pistes et activités" lists; every item has a
+    type icon (image/type/CHAIRLIFT.svg, DOWNHILL_SKIING_RED.svg...), its hours and a state icon
+    (image/etats/lp_runway_trail_<state>.svg). Its "Mis à jour" line is the page's render time: no update time."""
+    url = src.get("bulletin") or f"https://bulletinv3.lumiplan.pro/bulletin.php?station={src['station']}&lang=fr&isSoir=false"
+    page = fetch(url)
+    lifts, runs, spans = [], [], []
+    for card in page.split('<div class="meteo_card">')[1:]:
+        head = re.search(r'bloc_title_text">(.*?)</h2>', card, re.S)
+        sector = clean(head.group(1)) if head else None
+        if src.get("sectors") and sector not in src["sectors"]:
+            continue
+        for block in card.split('<div class="POI_title">')[1:]:
+            title = clean(re.search(r'class="title">(.*?)</div>', block, re.S).group(1)) if 'class="title">' in block else ""
+            if not (title.startswith("Remontées") or title.startswith("Pistes")):
+                continue
+            for item in block.split('<div class="POI_info">')[1:]:
+                typ = re.search(r'image/type/([A-Z_]+)\.svg" class="img_type"', item)
+                name = re.search(r'<span class="nom">(.*?)</span>', item, re.S)
+                st = re.search(r'lp_runway_trail_([a-z_]+)\.svg', item)
+                if not (typ and name and st):
+                    continue
+                entry = {"name": clean(name.group(1)), "sector": sector, "status": LB_STATUS.get(st.group(1), "UNKNOWN")}
+                typ = typ.group(1)
+                if title.startswith("Remontées"):
+                    entry["kind"] = LB_KIND.get(typ) or kind_of(entry["name"])
+                    lifts.append(entry)
+                    hours = re.search(r'<div class="heure">(.*?)</div>', item, re.S)
+                    if hours and entry["status"] != "OUT_OF_PERIOD":
+                        spans += re.findall(r"(\d{1,2}):(\d{2})\s*-\s*(\d{1,2}):(\d{2})", clean(hours.group(1)))
+                elif typ.startswith("DOWNHILL_SKIING"):
+                    entry["level"] = LB_LEVEL.get(typ.rsplit("_", 1)[-1])
+                    runs.append(entry)
+    station = None
+    if lifts:
+        # No resort-level state on the page: in season while any lift is not out of period; hours from the lifts'.
+        station = {"open": any(x["status"] != "OUT_OF_PERIOD" for x in lifts), "hours": None}
+        if spans:
+            lo = min(int(a) * 60 + int(b) for a, b, _, _ in spans)
+            hi = max(int(c) * 60 + int(d) for _, _, c, d in spans)
+            station["hours"] = f"{lo // 60:02d}:{lo % 60:02d}–{hi // 60:02d}:{hi % 60:02d}"
+    return lifts, runs, None, station
 
 
 def p_3v(src):
@@ -808,7 +873,7 @@ def p_manzaneda(src):
 PROVIDERS = {"npy": p_npy, "mta": p_mta, "snowspace": p_snowspace, "arlberg": p_arlberg, "krvavec": p_krvavec,
              "zermatt": p_zermatt, "yukiyama": p_yukiyama, "lumiplay": p_lumiplay, "3v": p_3v,
              "montgenevre": p_montgenevre, "altiservice": p_altiservice, "nevasa": p_nevasa,
-             "aramon": p_aramon}
+             "aramon": p_aramon, "lumiplan_bulletin": p_lumiplan_bulletin}
 # Spanish mountains
 PROVIDERS.update({"dipuleon": p_dipuleon, "altocampoo": p_altocampoo, "valdesqui": p_valdesqui, "valgrande": p_valgrande,
                   "fuentes": p_fuentes, "valdezcaray": p_valdezcaray, "manzaneda": p_manzaneda})
