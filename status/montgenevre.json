@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-26T16:27:00+01:00",
+ "updated": "2026-12-26T16:48:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -15,7 +15,7 @@
    "name": "TSF4 Brousset",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TSD4 Gondrans",
@@ -27,19 +27,19 @@
    "name": "TSF4 Prarial",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TSF4 Montquitaine",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TK Durance",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TK Querelay",
@@ -57,7 +57,7 @@
    "name": "TSF4 Tremplin",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TSF4 Observatoire",
@@ -75,25 +75,25 @@
    "name": "TK Alpet",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tmx Serre Thibaud",
    "sector": "Montgenèvre",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TK Alp",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TC10 Rocher de l Aigle",
    "sector": "Montgenèvre",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TK Clot",
@@ -105,13 +105,13 @@
    "name": "TSF4 Col Boeuf",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TK Obelisque",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tp la Butte",
@@ -123,13 +123,13 @@
    "name": "Tmx Chalmettes",
    "sector": "Montgenèvre",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TC10 Chalvet",
    "sector": "Montgenèvre",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TC10 Fourneous",
@@ -150,7 +150,7 @@
    "name": "La Durance",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Obelisque",
@@ -162,7 +162,7 @@
    "name": "La Crete",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Suffin",
@@ -186,7 +186,7 @@
    "name": "Place des Neiges",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Les Melezes",
@@ -204,7 +204,7 @@
    "name": "Sentier",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ch. du Rocher Rouge",
@@ -228,7 +228,7 @@
    "name": "Pharo bleue",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Traversee",
@@ -240,7 +240,7 @@
    "name": "Vallon",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Chenaillet",
@@ -270,7 +270,7 @@
    "name": "Alpet",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Reservoir",
@@ -282,7 +282,7 @@
    "name": "Querelay",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Pharo rouge",
@@ -306,7 +306,7 @@
    "name": "Jauffret",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Chauvet rouge (réservée compétition)",
@@ -330,7 +330,7 @@
    "name": "Chamois",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Combe du Loup",
@@ -342,19 +342,19 @@
    "name": "Office",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Barral",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Club Geant",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Chalvet",
@@ -378,7 +378,7 @@
    "name": "Soureou",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "3 Fourneous",
@@ -396,13 +396,13 @@
    "name": "Rhodos",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Observatoire",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Chauvet noire (réservée compétition)",
@@ -435,5 +435,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-26T15:27:19+00:00"
+ "checked": "2026-12-26T15:47:34+00:00"
 }
