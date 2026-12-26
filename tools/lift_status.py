@@ -84,6 +84,18 @@ SOURCES = {
     "panticosa": {"resort": "Panticosa", "provider": "aramon", "operator": "Aramón", "url": "https://www.aramon.com/formigal-panticosa/partes/parteNieve", "tz": "Europe/Madrid",
                   "sectors": ["Sabocos", "Petrosos"]},
     "ordino-arcalis": {"resort": "Ordino Arcalís", "provider": "nevasa", "operator": "Ordino Arcalís", "url": "https://www.ordinoarcalis.com/ca/estacio/estat-de-pistes", "tz": "Europe/Andorra", "sectors": ["Ordino Arcalís"]},
+    # Spanish mountains: Cantabrian range, Sistema Central, La Rioja, Galicia
+    "san-isidro": {"resort": "San Isidro", "provider": "dipuleon", "operator": "Diputación de León", "url": "https://www.nieveleonsanisidro.com/pistas_remontes/resumen_estado/",
+                   "base": "https://www.nieveleonsanisidro.com", "tz": "Europe/Madrid",
+                   "sectors": {"cebolledo": "Cebolledo", "requejines": "Requejines", "riopinos": "Riopinos", "salencias": "Salencias"}},
+    "leitariegos": {"resort": "Valle Laciana-Leitariegos", "provider": "dipuleon", "operator": "Diputación de León", "url": "https://www.nieveleonleitariegos.com/pistas_remontes/sector/",
+                    "base": "https://www.nieveleonleitariegos.com", "tz": "Europe/Madrid", "sectors": {"sector": None}},
+    "alto-campoo": {"resort": "Alto Campoo", "provider": "altocampoo", "operator": "Cantur (Gobierno de Cantabria)", "url": "https://altocampoo.com/partes-de-nieve-estacion/", "tz": "Europe/Madrid"},
+    "valgrande-pajares": {"resort": "Valgrande-Pajares", "provider": "valgrande", "operator": "Valgrande-Pajares (Principado de Asturias)", "url": "https://www.valgrande-pajares.com/parte-de-nieve-meteo/", "tz": "Europe/Madrid"},
+    "fuentes-de-invierno": {"resort": "Fuentes de Invierno", "provider": "fuentes", "operator": "Fuentes de Invierno (Principado de Asturias)", "url": "https://www.fuentesdeinvierno.com/es/2326/parte-meteorologico.html", "tz": "Europe/Madrid"},
+    "valdezcaray": {"resort": "Valdezcaray", "provider": "valdezcaray", "operator": "Valdezcaray", "url": "https://www.valdezcaray.es/parte-de-nieve/", "tz": "Europe/Madrid"},
+    "valdesqui": {"resort": "Valdesquí", "provider": "valdesqui", "operator": "Valdesquí", "url": "https://valdesqui.es/valdesqui-hoy/", "tz": "Europe/Madrid"},
+    "manzaneda": {"resort": "Manzaneda", "provider": "manzaneda", "operator": "Estación de Montaña Manzaneda", "url": "https://www.manzaneda.com/parte-de-nieve-webcams", "tz": "Europe/Madrid"},
 }
 
 
@@ -551,10 +563,255 @@ def p_aramon(src):
     return lifts, runs, updated, None
 
 
+# ---------- Spanish mountains (Cantabrian range, Sistema Central, La Rioja, Galicia) ----------
+ES_ABBR = {m: n for n, m in enumerate(["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], 1)}
+ES_LEVEL = {"verde": "green", "azul": "blue", "roja": "red", "rojo": "red", "negra": "black", "negro": "black"}
+
+
+def es_kind(text):
+    """A lift kind from a Spanish lift name or type code ('Telesilla …', 'TQ', 'Cinta …')."""
+    t = (text or "").strip().lower()
+    for words, kind in [(("telecabina", "tc"), "Gondola"), (("tsd", "desembragable"), "Detachable chairlift"),
+                        (("telesilla", "ts", "tsf", "cp", "dp", "tp"), "Chairlift"), (("telecuerda",), "Rope tow"),
+                        (("telesqu", "tq", "tk", "te"), "Drag lift"), (("cinta", "c", "ct"), "Magic carpet")]:
+        if any(t == w or t.startswith(w + " ") or (len(w) > 3 and w in t) for w in words):
+            return kind
+    return kind_of(text)
+
+
+def es_status(text):
+    t = (text or "").strip().lower()
+    if t.startswith(("abiert", "sí", "si", "open")):
+        return "OPEN"
+    if t.startswith(("cerrad", "no", "close")):
+        return "CLOSED"
+    return "UNKNOWN"
+
+
+def es_issued(y, mo, d, h, mi, tz):
+    """A report time; a page that shows the date it plans for with the time it was issued
+    (the next day's plan, issued the afternoon before) gives a time in the future: step back a day."""
+    t = dt.datetime(int(y), int(mo), int(d), int(h), int(mi), tzinfo=ZoneInfo(tz))
+    if t > dt.datetime.now(ZoneInfo(tz)) + dt.timedelta(minutes=30):
+        t -= dt.timedelta(days=1)
+    return t.isoformat()
+
+
+def es_plan(src, plan_day, updated):
+    """Mark the report as the opening plan for `plan_day` when that is after the day it was issued."""
+    if plan_day and updated and plan_day > dt.date.fromisoformat(updated[:10]):
+        src["_plan_for"] = plan_day.isoformat()
+
+
+def p_dipuleon(src):
+    """Diputación de León (San Isidro, Leitariegos): one HTML page per sector, each with a table of
+    runs and a table of lifts; the resort state on the 'Estado de la estación' page."""
+    lifts, runs, stamp = [], [], None
+    for n, (slug, sector) in enumerate(src["sectors"].items()):
+        if n:
+            time.sleep(1.5)
+        page = fetch(f"{src['base']}/pistas_remontes/{slug}/")
+        start = page.find("<h3>Las Pistas")
+        if start < 0:
+            raise ValueError(f"no run table in {slug}")
+        body = page[start:page.find("fin parte", start)]
+        part_runs, _, part_lifts = body.partition("<h3>Los Remontes")
+        stamp = stamp or re.search(r"\((\w{3}) (\w{3}) (\d{1,2}) (\d{2}):(\d{2}):\d{2} \w+ (\d{4})\)", body)
+        for row in re.findall(r"<tr[^>]*>\s*<td>(.*?)</td>\s*<td class=\"num\">\s*<span class=\"pista-(\w+)\">", part_runs, re.S):
+            cell, st = row
+            name = clean(re.sub(r"<!--.*?-->", "", cell))
+            name = re.sub(r"^\d+\.\s*", "", name)
+            if not name or name.lower().startswith("pista de fondo"):  # cross-country loops
+                continue
+            cls = re.search(r'class="pista-(verde|azul|roja|negra)"', cell)
+            level = ES_LEVEL[cls.group(1)] if cls else ("route" if name.lower().startswith("itinerario") else None)
+            runs.append({"name": name, "sector": sector, "level": level, "status": "OPEN" if st == "abierta" else "CLOSED"})
+        for cell, st in re.findall(r"<tr>\s*<td>([^<]*)</td>\s*<td class=\"num\">\s*<span class=\"pista-(\w+)\">", part_lifts):
+            name = re.sub(r"^[A-Z]\.\s*", "", clean(cell))
+            name = name[:1].upper() + name[1:]
+            lifts.append({"name": name, "sector": sector, "kind": es_kind(name), "status": "OPEN" if st == "abierta" else "CLOSED"})
+    updated = local_iso(stamp.group(6), ES_ABBR[stamp.group(2)], stamp.group(3), stamp.group(4), stamp.group(5), src["tz"]) \
+        if stamp and stamp.group(2) in ES_ABBR else None
+    time.sleep(1.5)
+    state = re.search(r">\s*Estado\s*</td>\s*<td[^>]*>\s*(Abierta|Cerrada)", fetch(f"{src['base']}/informacion_general/estadoEstacion.html"), re.I)
+    station = {"open": state.group(1).lower() == "abierta"} if state else None
+    return lifts, runs, updated, station
+
+
+def p_altocampoo(src):
+    """Alto Campoo (Cantur): one WordPress post per report; the newest from the site's own REST list."""
+    newest = json.loads(fetch("https://altocampoo.com/wp-json/wp/v2/partes?per_page=1"))
+    time.sleep(1.5)
+    page = fetch(newest[0]["link"])
+    src["url"] = newest[0]["link"]  # the app's Source link: the report itself
+    lifts, runs, kind = [], [], None
+    for m in re.finditer(r'<p style="text-align: center;">(TELESILLAS|TELESQU\w+)</p>|<span class="w-text circulo ?(\w*)">.*?<span class="w-text-value">([^<]*)</span>'
+                         r'.*?<span class="w-text-value">([^<]*)</span></span></span>\s*<div class="w-post-elm post_custom_field type_text ([\w-]+)">'
+                         r'<span class="w-post-elm-value">([^<]*)</span>', page, re.S):
+        if m.group(1):
+            kind = "Chairlift" if m.group(1) == "TELESILLAS" else "Drag lift"
+            continue
+        colour, name, field, st = m.group(2), clean(m.group(4)), m.group(5), es_status(m.group(6))
+        if field.startswith("remontes_"):
+            lifts.append({"name": re.sub(r"\s*\(\d+ plazas\)", "", name), "sector": None, "kind": kind or es_kind(name), "status": st})
+        else:
+            runs.append({"name": name, "sector": None, "level": ES_LEVEL.get(colour), "status": st})
+    t = re.search(r"ltima actualizaci[oó]n:\s*(\d{1,2}) (\w+),? (\d{4}) a las (\d{1,2}):(\d{2})", page)
+    updated = local_iso(t.group(3), ES_MONTHS.index(t.group(2).lower()) + 1, t.group(1), t.group(4), t.group(5), src["tz"]) \
+        if t and t.group(2).lower() in ES_MONTHS else None
+    hours = re.search(r'type_text horario_remontes"><span class="w-post-elm-value">([^<]*)<', page)
+    shut = re.search(r"Cerrada para la pr[aá]ctica del esqu[ií]", page) or (hours and hours.group(1).strip().lower().startswith("cerrad"))
+    station = {"open": not shut}
+    if hours and re.search(r"\d", hours.group(1)):
+        station["hours"] = hhmm(hours.group(1).replace(" a ", "-"))
+    return lifts, runs, updated, station
+
+
+VQ_KIND = {"cp": "Chairlift", "dp": "Chairlift", "tp": "Chairlift", "te": "Drag lift", "ct": "Magic carpet"}
+VQ_LEVEL = {"success": "green", "info": "blue", "danger": "red", "light": "black", "dark": "black"}
+
+
+def vq_status(icon):
+    # Seen so far: "fa fa-times text-danger" (closed). The open mark is inferred (Font Awesome check, green),
+    # not yet seen on a day with lifts running.
+    if re.search(r"fa-times|text-danger", icon):
+        return "CLOSED"
+    if re.search(r"fa-check|text-success", icon):
+        return "OPEN"
+    if re.search(r"fa-(clock|pause|exclamation)|text-warning", icon):
+        return "HOLD"
+    return "UNKNOWN"
+
+
+def p_valdesqui(src):
+    """Valdesquí: the 'Valdesquí hoy' page, every run and lift with a status icon."""
+    page = fetch(src["url"])
+    start = page.find('id="pistas-remontes"')
+    if start < 0:
+        raise ValueError("no run and lift lists")
+    part_runs, _, part_lifts = page[start:].partition('data-title="Remontes abiertos"')
+    item = r'<li>\s*<span class="badge[^"]*?text-bg-([\w-]+)[^"]*"></span>\s*<span class="badge[^"]*">([^<]*)</span>\s*<i class="([^"]*)"'
+    runs = [{"name": clean(n), "sector": None, "level": VQ_LEVEL.get(c), "status": vq_status(i)} for c, n, i in re.findall(item, part_runs)]
+    item = r'<li>\s*<span class="badge[^"]*?text-bg-secondary-darker (\w+)"></span>\s*<span class="badge[^"]*">([^<]*)</span>\s*<i class="([^"]*)"'
+    lifts = [{"name": clean(n), "sector": None, "kind": "Rope tow" if "cuerda" in n.lower() else VQ_KIND.get(k) or es_kind(n), "status": vq_status(i)}
+             for k, n, i in re.findall(item, part_lifts)]
+    t = re.search(r"Actualizado el (\d{1,2})/(\d{1,2})/(\d{4}),?\s+(\d{1,2}):(\d{2})\s*([ap]m)?", page, re.I)
+    updated = None
+    if t:
+        h = int(t.group(4)) % 12 + (12 if (t.group(6) or "").lower() == "pm" else 0) if t.group(6) else int(t.group(4))
+        updated = local_iso(t.group(3), t.group(2), t.group(1), h, t.group(5), src["tz"])
+    st = re.search(r'fw-bold">Estaci[oó]n</div>.*?badge-pill">([^<]*)<', page, re.S)
+    station = {"open": es_status(st.group(1)) == "OPEN"} if st and es_status(st.group(1)) != "UNKNOWN" else None
+    return lifts, runs, updated, station
+
+
+VP_LEVEL = {"009900": "green", "166eb6": "blue", "cc0000": "red", "343a40": "black", "212121": "black"}
+
+
+def p_valgrande(src):
+    """Valgrande-Pajares: the snow report page, a lift table and a run table by zone.
+    In the afternoon it becomes the forecast ('PREVISIÓN') for the next day."""
+    page = fetch(src["url"])
+    start = page.find('class="snow-report-detail"')
+    if start < 0:
+        raise ValueError("no snow report")
+    page = page[start:]
+    lifts = [{"name": clean(n), "sector": None, "kind": es_kind(k.strip()) if k.strip() else es_kind(n), "status": es_status(s)}
+             for n, k, s in re.findall(r"<tr[^>]*>\s*<td>([^<]*)</td>\s*<td>([^<]*)</td>\s*<td>\s*<span class=\"\w+\">([^<]*)</span>", page)]
+    runs = [{"name": clean(n), "sector": clean(z), "level": VP_LEVEL.get(c.lower()), "status": es_status(s)}
+            for z, c, n, s in re.findall(r'<td class="zone-name">\s*<span>([^<]*)</span>.*?<span style="color:#(\w+)">([^<]*)</span>.*?'
+                                         r'<span class="\w+">([^<]*)</span>\s*</td>\s*</tr>', page, re.S)]
+    t = re.search(r"(PARTE DE NIEVE|PREVISI[ÓO]N)\s*[-–]\s*(\d{1,2})/(\d{1,2})/(\d{4})\s*(?:</span>\s*<span>)?\s*(\d{1,2}):(\d{2})", page)
+    updated = None
+    if t:
+        updated = es_issued(t.group(4), t.group(3), t.group(2), t.group(5), t.group(6), src["tz"])
+        if t.group(1) != "PARTE DE NIEVE":
+            es_plan(src, dt.date(int(t.group(4)), int(t.group(3)), int(t.group(2))), updated)
+    st = re.search(r"Estaci[oó]n (Abierta|Cerrada)", page)
+    station = {"open": st.group(1) == "Abierta"} if st else None
+    return lifts, runs, updated, station
+
+
+def p_fuentes(src):
+    """Fuentes de Invierno: the weather and snow report page, runs by sector and a lift list.
+    From the afternoon it is the opening forecast for the next day ('PREVISIÓN DE APERTURA PARA EL …')."""
+    page = fetch(src["url"])
+    start = page.find(">PISTAS<")
+    if start < 0:
+        raise ValueError("no run list")
+    part_runs, _, part_lifts = page[start:].partition(">REMONTES<")
+    runs, sector = [], None
+    for m in re.finditer(r'colspan="4"[^>]*>([^<]*)</td>|<tr><td class="parte-tit">([^<]*)</td><td class="parte-dat"><img[^>]*alt="(\w+)"[^>]*/></td>'
+                         r'<td class="parte-dat">(\w+)', part_runs):
+        if m.group(1) is not None:
+            sector = clean(m.group(1))
+        else:
+            runs.append({"name": clean(m.group(2)), "sector": sector, "level": ES_LEVEL.get(m.group(3).lower()), "status": es_status(m.group(4))})
+    lifts = [{"name": clean(n), "sector": None, "kind": es_kind(k), "status": es_status(s)}
+             for n, k, s in re.findall(r'<tr><td class="parte-tit">([^<]*)</td><td class="parte-dat">([^<]*)</td><td class="parte-dat">(\w+)</td>',
+                                       part_lifts.split("REMONTES ABIERTOS")[0])]
+    t = re.search(r'fecha-prevision">\s*(\d{4})-(\d{2})-(\d{2}) (\d{2}):(\d{2})', page)
+    updated = local_iso(*t.groups(), src["tz"]) if t else None
+    plan = re.search(r"PREVISI[ÓO]N DE APERTURA PARA EL (\d{1,2}) DE (\w+)", page, re.I)
+    if plan and updated and plan.group(2).lower() in ES_MONTHS:
+        mo, y = ES_MONTHS.index(plan.group(2).lower()) + 1, int(updated[:4])
+        es_plan(src, dt.date(y + (mo < int(updated[5:7])), mo, int(plan.group(1))), updated)
+    station = {"open": False} if re.search(r"estaci[oó]n cerrada", page, re.I) else None
+    return lifts, runs, updated, station
+
+
+def p_valdezcaray(src):
+    """Valdezcaray: the snow report page, every run and lift ABIERTO/CERRADO. The header reads
+    'Actualizado: date | H. time', or 'Previsión: date' when the list is the plan for that day."""
+    page = fetch(src["url"])
+    def items(cls, end):
+        start = page.find(f'class="{cls}"')
+        return re.findall(r"<p class='nombrePista'>([^<]*)</p><span class='estadoPista (\w+)'", page[start:page.find(end, start)])
+    if page.find('class="pistasDatos"') < 0 or page.find('class="remontesDatos"') < 0:
+        raise ValueError("no run and lift lists")
+    runs = [{"name": clean(n), "sector": None, "level": None, "status": es_status(s)} for n, s in items("pistasDatos", 'class="titularDos"')]
+    lifts = [{"name": clean(n), "sector": None, "kind": es_kind(n.split()[0]), "status": es_status(s)} for n, s in items("remontesDatos", 'class="bloques"')]
+    t = re.search(r'class="fecha">\s*(Actualizado|Previsi[oó]n):?\s*(\d{1,2})/(\d{1,2})/(\d{4})\s*\|?\s*(?:H\.?\s*(\d{1,2})[:.h](\d{2}))?', page)
+    updated = None
+    if t:
+        day = dt.date(int(t.group(4)), int(t.group(3)), int(t.group(2)))
+        today = dt.datetime.now(ZoneInfo(src["tz"])).date()
+        if t.group(5):
+            updated = es_issued(t.group(4), t.group(3), t.group(2), t.group(5), t.group(6), src["tz"])
+        elif day < today:  # a date with no time: from another day, say that day; today's, leave the time to us
+            updated = local_iso(day.year, day.month, day.day, 0, 0, src["tz"])
+        if t.group(1) != "Actualizado" and day > today:
+            src["_plan_for"] = day.isoformat()
+    st = re.search(r'class="estado (\w+)"', page)
+    station = {"open": st.group(1).lower().startswith("abiert")} if st else None
+    return lifts, runs, updated, station
+
+
+def p_manzaneda(src):
+    """Manzaneda: the snow report page (Webflow), each run and lift Sí/No. It carries no time of issue."""
+    page = fetch(src["url"])
+    start = page.find("Remontes abiertos")
+    if start < 0:
+        raise ValueError("no lift list")
+    runs = [{"name": clean(n), "sector": None, "level": ES_LEVEL.get(c), "status": es_status(s)}
+            for c, n, s in re.findall(r'alt="pista (\w+)"[^>]*/><div class="[^"]*">([^<]*)</div></div><div class="table-col"><div class="[^"]*">[^<]*</div></div>'
+                                      r'<div class="table-col"><div class="[^"]*check">([^<]*)<', page[:start])]
+    lifts = [{"name": clean(n), "sector": None, "kind": es_kind(k), "status": es_status(s)}
+             for k, n, s in re.findall(r'data center">(\w+)</div></div><div[^>]*class="table-col secondary_col"><div class="[^"]*">([^<]*)</div></div>'
+                                       r'<div class="table-col"><div class="[^"]*check">([^<]*)<', page[start:])]
+    head = re.search(r'class="sectiontitle-3">([^<]*)<', page)
+    word = head.group(1).upper() if head else ""
+    station = {"open": False} if "CERRAD" in word else {"open": True} if "ABIERT" in word else None
+    return lifts, runs, None, station
+
+
 PROVIDERS = {"npy": p_npy, "mta": p_mta, "snowspace": p_snowspace, "arlberg": p_arlberg, "krvavec": p_krvavec,
              "zermatt": p_zermatt, "yukiyama": p_yukiyama, "lumiplay": p_lumiplay, "3v": p_3v,
              "montgenevre": p_montgenevre, "altiservice": p_altiservice, "nevasa": p_nevasa,
              "aramon": p_aramon}
+# Spanish mountains
+PROVIDERS.update({"dipuleon": p_dipuleon, "altocampoo": p_altocampoo, "valdesqui": p_valdesqui, "valgrande": p_valgrande,
+                  "fuentes": p_fuentes, "valdezcaray": p_valdezcaray, "manzaneda": p_manzaneda})
 
 
 def in_hours(src, now):
