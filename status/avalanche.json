@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T11:15:28+00:00",
+ "checked": "2026-12-26T13:14:13+00:00",
  "resorts": {
   "Chamonix": {
    "level": 2,
@@ -1668,6 +1668,355 @@
    "kind": "forecast",
    "region": "ES-AR-03"
   },
+  "La Molina": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-26T00:00:00+01:00",
+   "from": "2026-12-27T00:00:00+01:00",
+   "until": "2026-12-28T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-VN"
+  },
+  "Masella": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-26T00:00:00+01:00",
+   "from": "2026-12-27T00:00:00+01:00",
+   "until": "2026-12-28T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-VN"
+  },
+  "Vall de Núria": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-26T00:00:00+01:00",
+   "from": "2026-12-27T00:00:00+01:00",
+   "until": "2026-12-28T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-TF"
+  },
+  "Vallter": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-26T00:00:00+01:00",
+   "from": "2026-12-27T00:00:00+01:00",
+   "until": "2026-12-28T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-TF"
+  },
+  "Espot": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": 2200,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 1,
+     "above": null,
+     "below": 2200,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "wind_slab",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "E",
+      "SE",
+      "S",
+      "SW"
+     ]
+    }
+   ],
+   "published": "2026-12-26T00:00:00+01:00",
+   "from": "2026-12-27T00:00:00+01:00",
+   "until": "2026-12-28T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-PA"
+  },
+  "Port Ainé": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": 2200,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 1,
+     "above": null,
+     "below": 2200,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "wind_slab",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "E",
+      "SE",
+      "S",
+      "SW"
+     ]
+    }
+   ],
+   "published": "2026-12-26T00:00:00+01:00",
+   "from": "2026-12-27T00:00:00+01:00",
+   "until": "2026-12-28T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-PA"
+  },
+  "Boí Taüll": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": 2200,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 1,
+     "above": null,
+     "below": 2200,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "wind_slab",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "E",
+      "SE",
+      "S",
+      "SW"
+     ]
+    }
+   ],
+   "published": "2026-12-26T00:00:00+01:00",
+   "from": "2026-12-27T00:00:00+01:00",
+   "until": "2026-12-28T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-RF"
+  },
+  "Port del Comte": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-26T00:00:00+01:00",
+   "from": "2026-12-27T00:00:00+01:00",
+   "until": "2026-12-28T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-PR"
+  },
   "Flachau": {
    "level": 4,
    "ratings": [
@@ -1851,587 +2200,6 @@
    "link": "https://meteo.arso.gov.si/met/en/weather/bulletin/mountain/avalanche/bulletin/",
    "kind": "forecast",
    "region": "SI-3"
-  },
-  "Lech Zürs": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": 1800,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": 1800,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 1800,
-     "below": null,
-     "aspects": [
-      "N",
-      "SW",
-      "SE",
-      "NE",
-      "NW",
-      "E",
-      "S",
-      "W"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "NW",
-      "E",
-      "W"
-     ]
-    },
-    {
-     "type": "gliding_snow",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "N",
-      "SW",
-      "SE",
-      "NE",
-      "NW",
-      "E",
-      "S",
-      "W"
-     ]
-    }
-   ],
-   "published": "2026-12-25T16:00:00+00:00",
-   "from": "2026-12-25T16:00:00+00:00",
-   "until": "2026-12-26T16:00:00+00:00",
-   "provider": "LWD Vorarlberg",
-   "link": "https://warnung.vorarlberg.at/vtgdb/dist/index.html#//lwd_lagebericht_en.html",
-   "kind": "forecast",
-   "region": "AT-08-03-01"
-  },
-  "Saalbach Hinterglemm": {
-   "level": 4,
-   "ratings": [
-    {
-     "level": 3,
-     "above": null,
-     "below": 1800,
-     "period": "all_day"
-    },
-    {
-     "level": 4,
-     "above": 1800,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "new_snow",
-     "above": 1800,
-     "below": null,
-     "aspects": [
-      "W",
-      "SW",
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "S",
-      "N"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 1800,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "wet_snow",
-     "above": null,
-     "below": 1800,
-     "aspects": [
-      "W",
-      "SW",
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "S",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-25T16:00:00+00:00",
-   "from": "2026-12-25T16:00:00+00:00",
-   "until": "2026-12-26T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-14"
-  },
-  "Sölden": {
-   "level": 4,
-   "ratings": [
-    {
-     "level": 3,
-     "above": null,
-     "below": 2000,
-     "period": "all_day"
-    },
-    {
-     "level": 4,
-     "above": 2000,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "new_snow",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "W",
-      "E",
-      "S",
-      "NW",
-      "SW",
-      "SE",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "W",
-      "E",
-      "NW",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "gliding_snow",
-     "above": null,
-     "below": 2400,
-     "aspects": [
-      "W",
-      "E",
-      "S",
-      "SW",
-      "SE"
-     ]
-    }
-   ],
-   "published": "2026-12-25T16:00:00+00:00",
-   "from": "2026-12-25T16:00:00+00:00",
-   "until": "2026-12-26T16:00:00+00:00",
-   "provider": "LWD Tirol",
-   "link": "https://avalanche.report/bulletin/latest",
-   "kind": "forecast",
-   "region": "AT-07-20"
-  },
-  "Obergurgl-Hochgurgl": {
-   "level": 4,
-   "ratings": [
-    {
-     "level": 3,
-     "above": null,
-     "below": 2000,
-     "period": "all_day"
-    },
-    {
-     "level": 4,
-     "above": 2000,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "new_snow",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "W",
-      "E",
-      "S",
-      "NW",
-      "SW",
-      "SE",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "W",
-      "E",
-      "NW",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "gliding_snow",
-     "above": null,
-     "below": 2400,
-     "aspects": [
-      "W",
-      "E",
-      "S",
-      "SW",
-      "SE"
-     ]
-    }
-   ],
-   "published": "2026-12-25T16:00:00+00:00",
-   "from": "2026-12-25T16:00:00+00:00",
-   "until": "2026-12-26T16:00:00+00:00",
-   "provider": "LWD Tirol",
-   "link": "https://avalanche.report/bulletin/latest",
-   "kind": "forecast",
-   "region": "AT-07-21"
-  },
-  "Livigno": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": 2000,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": 2000,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "N",
-      "SE",
-      "NE",
-      "W",
-      "SW",
-      "S",
-      "NW",
-      "E"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 1800,
-     "below": null,
-     "aspects": [
-      "N",
-      "SE",
-      "NE",
-      "W",
-      "SW",
-      "S",
-      "NW",
-      "E"
-     ]
-    }
-   ],
-   "published": "2026-12-25T16:00:00+00:00",
-   "from": "2026-12-25T23:00:00+00:00",
-   "until": "2026-12-26T23:00:00+00:00",
-   "provider": "AINEVA Lombardia",
-   "link": "https://bollettini-en.aineva.it",
-   "kind": "forecast",
-   "region": "IT-25-SO-03"
-  },
-  "Bormio": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": 2000,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": 2000,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "N",
-      "SE",
-      "NE",
-      "W",
-      "SW",
-      "S",
-      "NW",
-      "E"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 1800,
-     "below": null,
-     "aspects": [
-      "N",
-      "SE",
-      "NE",
-      "W",
-      "SW",
-      "S",
-      "NW",
-      "E"
-     ]
-    }
-   ],
-   "published": "2026-12-25T16:00:00+00:00",
-   "from": "2026-12-25T23:00:00+00:00",
-   "until": "2026-12-26T23:00:00+00:00",
-   "provider": "AINEVA Lombardia",
-   "link": "https://bollettini-en.aineva.it",
-   "kind": "forecast",
-   "region": "IT-25-SO-03"
-  },
-  "Madonna di Campiglio": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "W",
-      "E",
-      "S",
-      "NW",
-      "SW",
-      "SE",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "W",
-      "E",
-      "S",
-      "NW",
-      "SW",
-      "SE",
-      "NE",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-25T16:00:00+00:00",
-   "from": "2026-12-25T16:00:00+00:00",
-   "until": "2026-12-26T16:00:00+00:00",
-   "provider": "AINEVA Trentino",
-   "link": "https://avalanche.report",
-   "kind": "forecast",
-   "region": "IT-32-TN-04"
-  },
-  "Whistler Blackcomb": {
-   "level": 3,
-   "ratings": [],
-   "bands": [
-    {
-     "name": "Alpine",
-     "level": 3
-    },
-    {
-     "name": "Treeline",
-     "level": 3
-    },
-    {
-     "name": "Below Treeline",
-     "level": 2
-    }
-   ],
-   "problems": [
-    {
-     "type": "stormslab"
-    },
-    {
-     "type": "persistentslab"
-    }
-   ],
-   "published": "2026-12-25T23:00:00Z",
-   "from": "2026-12-25T23:00:00Z",
-   "until": "2026-12-26T23:00:00Z",
-   "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/a359eb59-71a5-4078-9e70-bdb395e6f11e_b265b1642c6184aabe3ce5cab103bb7abeee9cfc0833e82898ecb7eca50b2ef7",
-   "kind": "forecast",
-   "region": null
-  },
-  "Niseko": {
-   "level": 4,
-   "ratings": [],
-   "bands": [
-    {
-     "name": "Alpine",
-     "level": 4
-    },
-    {
-     "name": "Treeline",
-     "level": 4
-    },
-    {
-     "name": "Below treeline",
-     "level": 3
-    }
-   ],
-   "problems": [],
-   "published": "2026-12-26T07:00:00+09:00",
-   "from": "2026-12-26T07:00:00+09:00",
-   "until": "2026-12-27T07:00:00+09:00",
-   "provider": "Japan Avalanche Network",
-   "link": "https://data.nadare.jp/avalanche_informations/11696",
-   "kind": "current",
-   "region": null
-  },
-  "Hakuba (Happo-one)": {
-   "level": 3,
-   "ratings": [],
-   "bands": [
-    {
-     "name": "Alpine",
-     "level": 3
-    },
-    {
-     "name": "Treeline",
-     "level": 3
-    },
-    {
-     "name": "Below treeline",
-     "level": 0
-    }
-   ],
-   "problems": [],
-   "published": "2026-12-26T06:00:00+09:00",
-   "from": "2026-12-26T06:00:00+09:00",
-   "until": "2026-12-27T06:00:00+09:00",
-   "provider": "Japan Avalanche Network",
-   "link": "https://data.nadare.jp/avalanche_informations/11695",
-   "kind": "current",
-   "region": null
-  },
-  "Baqueira Beret": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 3,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "SW",
-      "E",
-      "W",
-      "NW",
-      "N",
-      "SE",
-      "NE",
-      "S"
-     ]
-    },
-    {
-     "type": "new_snow",
-     "above": 1500,
-     "below": null,
-     "aspects": [
-      "SW",
-      "E",
-      "W",
-      "NW",
-      "N",
-      "SE",
-      "NE",
-      "S"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "E",
-      "W",
-      "NW",
-      "N",
-      "NE"
-     ]
-    }
-   ],
-   "published": "2026-12-22T16:00:00+00:00",
-   "from": "2026-12-22T16:00:00+00:00",
-   "until": "2026-12-23T16:00:00+00:00",
-   "provider": "Centre de Lauegi d'Aran",
-   "link": "https://lauegi.report/en",
-   "kind": "forecast",
-   "region": "ES-CT-L-01"
   },
   "Zermatt": {
    "level": 2,
@@ -2727,6 +2495,587 @@
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
    "region": "CH-7114"
+  },
+  "Saalbach Hinterglemm": {
+   "level": 4,
+   "ratings": [
+    {
+     "level": 3,
+     "above": null,
+     "below": 1800,
+     "period": "all_day"
+    },
+    {
+     "level": 4,
+     "above": 1800,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "new_snow",
+     "above": 1800,
+     "below": null,
+     "aspects": [
+      "W",
+      "SW",
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "S",
+      "N"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 1800,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "wet_snow",
+     "above": null,
+     "below": 1800,
+     "aspects": [
+      "W",
+      "SW",
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "S",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T16:00:00+00:00",
+   "until": "2026-12-26T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-14"
+  },
+  "Sölden": {
+   "level": 4,
+   "ratings": [
+    {
+     "level": 3,
+     "above": null,
+     "below": 2000,
+     "period": "all_day"
+    },
+    {
+     "level": 4,
+     "above": 2000,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "new_snow",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "W",
+      "E",
+      "S",
+      "NW",
+      "SW",
+      "SE",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "W",
+      "E",
+      "NW",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "gliding_snow",
+     "above": null,
+     "below": 2400,
+     "aspects": [
+      "W",
+      "E",
+      "S",
+      "SW",
+      "SE"
+     ]
+    }
+   ],
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T16:00:00+00:00",
+   "until": "2026-12-26T16:00:00+00:00",
+   "provider": "LWD Tirol",
+   "link": "https://avalanche.report/bulletin/latest",
+   "kind": "forecast",
+   "region": "AT-07-20"
+  },
+  "Obergurgl-Hochgurgl": {
+   "level": 4,
+   "ratings": [
+    {
+     "level": 3,
+     "above": null,
+     "below": 2000,
+     "period": "all_day"
+    },
+    {
+     "level": 4,
+     "above": 2000,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "new_snow",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "W",
+      "E",
+      "S",
+      "NW",
+      "SW",
+      "SE",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "W",
+      "E",
+      "NW",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "gliding_snow",
+     "above": null,
+     "below": 2400,
+     "aspects": [
+      "W",
+      "E",
+      "S",
+      "SW",
+      "SE"
+     ]
+    }
+   ],
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T16:00:00+00:00",
+   "until": "2026-12-26T16:00:00+00:00",
+   "provider": "LWD Tirol",
+   "link": "https://avalanche.report/bulletin/latest",
+   "kind": "forecast",
+   "region": "AT-07-21"
+  },
+  "Madonna di Campiglio": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "W",
+      "E",
+      "S",
+      "NW",
+      "SW",
+      "SE",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "W",
+      "E",
+      "S",
+      "NW",
+      "SW",
+      "SE",
+      "NE",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T16:00:00+00:00",
+   "until": "2026-12-26T16:00:00+00:00",
+   "provider": "AINEVA Trentino",
+   "link": "https://avalanche.report",
+   "kind": "forecast",
+   "region": "IT-32-TN-04"
+  },
+  "Whistler Blackcomb": {
+   "level": 3,
+   "ratings": [],
+   "bands": [
+    {
+     "name": "Alpine",
+     "level": 3
+    },
+    {
+     "name": "Treeline",
+     "level": 3
+    },
+    {
+     "name": "Below Treeline",
+     "level": 2
+    }
+   ],
+   "problems": [
+    {
+     "type": "stormslab"
+    },
+    {
+     "type": "persistentslab"
+    }
+   ],
+   "published": "2026-12-25T23:00:00Z",
+   "from": "2026-12-25T23:00:00Z",
+   "until": "2026-12-26T23:00:00Z",
+   "provider": "Avalanche Canada",
+   "link": "https://avalanche.ca/forecasts/a359eb59-71a5-4078-9e70-bdb395e6f11e_b265b1642c6184aabe3ce5cab103bb7abeee9cfc0833e82898ecb7eca50b2ef7",
+   "kind": "forecast",
+   "region": null
+  },
+  "Niseko": {
+   "level": 4,
+   "ratings": [],
+   "bands": [
+    {
+     "name": "Alpine",
+     "level": 4
+    },
+    {
+     "name": "Treeline",
+     "level": 4
+    },
+    {
+     "name": "Below treeline",
+     "level": 3
+    }
+   ],
+   "problems": [],
+   "published": "2026-12-26T07:00:00+09:00",
+   "from": "2026-12-26T07:00:00+09:00",
+   "until": "2026-12-27T07:00:00+09:00",
+   "provider": "Japan Avalanche Network",
+   "link": "https://data.nadare.jp/avalanche_informations/11696",
+   "kind": "current",
+   "region": null
+  },
+  "Hakuba (Happo-one)": {
+   "level": 3,
+   "ratings": [],
+   "bands": [
+    {
+     "name": "Alpine",
+     "level": 3
+    },
+    {
+     "name": "Treeline",
+     "level": 3
+    },
+    {
+     "name": "Below treeline",
+     "level": 0
+    }
+   ],
+   "problems": [],
+   "published": "2026-12-26T06:00:00+09:00",
+   "from": "2026-12-26T06:00:00+09:00",
+   "until": "2026-12-27T06:00:00+09:00",
+   "provider": "Japan Avalanche Network",
+   "link": "https://data.nadare.jp/avalanche_informations/11695",
+   "kind": "current",
+   "region": null
+  },
+  "Baqueira Beret": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 3,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "SW",
+      "E",
+      "W",
+      "NW",
+      "N",
+      "SE",
+      "NE",
+      "S"
+     ]
+    },
+    {
+     "type": "new_snow",
+     "above": 1500,
+     "below": null,
+     "aspects": [
+      "SW",
+      "E",
+      "W",
+      "NW",
+      "N",
+      "SE",
+      "NE",
+      "S"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "E",
+      "W",
+      "NW",
+      "N",
+      "NE"
+     ]
+    }
+   ],
+   "published": "2026-12-22T16:00:00+00:00",
+   "from": "2026-12-22T16:00:00+00:00",
+   "until": "2026-12-23T16:00:00+00:00",
+   "provider": "Centre de Lauegi d'Aran",
+   "link": "https://lauegi.report/en",
+   "kind": "forecast",
+   "region": "ES-CT-L-01"
+  },
+  "Lech Zürs": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": 1800,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": 1800,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 1800,
+     "below": null,
+     "aspects": [
+      "N",
+      "SW",
+      "SE",
+      "NE",
+      "NW",
+      "E",
+      "S",
+      "W"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "NW",
+      "E",
+      "W"
+     ]
+    },
+    {
+     "type": "gliding_snow",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "N",
+      "SW",
+      "SE",
+      "NE",
+      "NW",
+      "E",
+      "S",
+      "W"
+     ]
+    }
+   ],
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T16:00:00+00:00",
+   "until": "2026-12-26T16:00:00+00:00",
+   "provider": "LWD Vorarlberg",
+   "link": "https://warnung.vorarlberg.at/vtgdb/dist/index.html#//lwd_lagebericht_en.html",
+   "kind": "forecast",
+   "region": "AT-08-03-01"
+  },
+  "Livigno": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": 2000,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": 2000,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "N",
+      "SE",
+      "NE",
+      "W",
+      "SW",
+      "S",
+      "NW",
+      "E"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 1800,
+     "below": null,
+     "aspects": [
+      "N",
+      "SE",
+      "NE",
+      "W",
+      "SW",
+      "S",
+      "NW",
+      "E"
+     ]
+    }
+   ],
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T23:00:00+00:00",
+   "until": "2026-12-26T23:00:00+00:00",
+   "provider": "AINEVA Lombardia",
+   "link": "https://bollettini-en.aineva.it",
+   "kind": "forecast",
+   "region": "IT-25-SO-03"
+  },
+  "Bormio": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": 2000,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": 2000,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "N",
+      "SE",
+      "NE",
+      "W",
+      "SW",
+      "S",
+      "NW",
+      "E"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 1800,
+     "below": null,
+     "aspects": [
+      "N",
+      "SE",
+      "NE",
+      "W",
+      "SW",
+      "S",
+      "NW",
+      "E"
+     ]
+    }
+   ],
+   "published": "2026-12-25T16:00:00+00:00",
+   "from": "2026-12-25T23:00:00+00:00",
+   "until": "2026-12-26T23:00:00+00:00",
+   "provider": "AINEVA Lombardia",
+   "link": "https://bollettini-en.aineva.it",
+   "kind": "forecast",
+   "region": "IT-25-SO-03"
   }
  }
 }

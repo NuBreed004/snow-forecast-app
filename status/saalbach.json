@@ -2,21 +2,9 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-26T13:52:00+01:00",
+ "updated": "2026-12-26T14:12:00+01:00",
  "station": null,
  "lifts": [
-  {
-   "name": "B1 12er KOGEL I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "H1 Kohlmaisbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
   {
    "name": "A1 Schattberg X-press I",
    "sector": null,
@@ -67,6 +55,18 @@
   },
   {
    "name": "D1b Reiterkogel II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "B1 12er KOGEL I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "H1 Kohlmaisbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -258,12 +258,6 @@
    "status": "OPEN"
   },
   {
-   "name": "D5 Sunliner 4er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "A5 Limberg 8er",
    "sector": null,
    "kind": "Chairlift",
@@ -283,6 +277,12 @@
   },
   {
    "name": "H5 Magic 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D5 Sunliner 4er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-26T12:47:31+00:00"
+ "checked": "2026-12-26T13:07:19+00:00"
 }

@@ -8,6 +8,12 @@
  },
  "lifts": [
   {
+   "name": "TSC Fontcanaleta",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
    "name": "TSC Pista Llarga",
    "sector": "La Molina",
    "status": "OPEN",
@@ -38,10 +44,10 @@
    "kind": "Chairlift"
   },
   {
-   "name": "TSC Fontcanaleta",
+   "name": "CT Comabella",
    "sector": "La Molina",
    "status": "CLOSED",
-   "kind": "Chairlift"
+   "kind": "Magic carpet"
   },
   {
    "name": "CT Pista Llarga - Jardí de Neu",
@@ -59,12 +65,6 @@
    "name": "CT Debutants",
    "sector": "La Molina",
    "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
-   "name": "CT Comabella",
-   "sector": "La Molina",
-   "status": "CLOSED",
    "kind": "Magic carpet"
   },
   {
@@ -253,7 +253,7 @@
   {
    "name": "Diagonal",
    "sector": "La Molina",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -385,7 +385,7 @@
   {
    "name": "Costa Rasa",
    "sector": "La Molina",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-26T12:47:31+00:00"
+ "checked": "2026-12-26T13:07:19+00:00"
 }
