@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-26T09:14:00+01:00",
+ "updated": "2026-12-26T09:44:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -38,7 +38,7 @@
   {
    "name": "Garlitz",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -98,13 +98,13 @@
   {
    "name": "Isard",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Lac",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -122,7 +122,7 @@
   {
    "name": "Aulon",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -203,7 +203,7 @@
   {
    "name": "Couloir",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -413,7 +413,7 @@
   {
    "name": "Balcon Lita",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -437,7 +437,7 @@
   {
    "name": "Combes d'Aulon",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -479,7 +479,7 @@
   {
    "name": "Rhodos",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-26T08:27:18+00:00"
+ "checked": "2026-12-26T08:47:17+00:00"
 }

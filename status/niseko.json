@@ -2,7 +2,7 @@
  "resort": "Niseko United",
  "operator": "Niseko United",
  "source": "https://www.niseko.ne.jp/en/niseko-lift-status/",
- "updated": "2026-12-26T08:24:14+00:00",
+ "updated": "2026-12-26T08:45:12+00:00",
  "station": null,
  "lifts": [
   {
@@ -135,7 +135,7 @@
    "name": "Annupuri Gondola",
    "sector": "Annupuri",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Dream Quad Lift #1",
@@ -147,19 +147,19 @@
    "name": "Jumbo Quad #1",
    "sector": "Annupuri",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "HOLD"
   },
   {
    "name": "Jumbo Pair #2",
    "sector": "Annupuri",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Jumbo Pair #3",
    "sector": "Annupuri",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Jumbo Pair #4",
@@ -169,5 +169,5 @@
   }
  ],
  "tz": "Asia/Tokyo",
- "checked": "2026-12-26T08:27:18+00:00"
+ "checked": "2026-12-26T08:47:17+00:00"
 }

@@ -18,6 +18,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Albonagratbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Angerlift",
    "sector": null,
    "kind": "Drag lift",
@@ -33,6 +39,12 @@
    "name": "Galzigbahn",
    "sector": null,
    "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gampbergbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
    "status": "OPEN"
   },
   {
@@ -186,19 +198,7 @@
    "status": "OPEN"
   },
   {
-   "name": "Albonagratbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Arlenmähderbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Gampbergbahn",
    "sector": null,
    "kind": "Detachable chairlift",
    "status": "CLOSED"
@@ -363,6 +363,12 @@
    "status": "OPEN"
   },
   {
+   "name": "42 Kandahar - Kapall",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "43 Fasch",
    "sector": null,
    "level": "blue",
@@ -459,6 +465,12 @@
    "status": "OPEN"
   },
   {
+   "name": "107 Sonnleiten",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "Piste Angerlift",
    "sector": null,
    "level": "blue",
@@ -540,12 +552,6 @@
    "name": "41 Kapall",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "42 Kandahar - Kapall",
-   "sector": null,
-   "level": "black",
    "status": "CLOSED"
   },
   {
@@ -693,12 +699,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "107 Sonnleiten",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "Piste Fun Slope",
    "sector": null,
    "level": "blue",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-26T08:27:18+00:00"
+ "checked": "2026-12-26T08:47:17+00:00"
 }
