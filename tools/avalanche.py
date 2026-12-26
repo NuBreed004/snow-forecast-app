@@ -4,7 +4,7 @@
 Run by .github/workflows/lift-status.yml after the lift status. Standard library only.
 Sources, all official and keyless:
   - EAWS bulletins as re-published by avalanche.report (CAAML v6), one file per warning service and day:
-    Meteo-France (FR), Andorra (AD), Lauegi / Val d'Aran (ES-CT-L), Aludes Aragón (ES-AR), Salzburg (AT-05), Tyrol (AT-07), Vorarlberg (AT-08),
+    Meteo-France (FR), Andorra (AD), Lauegi / Val d'Aran (ES-CT-L), ICGC Catalonia (ES-CT), Aludes Aragón (ES-AR), Salzburg (AT-05), Tyrol (AT-07), Vorarlberg (AT-08),
     Lombardy (IT-25), Trentino (IT-32-TN), AINEVA Valle d'Aosta (IT-23), ARSO Slovenia (SI)
   - SLF, Switzerland (its own CAAML v6 API)
   - Avalanche Canada (point forecast API)
@@ -57,6 +57,11 @@ RESORTS = {
     "Baqueira Beret": ("ES-CT-L", "ES-CT-L-01"),
     "Formigal": ("ES-AR", "ES-AR-05"),  # Canfranc-Formigal, Aludes Aragón
     "Panticosa": ("ES-AR", "ES-AR-08"),  # Balneario de Panticosa-Bachimaña: the ski area's own region
+    "Cerler": ("ES-AR", "ES-AR-19"), "Candanchú": ("ES-AR", "ES-AR-03"), "Astún": ("ES-AR", "ES-AR-03"),
+    # ICGC, Catalonia (the Val d'Aran is Lauegi's, ES-CT-L above)
+    "La Molina": ("ES-CT", "ES-CT-VN"), "Masella": ("ES-CT", "ES-CT-VN"), "Vall de Núria": ("ES-CT", "ES-CT-TF"),
+    "Vallter": ("ES-CT", "ES-CT-TF"), "Espot": ("ES-CT", "ES-CT-PA"), "Port Ainé": ("ES-CT", "ES-CT-PA"),
+    "Boí Taüll": ("ES-CT", "ES-CT-RF"), "Port del Comte": ("ES-CT", "ES-CT-PR"),
     "Flachau": ("AT-05", "AT-05-08"), "St. Anton am Arlberg": ("AT-07", "AT-07-07"), "Krvavec": ("SI", "SI-3"),
     "Zermatt": ("SLF", "CH-4222"),
     "Verbier (4 Vallées)": ("SLF", "CH-4115"), "Saas-Fee": ("SLF", "CH-4223"), "Davos Klosters": ("SLF", "CH-5123"),
@@ -69,7 +74,7 @@ RESORTS = {
 }
 LINKS = {  # the service's own bulletin page, when the feed's link is only a home page
     "FR": "https://meteofrance.com/meteo-montagne", "AT-07": "https://avalanche.report/bulletin/latest",
-    "SLF": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
+    "SLF": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/", "ES-CT": "https://bpa.icgc.cat/",
 }
 LEVEL = {"low": 1, "moderate": 2, "considerable": 3, "high": 4, "very_high": 5}
 
