@@ -5,6 +5,8 @@ A single source that fails once (a timeout, a DNS hiccup) is only logged. The ru
 - the same source failed REPEAT runs in a row in logs/runs.jsonl (then again every DAILY
   failed runs in a row, about once a day, not on every run while it stays broken), or
 - MANY or more sources failed in this run (a network problem on the runner, or a broken script).
+Avalanche failures are counted by bulletin service, not by resort: one service that has not
+published yet (eight Catalan resorts share ICGC's) is one source, not eight.
 The watchdog of the cron-job.org trigger fails its own step and is not handled here.
 """
 import json
@@ -12,6 +14,26 @@ import pathlib
 import sys
 
 LOG, REPEAT, MANY, DAILY = pathlib.Path("logs/runs.jsonl"), 3, 5, 72
+
+
+def services():
+    """resort name -> the avalanche service it is read from (tools/avalanche.py RESORTS)."""
+    try:
+        sys.path.insert(0, str(pathlib.Path(__file__).parent))
+        import avalanche
+        return {name: src for name, (src, _) in avalanche.RESORTS.items()}
+    except Exception:
+        return {}
+
+
+def by_service(runs, field, svc):
+    """The same runs with each avalanche failure list turned into the services that failed."""
+    out = []
+    for r in runs:
+        r = dict(r)
+        r[field] = sorted({svc.get(n, n) for n in r.get(field, [])})
+        out.append(r)
+    return out
 
 
 def streak(runs, field, source):
@@ -29,17 +51,19 @@ def main():
     runs = [json.loads(l) for l in LOG.read_text().splitlines() if l.strip()]
     if not runs:
         return 0
-    problems = []
-    for kind, field in (("lift status", "lifts_failed"), ("avalanche bulletin", "avalanche_failed")):
+    problems, svc = [], services()
+    for kind, field in (("lift status", "lifts_failed"), ("avalanche bulletin service", "avalanche_failed")):
+        for s in runs[-1].get(field, []):
+            print(f"::warning::{kind.replace(' service', '')} not read this run: {s}")
+        if field == "avalanche_failed":
+            runs = by_service(runs, field, svc)
         now = runs[-1].get(field, [])
         if len(now) >= MANY:
-            problems.append(f"{len(now)} {kind} sources failed in this run: {', '.join(now)}")
+            problems.append(f"{len(now)} {kind}{'s' if kind.endswith('service') else ' sources'} failed in this run: {', '.join(now)}")
         for src in now:
             n = streak(runs, field, src)
             if n == REPEAT or (n > REPEAT and (n - REPEAT) % DAILY == 0):
                 problems.append(f"{kind} for {src} failed {n} runs in a row")
-        for s in now:
-            print(f"::warning::{kind} not read this run: {s}")
     for p in problems:
         print(f"::error::{p}")
     if not problems:

@@ -46,6 +46,9 @@ something needs attention:
   log and shown as a warning in the run (`tools/alert.py`).
 - **Many sources fail at once.** The run fails when 5 or more sources fail in the same run,
   which usually means a network problem or a broken script.
+- Avalanche bulletins count by service, not by resort: when ICGC has not published, the eight
+  Catalan resorts are one failed source. Each service's bulletin is read once per run, a failed
+  read included, so a missing bulletin does not make the host refuse the rest.
 - **The commit fails.**
 
 - **Watchdog.** `tools/watchdog.py` runs on every hourly backup run. It fails the run,

@@ -176,9 +176,16 @@ def main():
             elif src == "JAN":
                 out[name] = jan(region, now)
             else:
+                # One read per service, a failure included: the eight Catalan resorts asking again for a
+                # missing ES-CT bulletin got the host to refuse every later request (26 Dec 2026).
                 if src not in cache:
-                    cache[src] = (json.loads(fetch("https://aws.slf.ch/api/bulletin/caaml/en/json"))["bulletins"]
-                                  if src == "SLF" else eaws(src, now))
+                    try:
+                        cache[src] = (json.loads(fetch("https://aws.slf.ch/api/bulletin/caaml/en/json"))["bulletins"]
+                                      if src == "SLF" else eaws(src, now))
+                    except Exception as e:
+                        cache[src] = e
+                if isinstance(cache[src], Exception):
+                    raise cache[src]
                 b = pick(cache[src], region, now)
                 if not b:
                     raise ValueError(f"region {region} not in the {src} bulletin")
