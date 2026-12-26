@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2026-12-26T06:40:00+01:00",
+ "updated": "2026-12-26T06:55:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -12,7 +12,8 @@
    "name": "Lys",
    "sector": "Cirque du Lys",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "OPEN",
+   "wait": 3
   },
   {
    "name": "Crêtes",
@@ -258,5 +259,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-26T06:47:18+00:00"
+ "checked": "2026-12-26T07:07:21+00:00"
 }
