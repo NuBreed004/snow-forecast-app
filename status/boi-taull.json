@@ -26,12 +26,6 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "Telecadira Junior",
-   "sector": "Boí Taüll",
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Telecadira Roies",
    "sector": "Boí Taüll",
    "status": "OPEN",
@@ -53,6 +47,12 @@
    "name": "Telecadira Resort Express",
    "sector": "Boí Taüll",
    "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira Junior",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -329,5 +329,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-26T10:47:25+00:00"
+ "checked": "2026-12-26T11:47:18+00:00"
 }
