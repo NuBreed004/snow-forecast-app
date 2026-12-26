@@ -30,6 +30,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Arlenmähderbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Fangbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -196,12 +202,6 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
-  },
-  {
-   "name": "Arlenmähderbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
   },
   {
    "name": "Nasserein-Kinderpark (Übungslift)",
@@ -441,6 +441,12 @@
    "status": "OPEN"
   },
   {
+   "name": "66 Arlbergpassroute",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
    "name": "100 Valfagehr",
    "sector": null,
    "level": "blue",
@@ -591,12 +597,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "66 Arlbergpassroute",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
    "name": "75 Arlbergfilmrinne",
    "sector": null,
    "level": "route",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-26T08:47:17+00:00"
+ "checked": "2026-12-26T09:07:19+00:00"
 }

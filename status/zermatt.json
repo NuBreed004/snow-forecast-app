@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-26T09:55:00+01:00",
+ "updated": "2026-12-26T10:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -423,6 +423,12 @@
    "status": "OPEN"
   },
   {
+   "name": "14 Kumme",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "19 Fluhalp",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
@@ -430,12 +436,6 @@
   },
   {
    "name": "2 Ried",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "14 Kumme",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "UNKNOWN"
@@ -825,5 +825,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-26T08:58:13+00:00"
+ "checked": "2026-12-26T09:07:19+00:00"
 }
