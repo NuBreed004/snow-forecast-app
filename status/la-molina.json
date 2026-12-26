@@ -8,12 +8,6 @@
  },
  "lifts": [
   {
-   "name": "TS Roc Blanc",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
    "name": "TSC Fontcanaleta",
    "sector": "La Molina",
    "status": "CLOSED",
@@ -39,6 +33,12 @@
   },
   {
    "name": "TSC El Llac",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Roc Blanc",
    "sector": "La Molina",
    "status": "CLOSED",
    "kind": "Chairlift"
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-26T17:27:24+00:00"
+ "checked": "2026-12-26T17:47:17+00:00"
 }
