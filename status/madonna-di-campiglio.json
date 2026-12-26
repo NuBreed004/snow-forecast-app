@@ -132,12 +132,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Tulot - Malga Cioca",
-   "sector": "Pinzolo",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Pinzolo - Pra Rodont",
    "sector": "Pinzolo",
    "kind": "Gondola",
@@ -150,12 +144,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Tapis Roulant Biancaneve",
-   "sector": "Pinzolo",
-   "kind": "Magic carpet",
-   "status": "OPEN"
-  },
-  {
    "name": "Tapis Roulant - Fiocco di neve",
    "sector": "Pinzolo",
    "kind": "Magic carpet",
@@ -163,18 +151,6 @@
   },
   {
    "name": "Fossadei - Malga Cioca",
-   "sector": "Pinzolo",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Malga Cioca - Zapel",
-   "sector": "Pinzolo",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Grual - Zapel",
    "sector": "Pinzolo",
    "kind": "Chairlift",
    "status": "OPEN"
@@ -213,6 +189,30 @@
    "name": "Pinzolo Campiglio express III Colarin-Patascoss",
    "sector": "Pinzolo",
    "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tulot - Malga Cioca",
+   "sector": "Pinzolo",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tapis Roulant Biancaneve",
+   "sector": "Pinzolo",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Malga Cioca - Zapel",
+   "sector": "Pinzolo",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grual - Zapel",
+   "sector": "Pinzolo",
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -351,9 +351,9 @@
    "name": "Doss della Pesa",
    "sector": "Folgarida Marilleva",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Rome",
- "checked": "2026-12-26T10:47:25+00:00"
+ "checked": "2026-12-26T15:27:19+00:00"
 }

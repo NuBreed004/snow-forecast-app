@@ -56,7 +56,7 @@
   {
    "name": "Chanrossa",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -242,19 +242,19 @@
   {
    "name": "Pyramides 1",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Pyramides 2",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Roc Merlet",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -290,7 +290,7 @@
   {
    "name": "Signal",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -344,7 +344,7 @@
   {
    "name": "Vizelle",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   }
  ],
@@ -1041,5 +1041,5 @@
    "level": "green"
   }
  ],
- "checked": "2026-12-26T13:27:17+00:00"
+ "checked": "2026-12-26T15:27:19+00:00"
 }
