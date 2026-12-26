@@ -161,6 +161,10 @@ body.guideview .place,body.guideview .hero,body.homeview .place,body.homeview .h
 .where summary .ico{color:var(--snow)}.where .chev{color:var(--mute);transition:transform .15s}
 .where[open] .chev{transform:rotate(180deg)}
 #wmap{height:420px;border-top:1px solid var(--line)}
+#nmap{height:400px;border-top:1px solid var(--line)}@media(max-width:600px){#nmap{height:56vh;max-height:460px}}
+.nhere{border-radius:50%;border:3px solid #0b1826;box-shadow:0 0 0 3px #fff;animation:nhere 1.8s ease-out infinite;pointer-events:none}
+@keyframes nhere{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){.nhere{animation:none;transform:scale(1.15)}}
 @media(max-width:600px){#wmap{height:62vh;max-height:520px}}
 .lifts .lsum{display:flex;flex-wrap:wrap;gap:2px 10px}
 .lifts .lbody{padding:4px 14px 14px}
@@ -293,6 +297,12 @@ html.cs-lock,html.cs-lock body{overflow:hidden}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:0}
 .leaflet-container{font:inherit}
 .leaflet-popup-content{font:.875rem/1.4 Inter,system-ui,sans-serif}
+.leaflet-tooltip.rlab{background:none;border:0;box-shadow:none;padding:0;margin-top:2px;font:600 11px/1.15 Inter,system-ui,sans-serif;color:#0e1f30;white-space:nowrap;
+  text-shadow:0 0 2px #fff,0 0 3px #fff,0 0 4px #fff,0 0 4px #fff;pointer-events:auto;cursor:pointer}
+.leaflet-tooltip.rlab:before{display:none}.leaflet-tooltip.rlab.sel{font-size:12.5px;font-weight:800}
+.rpop{min-width:200px}.rpop b{display:block;font-size:1rem;line-height:1.25}.rpop .rp-sub{color:#5a6b7b;margin:2px 0 6px}
+.rpop .rp-days{display:flex;gap:6px;margin:6px 0}.rpop .rp-days span{display:flex;flex-direction:column;gap:1px;font-size:.6875rem;color:#5a6b7b}
+.rpop .rp-line{margin:2px 0}.rpop .rp-line:empty{display:none}.rpop button{width:100%}
 .leaflet-popup-content button{min-height:40px;margin-top:6px;font-size:.875rem;color:#fff;background:var(--snow);border:0;padding:0 12px}
 .leaflet-touch .leaflet-bar a{width:40px;height:40px;line-height:40px}
 
@@ -483,11 +493,11 @@ footer a{padding-block:12px}
     </div>
     <div class="col mapcol">
       <div class="maptop">
-        <div class="legend"><span><i style="background:#1f6fe0"></i>French Alps</span><span><i style="background:#d0532f"></i>Pyrenees</span><span><i style="background:#8b4fc4"></i>Andorra</span><span><i style="background:#c2185b"></i>Spain</span><span><i style="background:#0b7d72"></i>Georgia</span><span><i style="background:#8a6d1f"></i>Austria, Slovenia</span><span><i style="background:#3f8f3a"></i>Italy</span><span><i style="background:#7a8a99"></i>Elsewhere</span></div>
-        <div class="seg" id="zoom" role="group" aria-label="Map area"><button data-z="alps">Alps</button><button data-z="pyr">Pyrenees</button><button data-z="geo">Georgia</button><button data-z="all">All</button></div>
+        <div class="legend" id="legend"></div>
+        <div class="seg" id="zoom" role="group" aria-label="Map area"><button data-z="alps">Alps</button><button data-z="pyr">Pyrenees</button><button data-z="es">Spain</button><button data-z="geo">Georgia</button><button data-z="all">All</button></div>
       </div>
       <div id="map" aria-label="Map of ski resorts: tap a dot to choose it"></div>
-      <p class="note" style="margin:0">Tap a dot to choose a resort. Tap anywhere else and press “Forecast here” to look up the lifts at that spot.</p>
+      <p class="note" style="margin:0">Tap a dot or a name to see the resort, then “See details” to open it. Zoom in for names. Tap anywhere else and press “Forecast here” to look up the lifts at that spot.</p>
     </div>
   </div>
 </section>
@@ -531,6 +541,10 @@ footer a{padding-block:12px}
     <div id="wmap" aria-label="Piste map of the resort"></div>
     <div class="wleg" aria-label="Legend"><span><i style="background:#2aa02a"></i>Beginner</span><span><i style="background:#2a6fd6"></i>Easy</span><span><i style="background:#d62a2a"></i>Intermediate</span><span><i style="background:#111"></i>Advanced</span><span><i style="background:#f08a00"></i>Freeride</span><span><i class="lift"></i>Lift</span></div>
     <p class="wlinks"><span id="wcoord"></span><a id="wofficial" target="_blank" rel="noopener" hidden>Piste map on skiresort.com</a><a id="wapple" target="_blank" rel="noopener">Apple Maps</a><a id="wgoogle" target="_blank" rel="noopener">Google Maps</a></p>
+  </details>
+  <details class="where" id="near"><summary><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span><b>Resorts map</b><small id="nsub">This resort among the others</small></span><svg class="ico chev" aria-hidden="true"><use href="#i-down"/></svg></summary>
+    <div id="nmap" aria-label="Map of ski resorts around this one: tap a dot or a name to see a resort"></div>
+    <p class="wlinks"><span>Tap a dot or a name to see a resort, then “See details” to open it.</span></p>
   </details>
   <p id="status" role="status"></p>
 </main>
@@ -1177,7 +1191,7 @@ let meteoW=innerWidth;addEventListener("resize",()=>{if(store.vm==="graph"&&(inn
 // Piste overlay: OpenSnowMap tiles from OpenStreetMap data (tiles CC BY-SA, data ODbL); no bulk downloading.
 const PISTES="https://tiles.opensnowmap.org/pistes/{z}/{x}/{y}.png",PISTES_ATTR='pistes © <a href="https://www.opensnowmap.org">www.opensnowmap.org</a> <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA</a>';
 // ---------- "Where it is": a small map of the current resort, inside a closed accordion ----------
-let wmap=null,wmark=null;
+let wmap=null,wmark=null;const wmarks=[];
 // Official piste maps: the resort's, its lift operator's or its ski area's own page (checked Dec 2026).
 const PISTEMAP={"Chamonix":"https://www.montblancnaturalresort.com/fr/brochures",
   "Megève":"https://forfait.megeve.com/hiver/plan-des-pistes-temps-reel/",
@@ -1298,16 +1312,44 @@ function whereUpdate(){
   else if(sr){$("wofficial").href=sr[0]+"trail-map/";$("wofficial").textContent="Piste map on skiresort.com"}
   if(!$("where").open||!window.L)return;
   if(!wmap){
-    wmap=L.map("wmap",{scrollWheelZoom:false,tap:true,zoomControl:true});
+    wmap=L.map("wmap",{scrollWheelZoom:false,tap:true,zoomControl:true}).setView([p.lat,p.lon],13);
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,opacity:.55,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(wmap);
     L.tileLayer(PISTES,{maxZoom:18,attribution:PISTES_ATTR}).addTo(wmap);
-    RESORTS.forEach(r=>L.circleMarker([r.lat,r.lon],{radius:5,color:"#fff",weight:1.5,fillColor:REGION_COLOR[r.r],fillOpacity:.9}).addTo(wmap).bindTooltip(`${r.n} · ${r.bot}–${r.top} m`).on("click",()=>choose(r)));
+    RESORTS.forEach(r=>{const m=L.circleMarker([r.lat,r.lon],{radius:5,color:"#fff",weight:1.5,fillColor:REGION_COLOR[r.r],fillOpacity:.9}).addTo(wmap)
+      .bindTooltip(esc(r.n),{permanent:true,direction:"bottom",offset:[0,5],className:"rlab",interactive:true});m.on("click",ev=>{L.DomEvent.stopPropagation(ev);resortPopup(r,m)});wmarks.push(m)});
+    wmap.on("zoomend moveend",()=>placeLabels(wmap,wmarks,7,true));
   }
   if(wmark)wmark.remove();
   wmark=L.marker([p.lat,p.lon],{title:p.n,keyboard:false}).addTo(wmap).bindTooltip(p.n,{permanent:true,direction:"top",offset:[-15,-4],className:"wlab"});
   wmap.invalidateSize();wmap.setView([p.lat,p.lon],13);
+  rankMarks(wmarks);placeLabels(wmap,wmarks,7,true);
 }
 $("where").addEventListener("toggle",()=>{store.wopen=$("where").open;save();whereUpdate()});
+
+// ---------- Resorts map: every resort around this one, this one marked ----------
+let nmap=null,nhere=null;const nmarks=[];
+function nearUpdate(){
+  const p=place;
+  $("nsub").textContent=`${p.n.replace(/^Point .*/,"This spot")} among the other resorts`;
+  if(!$("near").open||!window.L)return;
+  if(!nmap){
+    nmap=L.map("nmap",{scrollWheelZoom:false,tap:true,zoomControl:true,worldCopyJump:true}).setView([p.lat,p.lon],8);  // a view before the labels open
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:17,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(nmap);
+    RESORTS.forEach(r=>{const m=L.circleMarker([r.lat,r.lon],{radius:8,color:"#fff",weight:2,fillColor:REGION_COLOR[r.r],fillOpacity:1}).addTo(nmap)
+      .bindTooltip(esc(r.n),{permanent:true,direction:"bottom",offset:[0,7],className:"rlab",interactive:true});
+      m.on("click",ev=>{L.DomEvent.stopPropagation(ev);resortPopup(r,m)});nmarks.push(m)});
+    nmap.on("zoomend moveend",()=>placeLabels(nmap,nmarks,6));
+  }
+  // This resort: a larger dot with a dark ring, a pulsing ring around it and its name in bold, always shown.
+  nmarks.forEach((m,i)=>{const on=RESORTS[i].n===p.n&&RESORTS[i].lat===p.lat;m.setRadius(on?12:8);m.setStyle({color:on?"#0b1826":"#fff",weight:on?3:2});if(on)m.bringToFront()});
+  if(nhere)nhere.remove();
+  nhere=L.marker([p.lat,p.lon],{icon:L.divIcon({className:"nhere",iconSize:[40,40]}),interactive:false,keyboard:false}).addTo(nmap);
+  if(!RESORTS.some(r=>r.n===p.n&&r.lat===p.lat))nhere.bindTooltip(esc(p.n.replace(/^Point .*/,"This spot")),{permanent:true,direction:"bottom",offset:[0,14],className:"rlab sel"});
+  nmap.invalidateSize();nmap.setView([p.lat,p.lon],8);
+  rankMarks(nmarks);placeLabels(nmap,nmarks,6);
+}
+$("near").open=store.nopen!==false;
+$("near").addEventListener("toggle",()=>{store.nopen=$("near").open;save();nearUpdate()});
 
 // ---------- Lifts and runs: the operator's own status, copied every 20 min into status/<id>.json (tools/lift_status.py) ----------
 // resort name -> status/<id>.json, written by tools/lift_status.py (its SOURCES)
@@ -1524,7 +1566,7 @@ async function load(){
   $("pname").textContent=p.n;
   $("pelev").innerHTML=["top","mid","bot"].map(k=>`<span>${LV[k]} <b>${e[k]} m</b></span>`).join("")+(p.note?`<span class="pnote">${esc(p.note)}</span>`:`<span class="gen">resort lift range</span>`);
   if(!data)$("days").innerHTML='<div class="day skel"></div>'.repeat(6);
-  setCamButton(p);showView();drawAlt();renderFavs();whereUpdate();avaUpdate();liftsUpdate();
+  setCamButton(p);showView();drawAlt();renderFavs();whereUpdate();nearUpdate();avaUpdate();liftsUpdate();
   try{
     const res=await Promise.all(["top","mid","bot"].map(k=>getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${p.lat}&longitude=${p.lon}&elevation=${e[k]}&hourly=${VARS}&models=${model}&forecast_days=${days}&past_days=1&timezone=auto`)));
     if(id!==reqId)return;
@@ -1714,9 +1756,44 @@ $("q").addEventListener("input",()=>{clearTimeout(tmr);const q=$("q").value.trim
     }catch(e){$("results").innerHTML=`<button disabled>Search failed</button>`;$("results").hidden=false}
   },300)});
 
+// A resort's card on a map: what it is, its next days and lifts, and a button to open it.
+function resortPopup(r,m){
+  const div=document.createElement("div");div.className="rpop";
+  const h=home.data&&home.data.find(x=>x.p.n===r.n&&x.p.lat===r.lat);
+  const days=h&&h.days.length?`<div class="rp-days">${h.days.map((d,j)=>`<span>${j===0?"Today":j===1?"Tomorrow":dayName(d.day)}<span class="chip ${KINDS[d.k][1]}">${SHORT[d.k]}</span>${fmt(d.fresh)} cm</span>`).join("")}</div>`:"";
+  div.innerHTML=`<b>${esc(r.n)}${isFav(r)?" ★":""}</b><div class="rp-sub">${esc(r.r)} · ${r.bot}–${r.top} m${r.note?` · ${esc(r.note)}`:""}</div>${days}<p class="rp-line" data-l></p><button type="button">See details</button>`;
+  div.querySelector("button").onclick=()=>{m._map&&m._map.closePopup();choose(r)};
+  const live=LIVE[r.n];
+  if(live)fetch(`status/${live}.json?t=${Math.floor(Date.now()/300000)}`,{cache:"no-cache"}).then(x=>x.ok?x.json():null).then(d=>{
+    if(!d)return;const o=a=>a.filter(x=>x.status==="OPEN").length,shut=liftHours(d,d.updated?new Date(d.updated):null);
+    div.querySelector("[data-l]").textContent=shut==="after"||shut==="closed"?"Lifts closed now":shut==="before"?"Lifts not open yet":shut==="plan"?"Lifts closed now · plan for tomorrow":
+      `${d.lifts?`${o(d.lifts)}/${d.lifts.length} lifts open`:"Lifts not reported"}${d.runs?` · ${o(d.runs)}/${d.runs.length} runs`:""}`;
+  }).catch(()=>{});
+  L.popup({maxWidth:260,autoPanPaddingTopLeft:[58,28],autoPanPaddingBottomRight:[12,34],offset:[0,-4]}).setLatLng([r.lat,r.lon]).setContent(div).openOn(m._map);
+}
+// Names under the dots, from zoom 7, without overlaps: the chosen resort first, then favorites.
+function placeLabels(lmap,lmarks,minZoom,hideSel){
+  if(!lmap)return;
+  const show=lmap.getZoom()>=minZoom,b=lmap.getBounds().pad(.1),taken=[];
+  const order=lmarks.map((m,i)=>i).sort((a,c)=>(lmarks[c].rank||0)-(lmarks[a].rank||0));
+  for(const i of order){
+    const m=lmarks[i],el=m.getTooltip()&&m.getTooltip().getElement();if(!el)continue;
+    if(!show||!b.contains(m.getLatLng())||hideSel&&m.rank===2){el.style.visibility="hidden";continue}
+    el.style.visibility="";const q=el.getBoundingClientRect(),box=[q.left-2,q.top-1,q.right+2,q.bottom+1];
+    if(taken.some(t=>box[0]<t[2]&&box[2]>t[0]&&box[1]<t[3]&&box[3]>t[1])){el.style.visibility="hidden";continue}
+    taken.push(box);
+  }
+}
+function rankMarks(lmarks){lmarks.forEach((m,i)=>{const r=RESORTS[i],on=r.n===place.n&&r.lat===place.lat;m.rank=on?2:isFav(r)?1:0;const el=m.getTooltip()&&m.getTooltip().getElement();if(el)el.classList.toggle("sel",on)})}
+function legendFill(){
+  const G=[["French Alps","French Alps"],["Pyrenees","French Pyrenees"],["Andorra","Andorra"],["Spain","Spanish Pyrenees"],["Switzerland","Swiss Alps"],["Austria","Austrian Alps"],["Italy","Italian Alps"],["Slovenia","Slovenia"],["Georgia","Georgia"],["Elsewhere","Elsewhere"]];
+  $("legend").innerHTML=G.filter(g=>REGION_COLOR[g[1]]).map(([t,k])=>`<span><i style="background:${REGION_COLOR[k]}"></i>${t}</span>`).join("");
+}
+legendFill();
+
 // map, created the first time the picker opens
 let map=null;const marks=[];
-const VIEWS={alps:[[43.9,5.6],[47.6,15.0]],pyr:[[42.4,-1.0],[43.1,2.3]],geo:[[41.45,42.3],[42.65,44.7]],all:[[37.5,-3.5],[47.8,45]]};
+const VIEWS={alps:[[43.9,5.6],[47.6,15.0]],pyr:[[42.4,-1.0],[43.1,2.3]],es:[[36.9,-8.0],[43.4,3.3]],geo:[[41.45,42.3],[42.65,44.7]],all:[[37.5,-3.5],[47.8,45]]};
 function initMap(){
   if(map||!window.L)return;
   map=L.map("map",{scrollWheelZoom:false,worldCopyJump:true,tap:true});
@@ -1724,8 +1801,8 @@ function initMap(){
   L.tileLayer(PISTES,{minZoom:11,maxZoom:17,attribution:PISTES_ATTR}).addTo(map);
   RESORTS.forEach((r,i)=>{
     const m=L.circleMarker([r.lat,r.lon],{radius:9,color:"#fff",weight:2,fillColor:REGION_COLOR[r.r],fillOpacity:1})
-      .addTo(map).bindTooltip(`${r.n} · ${r.bot}–${r.top} m`);
-    m.on("click",ev=>{L.DomEvent.stopPropagation(ev);choose(RESORTS[i])});
+      .addTo(map).bindTooltip(esc(r.n),{permanent:true,direction:"bottom",offset:[0,7],className:"rlab",interactive:true});
+    m.on("click",ev=>{L.DomEvent.stopPropagation(ev);resortPopup(RESORTS[i],m)});
     marks.push(m);
   });
   map.on("click",ev=>{
@@ -1736,12 +1813,16 @@ function initMap(){
     L.popup().setLatLng(ev.latlng).setContent(div).openOn(map);
   });
   const r=RESORTS.find(x=>x.n===place.n&&x.lat===place.lat);
-  map.fitBounds(VIEWS[r?.r==="Georgia"||place.lon>40&&place.lon<47&&place.lat<44?"geo":place.lat<43.3&&place.lon<3?"pyr":"alps"]);
+  map.on("zoomend moveend",()=>placeLabels(map,marks,7));
+  rankMarks(marks);
+  map.fitBounds(VIEWS[r?.r==="Georgia"||place.lon>40&&place.lon<47&&place.lat<44?"geo":place.lat<43.3&&place.lon<3&&place.lon>-2?"pyr":place.lat<43.9&&place.lon<3.4&&place.lon>-9.5?"es":"alps"]);
+  setTimeout(()=>placeLabels(map,marks,7),0);
 }
 function markSelected(pan){
   if(!map)return;
   marks.forEach((m,i)=>{const on=RESORTS[i].n===place.n&&RESORTS[i].lat===place.lat;m.setRadius(on?13:9);m.setStyle({color:on?"#0b1826":"#fff",weight:on?3:2});if(on)m.bringToFront()});
   if(pan&&!map.getBounds().contains([place.lat,place.lon]))map.setView([place.lat,place.lon],8);
+  rankMarks(marks);placeLabels(map,marks,7);
 }
 $("zoom").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b&&map)map.fitBounds(VIEWS[b.dataset.z])});
 
