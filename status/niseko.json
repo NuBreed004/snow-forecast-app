@@ -2,7 +2,7 @@
  "resort": "Niseko United",
  "operator": "Niseko United",
  "source": "https://www.niseko.ne.jp/en/niseko-lift-status/",
- "updated": "2026-12-26T03:07:57+00:00",
+ "updated": "2026-12-26T06:21:26+00:00",
  "station": null,
  "lifts": [
   {
@@ -69,19 +69,19 @@
    "name": "Hanazono Lift#1",
    "sector": "Hanazono",
    "kind": "Lift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Hanazono 2",
    "sector": "Hanazono",
    "kind": "Lift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Hanazono 3",
    "sector": "Hanazono",
    "kind": "Lift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Niseko Gondola",
@@ -169,5 +169,5 @@
   }
  ],
  "tz": "Asia/Tokyo",
- "checked": "2026-12-26T03:27:33+00:00"
+ "checked": "2026-12-26T06:27:30+00:00"
 }
