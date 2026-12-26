@@ -2,7 +2,7 @@
  "resort": "Gourette",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/gourette/infos-neige",
- "updated": "2026-12-26T07:00:00+01:00",
+ "updated": "2026-12-26T07:20:00+01:00",
  "station": {
   "open": true,
   "hours": "Ley 08:00–18:00 · Station 09:00–17:30"
@@ -105,19 +105,19 @@
    "name": "La Glaciere",
    "sector": "Secteur Cotch",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Les Cretets",
    "sector": "Secteur Cotch",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sarriere",
    "sector": "Secteur Cotch",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "L'Abreuvoir",
@@ -202,7 +202,13 @@
    "sector": "Secteur Pene Blanque",
    "level": "red",
    "status": "OPEN"
+  },
+  {
+   "name": "Les Flancs du Ger",
+   "sector": "Secteur Pene Blanque",
+   "level": "black",
+   "status": "OPEN"
   }
  ],
- "checked": "2026-12-26T07:07:21+00:00"
+ "checked": "2026-12-26T07:27:16+00:00"
 }

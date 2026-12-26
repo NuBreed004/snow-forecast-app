@@ -132,6 +132,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Riffelbahn II",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Salzbödenlift",
    "sector": null,
    "kind": "Drag lift",
@@ -204,12 +210,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Riffelbahn II",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Schindlergratbahn",
    "sector": null,
    "kind": "Gondola",
@@ -267,6 +267,12 @@
    "status": "OPEN"
   },
   {
+   "name": "8 Gampbergloch",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "9 Übungswiese",
    "sector": null,
    "level": "blue",
@@ -294,6 +300,18 @@
    "name": "14 Riffel 1",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "15 Riffelkar",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "16 Riffelscharte",
+   "sector": null,
+   "level": "route",
    "status": "OPEN"
   },
   {
@@ -336,6 +354,12 @@
    "name": "33 Nasserein",
    "sector": null,
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "40 Mattun",
+   "sector": null,
+   "level": "route",
    "status": "OPEN"
   },
   {
@@ -495,27 +519,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "8 Gampbergloch",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "12 Stanton Speed",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "15 Riffelkar",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "16 Riffelscharte",
-   "sector": null,
-   "level": "route",
    "status": "CLOSED"
   },
   {
@@ -534,12 +540,6 @@
    "name": "34 Fang",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "40 Mattun",
-   "sector": null,
-   "level": "route",
    "status": "CLOSED"
   },
   {
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-26T07:07:21+00:00"
+ "checked": "2026-12-26T07:27:16+00:00"
 }
