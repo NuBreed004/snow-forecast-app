@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-26T09:45:00+01:00",
+ "updated": "2026-12-26T09:55:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -507,6 +507,12 @@
    "status": "OPEN"
   },
   {
+   "name": "27 Snowpark",
+   "sector": "Breuil-Cervinia",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "34 Raccordo Cielalto-Bardoney",
    "sector": "Breuil-Cervinia",
    "level": "red",
@@ -538,6 +544,12 @@
   },
   {
    "name": "11 Gran Roc - Pre de Veau",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "29bis Alpe Giomein 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "OPEN"
@@ -591,9 +603,33 @@
    "status": "OPEN"
   },
   {
+   "name": "7 Ventina Ghiacciaio",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "7.0 Ventina Goillet",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "7.00 Ventina Bardoney 1",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "8 Baby la Vieille 1",
    "sector": "Breuil-Cervinia",
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "13 Ventina - Cieloalto",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -627,6 +663,12 @@
    "status": "OPEN"
   },
   {
+   "name": "29 Rocce Bianche",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "47 Fornet 2",
    "sector": "Breuil-Cervinia",
    "level": "red",
@@ -639,61 +681,13 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "27 Snowpark",
-   "sector": "Breuil-Cervinia",
-   "level": "black",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "7a Ventina Alto",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "6bis Theodulo - Plan Maison",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "UNKNOWN"
   },
   {
-   "name": "29bis Alpe Giomein 1",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "6 Plateau Rosa - Bontadini",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "7 Ventina Ghiacciaio",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "7.0 Ventina Goillet",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "7.00 Ventina Bardoney 1",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "13 Ventina - Cieloalto",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "29 Rocce Bianche",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "UNKNOWN"
@@ -727,6 +721,12 @@
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "UNKNOWN"
+  },
+  {
+   "name": "7a Ventina Alto",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
   },
   {
    "name": "1 Raine Blanche - Pistone",
@@ -825,5 +825,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-26T08:47:17+00:00"
+ "checked": "2026-12-26T08:58:13+00:00"
 }
