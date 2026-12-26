@@ -1,0 +1,285 @@
+{
+ "resort": "Valgrande-Pajares",
+ "operator": "Valgrande-Pajares (Principado de Asturias)",
+ "source": "https://www.valgrande-pajares.com/parte-de-nieve-meteo/",
+ "updated": "2026-12-26T08:41:00+01:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "Telecabina Cuetu Negru",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Telesquí Fuente la Reina",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Telesquí Tubo",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Telesilla Brañillín",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Telesilla Valle del Sol",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cinta Zona Baja",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cinta Cueto Negro",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Europe/Madrid",
+ "runs": [
+  {
+   "name": "Pista Debutantes III",
+   "sector": "Cuitu Negru",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pista Debutantes IV",
+   "sector": "Cuitu Negru",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "El Ventisquero",
+   "sector": "Cuitu Negru",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "El Baby",
+   "sector": "Cuitu Negru",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hoya Cueto Negro",
+   "sector": "Cuitu Negru",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Diagonal del Valle",
+   "sector": "Valle del Sol",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "El Retorno",
+   "sector": "Valle del Sol",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Los Galgos",
+   "sector": "Valle del Sol",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pasos Martinelli",
+   "sector": "Valle del Sol",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "El Muro del Valle",
+   "sector": "Valle del Sol",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Peña Negra",
+   "sector": "Valle del Sol",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Valle del Sol I",
+   "sector": "Valle del Sol",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Valle del Sol II",
+   "sector": "Valle del Sol",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fuente del Valle",
+   "sector": "Valle del Sol",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Soleyera",
+   "sector": "El Tubo - Les Patines",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Paso Pirata",
+   "sector": "El Tubo - Les Patines",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Los Acebos",
+   "sector": "El Tubo - Les Patines",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Enlace Patines",
+   "sector": "El Tubo - Les Patines",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "El Urogallo",
+   "sector": "El Tubo - Les Patines",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "El Río",
+   "sector": "El Tubo - Les Patines",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "El Tubo",
+   "sector": "El Tubo - Les Patines",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Muro del Tubo",
+   "sector": "El Tubo - Les Patines",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Cresta",
+   "sector": "El Tubo - Les Patines",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Diagonal del Tubo",
+   "sector": "El Tubo - Les Patines",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Las Cuandias",
+   "sector": "El Tubo - Les Patines",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Peligrao",
+   "sector": "El Tubo - Les Patines",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Cornisa",
+   "sector": "El Tubo - Les Patines",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Ventosa",
+   "sector": "Fuente la Reina - Vallón",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Arandanera",
+   "sector": "Fuente la Reina - Vallón",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Parapente",
+   "sector": "Fuente la Reina - Vallón",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Escubiu",
+   "sector": "Fuente la Reina - Vallón",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vallón 1",
+   "sector": "Fuente la Reina - Vallón",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vallón 2",
+   "sector": "Fuente la Reina - Vallón",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Hoya",
+   "sector": "Zona-baja - La Hoya",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pista Debutantes I",
+   "sector": "Zona-baja - La Hoya",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pista Debutantes II",
+   "sector": "Zona-baja - La Hoya",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Enlaces Arroyo",
+   "sector": "Zona-baja - La Hoya",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Umbría",
+   "sector": "Zona-baja - La Hoya",
+   "level": "red",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

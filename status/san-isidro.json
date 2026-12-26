@@ -1,0 +1,303 @@
+{
+ "resort": "San Isidro",
+ "operator": "Diputación de León",
+ "source": "https://www.nieveleonsanisidro.com/pistas_remontes/resumen_estado/",
+ "updated": "2026-12-26T07:34:00+01:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "Telesilla Cuatriplaza Cebolledo",
+   "sector": "Cebolledo",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Telesilla Onofre Quintanilla",
+   "sector": "Cebolledo",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cinta Transportadora Cebolledo I",
+   "sector": "Cebolledo",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cinta Transportadora Cebolledo II",
+   "sector": "Cebolledo",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Telesqui Requejines",
+   "sector": "Requejines",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Telesqui Debutantes Requejines",
+   "sector": "Requejines",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Telesilla Cuatriplaza Requejines",
+   "sector": "Requejines",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cinta Transportadora El Rebeco",
+   "sector": "Requejines",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Telesqui Riopinos",
+   "sector": "Riopinos",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Telesilla Riopinos Biplaza",
+   "sector": "Riopinos",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cinta Transportadora Riopinos",
+   "sector": "Riopinos",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Telesqui Salencias I",
+   "sector": "Salencias",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Telesqui Salencias II",
+   "sector": "Salencias",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Telesqui Debutantes Salencias",
+   "sector": "Salencias",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Telesqui La Raya",
+   "sector": "Salencias",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Europe/Madrid",
+ "runs": [
+  {
+   "name": "Los Sentiles",
+   "sector": "Cebolledo",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gran Cañón",
+   "sector": "Cebolledo",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Travesía",
+   "sector": "Cebolledo",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "El Circo",
+   "sector": "Cebolledo",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "El Toneo",
+   "sector": "Cebolledo",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Solana",
+   "sector": "Cebolledo",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "CINTA Cebolledo I",
+   "sector": "Cebolledo",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "CINTA Cebolledo II",
+   "sector": "Cebolledo",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Collada",
+   "sector": "Cebolledo",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Itinerario esquiable \"Vuelta a Casa\"",
+   "sector": "Cebolledo",
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snowpark",
+   "sector": "Cebolledo",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Debutantes Requejines",
+   "sector": "Requejines",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Las Fuentes",
+   "sector": "Requejines",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Las Liebres",
+   "sector": "Requejines",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Peñanevares",
+   "sector": "Requejines",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "El Silencio",
+   "sector": "Requejines",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "CINTA el Rebeco",
+   "sector": "Requejines",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Respina",
+   "sector": "Requejines",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Del Oso",
+   "sector": "Riopinos",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "El Valle",
+   "sector": "Riopinos",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vegarada Express",
+   "sector": "Riopinos",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Los Cazadores",
+   "sector": "Riopinos",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "CINTA Riopinos",
+   "sector": "Riopinos",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Curueño",
+   "sector": "Riopinos",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Piornos",
+   "sector": "Salencias",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Las Lomas I",
+   "sector": "Salencias",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Las Lomas II",
+   "sector": "Salencias",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Perdiz",
+   "sector": "Salencias",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Tortuga",
+   "sector": "Salencias",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Debutantes",
+   "sector": "Salencias",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "F-1",
+   "sector": "Salencias",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "F-2",
+   "sector": "Salencias",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Raya",
+   "sector": "Salencias",
+   "level": "blue",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

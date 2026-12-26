@@ -1,0 +1,151 @@
+{
+ "resort": "Valdelinares",
+ "operator": "Aramón",
+ "source": "https://www.aramon.com/valdelinares/partes/parteNieve",
+ "updated": "2026-12-26T08:28:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "El Bolage",
+   "sector": "Zona principal",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "El Bosque",
+   "sector": "Zona principal",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Sierra de Gúdar",
+   "sector": "Zona principal",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Valdelinares",
+   "sector": "Zona principal",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Central",
+   "sector": "Zona principal",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Villarejo",
+   "sector": "Zona principal",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Bujarones",
+   "sector": "Zona principal",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "El Hornillo",
+   "sector": "Zona principal",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "La Colmenilla",
+   "sector": "Zona principal",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "La Colmenilla II",
+   "sector": "Zona principal",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  }
+ ],
+ "tz": "Europe/Madrid",
+ "runs": [
+  {
+   "name": "Bambolía",
+   "sector": "Zona principal",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Bujarones",
+   "sector": "Zona principal",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Debutantes I",
+   "sector": "Zona principal",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "La Colmenilla",
+   "sector": "Zona principal",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Colmenilla II",
+   "sector": "Zona principal",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Central",
+   "sector": "Zona principal",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "El Bosque",
+   "sector": "Zona principal",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Monegro",
+   "sector": "Zona principal",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Villarejo",
+   "sector": "Zona principal",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bolage",
+   "sector": "Zona principal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Chaparrilla",
+   "sector": "Zona principal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Mina",
+   "sector": "Zona principal",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Tajera",
+   "sector": "Zona principal",
+   "status": "OPEN",
+   "level": "red"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

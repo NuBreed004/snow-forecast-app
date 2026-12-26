@@ -1,0 +1,489 @@
+{
+ "resort": "Candanchú",
+ "operator": "Candanchú",
+ "source": "https://candanchu.com/es/parte-de-nieve",
+ "updated": "2026-12-23T08:30:00+01:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "Reina Sofía",
+   "sector": "Tobazo",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Tobazo",
+   "sector": "Tobazo",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Alto Aragón",
+   "sector": "Tobazo",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Rinconada",
+   "sector": "Rinconada",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Tuca",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Rey Juan Carlos",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Aralar (B12)",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Puente (B20)",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Slalom",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Principe de Asturias II",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Principe de Asturias I",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Nido",
+   "sector": "Rinconada",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Zapatilla",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tuca Blanca",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Debutantes II",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Debutantes I",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Debutantes III",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Pista Grande III",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Pista Grande I",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Cinta 1",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cinta 2",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cinta 3",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  }
+ ],
+ "tz": "Europe/Madrid",
+ "runs": [
+  {
+   "name": "Pista Grande I",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Pista Grande II",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Pista Grande III",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Debutantes III",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Debutantes I",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Debutantes II",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Ciudad de Piedra",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Principe de Asturias I",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Principe de Asturias II",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Llano grande",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Cinta II",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Olla-B12",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "B12 (Aralar)",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "B-20 (Puente)",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Diagonal B12-Rio",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "El Bucardo",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Alto Aragón_inferior",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Aralar II",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Slalom",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Baches",
+   "sector": "Tobazo Bajo y Pista Grande",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Debutantes Alto",
+   "sector": "Rinconada",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Regreso",
+   "sector": "Rinconada",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Pista del Nido",
+   "sector": "Rinconada",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rinconada",
+   "sector": "Rinconada",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Pista Fácil",
+   "sector": "Rinconada",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Usones",
+   "sector": "Rinconada",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Enlace pista facil",
+   "sector": "Rinconada",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sarrios",
+   "sector": "Rinconada",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Lomas",
+   "sector": "Rinconada",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Paso Tortiellas",
+   "sector": "Rinconada",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Paso Pastor",
+   "sector": "Rinconada",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Zapatilla",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Enlace I",
+   "sector": "Tuca Blanca",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rey Juan Carlos",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Candanchú Esquí Club",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Angulo Tuca",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Central Tuca II",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Cornisas",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Marmotas",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Tubo tuca 2",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Quebrantahuesos",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Mirador del Aspe",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Lisos",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Cascada",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Pala del solano",
+   "sector": "Tuca Blanca",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tubo Olla",
+   "sector": "Tobazo",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Stadio Slalom",
+   "sector": "Tobazo",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Alto Aragón_superior",
+   "sector": "Tobazo",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Aludes",
+   "sector": "Tobazo",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Standard",
+   "sector": "Tobazo",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Tubo Tobazo",
+   "sector": "Tobazo",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Tobazo",
+   "sector": "Tobazo",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Tubo Kaduff",
+   "sector": "Tobazo",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Carabineros",
+   "sector": "Tobazo",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Navarros",
+   "sector": "Tobazo",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Mariposas",
+   "sector": "Tobazo",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Crestas",
+   "sector": "Tobazo",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

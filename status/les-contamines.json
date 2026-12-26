@@ -1,0 +1,451 @@
+{
+ "resort": "Les Contamines",
+ "operator": "Les Contamines (Lumiplan)",
+ "source": "https://www.lescontamines.net/ouverture.html",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "TK des Loyers",
+   "sector": "Village",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Telebaby",
+   "sector": "Village",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TC de Montjoie Lay",
+   "sector": "Montjoie",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TC de la Gorge",
+   "sector": "Montjoie",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TC du Signal",
+   "sector": "Montjoie",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TSD de Montjoie",
+   "sector": "Montjoie",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TK des Foyeres",
+   "sector": "Montjoie",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSD Olympique",
+   "sector": "Roselette",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Buche Croisee",
+   "sector": "Roselette",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK du Signal",
+   "sector": "Roselette",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK de Roselette",
+   "sector": "Roselette",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Pierre Blanche",
+   "sector": "Roselette",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSD des Tierces",
+   "sector": "Tierces",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD de Nant Rouge",
+   "sector": "Tierces",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS de Jonction",
+   "sector": "Tierces",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Aiguille Croche",
+   "sector": "Tierces",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK du Monument",
+   "sector": "Tierces",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK de la Grevettaz",
+   "sector": "Tierces",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK du Veleray",
+   "sector": "Tierces",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tlc des Feux",
+   "sector": "Tierces",
+   "status": "CLOSED",
+   "kind": "Rope tow"
+  },
+  {
+   "name": "TC de la Ruelle",
+   "sector": "Hauteluce",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TSD du Col",
+   "sector": "Hauteluce",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TK de la Ruelle",
+   "sector": "Hauteluce",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK du Choton",
+   "sector": "Hauteluce",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK du Plan",
+   "sector": "Hauteluce",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Dahu",
+   "sector": "Village",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Les Morgiers",
+   "sector": "Village",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Verdasses",
+   "sector": "Village",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Les Foyeres",
+   "sector": "Montjoie",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Ecureuils",
+   "sector": "Montjoie",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Montjoie",
+   "sector": "Montjoie",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Variante",
+   "sector": "Montjoie",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Village",
+   "sector": "Montjoie",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Jonction",
+   "sector": "Montjoie",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Chon Lay",
+   "sector": "Montjoie",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Chon Gorge",
+   "sector": "Montjoie",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Joux",
+   "sector": "Montjoie",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Signal",
+   "sector": "Roselette",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Boulevard",
+   "sector": "Roselette",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Combe",
+   "sector": "Roselette",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Chamois",
+   "sector": "Roselette",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Fredze",
+   "sector": "Roselette",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Gentianes",
+   "sector": "Roselette",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Bretelle",
+   "sector": "Roselette",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "COL",
+   "sector": "Roselette",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Buche",
+   "sector": "Roselette",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Olympique",
+   "sector": "Roselette",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Tobogan",
+   "sector": "Roselette",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Les Coins Bas",
+   "sector": "Tierces",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Coins Haut",
+   "sector": "Tierces",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Monument",
+   "sector": "Tierces",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Tierces",
+   "sector": "Tierces",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Nant Rouge",
+   "sector": "Tierces",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Besoens",
+   "sector": "Tierces",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Bartavelle",
+   "sector": "Tierces",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Rhodos",
+   "sector": "Tierces",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Aiguille",
+   "sector": "Tierces",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Grevettaz",
+   "sector": "Tierces",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "La Croche",
+   "sector": "Tierces",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Liaison",
+   "sector": "Tierces",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Rebans Bas",
+   "sector": "Tierces",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Rebans Haut",
+   "sector": "Tierces",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Route Col Ruelle",
+   "sector": "Hauteluce",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Ruelle",
+   "sector": "Hauteluce",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Croix",
+   "sector": "Hauteluce",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Le Col",
+   "sector": "Hauteluce",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Choucas",
+   "sector": "Hauteluce",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Belleville",
+   "sector": "Hauteluce",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Bouquetins",
+   "sector": "Hauteluce",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Marmottes",
+   "sector": "Hauteluce",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Plans",
+   "sector": "Hauteluce",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Choton",
+   "sector": "Hauteluce",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Pres",
+   "sector": "Hauteluce",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

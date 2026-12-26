@@ -1,0 +1,463 @@
+{
+ "resort": "Obergurgl-Hochgurgl",
+ "operator": "Ötztal Tourismus",
+ "source": "https://www.gurgl.com/de/live-infos/status?card=lifts",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "4SB Top - Wurmkogl I",
+   "sector": "Hochgurgl",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "4SB TOP - Wurmkogl II",
+   "sector": "Hochgurgl",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "6SB Grosse Karbahn",
+   "sector": "Hochgurgl",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "8EUB Hochgurgl I",
+   "sector": "Hochgurgl",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "8EUB Hochgurgl II",
+   "sector": "Hochgurgl",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "8EUB Top Schermer 3000",
+   "sector": "Hochgurgl",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "8EUB Topexpress Gurgl",
+   "sector": "Hochgurgl",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "10EUB Kirchenkarbahn I",
+   "sector": "Hochgurgl",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "10EUB Kirchenkarbahn II",
+   "sector": "Hochgurgl",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "SL Krumpwasserlift",
+   "sector": "Hochgurgl",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "SL Vorderer Wurmkogllift I",
+   "sector": "Hochgurgl",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "SL Vorder Wurmkogllift II",
+   "sector": "Hochgurgl",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Förderband Hochgurgl",
+   "sector": "Hochgurgl",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "4SB Bruggenbodenbahn",
+   "sector": "Obergurgl",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "4SB Plattachbahn",
+   "sector": "Obergurgl",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "4SB Plattachbahn II",
+   "sector": "Obergurgl",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "10EUB Rosskarbahn I",
+   "sector": "Obergurgl",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "10EUB Rosskarbahn II",
+   "sector": "Obergurgl",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "6SB Steinmannbahn",
+   "sector": "Obergurgl",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "6EUB Festkoglbahn",
+   "sector": "Obergurgl",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "8EUB Hohe Mut Bahn I",
+   "sector": "Obergurgl",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "8EUB Hohe Mut Bahn II",
+   "sector": "Obergurgl",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "SL Gipfellift",
+   "sector": "Obergurgl",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "SL Mahdstuhllift",
+   "sector": "Obergurgl",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "SL Wiesenlift",
+   "sector": "Obergurgl",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Vienna",
+ "runs": [
+  {
+   "name": "Piste 21",
+   "sector": "Hochgurgl",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piste 22",
+   "sector": "Hochgurgl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piste 22a",
+   "sector": "Hochgurgl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piste 22b",
+   "sector": "Hochgurgl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piste 22c",
+   "sector": "Hochgurgl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piste 23",
+   "sector": "Hochgurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 24",
+   "sector": "Hochgurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 25",
+   "sector": "Hochgurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 26",
+   "sector": "Hochgurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 27",
+   "sector": "Hochgurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 28",
+   "sector": "Hochgurgl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 29",
+   "sector": "Hochgurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 30",
+   "sector": "Hochgurgl",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 31",
+   "sector": "Hochgurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 32",
+   "sector": "Hochgurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 33",
+   "sector": "Hochgurgl",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 34",
+   "sector": "Hochgurgl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piste 35",
+   "sector": "Hochgurgl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 35 blau",
+   "sector": "Hochgurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 36",
+   "sector": "Hochgurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 37",
+   "sector": "Hochgurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 38",
+   "sector": "Hochgurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 41",
+   "sector": "Hochgurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 43 Kirchenkarbahn II blau",
+   "sector": "Hochgurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 42",
+   "sector": "Hochgurgl",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 44 Kirchenkarbahn II rot",
+   "sector": "Hochgurgl",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 4 Steinmann",
+   "sector": "Obergurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 4a Steinmann",
+   "sector": "Obergurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 6 Familienabfahrt Plattachbahn Gipfellift",
+   "sector": "Obergurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 6a Festkogl",
+   "sector": "Obergurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 10 Rosskar Mitte",
+   "sector": "Obergurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 10a Rosskar Mitte",
+   "sector": "Obergurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 12a Rosskar Mitte",
+   "sector": "Obergurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 15 Mahdstuhl",
+   "sector": "Obergurgl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 1 Hohe Mut",
+   "sector": "Obergurgl",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 3 Zirbenwald",
+   "sector": "Obergurgl",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 5 Steinmann",
+   "sector": "Obergurgl",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 7 Plattach",
+   "sector": "Obergurgl",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 7a Plattach",
+   "sector": "Obergurgl",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 12 Festkogl",
+   "sector": "Obergurgl",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 12 Festkogl Talabfahrt",
+   "sector": "Obergurgl",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 8 Plattach",
+   "sector": "Obergurgl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 8a Plattach",
+   "sector": "Obergurgl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste 11 Rosskar Mitte",
+   "sector": "Obergurgl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piste 13 Ferwall",
+   "sector": "Obergurgl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piste 1a Hohe Mut Skiweg",
+   "sector": "Obergurgl",
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piste 2 Hohe Mut",
+   "sector": "Obergurgl",
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piste 9 Dorfmitte",
+   "sector": "Obergurgl",
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piste 14 Ferwall",
+   "sector": "Obergurgl",
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piste 6 Wiesenlift",
+   "sector": "Obergurgl",
+   "level": "blue",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

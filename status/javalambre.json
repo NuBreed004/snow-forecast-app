@@ -1,0 +1,169 @@
+{
+ "resort": "Javalambre",
+ "operator": "Aramón",
+ "source": "https://www.aramon.com/javalambre/partes/parteNieve",
+ "updated": "2026-12-26T08:09:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Ventisquero",
+   "sector": "Sector Sabina",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Lapiaz",
+   "sector": "Sector Sabina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Sabina",
+   "sector": "Sector Sabina",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Debutantes II",
+   "sector": "Sector Sabina",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Debutantes I",
+   "sector": "Sector Sabina",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Portillo",
+   "sector": "Sector Sabina",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Barranco",
+   "sector": "Sector Sabina",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Camarena",
+   "sector": "Sector Lapiaz",
+   "status": "CLOSED",
+   "kind": "Detachable chairlift"
+  }
+ ],
+ "tz": "Europe/Madrid",
+ "runs": [
+  {
+   "name": "Aprendices",
+   "sector": "Sector Sabina",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Barranco",
+   "sector": "Sector Sabina",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Debutantes I",
+   "sector": "Sector Sabina",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Debutantes II",
+   "sector": "Sector Sabina",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Zona de Habilidad",
+   "sector": "Sector Sabina",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Lapiaz",
+   "sector": "Sector Sabina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Portillo",
+   "sector": "Sector Sabina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Sabina",
+   "sector": "Sector Sabina",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Skicross Sabina",
+   "sector": "Sector Sabina",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Ventisquero I",
+   "sector": "Sector Sabina",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Ventisquero II",
+   "sector": "Sector Sabina",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Amanaderos",
+   "sector": "Sector Lapiaz",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Peñuela",
+   "sector": "Sector Lapiaz",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Vuelta a casa",
+   "sector": "Sector Lapiaz",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "El Muro",
+   "sector": "Sector Lapiaz",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Chaparrosa",
+   "sector": "Sector Lapiaz",
+   "status": "CLOSED",
+   "level": "route"
+  },
+  {
+   "name": "El diez",
+   "sector": "Sector Lapiaz",
+   "status": "CLOSED",
+   "level": "route"
+  },
+  {
+   "name": "Setna",
+   "sector": "Sector Lapiaz",
+   "status": "CLOSED",
+   "level": "route"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

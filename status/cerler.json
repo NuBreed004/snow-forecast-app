@@ -1,0 +1,577 @@
+{
+ "resort": "Cerler",
+ "operator": "Aramón",
+ "source": "https://www.aramon.com/cerler/partes/parteNieve",
+ "updated": "2026-12-26T09:58:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "El Molino",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Robellons",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Cogulla",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Rincón del Cielo",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Sarrau",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Puentet",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Snowpark",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Caragol",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Rabachol",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Ansils",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Batisielles",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Pico Gallinero",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Basibé",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Debutantes Ampriu I",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Debutantes Ampriu II",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Turberes",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Infantil Ampriu",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Ampriu Park",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Castanesa",
+   "sector": "Sector Castanesa",
+   "status": "CLOSED",
+   "kind": "Detachable chairlift"
+  }
+ ],
+ "tz": "Europe/Madrid",
+ "runs": [
+  {
+   "name": "Bosque Encantado",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Deb. Remáscaro",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Fontanals",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Mirador",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Puentet",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Robellóns",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Snowspeed",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Abedules",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Barranco",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Camino Les Pllanes",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "El Sarrau",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Farnuserals",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Cabanera",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "La Liebre",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Labert",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Abelles",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Pllanes",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Moixardóns",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rincón del Cielo",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Urogallo",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Ardillas",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Camino del Sarrau",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Chinebros",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Cogulla",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Cronoslalom",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Diagonal del Royero",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "El Royero",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Esparbé",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Estadium",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Güelles",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pilonas",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pinar",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Rabosa",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Snowpark",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Tubo del Cogulla",
+   "sector": "Sector Cerler",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "El Tubo",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Muidors",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Pitarroy",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Quebrantahuesos",
+   "sector": "Sector Cerler",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Debutante Ampriu",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Infantil",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Turberes",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Ampriu",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Basibé",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Epic Trail",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Funny Track",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Ixarsos",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Perdiz Blanca",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Boardercross",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Canal de Gallinero",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Cantal",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Els Falcons",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Falda Gallinero",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Fetiella",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Olla",
+   "sector": "Sector Ampriu",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Solana",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Las Codornices",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Las Torcaces",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pasolobino",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Tempestades",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Barraina",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Canal Amplla",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Cresta",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Edelweiss",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "El Ibón",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "La Canal",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "La Fuina",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Marmotas",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Padellasos",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Águilas",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Cibollés",
+   "sector": "Sector Ampriu",
+   "status": "CLOSED",
+   "level": "route"
+  },
+  {
+   "name": "Nou Fons",
+   "sector": "Sector Castanesa",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Els Fallas",
+   "sector": "Sector Castanesa",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Els Salineras",
+   "sector": "Sector Castanesa",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pala Dreta",
+   "sector": "Sector Castanesa",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

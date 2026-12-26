@@ -1,0 +1,361 @@
+{
+ "resort": "Saas-Fee",
+ "operator": "Saastal Bergbahnen",
+ "source": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Metro Alpin",
+   "sector": null,
+   "kind": "Train",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alpin Express I",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alpin Express II",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Felskinn",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hannig",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Längfluh",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Plattjen",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Spielboden",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Spielboden 2. Sektion",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Längfluh Sessel",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Morenia",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Allalin 2",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Allalin 3",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Allalin 4/5",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Allalin 5",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bifig/Kalbermatten 1",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bifig/Kalbermatten 2",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Egginerjoch",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Leeboden",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mittaghorn",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panoramalift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stafelwald 1",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stafelwald 2",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Europe/Zurich",
+ "runs": [
+  {
+   "name": "01 Plattjen",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "01a National",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "02 Galen (rot)",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "02 Galen (schwarz)",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "02a Wang",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "02b Galen",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "03 Waldweg",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "04 Egginer (2)",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "04 Stollenausgang",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "04a Ritzi",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "04b Gletschergrotte",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "04c Skiweg",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "05 Felskinn",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "05a Eiskristall",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "06 Moräne",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "06a Kanonenrohr",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "06b Sperwerzucht",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "07 Altes Kanonenrohr",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "08 Mittaghorn",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "09 Egginerjoch",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "10 Weisse Meile",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "10a Feechatz-Piste",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "10b Gletscherband",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "10c",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "11 Längfluh",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "11a Spielboden",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "11b Oberer Spielboden",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "13 Weisse Perle",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "15a Felsental",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "17a Gletscherpromenade",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "18 Metro",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "19 Allalin",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "19b Derbyschuss",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "20 Stafelwald",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "21 Kalbermatten",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

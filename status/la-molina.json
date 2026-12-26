@@ -1,0 +1,513 @@
+{
+ "resort": "La Molina",
+ "operator": "FGC",
+ "source": "https://pirineu365.cat/lamolina/en-directe/infoneu/",
+ "updated": "2026-12-26T08:00:00+01:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "TS Roc Blanc",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSC Fontcanaleta",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSC Pista Llarga",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSC Trampolí",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSC Torrent Negre",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSC El Llac",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "CT Debutants",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "CT Comabella",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "CT Pista Llarga - Jardí de Neu",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "CT Johan Cruyff",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TSD Alabau",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Cap de Comella",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TQ Sant Jordi",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TQ. Set Fonts",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TQ Pedró",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TCB Cadí-Moixeró - Tram I + TCB Cadí-Moixeró - Tram II",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Gondola"
+  }
+ ],
+ "tz": "Europe/Madrid",
+ "runs": [
+  {
+   "name": "Bosquet",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Club",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Comafloriu",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Debutants I",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Debutants II",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "El Llac",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "El Pou",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Els Pins",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Esquirols",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Fontcanaleta",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Moixernons",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Parc Infantil Pista Llarga",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Pedró",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Pista del Refugi",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Pista Llarga",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Prat Agre",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Serrat Gran",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Slàlom Tecnològic",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Torrent de Comabella",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Trampolí",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Agulles",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Camí del Bosc",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Coll Sisé",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Corriol",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Diagonal",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Dues Estacions",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Connexió",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "La Genciana",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Llevant",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Mainadera I",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Mainadera II",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Panoràmica",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Passeig",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Pleta",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Ponent",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Quatre Camins",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Torrent Negre",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Volta Muntanya Sagrada",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Alabau",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Aperitiu",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Boulevard",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Carena",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Clot de l'Hospital",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Comabella",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Comella I",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Comella II",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Costa Rasa",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Creueta",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Diagonal Alta",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Els Plans",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Ginesta",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "L'Huguet",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Coma",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Moixeres",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Olímpica",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pastors",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Polvorí",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Roc Blanc",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Sitjar",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Solell",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Telemark",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Alpina",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Barcelona - Estadi Lluís Breitfuss",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Els Coms",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Estadi I",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Estadi II",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Isards",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

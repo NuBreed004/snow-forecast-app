@@ -1,0 +1,153 @@
+{
+ "resort": "Vallter",
+ "operator": "FGC",
+ "source": "https://pirineu365.cat/vallter/en-directe/infoneu/",
+ "updated": "2026-12-26T08:00:00+01:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "Cinta Marmota",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cinta L'Isard",
+   "sector": "Vallter",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cinta Morens",
+   "sector": "Vallter",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Telecadira J.Pujol Planella",
+   "sector": "Vallter",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Bac de Barquins II",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Bac de Barquins I",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Morens II",
+   "sector": "Vallter",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Morens I",
+   "sector": "Vallter",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Xemeneies",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Madrid",
+ "runs": [
+  {
+   "name": "Pista de l'Esquirol",
+   "sector": "Vallter",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Pla Morens I",
+   "sector": "Vallter",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Pla Morens II",
+   "sector": "Vallter",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Volta Morens",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Barquins",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Jordi Pujol",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "La Ronda de Barquins",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "La Xemeneia",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pala del Clot",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pala dels Bumbs",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pista de l'Estadi",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Puig dels Lladres",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Tub de Barquins",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Variant de l'Estadi-Tartera",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "level": "red"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

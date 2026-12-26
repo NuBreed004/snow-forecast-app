@@ -1,0 +1,214 @@
+{
+ "resort": "Cambre d'Aze",
+ "operator": "Trio Pyrénées (Lumiplan)",
+ "source": "https://www.trio-pyrenees.com/cambre-aze/infos-live/",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "09:00–17:00"
+ },
+ "lifts": [
+  {
+   "name": "TK Baby",
+   "sector": "Eyne",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Bois d'Eyne",
+   "sector": "Eyne",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Coulée",
+   "sector": "Eyne",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Fount",
+   "sector": "Eyne",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Liaison",
+   "sector": "Eyne",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Roc",
+   "sector": "Eyne",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TKE Orée du Cambre",
+   "sector": "Eyne",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Pla",
+   "sector": "Le Pla du Cambre",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSD El Mouli",
+   "sector": "Saint Pierre",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TK Font Frède",
+   "sector": "Saint Pierre",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Font Petite",
+   "sector": "Saint Pierre",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "La Fount",
+   "sector": "Eyne",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Sapinière",
+   "sector": "Eyne",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Le Roc",
+   "sector": "Eyne",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Levant",
+   "sector": "Eyne",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "La Liaison",
+   "sector": "Eyne",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Les Marmottes",
+   "sector": "Eyne",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Jacques Solère",
+   "sector": "Eyne",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "La Coulée d'Eyne",
+   "sector": "Eyne",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "La Noire d'Eyne",
+   "sector": "Eyne",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Roc Rouge",
+   "sector": "Le Pla du Cambre",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Petite fontaine",
+   "sector": "Le Pla du Cambre",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Le Château d'eau",
+   "sector": "Saint Pierre",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Promenade en fôret",
+   "sector": "Saint Pierre",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Combe",
+   "sector": "Saint Pierre",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Le Mur électrique",
+   "sector": "Saint Pierre",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Le Record",
+   "sector": "Saint Pierre",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Les Rhodos",
+   "sector": "Saint Pierre",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Paul Ribeil",
+   "sector": "Saint Pierre",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Retour Pla",
+   "sector": "Saint Pierre",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Roc long",
+   "sector": "Saint Pierre",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Coulée de Font Frède",
+   "sector": "Saint Pierre",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "La Petite Noire",
+   "sector": "Saint Pierre",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

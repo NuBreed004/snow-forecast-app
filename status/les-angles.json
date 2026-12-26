@@ -1,0 +1,406 @@
+{
+ "resort": "Les Angles",
+ "operator": "Les Angles (Lumiplan)",
+ "source": "https://bulletin.lumiplan.pro/bulletin.php?station=les-angles&region=pyrenees&pays=france&lang=fr",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "08:45–19:00"
+ },
+ "lifts": [
+  {
+   "name": "TK Col Rouge",
+   "sector": "Balcere",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Peborny 1",
+   "sector": "Balcere",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Peborny 2",
+   "sector": "Balcere",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Cabanes",
+   "sector": "Bigorre",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK la Fount",
+   "sector": "Bigorre",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Plateau",
+   "sector": "Bigorre",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK San Pere",
+   "sector": "Bigorre",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSD Jassette Express",
+   "sector": "Jassette",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS Roc d'Aude",
+   "sector": "Jassette",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Bruyeres",
+   "sector": "Jassette",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Llaret",
+   "sector": "Jassette",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Roc d'Aude",
+   "sector": "Jassette",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSD Pla del Mir",
+   "sector": "Pla del Mir",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TK Collade",
+   "sector": "Pla del Mir",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis Faon",
+   "sector": "Pla del Mir",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TC les Pelerins",
+   "sector": "Village",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TS Baliu",
+   "sector": "Village",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Bamby",
+   "sector": "Village",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Castor",
+   "sector": "Village",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis Garoloup",
+   "sector": "Village",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapis Petits Princes",
+   "sector": "Village",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapis Piou Piou 2",
+   "sector": "Village",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapis Piou Piou 3",
+   "sector": "Village",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Balcere",
+   "sector": "Balcere",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Grand Tetras",
+   "sector": "Balcere",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Isard",
+   "sector": "Balcere",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Lagopede",
+   "sector": "Balcere",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Esquirol",
+   "sector": "Balcere",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Bigorre Verte",
+   "sector": "Bigorre",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Perdrix",
+   "sector": "Bigorre",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Plateau",
+   "sector": "Bigorre",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Refuge",
+   "sector": "Bigorre",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Source",
+   "sector": "Bigorre",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Bigorre Bleue",
+   "sector": "Bigorre",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Collets",
+   "sector": "Bigorre",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Rigals",
+   "sector": "Bigorre",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Soucarade",
+   "sector": "Bigorre",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Sorbiers",
+   "sector": "Bigorre",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Lievre",
+   "sector": "Bigorre",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Llaret",
+   "sector": "Jassette",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Bosses",
+   "sector": "Jassette",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Bruyere Basse",
+   "sector": "Jassette",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Bruyere Haute",
+   "sector": "Jassette",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Fountanals",
+   "sector": "Jassette",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Mermet Dome",
+   "sector": "Jassette",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Paillissous",
+   "sector": "Jassette",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Mermet Mur",
+   "sector": "Jassette",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Chevreuil",
+   "sector": "Pla del Mir",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Faon",
+   "sector": "Pla del Mir",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Marmotte",
+   "sector": "Pla del Mir",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Collade",
+   "sector": "Pla del Mir",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Daim",
+   "sector": "Pla del Mir",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Soucarade Pla del Mir",
+   "sector": "Pla del Mir",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Courbas",
+   "sector": "Pla del Mir",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Del Cerf",
+   "sector": "Pla del Mir",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Ecureuil",
+   "sector": "Snowpark",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Cecile Hernandez",
+   "sector": "Snowpark",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Ours",
+   "sector": "Snowpark",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Vautour",
+   "sector": "Snowpark",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Castor",
+   "sector": "Village",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Ourson",
+   "sector": "Village",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Petits Princes",
+   "sector": "Village",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Soucarade Village",
+   "sector": "Village",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Baliu",
+   "sector": "Village",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Soucarade Noire",
+   "sector": "Village",
+   "status": "OPEN",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

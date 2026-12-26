@@ -1,0 +1,333 @@
+{
+ "resort": "Boí Taüll",
+ "operator": "FGC",
+ "source": "https://pirineu365.cat/boitaull/en-directe/infoneu/",
+ "updated": "2026-12-26T08:00:00+01:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "Cinta Neret",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cinta Viuet",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cinta Irgo",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Telecadira Junior",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira Roies",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira Vaques",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira Mulleres",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira Resort Express",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telesquí Puig Falcó",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Teleesqui Edelweiss",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Madrid",
+ "runs": [
+  {
+   "name": "Amateur",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Basseta",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Boulevard",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Neret I",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Neret II",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Tobogan",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Cervi",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Ginebrell",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Junior",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Llevata",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Regalèssia",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Tub de Llevata",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Border Cross",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Carena",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Carreretes",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Erta",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Falconera",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Forcall",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Gran Diagonal",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Mulleres",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pala Gran Diagonal",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Snow Park",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Tuc",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Vaques",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Vista Aran Collbirrós",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Vista Pallars",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Volta del Tuc",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Bassada",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Directa",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Estanyets",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "L'Embut",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "L'Eslàlom",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "La Pala",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Lluqueta",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Marmotes",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Muntanyó",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Pica",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Raspa Roies",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Roques Altes",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tora",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Vista Aneto",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Vista Cerví",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Vista Taüll",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

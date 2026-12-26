@@ -1,0 +1,730 @@
+{
+ "resort": "Les Saisies",
+ "operator": "Les Saisies (Lumiplan)",
+ "source": "https://www.lessaisies.com/infos-live/",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "08:55–16:40"
+ },
+ "lifts": [
+  {
+   "name": "TC Rosieres",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TSD Bellasta",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Bisanne",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Chard du Beurre",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Covetan",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Douce",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Legette",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSF Brichou",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Carrets",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Challiers",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Chamois",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Chozal",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Grattary",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Jorets",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Manant",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Roche Blanche",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Aiglon",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Coqs",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Fees",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Foret",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Gentianes",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Palette",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Periots",
+   "sector": "Remontées Mécaniques",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Trolliers",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Verdets",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis Boetet",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapis Chardons",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Telecorde Lucioles",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Rope tow"
+  },
+  {
+   "name": "Telecorde Lutins",
+   "sector": "Remontées Mécaniques",
+   "status": "OPEN",
+   "kind": "Rope tow"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Aiglon",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Blanchots",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Boetet",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Carrets",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Challiers",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Daguet",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Espace Debutant Aiglon",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Espace Initiation Boetet",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Espace Initiation Pierre A l'Ane",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Fees",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Liaison Bas Gentianes-Bas Bisanne",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Liaison Trolliers-Coqs",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Lutins",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Plan Corbet",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Acces Chenavelle",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Acces Grattary-Brichou",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Acces Marmottes-TK Gentianes",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Acces Signal-TK Gentianes",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Beaufortaine",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bellevue",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bergerie",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bichette",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bolchu",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Borlat",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Campanules",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Cancalaise",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Chapelle",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Chenavelle",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Chevreuils",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Choucas",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Coqs",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Coudray",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Coudray Variante Facile",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Drosera",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Ecureuils",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Espace Initiation Manant",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Foret",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Fretes Partie Basse",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Fretes Partie Haute",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Fretes Variante Facile",
+   "sector": "Domaine Alpin",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Grande Combe",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Grattary",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Esserts",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Lezette",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Liaison Carrets-Foret",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Liaison Chardons-Legette",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Liaison Crest Voland le Cernix",
+   "sector": "Domaine Alpin",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Liaison Ecureuils-Bergerie",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Liaison Foret-Carrets",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Liaison Periots-Covetan",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Liaison Ruan-Drosera",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Liaison Trolliers-Lezette",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Manant",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Marie Bochet",
+   "sector": "Domaine Alpin",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Planay",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Renards",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rosieres",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Ruine",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sapin",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sapinette",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Tetras",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Traversee des Halles",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Trolliers - Acces Brichou",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Trolliers Partie Haute",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Vardache",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Alpages",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Arcosses",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Barme",
+   "sector": "Domaine Alpin",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Cave",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Chamois",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Chevechette",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Daoust",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Eterlou",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Franck Piccard",
+   "sector": "Domaine Alpin",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Gypaete",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Hirondelles",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Lanches Partie Basse",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Lanches Partie Haute",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Liaison Bellevue-Cave",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pechette",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Ruan Partie Basse",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Ruan Partie Haute",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Sangliers",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Stade Eterlou",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Stade Hirondelles",
+   "sector": "Domaine Alpin",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Belier",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Bouquetins",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Kamikaze",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Perdrix",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Plan Partie Basse",
+   "sector": "Domaine Alpin",
+   "status": "OPEN",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

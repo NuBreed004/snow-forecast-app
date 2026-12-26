@@ -1,0 +1,511 @@
+{
+ "resort": "Flaine",
+ "operator": "Flaine (Lumiplan)",
+ "source": "https://www.flaine.com/meteo-ouverture/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "TC Aup de Veran",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TS Lindars",
+   "sector": "Flaine - Aup de Veran",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Aujon",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Grand Grenier",
+   "sector": "Flaine - Aup de Veran",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Lapiaz",
+   "sector": "Flaine - Aup de Veran",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Stade de Slalom",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis Michalet",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapis Pre",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TC des Grandes Platieres",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TSD Tete des Verds",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS Desert Blanc",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Diamant Noir",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Balacha",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Telebenne",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TSD de Vernant",
+   "sector": "Flaine - Combe de Vernant",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD du Lac",
+   "sector": "Flaine - Combe de Vernant",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS Corbalanche",
+   "sector": "Flaine - Combe de Vernant",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSD Grands Vans",
+   "sector": "Flaine - Grands Vans",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS Gerats",
+   "sector": "Flaine - Grands Vans",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK la Foret",
+   "sector": "Flaine - Grands Vans",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Veret",
+   "sector": "Flaine - Grands Vans",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis Bissac",
+   "sector": "Flaine - Grands Vans",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TK Gers",
+   "sector": "Flaine - Combe de Gers",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Erable",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "PIN",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Acces Lindars",
+   "sector": "Flaine - Aup de Veran",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Aujon",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Calcedoine",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Celestine",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Cornaline",
+   "sector": "Flaine - Aup de Veran",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Mephisto Inf.",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rubis",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Trav.diamant Noir",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Traversee Lapiaz",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Belial",
+   "sector": "Flaine - Aup de Veran",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Calcite",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Diable",
+   "sector": "Flaine - Aup de Veran",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Diablotin",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Fred",
+   "sector": "Flaine - Aup de Veran",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Jade",
+   "sector": "Flaine - Aup de Veran",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Lapiaz",
+   "sector": "Flaine - Aup de Veran",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Lutin",
+   "sector": "Flaine - Aup de Veran",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Minos",
+   "sector": "Flaine - Aup de Veran",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Agate",
+   "sector": "Flaine - Aup de Veran",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Epicea",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Meleze",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Cristal",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Emeraude",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Iolite",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Saphir",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Serpentine",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Tanzanite",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Turquoise",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Almandine",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Amethyste",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Azurite",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Belzebuth",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Demon",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Faust",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Lucifer",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Mephisto Sup.",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Satan",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Diamant Noir",
+   "sector": "Flaine - Grandes Platieres",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Arolle",
+   "sector": "Flaine - Combe de Vernant",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Dolomie",
+   "sector": "Flaine - Combe de Vernant",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Grenat",
+   "sector": "Flaine - Combe de Vernant",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Malice",
+   "sector": "Flaine - Combe de Vernant",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Silice",
+   "sector": "Flaine - Combe de Vernant",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bissac",
+   "sector": "Flaine - Grands Vans",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Malachite",
+   "sector": "Flaine - Grands Vans",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Opale",
+   "sector": "Flaine - Grands Vans",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Aigue Marine",
+   "sector": "Flaine - Grands Vans",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Baudroie",
+   "sector": "Flaine - Grands Vans",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Tourmaline",
+   "sector": "Flaine - Grands Vans",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Aventurine",
+   "sector": "Flaine - Grands Vans",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Grand Chaudron",
+   "sector": "Flaine - Grands Vans",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Combe de Veret",
+   "sector": "Flaine - Grands Vans",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "La Peuf",
+   "sector": "Flaine - Combe de Gers",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Zeolite",
+   "sector": "Flaine - Combe de Gers",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Jaspe",
+   "sector": "Flaine - Combe de Gers",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Cascades",
+   "sector": "Flaine - Combe de Gers",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Jais",
+   "sector": "Flaine - Combe de Gers",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Onyx",
+   "sector": "Flaine - Combe de Gers",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

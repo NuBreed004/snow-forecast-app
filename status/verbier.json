@@ -1,0 +1,1051 @@
+{
+ "resort": "Verbier 4 Vallées",
+ "operator": "Téléverbier",
+ "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
+ "updated": "2026-12-26T11:35:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Le Châble-Verbier",
+   "sector": "Verbier",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Barnes Line",
+   "sector": "Verbier",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Médran 2",
+   "sector": "Verbier",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Funispace",
+   "sector": "Verbier",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mont-Gelé",
+   "sector": "Verbier",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mayentzet",
+   "sector": "Verbier",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Attelas",
+   "sector": "Verbier",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chaux-Express",
+   "sector": "Verbier",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chaux 2",
+   "sector": "Verbier",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lac des Vaux 1",
+   "sector": "Verbier",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lac des Vaux 2",
+   "sector": "Verbier",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chassoure",
+   "sector": "Verbier",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Moulins",
+   "sector": "Verbier",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rouge",
+   "sector": "Verbier",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Esserts",
+   "sector": "Verbier",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tapis Esserts",
+   "sector": "Verbier",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tapis Rouge",
+   "sector": "Verbier",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tapis Tzoumaz",
+   "sector": "La Tzoumaz",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Tzoumaz-Savoleyres",
+   "sector": "La Tzoumaz",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Etablons",
+   "sector": "La Tzoumaz",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Taillay",
+   "sector": "La Tzoumaz",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nord",
+   "sector": "La Tzoumaz",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tournelle",
+   "sector": "La Tzoumaz",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piguet Galland (Télémixte Planards-Savoleyres)",
+   "sector": "La Tzoumaz",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Châble-Mayens de Bruson",
+   "sector": "Bruson",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Moay",
+   "sector": "Bruson",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pasay",
+   "sector": "Bruson",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grand-Tsai",
+   "sector": "Bruson",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alpage",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Aviation",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bambino I",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bambino II",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cheminée",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Drus",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ethérolla",
+   "sector": "4 Vallées",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Greppon Blanc 1",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Inalpe",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jean-Pierre",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "JOC",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Dent",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Les Chottes",
+   "sector": "4 Vallées",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Les Masses",
+   "sector": "4 Vallées",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Matze",
+   "sector": "4 Vallées",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Muraz",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Novelly",
+   "sector": "4 Vallées",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Petit Vallon",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piccolo",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prarion - Plan du Fou",
+   "sector": "4 Vallées",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prarion-Tracouet",
+   "sector": "4 Vallées",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Siviez - Plan du fou",
+   "sector": "4 Vallées",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Slow Vallon",
+   "sector": "4 Vallées",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tapis de Siviez",
+   "sector": "4 Vallées",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tapis de Tracouet",
+   "sector": "4 Vallées",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Theytaz 2",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Thyon 2000",
+   "sector": "4 Vallées",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tortin",
+   "sector": "4 Vallées",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trabanta",
+   "sector": "4 Vallées",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tracouet",
+   "sector": "4 Vallées",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tsa",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Veysonnaz",
+   "sector": "4 Vallées",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tortin-Gentianes",
+   "sector": "4 Vallées",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mont-Fort",
+   "sector": "4 Vallées",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jumbo",
+   "sector": "4 Vallées",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gentianes",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tapis du lac",
+   "sector": "4 Vallées",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Télécorde du snowtubbing",
+   "sector": "4 Vallées",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Zurich",
+ "runs": [
+  {
+   "name": "Attelas",
+   "sector": "Verbier",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bleue à Fernand",
+   "sector": "Verbier",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chassoure-Tortin",
+   "sector": "Verbier",
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chaux",
+   "sector": "Verbier",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chaux",
+   "sector": "Verbier",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Clambin",
+   "sector": "Verbier",
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Col des Mines",
+   "sector": "Verbier",
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "Combe",
+   "sector": "Verbier",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Esserts",
+   "sector": "Verbier",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Etiértses",
+   "sector": "Verbier",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "FIS - inférieure",
+   "sector": "Verbier",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "FIS - intermédiaire",
+   "sector": "Verbier",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "FIS - supérieure",
+   "sector": "Verbier",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fontanet",
+   "sector": "Verbier",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grand Creux",
+   "sector": "Verbier",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hattey",
+   "sector": "Verbier",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lacs",
+   "sector": "Verbier",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lacs",
+   "sector": "Verbier",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lacs",
+   "sector": "Verbier",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lacs II",
+   "sector": "Verbier",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mont-Gelé-Chaux",
+   "sector": "Verbier",
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mont-Gelé-Tortin (Grande Journée)",
+   "sector": "Verbier",
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "Moulins",
+   "sector": "Verbier",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piste des Profs",
+   "sector": "Verbier",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rouge",
+   "sector": "Verbier",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Route de Médran",
+   "sector": "Verbier",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tsarbonné",
+   "sector": "Verbier",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vallon d'Arbi",
+   "sector": "Verbier",
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "Combe du Nord",
+   "sector": "La Tzoumaz",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Croix de coeur - Planards",
+   "sector": "La Tzoumaz",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cœur inférieur",
+   "sector": "La Tzoumaz",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cœur supérieur",
+   "sector": "La Tzoumaz",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Etablons",
+   "sector": "La Tzoumaz",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Planards",
+   "sector": "La Tzoumaz",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Planards-Carrefour",
+   "sector": "La Tzoumaz",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Planards-Esserts",
+   "sector": "La Tzoumaz",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Route du Marteau",
+   "sector": "La Tzoumaz",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Saxon",
+   "sector": "La Tzoumaz",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sud",
+   "sector": "La Tzoumaz",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Taillay",
+   "sector": "La Tzoumaz",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tournelle",
+   "sector": "La Tzoumaz",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grand-Tsai",
+   "sector": "Bruson",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Côt-Bruson",
+   "sector": "Bruson",
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Côt-Le Châble",
+   "sector": "Bruson",
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Les Otanes",
+   "sector": "Bruson",
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "Moay",
+   "sector": "Bruson",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Monneyeux",
+   "sector": "Bruson",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pasay",
+   "sector": "Bruson",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pissevache",
+   "sector": "Bruson",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sur le Six",
+   "sector": "Bruson",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Baby-lift Siviez",
+   "sector": "4 Vallées",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bambino",
+   "sector": "4 Vallées",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cabane",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cheminée",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Combatseline",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ethérolla",
+   "sector": "4 Vallées",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fontaines - Prarion",
+   "sector": "4 Vallées",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Gentianes",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gentianes téléski",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gentianes-Tortin",
+   "sector": "4 Vallées",
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "Greppon Blanc piste de liaison",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Greppon Blanc piste de téléskis, partie inférieure (III)",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Greppon Blanc, piste des téléskis, partie supérieure (I et II)",
+   "sector": "4 Vallées",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Greppon Blanc, piste du télésiège (III)",
+   "sector": "4 Vallées",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Inalpe",
+   "sector": "4 Vallées",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jean-Pierre-rouge",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "JOC",
+   "sector": "4 Vallées",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "L'Alpage",
+   "sector": "4 Vallées",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "L'Eteygeon",
+   "sector": "4 Vallées",
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Dent",
+   "sector": "4 Vallées",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Jean-Pierre",
+   "sector": "4 Vallées",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Meina",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Nationale",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "La petite Combe",
+   "sector": "4 Vallées",
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Les Chottes",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Les Crêtes",
+   "sector": "4 Vallées",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Les Drus",
+   "sector": "4 Vallées",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Les Masses",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Les Mayens",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Matze",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mont-Fort",
+   "sector": "4 Vallées",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Muraz",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nendaz-Siviez (par bus navette)",
+   "sector": "4 Vallées",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Nendaz-Siviez par plan du fou",
+   "sector": "4 Vallées",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Novelly",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Patiefray",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Petit Vallon",
+   "sector": "4 Vallées",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piccolo",
+   "sector": "4 Vallées",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste de l'Ours",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Plan du Fou - Les Fontaines",
+   "sector": "4 Vallées",
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Plan du Fou - Siviez",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Plan du Fou – Fontaines",
+   "sector": "4 Vallées",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Siviez",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Siviez - Verbier (Via Chassoure)",
+   "sector": "4 Vallées",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Siviez - Verbier (via Mont-Fort)",
+   "sector": "4 Vallées",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Siviez-Veysonnaz/Thyon (via Greppon blanc)",
+   "sector": "4 Vallées",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Tapis roulant Tracouet",
+   "sector": "4 Vallées",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Theytaz 1 ( Slow zone)",
+   "sector": "4 Vallées",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Theytaz 2",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Thyon 2000 - Siviez",
+   "sector": "4 Vallées",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Tortin-Siviez",
+   "sector": "4 Vallées",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trabanta",
+   "sector": "4 Vallées",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tracouet - bas de piste",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tracouet - Hte Nendaz par Alpage",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tracouet - Prarion",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tsa",
+   "sector": "4 Vallées",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Variante Pracondu",
+   "sector": "4 Vallées",
+   "level": "blue",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

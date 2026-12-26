@@ -1,0 +1,466 @@
+{
+ "resort": "Le Dévoluy",
+ "operator": "Le Dévoluy (Lumiplan)",
+ "source": "https://www.ledevoluy.com/hiver/en-live/info-live/",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "08:50–17:00"
+ },
+ "lifts": [
+  {
+   "name": "TMX Fontettes",
+   "sector": "Joue du Loup",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TK Chaumattes",
+   "sector": "Joue du Loup",
+   "status": "DELAYED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK du Roc",
+   "sector": "Joue du Loup",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Lauziere",
+   "sector": "Joue du Loup",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Loup",
+   "sector": "Joue du Loup",
+   "status": "DELAYED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Serre-Lacroix",
+   "sector": "Joue du Loup",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis D-Izzy Land",
+   "sector": "Joue du Loup",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TSD Festoure",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Sommarel",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSF Génépy",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Clos des Martins",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Pied du Mur",
+   "sector": "Sommarel",
+   "status": "DELAYED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Pierra",
+   "sector": "Sommarel",
+   "status": "DELAYED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Veaux",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TC Jas",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TSD Pelourenq",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TK Combillon",
+   "sector": "Superdevoluy",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Cros",
+   "sector": "Superdevoluy",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Pre du Renard",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis D-Izzy Land",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Chaumattes",
+   "sector": "Joue du Loup",
+   "status": "DELAYED",
+   "level": "green"
+  },
+  {
+   "name": "D-Izzy Land",
+   "sector": "Joue du Loup",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Riondels",
+   "sector": "Joue du Loup",
+   "status": "DELAYED",
+   "level": "green"
+  },
+  {
+   "name": "Brocard",
+   "sector": "Joue du Loup",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Casses",
+   "sector": "Joue du Loup",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Choucas",
+   "sector": "Joue du Loup",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Fontettes",
+   "sector": "Joue du Loup",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Jonction Joue",
+   "sector": "Joue du Loup",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Mirages",
+   "sector": "Joue du Loup",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Plattes du Pin",
+   "sector": "Joue du Loup",
+   "status": "DELAYED",
+   "level": "blue"
+  },
+  {
+   "name": "Serre d'Aurouze",
+   "sector": "Joue du Loup",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Traverse",
+   "sector": "Joue du Loup",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Envers",
+   "sector": "Joue du Loup",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Fontaine",
+   "sector": "Joue du Loup",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Arnica",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Croisee",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Epervier",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Seille",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sommarel",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Veaux",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Aigle",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Blanchon",
+   "sector": "Sommarel",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Chamois",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Draille",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Etroits",
+   "sector": "Sommarel",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Lagopedes",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Loy",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Mélèze",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Sarrazins",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Vallon la fille",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Vallon la truie",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Avalanche",
+   "sector": "Sommarel",
+   "status": "DELAYED",
+   "level": "black"
+  },
+  {
+   "name": "Dalles",
+   "sector": "Sommarel",
+   "status": "DELAYED",
+   "level": "black"
+  },
+  {
+   "name": "Etoiles",
+   "sector": "Sommarel",
+   "status": "DELAYED",
+   "level": "black"
+  },
+  {
+   "name": "Galaxie",
+   "sector": "Sommarel",
+   "status": "DELAYED",
+   "level": "black"
+  },
+  {
+   "name": "Mur",
+   "sector": "Sommarel",
+   "status": "DELAYED",
+   "level": "black"
+  },
+  {
+   "name": "Myrtilles",
+   "sector": "Sommarel",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Cabri",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "D-Izzy Land",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Louveteaux",
+   "sector": "Superdevoluy",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Lutins",
+   "sector": "Superdevoluy",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Ourson",
+   "sector": "Superdevoluy",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Aurouze",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bartavelle",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Berger",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Chaumettes",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Chevreuils",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Festoure",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Jas",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Jonction Super",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Lacs",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Lievre",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Marmottes",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sapins",
+   "sector": "Superdevoluy",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Meules",
+   "sector": "Superdevoluy",
+   "status": "DELAYED",
+   "level": "red"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

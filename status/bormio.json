@@ -1,0 +1,439 @@
+{
+ "resort": "Bormio",
+ "operator": "Bormio Ski",
+ "source": "https://www.bormioski.eu/info-impianti-e-piste/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "1 Bormio - Bormio 2000",
+   "sector": "Bormio",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "2 Bormio 2000 - Cima Bianca",
+   "sector": "Bormio",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 Bormio 2000 - Cimino",
+   "sector": "Bormio",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "4 - Pian dei Larici",
+   "sector": "Bormio",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "5 Marmotta",
+   "sector": "Bormio",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Scoiattoli 1",
+   "sector": "Bormio",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Scoiattoli 2",
+   "sector": "Bormio",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "8 Gipeto",
+   "sector": "Bormio",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "9 Lepre Bianca",
+   "sector": "Bormio",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "10 Ciuk - Laghetti",
+   "sector": "Bormio",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 The Jungle",
+   "sector": "Bormio",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "12 Valbella - 3000",
+   "sector": "Bormio",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "1 Le Motte - Dossaccio",
+   "sector": "San Colombano",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "2 Forte Tade",
+   "sector": "San Colombano",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 La Rossa - S. Colombano",
+   "sector": "San Colombano",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "4 Monte Masucco",
+   "sector": "San Colombano",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5 Le Motte",
+   "sector": "San Colombano",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Isolaccia - Pian dela Mota",
+   "sector": "San Colombano",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Leprotto",
+   "sector": "San Colombano",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "8 Bambi",
+   "sector": "San Colombano",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "9 Palancana",
+   "sector": "San Colombano",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "10 Masucco",
+   "sector": "San Colombano",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Rome",
+ "runs": [
+  {
+   "name": "A1 Cervi",
+   "sector": "San Colombano",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "A1 Stelvio",
+   "sector": "Bormio",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "A2 Cervi",
+   "sector": "San Colombano",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "A2 Stelvio",
+   "sector": "Bormio",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "A3 Cervi",
+   "sector": "San Colombano",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "A3 Stelvio",
+   "sector": "Bormio",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "A4 Cervi",
+   "sector": "San Colombano",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "A4 Stelvio",
+   "sector": "Bormio",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "B Cervi - Forte Tade",
+   "sector": "San Colombano",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "B1 Heaven 3000",
+   "sector": "Bormio",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "B2 Muro Heaven 3000",
+   "sector": "Bormio",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "C Adler",
+   "sector": "San Colombano",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "C1 Bimbi al Sole",
+   "sector": "Bormio",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "C2 Bimbi al Sole",
+   "sector": "Bormio",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "C3 Bimbi al Sole",
+   "sector": "Bormio",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "D Cevedale",
+   "sector": "Bormio",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "D Marmotte",
+   "sector": "San Colombano",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "E Ortles",
+   "sector": "Bormio",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "E Sposina",
+   "sector": "San Colombano",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "F La Casina",
+   "sector": "San Colombano",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "F1 Praimont",
+   "sector": "Bormio",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "F2 Praimont",
+   "sector": "Bormio",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "F3 Praimont",
+   "sector": "Bormio",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "G Variante Praimont 1",
+   "sector": "Bormio",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "H Variante Praimont 2",
+   "sector": "Bormio",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "I Variante Praimont 3",
+   "sector": "Bormio",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "J S. Ambrogio",
+   "sector": "Bormio",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "K Muro Stella Alpina",
+   "sector": "Bormio",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L Masucco",
+   "sector": "San Colombano",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "L Stella Alpina",
+   "sector": "Bormio",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "M Betulle",
+   "sector": "Bormio",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "M Fochino",
+   "sector": "San Colombano",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "N Palancana",
+   "sector": "San Colombano",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "N Panoramica",
+   "sector": "Bormio",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "O Cuna Alta - Palancana",
+   "sector": "San Colombano",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "O La Rocca",
+   "sector": "Bormio",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "P Campo Scuola",
+   "sector": "San Colombano",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Q Cuna Alta",
+   "sector": "San Colombano",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Q Ermellini 1",
+   "sector": "Bormio",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "R Doss Alt",
+   "sector": "San Colombano",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "R Ermellini 2",
+   "sector": "Bormio",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "S Canalino Fontanalonga",
+   "sector": "Bormio",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "S Pra Vegl",
+   "sector": "San Colombano",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "T Scoiattoli 1",
+   "sector": "Bormio",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "U Costa Rossa",
+   "sector": "San Colombano",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "U Scoiattoli 2",
+   "sector": "Bormio",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "V Genziana",
+   "sector": "Bormio",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "V Masucco",
+   "sector": "San Colombano",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "W Bosco Basso",
+   "sector": "Bormio",
+   "level": "blue",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

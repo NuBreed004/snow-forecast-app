@@ -1,0 +1,133 @@
+{
+ "resort": "Fuentes de Invierno",
+ "operator": "Fuentes de Invierno (Principado de Asturias)",
+ "source": "https://www.fuentesdeinvierno.com/es/2326/parte-meteorologico.html",
+ "updated": "2026-12-26T10:25:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Cinta",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Entresierras",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Llana el Fitu",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Llomba",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Toneo",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Madrid",
+ "runs": [
+  {
+   "name": "Abedules",
+   "sector": "Zona baja",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Llana'l Fitu",
+   "sector": "Zona baja",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Brezales",
+   "sector": "Zona media",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pequeño Laurel",
+   "sector": "Zona media",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Toneo",
+   "sector": "Zona media",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tubu Entresierras",
+   "sector": "Sector Entresierras",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Enlace",
+   "sector": "Sector Entresierras",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Hoya",
+   "sector": "Sector Entresierras",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Entresierras",
+   "sector": "Sector Entresierras",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Aller",
+   "sector": "Sector Entresierras",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piornales",
+   "sector": "Sector Entresierras",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tubu Toneo",
+   "sector": "Sector Llomba",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Llomba",
+   "sector": "Sector Llomba",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rebecos",
+   "sector": "Sector Llomba",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Arandaneras",
+   "sector": "Sector Llomba",
+   "level": "red",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

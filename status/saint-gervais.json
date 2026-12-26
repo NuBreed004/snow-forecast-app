@@ -1,0 +1,541 @@
+{
+ "resort": "Saint-Gervais",
+ "operator": "Saint-Gervais (Lumiplan)",
+ "source": "https://www.saintgervais.com/je-minforme/infos-station/plans-des-pistes/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "TC Princesse",
+   "sector": "Princesse",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TK Mandarines",
+   "sector": "Princesse",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Petit Bois",
+   "sector": "Princesse",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tp Ourson",
+   "sector": "Princesse",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "L'Alpin",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TC Bettex",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TSD Croix",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD les Nants",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Mont Joux",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Mont Rosset",
+   "sector": "Saint-Gervais",
+   "status": "CLOSED",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS Mont Joux III",
+   "sector": "Saint-Gervais",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Pierre Plate",
+   "sector": "Saint-Gervais",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Bettex",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Bosses",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Col",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Communailles",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Ecole",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Evasion",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Freddy",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Venaz",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tp Marmottons",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TSD Chattrix",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Christ",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Epaule",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS Chef Lieu",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Mont Joly",
+   "sector": "Saint-Nicolas",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Debutant",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Gouet",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Plateau",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Vanay",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Le Valleen",
+   "sector": "Village",
+   "status": "OPEN",
+   "kind": "Gondola"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Grand Bois",
+   "sector": "Princesse",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Myrtille",
+   "sector": "Princesse",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Plan",
+   "sector": "Princesse",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Encraty",
+   "sector": "Princesse",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Prapacot",
+   "sector": "Princesse",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Milloz",
+   "sector": "Princesse",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Bridans",
+   "sector": "Princesse",
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Princesse",
+   "sector": "Princesse",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Chateluy",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Debutante",
+   "sector": "Saint-Gervais",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Evasion",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Pierre",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Marmottons",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Argent",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Clairieres",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Gd Montaz",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Finance",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Raviere",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Fenils",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Orgeres",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Sources",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Poue Blanche",
+   "sector": "Saint-Gervais",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Chaillettes",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Crete",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Joux",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Marmire",
+   "sector": "Saint-Gervais",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Les Rolles",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Vardasses",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "St Gervais",
+   "sector": "Saint-Gervais",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Stade Slalom",
+   "sector": "Saint-Gervais",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Valamonts",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Arcosses",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "La Rosay",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Michel Dujon",
+   "sector": "Saint-Gervais",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Debutant",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Blaireau",
+   "sector": "Saint-Nicolas",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Clementines",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Jonction",
+   "sector": "Saint-Nicolas",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Le Cabri",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Chattrix",
+   "sector": "Saint-Nicolas",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Plateau Debutant",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Pt Choucas",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Retour",
+   "sector": "Saint-Nicolas",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Retour Village",
+   "sector": "Saint-Nicolas",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Blanchot",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Chevreuil",
+   "sector": "Saint-Nicolas",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Coq de Bruyer",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Croix du Christ",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Gde Epaule",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Loutres",
+   "sector": "Saint-Nicolas",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Marmottes",
+   "sector": "Saint-Nicolas",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Pte Epaule",
+   "sector": "Saint-Nicolas",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Schuss",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Grd Chamois",
+   "sector": "Saint-Nicolas",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Grd Choucas",
+   "sector": "Saint-Nicolas",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Perdrix Blanches",
+   "sector": "Saint-Nicolas",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Pt Chamois",
+   "sector": "Saint-Nicolas",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

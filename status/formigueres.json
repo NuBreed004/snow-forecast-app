@@ -1,0 +1,172 @@
+{
+ "resort": "Formiguères",
+ "operator": "Trio Pyrénées (Lumiplan)",
+ "source": "https://www.trio-pyrenees.com/formigueres/infos-live/",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": null
+ },
+ "lifts": [
+  {
+   "name": "TK Chapelle",
+   "sector": "Bas de station",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis Axurit",
+   "sector": "Bas de station",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TM Calmazeille",
+   "sector": "Calmazeille",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Perche Blanche 1",
+   "sector": "Perches Blanches",
+   "status": "DELAYED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Perche Blanche 2",
+   "sector": "Perches Blanches",
+   "status": "DELAYED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TS Serre de Maury",
+   "sector": "Serre de Maury",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Espace débutant tapis",
+   "sector": "Bas de station",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Jasse",
+   "sector": "Bas de station",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Le Plateau",
+   "sector": "Bas de station",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Panoramique",
+   "sector": "Calmazeille",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Le Faon",
+   "sector": "Calmazeille",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Papillons",
+   "sector": "Calmazeille",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Serre de Maury",
+   "sector": "Calmazeille",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Crêtes",
+   "sector": "Calmazeille",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Piste d'Entraînement",
+   "sector": "Calmazeille",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Le Lièvre",
+   "sector": "Calmazeille",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "La Couillade Haut",
+   "sector": "Perches Blanches",
+   "status": "DELAYED",
+   "level": "blue"
+  },
+  {
+   "name": "La Couillade Bas",
+   "sector": "Perches Blanches",
+   "status": "DELAYED",
+   "level": "red"
+  },
+  {
+   "name": "Le Bac",
+   "sector": "Perches Blanches",
+   "status": "DELAYED",
+   "level": "red"
+  },
+  {
+   "name": "Le Grand Tétras",
+   "sector": "Perches Blanches",
+   "status": "DELAYED",
+   "level": "red"
+  },
+  {
+   "name": "Le Berger",
+   "sector": "Serre de Maury",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Marmottes",
+   "sector": "Serre de Maury",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "L'Aigle",
+   "sector": "Serre de Maury",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "L'Ours",
+   "sector": "Serre de Maury",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Le Renard",
+   "sector": "Serre de Maury",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Lacs",
+   "sector": "Serre de Maury",
+   "status": "OPEN",
+   "level": "red"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

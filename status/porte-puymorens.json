@@ -1,0 +1,256 @@
+{
+ "resort": "Porté-Puymorens",
+ "operator": "Trio Pyrénées (Lumiplan)",
+ "source": "https://www.trio-pyrenees.com/porte-puymorens/infos-live/",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "09:00–17:00"
+ },
+ "lifts": [
+  {
+   "name": "TK Fontfrede 1",
+   "sector": "Fontfrede",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Fontfrede 2",
+   "sector": "Fontfrede",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSD Le Dôme de la Mine",
+   "sector": "La Mine",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS de la Vignole",
+   "sector": "La Vignole",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS du Planeil",
+   "sector": "La Vignole",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Baby de la Vignole",
+   "sector": "La Vignole",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK de la Vignole",
+   "sector": "La Vignole",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TCO de la Vignole",
+   "sector": "La Vignole",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Rope tow"
+  },
+  {
+   "name": "TS de l'Estagnol",
+   "sector": "Le village",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Tk du soldat",
+   "sector": "Le village",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "LA Forêt Magique",
+   "sector": "Fontfrede",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Liaison Planeil",
+   "sector": "Fontfrede",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Fontfrede",
+   "sector": "Fontfrede",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Le stade de Font-Frede",
+   "sector": "Fontfrede",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Le Nid d'Aigle",
+   "sector": "Fontfrede",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "La Cheminée",
+   "sector": "Fontfrede",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Le Trou Sans Fond",
+   "sector": "Fontfrede",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Le Flipper",
+   "sector": "La Mine",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Le Panoramique",
+   "sector": "La Mine",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Mine",
+   "sector": "La Mine",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Combe",
+   "sector": "La Mine",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Corniche",
+   "sector": "La Mine",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Baillettes",
+   "sector": "La Mine",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Le Cirque",
+   "sector": "La Mine",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Martin Bonis",
+   "sector": "La Mine",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Half Pipe",
+   "sector": "La Vignole",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Chronopiste",
+   "sector": "La Vignole",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "La Vignole",
+   "sector": "La Vignole",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Le Baby",
+   "sector": "La Vignole",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Le Bamby",
+   "sector": "La Vignole",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Crêtes",
+   "sector": "La Vignole",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Les Crêtes",
+   "sector": "La Vignole",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Boardercross",
+   "sector": "La Vignole",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "La Piste de Bosses",
+   "sector": "La Vignole",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Le Planeil",
+   "sector": "La Vignole",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Camiral",
+   "sector": "Le village",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Traversée",
+   "sector": "Le village",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Le Retour",
+   "sector": "Le village",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Coulée",
+   "sector": "Le village",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Les Sapins",
+   "sector": "Le village",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

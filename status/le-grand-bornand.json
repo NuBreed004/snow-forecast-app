@@ -1,0 +1,463 @@
+{
+ "resort": "Le Grand-Bornand",
+ "operator": "Le Grand-Bornand (Lumiplan)",
+ "source": "https://www.legrandbornand.com/ouvertures-des-pistes-et-remontees-mecaniques/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Charmieux",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Floria",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Chatelet",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Fil Neige le Castor",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Mulaterie",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Stade",
+   "sector": "Alpin Chinaillon",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Outalays",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Joyere",
+   "sector": "Alpin Joyere",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Taverne",
+   "sector": "Alpin Joyere",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Arces",
+   "sector": "Alpin Joyere",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Combes",
+   "sector": "Alpin Joyere",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Maroly",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Annes",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Duche",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Terres Rouges",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Tolar",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Almet",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Prarian 1",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Prarian 2",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Rosay",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Lachat",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Chatillon",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Cote",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Raiches",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Alpage Express",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Espace Debutants des Outalays",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Espace Debutants le Castor",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Piste du Lac",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Serpentine",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Eglantines",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Fougeres",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "L ABONDANCE Bas",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "L ABONDANCE Haut",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Glisse en Coeur",
+   "sector": "Alpin Chinaillon",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "La Pitchoune",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Ancelles",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Violettes",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Le Bois Joli",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Gentianes",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Stade Tessa Worley",
+   "sector": "Alpin Chinaillon",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Noire des Pylones",
+   "sector": "Alpin Chinaillon",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "La Sapiniere",
+   "sector": "Alpin Joyere",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Mousserons",
+   "sector": "Alpin Joyere",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Les Chanterelles",
+   "sector": "Alpin Joyere",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Envers",
+   "sector": "Alpin Joyere",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Myrtilles",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Primeveres",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "L Almet",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Duche",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Le Col des Annes",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Le Perce-Neige",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Airelles",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Rhodos",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Tarines",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Combe de la Tolar",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Le Fenil",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Le Tetras",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Chardons Blancs",
+   "sector": "Alpin Maroly",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Stade de Prarian",
+   "sector": "Alpin Maroly",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Couloir de la Sonnerie",
+   "sector": "Alpin Maroly",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "La Piste des Dames",
+   "sector": "Alpin Maroly",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Espace Debutants les Raiches",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "L Azalee",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Cote",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Myosotis",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Paquerettes",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Col de Chatillon",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "L'Aiglon",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Le Gypaete",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Lanches Bas",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Lanches Haut",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Languieres",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Piste 2000",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Freeride",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "La Noire de Lachat",
+   "sector": "Alpin Rosay/Lachat",
+   "status": "OPEN",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

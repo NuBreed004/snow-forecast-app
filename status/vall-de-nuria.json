@@ -1,0 +1,111 @@
+{
+ "resort": "Vall de Núria",
+ "operator": "FGC",
+ "source": "https://pirineu365.cat/valldenuria/en-directe/infoneu/",
+ "updated": "2026-12-26T08:30:00+01:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "Roc Malé",
+   "sector": "Vall de Núria",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TC De La Pala",
+   "sector": "Vall de Núria",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Finestrelles",
+   "sector": "Vall de Núria",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Telefèric de la Coma del Clot",
+   "sector": "Vall de Núria",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Cabana Pastors",
+   "sector": "Vall de Núria",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Madrid",
+ "runs": [
+  {
+   "name": "Eina",
+   "sector": "Vall de Núria",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Finestrelles",
+   "sector": "Vall de Núria",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Roc Malé",
+   "sector": "Vall de Núria",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Coma del Clot",
+   "sector": "Vall de Núria",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Funicular",
+   "sector": "Vall de Núria",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Creus",
+   "sector": "Vall de Núria",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Del Bac",
+   "sector": "Vall de Núria",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Mulleres",
+   "sector": "Vall de Núria",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Soleia",
+   "sector": "Vall de Núria",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pala Bèstia",
+   "sector": "Vall de Núria",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Pala Boja",
+   "sector": "Vall de Núria",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

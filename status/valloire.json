@@ -1,0 +1,385 @@
+{
+ "resort": "Valloire",
+ "operator": "Valloire (Lumiplan)",
+ "source": "https://www.valloire.net/profiter-de-valloire/le-ski/sur-les-pistes/ouverture-des-pistes/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "TC Brive 1",
+   "sector": "Crey du Quart - Valloire",
+   "status": "UNKNOWN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TSD Brive 2",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Montissot",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSF Lac Vieille",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Chateau Ripaille",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Crete",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Gd Plateau",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Séa",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TC Setaz",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TSD Cornafond",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Verneys",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSF Moulin Benjamin",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Thimel",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Verneys",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis Debutant Thimel",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Ancolie",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Escargot",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Primevere",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "SÉA",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Crocus",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Lutins",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Selles",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Soldanelle",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Aigle",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Belette",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Blanchon",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Chamois",
+   "sector": "Crey du Quart - Valloire",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Edelweiss",
+   "sector": "Crey du Quart - Valloire",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Eterlou",
+   "sector": "Crey du Quart - Valloire",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Gentianes",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Gerboise",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Mulots",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pervenche",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Rose",
+   "sector": "Crey du Quart - Valloire",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Stade",
+   "sector": "Crey du Quart - Valloire",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Meregers",
+   "sector": "Crey du Quart - Valloire",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Joubarbe",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Muguet",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Myosotis",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Verneys",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Viclouse",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Combe Thimel",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Moulin",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rhodos",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Setaz Bleue",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Stade Thimel",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Airelles",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Blaireau",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Bouquetin",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Campanule",
+   "sector": "Setaz - Valloire",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Chevreuil",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Choucas",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Jb Grange",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Silene",
+   "sector": "Setaz - Valloire",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Tetras",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Cascade",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Dahu",
+   "sector": "Setaz - Valloire",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Melezes",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Olympique",
+   "sector": "Setaz - Valloire",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Boardercross Thimel",
+   "sector": "Zones Ludiques - Valloire",
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "Snow Bolide",
+   "sector": "Zones Ludiques - Valloire",
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "Snow Rocket",
+   "sector": "Zones Ludiques - Valloire",
+   "status": "OPEN",
+   "level": null
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}

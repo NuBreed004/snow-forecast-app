@@ -1,0 +1,355 @@
+{
+ "resort": "St. Moritz (Corviglia)",
+ "operator": "Engadin St. Moritz Mountains",
+ "source": "https://www.mountains.ch/de/anlagen",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "St.Moritz Bad – Signal",
+   "sector": "Corviglia",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "St.Moritz Dorf – Chantarella",
+   "sector": "Corviglia",
+   "kind": "Train",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chantarella – Corviglia",
+   "sector": "Corviglia",
+   "kind": "Train",
+   "status": "OPEN"
+  },
+  {
+   "name": "Corviglia – Piz Nair",
+   "sector": "Corviglia",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Celerina – Marguns",
+   "sector": "Corviglia",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Suvretta",
+   "sector": "Corviglia",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Suvretta – Randolins",
+   "sector": "Corviglia",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Randolins – Munt da San Murezzan",
+   "sector": "Corviglia",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alp Giop – Munt da San Murezzan",
+   "sector": "Corviglia",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Salastrains",
+   "sector": "Corviglia",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "FIS",
+   "sector": "Corviglia",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zauberteppich Runzöl",
+   "sector": "Corviglia",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sass Runzöl",
+   "sector": "Corviglia",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Marguns – Corviglia",
+   "sector": "Corviglia",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Plateau Nair",
+   "sector": "Corviglia",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trais Fluors",
+   "sector": "Corviglia",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zauberteppich Marguns",
+   "sector": "Corviglia",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Glüna",
+   "sector": "Corviglia",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fuorcla Grischa",
+   "sector": "Corviglia",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lej da la Pêsch",
+   "sector": "Corviglia",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Quartas",
+   "sector": "Corviglia",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tschainas",
+   "sector": "Corviglia",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ponylift Paradiso",
+   "sector": "Corviglia",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Zurich",
+ "runs": [
+  {
+   "name": "01 Paradiso",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "02 Swing",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "03 Lanigiro",
+   "sector": "Corviglia",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "04 Corviglia Run",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "05 Fis",
+   "sector": "Corviglia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "06 Standard",
+   "sector": "Corviglia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "07 Alpina",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "08 Akademiker",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "09 Muntanella",
+   "sector": "Corviglia",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "10 Pizzin",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Thomas Run",
+   "sector": "Corviglia",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "12 Olympia",
+   "sector": "Corviglia",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "13a Runzöl",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "13b Runzöl",
+   "sector": "Corviglia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "14 Marmotta",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "15 Champion",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "16 Grischa",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "17 Schlattain",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "18 Fuorcla Grischa",
+   "sector": "Corviglia",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "19 Glüna",
+   "sector": "Corviglia",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "20 Chüderas",
+   "sector": "Corviglia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "21 Princess",
+   "sector": "Corviglia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "22 Mezzauna",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "23 Zöllner",
+   "sector": "Corviglia",
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "24 Selin",
+   "sector": "Corviglia",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "25 Saluver (Talabfahrt)",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "26 Cristolais-Samedan",
+   "sector": "Corviglia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "27 Talabfahrt St.Moritz Dorf",
+   "sector": "Corviglia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "28 Talabfahrt St.Moritz Bad",
+   "sector": "Corviglia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "29 Talabfahrt Suvretta",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "31 Chamanna",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "32 Foppas Run",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "34 Skilift Run",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "35 Pêsch Run",
+   "sector": "Corviglia",
+   "level": "red",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-26T10:47:25+00:00"
+}
