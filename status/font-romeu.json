@@ -2,7 +2,7 @@
  "resort": "Font-Romeu Pyrénées 2000",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/font-romeu-pyrenees-2000/info-pistes",
- "updated": "2026-12-26T09:00:00+01:00",
+ "updated": "2026-12-26T09:15:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "TSD Aveillans",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "TSF Col Rouge",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -110,7 +110,7 @@
   {
    "name": "TSF Nord P2000",
    "sector": "Pyrenees 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -263,13 +263,13 @@
   {
    "name": "Compétition",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "Grand Tétras bas",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -281,7 +281,7 @@
   {
    "name": "Record",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -299,13 +299,13 @@
   {
    "name": "Belvédère Bas",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Championnat",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -347,7 +347,7 @@
   {
    "name": "Stade de slalom Loïc Aribaud",
    "sector": "La Calme",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
@@ -407,7 +407,7 @@
   {
    "name": "Perce Neige",
    "sector": "Pyrenees 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -429,5 +429,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-26T08:07:18+00:00"
+ "checked": "2026-12-26T08:27:18+00:00"
 }

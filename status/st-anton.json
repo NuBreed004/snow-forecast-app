@@ -36,12 +36,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Gampbergbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Gampenbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -144,6 +138,12 @@
    "status": "OPEN"
   },
   {
+   "name": "St. Christophbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Tanzbödenbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -198,6 +198,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Gampbergbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Nasserein-Kinderpark (Übungslift)",
    "sector": null,
    "kind": "Drag lift",
@@ -207,12 +213,6 @@
    "name": "Schindlergratbahn",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "St. Christophbahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-26T08:07:18+00:00"
+ "checked": "2026-12-26T08:27:18+00:00"
 }

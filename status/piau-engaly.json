@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-26T08:00:00+01:00",
+ "updated": "2026-12-26T08:15:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -12,7 +12,7 @@
    "name": "Campbielh",
    "sector": "Remontees Mecaniques",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tapis école",
@@ -24,7 +24,7 @@
    "name": "Engaly",
    "sector": "Remontees Mecaniques",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Pic de Piau",
@@ -141,7 +141,7 @@
    "name": "Combe Engaly",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Fontaine",
@@ -171,7 +171,7 @@
    "name": "Laquette",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Liaison Cantoural",
@@ -312,5 +312,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-26T08:07:18+00:00"
+ "checked": "2026-12-26T08:27:18+00:00"
 }

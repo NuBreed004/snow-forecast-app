@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-26T09:05:00+01:00",
+ "updated": "2026-12-26T09:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -78,6 +78,24 @@
    "status": "OPEN"
   },
   {
+   "name": "Blauherd - Rothorn",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tuftern - Tufternkumme",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tufternkumme - Rothorn",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Hublot-Express: Gant - Blauherd",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
@@ -112,24 +130,6 @@
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
    "status": "OPEN"
-  },
-  {
-   "name": "Blauherd - Rothorn",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Cable car",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Tuftern - Tufternkumme",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Tufternkumme - Rothorn",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
   },
   {
    "name": "Zermatt - Riffelalp",
@@ -180,6 +180,24 @@
    "status": "OPEN"
   },
   {
+   "name": "Fornet",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cretaz",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pancheron",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Plan Maison - Cime Bianche Laghi",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -192,25 +210,7 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "Fornet",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Bontadini",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Cretaz",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Pancheron",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "UNKNOWN"
@@ -224,6 +224,12 @@
  ],
  "tz": "Europe/Zurich",
  "runs": [
+  {
+   "name": "85.2 Matterhorn Glacier Paradise",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "OPEN"
+  },
   {
    "name": "50 Blatten",
    "sector": "Glacier Paradise – Schwarzsee",
@@ -321,40 +327,34 @@
    "status": "OPEN"
   },
   {
-   "name": "85.2 Matterhorn Glacier Paradise",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "80 Testa Grigia",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "81 Fiererpiste",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "85.1 Matterhorn Glacier Paradise",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "88 Testa II",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "blue",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "80.1 Testa Grigia",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "6a Adlerpiste",
@@ -411,31 +411,31 @@
    "status": "OPEN"
   },
   {
+   "name": "11 Rotweng oben",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Rotweng unten",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "19 Fluhalp",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "2 Ried",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "UNKNOWN"
   },
   {
-   "name": "11 Rotweng oben",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "11 Rotweng unten",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "14 Kumme",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "19 Fluhalp",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "UNKNOWN"
@@ -507,6 +507,12 @@
    "status": "OPEN"
   },
   {
+   "name": "34 Raccordo Cielalto-Bardoney",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "5a Plan Maison - Plan Torrette",
    "sector": "Breuil-Cervinia",
    "level": "blue",
@@ -573,6 +579,12 @@
    "status": "OPEN"
   },
   {
+   "name": "6.0 Fornet 1",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "6.00 Plan Maison 1",
    "sector": "Breuil-Cervinia",
    "level": "blue",
@@ -588,6 +600,36 @@
    "name": "14 Baby Cretaz",
    "sector": "Breuil-Cervinia",
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "16 Cieloalto - Cervinia",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "21 Cieloalto 1",
+   "sector": "Breuil-Cervinia",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "24 Pancheron",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "26 Rocce Nere 1",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "47 Fornet 2",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -609,12 +651,6 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "34 Raccordo Cielalto-Bardoney",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "6bis Theodulo - Plan Maison",
    "sector": "Breuil-Cervinia",
    "level": "red",
@@ -628,12 +664,6 @@
   },
   {
    "name": "6 Plateau Rosa - Bontadini",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "6.0 Fornet 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "UNKNOWN"
@@ -660,30 +690,6 @@
    "name": "13 Ventina - Cieloalto",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "16 Cieloalto - Cervinia",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "21 Cieloalto 1",
-   "sector": "Breuil-Cervinia",
-   "level": "black",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "24 Pancheron",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "26 Rocce Nere 1",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
    "status": "UNKNOWN"
   },
   {
@@ -718,12 +724,6 @@
   },
   {
    "name": "46 Bontadini 2",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "47 Fornet 2",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "UNKNOWN"
@@ -825,5 +825,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-26T08:07:18+00:00"
+ "checked": "2026-12-26T08:27:18+00:00"
 }

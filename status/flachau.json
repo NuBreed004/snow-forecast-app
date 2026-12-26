@@ -234,6 +234,12 @@
    "kind": "Lift"
   },
   {
+   "name": "Hirschkogelbahn",
+   "sector": "St. Johann",
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
    "name": "Strassalmbahn",
    "sector": "St. Johann",
    "status": "OPEN",
@@ -247,12 +253,6 @@
   },
   {
    "name": "Gernkogelbahn",
-   "sector": "St. Johann",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
-   "name": "Hirschkogelbahn",
    "sector": "St. Johann",
    "status": "OPEN",
    "kind": "Lift"
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-26T08:07:18+00:00"
+ "checked": "2026-12-26T08:27:18+00:00"
 }
