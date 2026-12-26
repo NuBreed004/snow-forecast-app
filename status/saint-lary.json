@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-26T08:33:00+01:00",
+ "updated": "2026-12-26T08:59:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -26,13 +26,13 @@
   {
    "name": "Bouleaux",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Ecole",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -50,13 +50,13 @@
   {
    "name": "Ludette",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Soum",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -140,13 +140,13 @@
   {
    "name": "Télécabine Espiaube",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "Forêt",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   }
  ],
@@ -155,25 +155,25 @@
   {
    "name": "Balcon Cabane",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Bassia",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "Bouleaux",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Cabane",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -185,19 +185,19 @@
   {
    "name": "Chemin du Garlitz",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Corniche 1",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Corniche 2",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -209,73 +209,73 @@
   {
    "name": "Desman",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Echarpe",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Ecole",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Escalette",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "François Vignole",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Garlitz",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Ludette",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Mickeys",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Soum",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Tétras",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Violette",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Kidpark",
    "sector": "Pla d'Adet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -287,7 +287,7 @@
   {
    "name": "Baby Merlans",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -305,13 +305,13 @@
   {
    "name": "Col",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Combe Sabourès",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -329,7 +329,7 @@
   {
    "name": "Isard",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -365,7 +365,7 @@
   {
    "name": "Mur Merlans",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -419,19 +419,19 @@
   {
    "name": "Balcon Mouscades 1",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Balcon Mouscades 2",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Balcon Mouscades 3",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -443,7 +443,7 @@
   {
    "name": "Forêt",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -461,13 +461,13 @@
   {
    "name": "Mirabelle 1",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Mirabelle 2",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -491,21 +491,21 @@
   {
    "name": "Sorbiers",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Terrenère",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "Tortes",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   }
  ],
- "checked": "2026-12-26T07:47:18+00:00"
+ "checked": "2026-12-26T08:07:18+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2026-12-26T07:40:00+01:00",
+ "updated": "2026-12-26T08:00:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -25,7 +25,7 @@
    "name": "Breche",
    "sector": "Cirque du Lys",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Grand-Barbat",
@@ -85,19 +85,19 @@
    "name": "Gaube",
    "sector": "Pont d'Espagne",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Clot Court",
    "sector": "Pont d'Espagne",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Clot Long",
    "sector": "Pont d'Espagne",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Paris",
@@ -244,20 +244,20 @@
    "name": "Clot",
    "sector": "Pont d'Espagne",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Gaube",
    "sector": "Pont d'Espagne",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Tremplin",
    "sector": "Pont d'Espagne",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   }
  ],
- "checked": "2026-12-26T07:47:18+00:00"
+ "checked": "2026-12-26T08:07:18+00:00"
 }
