@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-26T07:15:00+01:00",
+ "updated": "2026-12-26T07:45:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -99,7 +99,7 @@
    "name": "3 Ruisseaux",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Badet",
@@ -111,7 +111,7 @@
    "name": "Boulevard Skieurs",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Canyon",
@@ -165,7 +165,7 @@
    "name": "Grives",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Laquette",
@@ -183,7 +183,7 @@
    "name": "Ludette",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lys",
@@ -261,7 +261,7 @@
    "name": "Sarrous",
    "sector": "Pistes",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Mephisto",
@@ -312,5 +312,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-26T07:27:16+00:00"
+ "checked": "2026-12-26T07:47:18+00:00"
 }

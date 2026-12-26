@@ -150,12 +150,6 @@
    "status": "OPEN"
   },
   {
-   "name": "St. Christophbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Tanzbödenbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -213,6 +207,12 @@
    "name": "Schindlergratbahn",
    "sector": null,
    "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "St. Christophbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-26T07:27:16+00:00"
+ "checked": "2026-12-26T07:47:18+00:00"
 }
