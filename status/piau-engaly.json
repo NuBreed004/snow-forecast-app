@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-27T14:00:00+01:00",
+ "updated": "2026-12-27T14:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -24,13 +24,13 @@
    "name": "Engaly",
    "sector": "Remontees Mecaniques",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Pic de Piau",
    "sector": "Remontees Mecaniques",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Mouscades",
@@ -135,7 +135,7 @@
    "name": "Combe du Piau",
    "sector": "Pistes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Combe Engaly",
@@ -159,7 +159,7 @@
    "name": "Grande Bleue Haut",
    "sector": "Pistes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Grives",
@@ -312,5 +312,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-27T14:07:19+00:00"
+ "checked": "2026-12-27T14:27:17+00:00"
 }
