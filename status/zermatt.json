@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-27T09:05:00+01:00",
+ "updated": "2026-12-27T09:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -168,7 +168,25 @@
    "status": "OPEN"
   },
   {
+   "name": "Plan Maison",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Breuil-Cervinia - Plan Maison",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fornet",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cretaz",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "OPEN"
@@ -178,12 +196,6 @@
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "OPEN"
-  },
-  {
-   "name": "Plan Maison",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
   },
   {
    "name": "Plan Maison - Cime Bianche Laghi",
@@ -198,19 +210,7 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "Fornet",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Bontadini",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Cretaz",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "UNKNOWN"
@@ -531,6 +531,24 @@
    "status": "OPEN"
   },
   {
+   "name": "4 Plan Torrette",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "6bis Theodulo - Plan Maison",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "8bis Baby la Vieille 2",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "10 Alpe Giomein 2",
    "sector": "Breuil-Cervinia",
    "level": "blue",
@@ -585,6 +603,24 @@
    "status": "OPEN"
   },
   {
+   "name": "6.0 Fornet 1",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "6.00 Plan Maison 1",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "8 Baby la Vieille 1",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "14 Baby Cretaz",
    "sector": "Breuil-Cervinia",
    "level": "blue",
@@ -633,39 +669,9 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "4 Plan Torrette",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "6bis Theodulo - Plan Maison",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "8bis Baby la Vieille 2",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "6 Plateau Rosa - Bontadini",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "6.0 Fornet 1",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "6.00 Plan Maison 1",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
    "status": "UNKNOWN"
   },
   {
@@ -684,12 +690,6 @@
    "name": "7.00 Ventina Bardoney 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "8 Baby la Vieille 1",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
    "status": "UNKNOWN"
   },
   {
@@ -831,5 +831,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-27T08:07:17+00:00"
+ "checked": "2026-12-27T08:27:33+00:00"
 }

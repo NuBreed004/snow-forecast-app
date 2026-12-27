@@ -116,7 +116,7 @@
   {
    "name": "Col de Balme",
    "sector": "Balme",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -365,7 +365,7 @@
   {
    "name": "Blanchot",
    "sector": "Balme",
-   "status": "HOLD",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -377,7 +377,7 @@
   {
    "name": "Crintiaux",
    "sector": "Balme",
-   "status": "HOLD",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -401,7 +401,7 @@
   {
    "name": "Candide Thovex",
    "sector": "Balme",
-   "status": "HOLD",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -537,5 +537,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-27T08:07:17+00:00"
+ "checked": "2026-12-27T08:27:33+00:00"
 }
