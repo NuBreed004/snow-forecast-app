@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-27T11:25:00+01:00",
+ "updated": "2026-12-27T11:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -63,7 +63,7 @@
    "name": "Matterhorn Glacier Ride II",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Cable car",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Zermatt - Sunnegga",
@@ -168,12 +168,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Plan Maison",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Breuil-Cervinia - Plan Maison",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -202,6 +196,12 @@
    "sector": "Breuil-Cervinia",
    "kind": "Cable car",
    "status": "UNKNOWN"
+  },
+  {
+   "name": "Plan Maison",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "CLOSED"
   },
   {
    "name": "Fornet",
@@ -324,37 +324,37 @@
    "name": "85.2 Matterhorn Glacier Paradise",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "80 Testa Grigia",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "81 Fiererpiste",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "85.1 Matterhorn Glacier Paradise",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "88 Testa II",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "blue",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "80.1 Testa Grigia",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "6a Adlerpiste",
@@ -430,6 +430,12 @@
   },
   {
    "name": "14 Kumme",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "15 Tufternkumme",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "OPEN"
@@ -831,5 +837,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T10:27:19+00:00"
+ "checked": "2026-12-27T10:47:17+00:00"
 }

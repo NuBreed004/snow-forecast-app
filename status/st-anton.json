@@ -24,12 +24,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Angerlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Arlenmähderbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -232,6 +226,12 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
+  },
+  {
+   "name": "Angerlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
@@ -591,12 +591,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Piste Angerlift",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "Piste Walchlift",
    "sector": null,
    "level": "blue",
@@ -711,6 +705,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Piste Angerlift",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "Piste Nasserein-Kinderpark",
    "sector": null,
    "level": "blue",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T10:07:19+00:00"
+ "checked": "2026-12-27T10:47:17+00:00"
 }

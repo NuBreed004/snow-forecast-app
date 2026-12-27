@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-27T10:53:00+01:00",
+ "updated": "2026-12-27T11:39:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -56,7 +56,7 @@
   {
    "name": "Soum",
    "sector": "Pla d'Adet",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -68,7 +68,7 @@
   {
    "name": "Baby Merlan",
    "sector": "Le Vallon",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -128,7 +128,7 @@
   {
    "name": "Lita",
    "sector": "Espiaube",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -479,7 +479,7 @@
   {
    "name": "Rhodos",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-27T10:07:19+00:00"
+ "checked": "2026-12-27T10:47:17+00:00"
 }
