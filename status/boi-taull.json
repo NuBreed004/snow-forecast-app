@@ -8,12 +8,6 @@
  },
  "lifts": [
   {
-   "name": "Cinta Neret",
-   "sector": "Boí Taüll",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
    "name": "Cinta Viuet",
    "sector": "Boí Taüll",
    "status": "OPEN",
@@ -26,10 +20,10 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "Telecadira Resort Express",
+   "name": "Cinta Neret",
    "sector": "Boí Taüll",
    "status": "OPEN",
-   "kind": "Chairlift"
+   "kind": "Magic carpet"
   },
   {
    "name": "Telecadira Junior",
@@ -51,6 +45,12 @@
   },
   {
    "name": "Telecadira Mulleres",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira Resort Express",
    "sector": "Boí Taüll",
    "status": "OPEN",
    "kind": "Chairlift"
@@ -329,5 +329,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-27T12:47:19+00:00"
+ "checked": "2026-12-27T13:07:21+00:00"
 }

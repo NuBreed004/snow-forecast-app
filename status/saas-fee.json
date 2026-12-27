@@ -9,7 +9,7 @@
    "name": "Metro Alpin",
    "sector": null,
    "kind": "Train",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Alpin Express I",
@@ -21,7 +21,7 @@
    "name": "Alpin Express II",
    "sector": null,
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Felskinn",
@@ -51,19 +51,19 @@
    "name": "Spielboden",
    "sector": null,
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Spielboden 2. Sektion",
    "sector": null,
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Längfluh Sessel",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Morenia",
@@ -123,13 +123,13 @@
    "name": "Mittaghorn",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Panoramalift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Stafelwald 1",
@@ -357,5 +357,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-27T12:27:34+00:00"
+ "checked": "2026-12-27T13:07:21+00:00"
 }

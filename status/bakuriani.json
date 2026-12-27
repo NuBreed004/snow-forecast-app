@@ -2,7 +2,7 @@
  "resort": "Bakuriani",
  "operator": "Mountain Trails Agency",
  "source": "https://mta.ski/en/resorts/bakuriani",
- "updated": "2026-12-27T11:18:44.242803+00:00",
+ "updated": "2026-12-27T13:00:00+00:00",
  "station": null,
  "lifts": [
   {
@@ -21,25 +21,25 @@
    "name": "Half Pipe",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Nodo",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mitarbi",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mitarbi 3",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Panorama",
@@ -57,7 +57,7 @@
    "name": "Mitarbi 2",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Slope Style",
@@ -69,13 +69,13 @@
    "name": "Kokhta-Gora",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ski Cross",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Asia/Tbilisi",
@@ -84,7 +84,7 @@
    "name": "Half Pipe 1",
    "sector": null,
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Shno",
@@ -96,7 +96,7 @@
    "name": "Moguli",
    "sector": null,
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Panorama 1",
@@ -108,19 +108,19 @@
    "name": "Mitarbi-Kokhta",
    "sector": null,
    "level": "route",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mitarbi-Kokhta",
    "sector": null,
    "level": "route",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mitarbi 1",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Slope Style",
@@ -144,7 +144,7 @@
    "name": "Mitarbi 2",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Slalom",
@@ -174,13 +174,13 @@
    "name": "Kokhta-Gora 2",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mitarbi 5",
    "sector": null,
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mitarbi 3",
@@ -198,13 +198,13 @@
    "name": "Didveli 1",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mitarbi 4",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Kokhta-Gora 1",
@@ -222,7 +222,7 @@
    "name": "Kokhta-Plato",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Kokhta-Mitarbi",
@@ -234,7 +234,7 @@
    "name": "Kokhta-Plato",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mitarbi 3",
@@ -258,7 +258,7 @@
    "name": "Nodo",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tuba",
@@ -288,7 +288,7 @@
    "name": "Didveli 2",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Oto",
@@ -315,5 +315,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T11:27:18+00:00"
+ "checked": "2026-12-27T13:07:21+00:00"
 }
