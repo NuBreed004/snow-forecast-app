@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-27T09:29:00+01:00",
+ "updated": "2026-12-27T09:43:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -98,13 +98,13 @@
   {
    "name": "Isard",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Lac",
    "sector": "Le Vallon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -299,7 +299,7 @@
   {
    "name": "Bastan",
    "sector": "Le Vallon",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -449,7 +449,7 @@
   {
    "name": "Les Tours",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-27T08:27:33+00:00"
+ "checked": "2026-12-27T08:47:17+00:00"
 }

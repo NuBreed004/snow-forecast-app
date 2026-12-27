@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-27T09:30:00+01:00",
+ "updated": "2026-12-27T09:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -45,7 +45,7 @@
    "name": "TK Querelay",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TSF4 Crete",
@@ -87,7 +87,7 @@
    "name": "TK Alp",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TC10 Rocher de l Aigle",
@@ -282,7 +282,7 @@
    "name": "Querelay",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Pharo rouge",
@@ -294,7 +294,7 @@
    "name": "Sources",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Doire",
@@ -348,13 +348,13 @@
    "name": "Barral",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Club Geant",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chalvet",
@@ -372,7 +372,7 @@
    "name": "Pres",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Soureou",
@@ -402,7 +402,7 @@
    "name": "Observatoire",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chauvet noire (réservée compétition)",
@@ -432,8 +432,8 @@
    "name": "Chaberton",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T08:27:33+00:00"
+ "checked": "2026-12-27T08:47:17+00:00"
 }

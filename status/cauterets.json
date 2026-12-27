@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2026-12-27T08:20:00+01:00",
+ "updated": "2026-12-27T08:35:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -25,7 +25,7 @@
    "name": "Breche",
    "sector": "Cirque du Lys",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Grand-Barbat",
@@ -142,7 +142,7 @@
    "name": "Dryade",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Gentiane",
@@ -172,7 +172,7 @@
    "name": "Ancolie",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Asphodele",
@@ -259,5 +259,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T08:27:33+00:00"
+ "checked": "2026-12-27T08:47:17+00:00"
 }
