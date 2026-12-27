@@ -2,7 +2,7 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-27T16:11:00+01:00",
+ "updated": "2026-12-27T16:31:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -198,6 +198,12 @@
    "status": "OPEN"
   },
   {
+   "name": "C2 Spieleck 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "E3 Hochhörndl 4er",
    "sector": null,
    "kind": "Chairlift",
@@ -211,6 +217,12 @@
   },
   {
    "name": "G3 Wetterkreuz 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C3 Hochalm 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -241,6 +253,12 @@
   },
   {
    "name": "F4 Lärchfilzen 4er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B5 Zehner 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -298,24 +316,6 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
-  },
-  {
-   "name": "C2 Spieleck 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "C3 Hochalm 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "B5 Zehner 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
   },
   {
    "name": "D4 Filzenlift",
@@ -897,6 +897,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Run 31a",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run 32",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "Run 35",
    "sector": null,
    "level": "red",
@@ -1179,18 +1191,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Run 31a",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Run 32",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "Run 33",
    "sector": null,
    "level": "red",
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T15:07:19+00:00"
+ "checked": "2026-12-27T15:27:17+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-27T16:05:00+01:00",
+ "updated": "2026-12-27T16:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -69,7 +69,7 @@
    "name": "Zermatt - Sunnegga",
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sunnegga - Blauherd",
@@ -447,18 +447,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "35 Gifthittli",
-   "sector": "Gornergrat",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "36 Gornergrat",
-   "sector": "Gornergrat",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "39 Riffelalp",
    "sector": "Gornergrat",
    "level": "red",
@@ -474,12 +462,6 @@
    "name": "42 Schweigmatten",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "45 Iglupiste",
-   "sector": "Gornergrat",
-   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -513,9 +495,27 @@
    "status": "CLOSED"
   },
   {
+   "name": "35 Gifthittli",
+   "sector": "Gornergrat",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "36 Gornergrat",
+   "sector": "Gornergrat",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "44 Hohtälli",
    "sector": "Gornergrat",
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "45 Iglupiste",
+   "sector": "Gornergrat",
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -537,19 +537,7 @@
    "status": "OPEN"
   },
   {
-   "name": "6bis Theodulo - Plan Maison",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "8bis Baby la Vieille 2",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "10 Alpe Giomein 2",
    "sector": "Breuil-Cervinia",
    "level": "blue",
    "status": "OPEN"
@@ -597,24 +585,6 @@
    "status": "OPEN"
   },
   {
-   "name": "6 Plateau Rosa - Bontadini",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "6.0 Fornet 1",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "6.00 Plan Maison 1",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "8 Baby la Vieille 1",
    "sector": "Breuil-Cervinia",
    "level": "blue",
@@ -624,30 +594,6 @@
    "name": "14 Baby Cretaz",
    "sector": "Breuil-Cervinia",
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "16 Cieloalto - Cervinia",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "21 Cieloalto 1",
-   "sector": "Breuil-Cervinia",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "46 Bontadini 2",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "47 Fornet 2",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -669,9 +615,39 @@
    "status": "CLOSED"
   },
   {
+   "name": "6bis Theodulo - Plan Maison",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "10 Alpe Giomein 2",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "29bis Alpe Giomein 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6 Plateau Rosa - Bontadini",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6.0 Fornet 1",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6.00 Plan Maison 1",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -696,6 +672,18 @@
    "name": "13 Ventina - Cieloalto",
    "sector": "Breuil-Cervinia",
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "16 Cieloalto - Cervinia",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "21 Cieloalto 1",
+   "sector": "Breuil-Cervinia",
+   "level": "black",
    "status": "CLOSED"
   },
   {
@@ -741,6 +729,18 @@
    "status": "CLOSED"
   },
   {
+   "name": "46 Bontadini 2",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "47 Fornet 2",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "1m Raine Blanche Media",
    "sector": "Valtournenche",
    "level": "red",
@@ -765,12 +765,6 @@
    "status": "OPEN"
   },
   {
-   "name": "2 Campetto",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "4 Motta",
    "sector": "Valtournenche",
    "level": "blue",
@@ -789,24 +783,6 @@
    "status": "OPEN"
   },
   {
-   "name": "8b Salette",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "9 Baracon",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "14 Tunnel",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "15 E. Noussan",
    "sector": "Valtournenche",
    "level": "red",
@@ -817,6 +793,24 @@
    "sector": "Valtournenche",
    "level": "red",
    "status": "OPEN"
+  },
+  {
+   "name": "2 Campetto",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "8b Salette",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "9 Baracon",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "CLOSED"
   },
   {
    "name": "10 Du Col",
@@ -835,7 +829,13 @@
    "sector": "Valtournenche",
    "level": "red",
    "status": "CLOSED"
+  },
+  {
+   "name": "14 Tunnel",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T15:07:19+00:00"
+ "checked": "2026-12-27T15:27:17+00:00"
 }
