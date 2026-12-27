@@ -126,6 +126,18 @@
    "status": "OPEN"
   },
   {
+   "name": "St. Christophbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tanzbödenbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Übungslift Gampen I",
    "sector": null,
    "kind": "Drag lift",
@@ -195,18 +207,6 @@
    "name": "Schöngrabenlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "St. Christophbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Tanzbödenbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
    "status": "CLOSED"
   },
   {
@@ -423,7 +423,25 @@
    "status": "OPEN"
   },
   {
+   "name": "61 Tanzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "62 Tanzböden Direkte",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "63 Osthang Einfahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "64 St. Christoph",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -432,6 +450,18 @@
    "name": "65 Maiensee",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "66 Arlbergpassroute",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "75 Arlbergfilmrinne",
+   "sector": null,
+   "level": "route",
    "status": "OPEN"
   },
   {
@@ -490,6 +520,12 @@
   },
   {
    "name": "Piste Rauzlift",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste Fun Slope",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -597,36 +633,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "61 Tanzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "62 Tanzböden Direkte",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "64 St. Christoph",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "66 Arlbergpassroute",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "75 Arlbergfilmrinne",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
    "name": "85 Valfagehrjoch",
    "sector": null,
    "level": "red",
@@ -711,17 +717,11 @@
    "status": "CLOSED"
   },
   {
-   "name": "Piste Fun Slope",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "108 Direktzufahrt Albona",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T12:07:17+00:00"
+ "checked": "2026-12-27T13:56:21+00:00"
 }

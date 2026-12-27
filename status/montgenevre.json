@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-27T14:47:00+01:00",
+ "updated": "2026-12-27T14:57:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -75,7 +75,7 @@
    "name": "TK Alpet",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Tmx Serre Thibaud",
@@ -360,7 +360,7 @@
    "name": "Chalvet",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mandarine",
@@ -435,5 +435,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T13:47:19+00:00"
+ "checked": "2026-12-27T13:56:21+00:00"
 }
