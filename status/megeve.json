@@ -245,7 +245,7 @@
   {
    "name": "Slalom Geant",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -263,7 +263,7 @@
   {
    "name": "Chalet Forestier",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -359,7 +359,7 @@
   {
    "name": "Lanchettes",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -389,13 +389,13 @@
   {
    "name": "Rochefort",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Sallanglaz",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -431,13 +431,13 @@
   {
    "name": "Marmotte",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "Soleil",
    "sector": "Rochebrune",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -615,5 +615,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-27T09:07:24+00:00"
+ "checked": "2026-12-27T09:27:21+00:00"
 }
