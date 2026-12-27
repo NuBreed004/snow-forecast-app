@@ -3,10 +3,7 @@
  "operator": "Masella",
  "source": "https://www.masella.com/ca/infoneu",
  "updated": null,
- "station": {
-  "open": true,
-  "hours": "09:00–16:30"
- },
+ "station": null,
  "lifts": [
   {
    "name": "Cinta",
@@ -109,8 +106,14 @@
    "sector": null,
    "kind": "Rope tow",
    "status": "CLOSED"
+  },
+  {
+   "name": "La Tosa",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Madrid",
- "checked": "2026-12-26T10:47:25+00:00"
+ "checked": "2026-12-27T07:07:25+00:00"
 }

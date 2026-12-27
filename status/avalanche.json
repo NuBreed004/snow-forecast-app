@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T23:07:33+00:00",
+ "checked": "2026-12-27T07:14:21+00:00",
  "resorts": {
   "Chamonix": {
    "level": 2,
@@ -2368,6 +2368,57 @@
    "kind": "forecast",
    "region": "AT-07-07"
   },
+  "Krvavec": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": 2000,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": 2000,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "E",
+      "SW",
+      "N",
+      "NE",
+      "W",
+      "S",
+      "NW",
+      "SE"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-26T16:00:00+00:00",
+   "from": "2026-12-26T16:00:00+00:00",
+   "until": "2026-12-27T16:00:00+00:00",
+   "provider": "ARSO METEO",
+   "link": "https://meteo.arso.gov.si/met/en/weather/bulletin/mountain/avalanche/bulletin/",
+   "kind": "forecast",
+   "region": "SI-3"
+  },
   "Zermatt": {
    "level": 2,
    "ratings": [
@@ -2408,8 +2459,8 @@
      ]
     }
    ],
-   "published": "2026-12-26T16:00:00Z",
-   "from": "2026-12-26T16:00:00Z",
+   "published": "2026-12-27T07:00:00Z",
+   "from": "2026-12-27T07:00:00Z",
    "until": "2026-12-27T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2458,8 +2509,8 @@
      ]
     }
    ],
-   "published": "2026-12-26T16:00:00Z",
-   "from": "2026-12-26T16:00:00Z",
+   "published": "2026-12-27T07:00:00Z",
+   "from": "2026-12-27T07:00:00Z",
    "until": "2026-12-27T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2506,8 +2557,8 @@
      ]
     }
    ],
-   "published": "2026-12-26T16:00:00Z",
-   "from": "2026-12-26T16:00:00Z",
+   "published": "2026-12-27T07:00:00Z",
+   "from": "2026-12-27T07:00:00Z",
    "until": "2026-12-27T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2571,8 +2622,8 @@
      ]
     }
    ],
-   "published": "2026-12-26T16:00:00Z",
-   "from": "2026-12-26T16:00:00Z",
+   "published": "2026-12-27T07:00:00Z",
+   "from": "2026-12-27T07:00:00Z",
    "until": "2026-12-27T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2619,8 +2670,8 @@
      ]
     }
    ],
-   "published": "2026-12-26T16:00:00Z",
-   "from": "2026-12-26T16:00:00Z",
+   "published": "2026-12-27T07:00:00Z",
+   "from": "2026-12-27T07:00:00Z",
    "until": "2026-12-27T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2774,18 +2825,18 @@
    "kind": "forecast",
    "region": "AT-07-21"
   },
-  "Livigno": {
+  "Madonna di Campiglio": {
    "level": 3,
    "ratings": [
     {
      "level": 2,
      "above": null,
-     "below": 2200,
+     "below": null,
      "period": "all_day"
     },
     {
      "level": 3,
-     "above": 2200,
+     "above": null,
      "below": null,
      "period": "all_day"
     }
@@ -2793,17 +2844,17 @@
    "problems": [
     {
      "type": "wind_slab",
-     "above": 2200,
+     "above": null,
      "below": null,
      "aspects": [
-      "SW",
-      "S",
-      "NW",
-      "NE",
       "W",
       "E",
-      "N",
-      "SE"
+      "S",
+      "NW",
+      "SW",
+      "SE",
+      "NE",
+      "N"
      ]
     },
     {
@@ -2811,80 +2862,24 @@
      "above": null,
      "below": null,
      "aspects": [
-      "SW",
-      "S",
-      "NW",
-      "NE",
       "W",
       "E",
-      "N",
-      "SE"
+      "S",
+      "NW",
+      "SW",
+      "SE",
+      "NE",
+      "N"
      ]
     }
    ],
    "published": "2026-12-26T16:00:00+00:00",
-   "from": "2026-12-26T23:00:00+00:00",
-   "until": "2026-12-27T23:00:00+00:00",
-   "provider": "AINEVA Lombardia",
-   "link": "https://bollettini-en.aineva.it",
+   "from": "2026-12-26T16:00:00+00:00",
+   "until": "2026-12-27T16:00:00+00:00",
+   "provider": "AINEVA Trentino",
+   "link": "https://avalanche.report",
    "kind": "forecast",
-   "region": "IT-25-SO-03"
-  },
-  "Bormio": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": 2200,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": 2200,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "SW",
-      "S",
-      "NW",
-      "NE",
-      "W",
-      "E",
-      "N",
-      "SE"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "SW",
-      "S",
-      "NW",
-      "NE",
-      "W",
-      "E",
-      "N",
-      "SE"
-     ]
-    }
-   ],
-   "published": "2026-12-26T16:00:00+00:00",
-   "from": "2026-12-26T23:00:00+00:00",
-   "until": "2026-12-27T23:00:00+00:00",
-   "provider": "AINEVA Lombardia",
-   "link": "https://bollettini-en.aineva.it",
-   "kind": "forecast",
-   "region": "IT-25-SO-03"
+   "region": "IT-32-TN-04"
   },
   "Whistler Blackcomb": {
    "level": 3,
@@ -3030,57 +3025,6 @@
    "kind": "forecast",
    "region": "ES-CT-L-01"
   },
-  "Krvavec": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": 2000,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": 2000,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "E",
-      "SW",
-      "N",
-      "NE",
-      "W",
-      "S",
-      "NW",
-      "SE"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-26T16:00:00+00:00",
-   "from": "2026-12-26T16:00:00+00:00",
-   "until": "2026-12-27T16:00:00+00:00",
-   "provider": "ARSO METEO",
-   "link": "https://meteo.arso.gov.si/met/en/weather/bulletin/mountain/avalanche/bulletin/",
-   "kind": "forecast",
-   "region": "SI-3"
-  },
   "Lech Zürs": {
    "level": 3,
    "ratings": [
@@ -3149,18 +3093,18 @@
    "kind": "forecast",
    "region": "AT-08-03-01"
   },
-  "Madonna di Campiglio": {
+  "Livigno": {
    "level": 3,
    "ratings": [
     {
      "level": 2,
      "above": null,
-     "below": null,
+     "below": 2200,
      "period": "all_day"
     },
     {
      "level": 3,
-     "above": null,
+     "above": 2200,
      "below": null,
      "period": "all_day"
     }
@@ -3168,17 +3112,17 @@
    "problems": [
     {
      "type": "wind_slab",
-     "above": null,
+     "above": 2200,
      "below": null,
      "aspects": [
-      "W",
-      "E",
+      "SW",
       "S",
       "NW",
-      "SW",
-      "SE",
       "NE",
-      "N"
+      "W",
+      "E",
+      "N",
+      "SE"
      ]
     },
     {
@@ -3186,24 +3130,80 @@
      "above": null,
      "below": null,
      "aspects": [
-      "W",
-      "E",
+      "SW",
       "S",
       "NW",
-      "SW",
-      "SE",
       "NE",
-      "N"
+      "W",
+      "E",
+      "N",
+      "SE"
      ]
     }
    ],
    "published": "2026-12-26T16:00:00+00:00",
-   "from": "2026-12-26T16:00:00+00:00",
-   "until": "2026-12-27T16:00:00+00:00",
-   "provider": "AINEVA Trentino",
-   "link": "https://avalanche.report",
+   "from": "2026-12-26T23:00:00+00:00",
+   "until": "2026-12-27T23:00:00+00:00",
+   "provider": "AINEVA Lombardia",
+   "link": "https://bollettini-en.aineva.it",
    "kind": "forecast",
-   "region": "IT-32-TN-04"
+   "region": "IT-25-SO-03"
+  },
+  "Bormio": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": 2200,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": 2200,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "SW",
+      "S",
+      "NW",
+      "NE",
+      "W",
+      "E",
+      "N",
+      "SE"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "SW",
+      "S",
+      "NW",
+      "NE",
+      "W",
+      "E",
+      "N",
+      "SE"
+     ]
+    }
+   ],
+   "published": "2026-12-26T16:00:00+00:00",
+   "from": "2026-12-26T23:00:00+00:00",
+   "until": "2026-12-27T23:00:00+00:00",
+   "provider": "AINEVA Lombardia",
+   "link": "https://bollettini-en.aineva.it",
+   "kind": "forecast",
+   "region": "IT-25-SO-03"
   }
  }
 }
