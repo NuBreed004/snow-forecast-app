@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-27T15:25:00+01:00",
+ "updated": "2026-12-27T15:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -39,18 +39,18 @@
    "name": "Matterhorn Glacier Ride I",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Cable car",
-   "status": "OPEN"
-  },
-  {
-   "name": "Furgg - Sandiger Boden",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Matterhorn Glacier Ride II",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Furgg - Sandiger Boden",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -75,12 +75,6 @@
    "name": "Sunnegga - Blauherd",
    "sector": "Sunnegga – Rothorn",
    "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Hublot-Express: Gant - Blauherd",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -126,6 +120,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Hublot-Express: Gant - Blauherd",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Eja - Breitenboden",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
@@ -159,7 +159,7 @@
    "name": "Gifthittli",
    "sector": "Gornergrat",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gant - Hohtälli",
@@ -837,5 +837,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T14:27:17+00:00"
+ "checked": "2026-12-27T14:47:19+00:00"
 }
