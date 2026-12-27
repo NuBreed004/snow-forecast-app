@@ -2,7 +2,7 @@
  "resort": "Cerler",
  "operator": "Aramón",
  "source": "https://www.aramon.com/cerler/partes/parteNieve",
- "updated": "2026-12-27T10:15:00+01:00",
+ "updated": "2026-12-27T16:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -215,7 +215,7 @@
   {
    "name": "Les Abelles",
    "sector": "Sector Cerler",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -573,5 +573,6 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-27T09:27:21+00:00"
+ "plan_for": "2026-12-28",
+ "checked": "2026-12-27T15:07:19+00:00"
 }

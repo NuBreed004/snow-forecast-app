@@ -207,12 +207,6 @@
    "status": "OPEN"
   },
   {
-   "name": "122 Pazieltal",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "123 Familienabfahrt",
    "sector": null,
    "level": "blue",
@@ -525,6 +519,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "122 Pazieltal",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "124 Südhang",
    "sector": null,
    "level": "red",
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T07:47:18+00:00"
+ "checked": "2026-12-27T15:07:19+00:00"
 }

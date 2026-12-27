@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-27T14:35:00+01:00",
+ "updated": "2026-12-27T15:00:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -24,13 +24,13 @@
    "name": "Engaly",
    "sector": "Remontees Mecaniques",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Pic de Piau",
    "sector": "Remontees Mecaniques",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Mouscades",
@@ -135,7 +135,7 @@
    "name": "Combe du Piau",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Combe Engaly",
@@ -159,7 +159,7 @@
    "name": "Grande Bleue Haut",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Grives",
@@ -177,7 +177,7 @@
    "name": "Liaison Cantoural",
    "sector": "Pistes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Ludette",
@@ -201,13 +201,13 @@
    "name": "Tours",
    "sector": "Pistes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Crêtes",
    "sector": "Pistes",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Arnica",
@@ -225,7 +225,7 @@
    "name": "Coume Longue",
    "sector": "Pistes",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Kamikaze",
@@ -237,7 +237,7 @@
    "name": "Lucifer",
    "sector": "Pistes",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Parc",
@@ -285,7 +285,7 @@
    "name": "Piau",
    "sector": "Pistes",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Samba",
@@ -312,5 +312,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-27T14:47:19+00:00"
+ "checked": "2026-12-27T15:07:19+00:00"
 }
