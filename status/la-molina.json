@@ -68,16 +68,22 @@
    "kind": "Magic carpet"
   },
   {
+   "name": "TSD Cap de Comella",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
    "name": "TSD Alabau",
    "sector": "La Molina",
    "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
-   "name": "TSD Cap de Comella",
+   "name": "TQ Sant Jordi",
    "sector": "La Molina",
-   "status": "OPEN",
-   "kind": "Detachable chairlift"
+   "status": "CLOSED",
+   "kind": "Drag lift"
   },
   {
    "name": "TQ. Set Fonts",
@@ -87,12 +93,6 @@
   },
   {
    "name": "TQ Pedró",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Drag lift"
-  },
-  {
-   "name": "TQ Sant Jordi",
    "sector": "La Molina",
    "status": "CLOSED",
    "kind": "Drag lift"
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-27T06:34:57+00:00"
+ "checked": "2026-12-27T06:47:18+00:00"
 }
