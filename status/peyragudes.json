@@ -2,7 +2,7 @@
  "resort": "Peyragudes",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
- "updated": "2026-12-27T09:20:00+01:00",
+ "updated": "2026-12-27T09:40:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -60,7 +60,7 @@
    "name": "Teleski Snowpark des Aigles",
    "sector": "Nouvelles Glisses",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Skyvall",
@@ -120,7 +120,7 @@
    "name": "des 1000",
    "sector": "Serre Doumenge",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Paris",
@@ -381,19 +381,19 @@
    "name": "Cap de Hittes",
    "sector": "Serre Doumenge",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Pene Nere",
    "sector": "Serre Doumenge",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Val de Montsegu 1",
    "sector": "Serre Doumenge",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Vallee Blanche",
@@ -402,5 +402,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T09:27:21+00:00"
+ "checked": "2026-12-27T09:47:18+00:00"
 }
