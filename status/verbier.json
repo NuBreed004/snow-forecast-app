@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2026-12-27T10:52:00+01:00",
+ "updated": "2026-12-27T11:24:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -249,7 +249,7 @@
    "name": "Les Chottes",
    "sector": "4 Vallées",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Masses",
@@ -852,7 +852,7 @@
    "name": "Les Chottes",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Crêtes",
@@ -1002,7 +1002,7 @@
    "name": "Thyon 2000 - Siviez",
    "sector": "4 Vallées",
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Tortin-Siviez",
@@ -1047,5 +1047,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T10:07:19+00:00"
+ "checked": "2026-12-27T10:27:19+00:00"
 }
