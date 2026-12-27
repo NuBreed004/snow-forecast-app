@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-27T15:40:00+01:00",
+ "updated": "2026-12-27T15:55:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -231,7 +231,7 @@
    "name": "Kamikaze",
    "sector": "Pistes",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Lucifer",
@@ -243,7 +243,7 @@
    "name": "Parc",
    "sector": "Pistes",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Ramondia",
@@ -312,5 +312,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-27T15:47:28+00:00"
+ "checked": "2026-12-27T16:07:20+00:00"
 }

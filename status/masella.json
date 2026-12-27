@@ -33,7 +33,7 @@
    "name": "Rasos",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Tosa",
@@ -63,7 +63,7 @@
    "name": "Jumbo Tosa",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Telecorda",
@@ -106,8 +106,14 @@
    "sector": null,
    "kind": "Rope tow",
    "status": "CLOSED"
+  },
+  {
+   "name": "La Tosa",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Madrid",
- "checked": "2026-12-27T15:27:17+00:00"
+ "checked": "2026-12-27T16:07:20+00:00"
 }

@@ -41,7 +41,7 @@
    "name": "TSF Valdezcaray",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TSF Corrales",
@@ -86,7 +86,7 @@
    "name": "El Camino",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Salegares",
@@ -140,7 +140,7 @@
    "name": "Los Tubos",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Campos Blancos",
@@ -227,5 +227,6 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T09:47:18+00:00"
+ "plan_for": "2026-12-28",
+ "checked": "2026-12-27T16:07:20+00:00"
 }
