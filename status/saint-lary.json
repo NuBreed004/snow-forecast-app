@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-27T10:39:00+01:00",
+ "updated": "2026-12-27T10:53:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -68,13 +68,13 @@
   {
    "name": "Baby Merlan",
    "sector": "Le Vallon",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Lift"
   },
   {
    "name": "Col",
    "sector": "Le Vallon",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "Soumaye",
    "sector": "Espiaube",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-27T09:47:18+00:00"
+ "checked": "2026-12-27T10:07:19+00:00"
 }

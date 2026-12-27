@@ -2,14 +2,14 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-27T10:47:00+01:00",
+ "updated": "2026-12-27T11:08:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "TK Col",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "TSF4 Brousset",
@@ -252,7 +252,7 @@
    "name": "Citadelle",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Baisses",
@@ -360,7 +360,7 @@
    "name": "Chalvet",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mandarine",
@@ -435,5 +435,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T09:47:18+00:00"
+ "checked": "2026-12-27T10:07:19+00:00"
 }

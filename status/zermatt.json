@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-27T10:45:00+01:00",
+ "updated": "2026-12-27T11:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -180,18 +180,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Fornet",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Bontadini",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Cretaz",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -214,6 +202,18 @@
    "sector": "Breuil-Cervinia",
    "kind": "Cable car",
    "status": "UNKNOWN"
+  },
+  {
+   "name": "Fornet",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bontadini",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "CLOSED"
   },
   {
    "name": "Gran Sometta",
@@ -831,5 +831,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-27T09:47:18+00:00"
+ "checked": "2026-12-27T10:07:19+00:00"
 }
