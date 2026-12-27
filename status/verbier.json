@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2026-12-27T12:24:00+01:00",
+ "updated": "2026-12-27T12:36:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -33,7 +33,7 @@
    "name": "Mont-Gelé",
    "sector": "Verbier",
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Mayentzet",
@@ -444,7 +444,7 @@
    "name": "Col des Mines",
    "sector": "Verbier",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Combe",
@@ -528,13 +528,13 @@
    "name": "Mont-Gelé-Chaux",
    "sector": "Verbier",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Mont-Gelé-Tortin (Grande Journée)",
    "sector": "Verbier",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Moulins",
@@ -570,7 +570,7 @@
    "name": "Vallon d'Arbi",
    "sector": "Verbier",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Combe du Nord",
@@ -1047,5 +1047,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-27T11:27:18+00:00"
+ "checked": "2026-12-27T11:47:18+00:00"
 }

@@ -48,19 +48,7 @@
    "status": "OPEN"
   },
   {
-   "name": "Rapid (Dorftäli)",
-   "sector": "Parsenn Davos",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Totalp",
-   "sector": "Parsenn Davos",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Meierhoftälli",
    "sector": "Parsenn Davos",
    "kind": "Chairlift",
    "status": "OPEN"
@@ -82,6 +70,18 @@
    "sector": "Parsenn Davos",
    "kind": "Drag lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Rapid (Dorftäli)",
+   "sector": "Parsenn Davos",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Meierhoftälli",
+   "sector": "Parsenn Davos",
+   "kind": "Chairlift",
+   "status": "CLOSED"
   },
   {
    "name": "Klosters – Gotschnaboden",
@@ -139,18 +139,6 @@
   },
   {
    "name": "Jatz Quattro",
-   "sector": "Jakobshorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Usser Isch-Express",
-   "sector": "Jakobshorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Bräma Jet",
    "sector": "Jakobshorn",
    "kind": "Chairlift",
    "status": "OPEN"
@@ -325,5 +313,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2026-12-26T10:47:25+00:00"
+ "checked": "2026-12-27T11:47:18+00:00"
 }
