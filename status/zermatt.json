@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-27T09:45:00+01:00",
+ "updated": "2026-12-27T10:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -54,15 +54,15 @@
    "status": "OPEN"
   },
   {
-   "name": "Matterhorn Glacier Ride II",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Cable car",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Furggsattel",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Matterhorn Glacier Ride II",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Cable car",
    "status": "UNKNOWN"
   },
   {
@@ -309,19 +309,19 @@
    "status": "OPEN"
   },
   {
-   "name": "85.2 Matterhorn Glacier Paradise",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "72 Furggsattel",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "73 Gandegg",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "85.2 Matterhorn Glacier Paradise",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
    "status": "UNKNOWN"
@@ -441,6 +441,12 @@
    "status": "OPEN"
   },
   {
+   "name": "25 Berter",
+   "sector": "Gornergrat",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "26 Grünsee",
    "sector": "Gornergrat",
    "level": "red",
@@ -505,12 +511,6 @@
    "sector": "Gornergrat",
    "level": "blue",
    "status": "OPEN"
-  },
-  {
-   "name": "25 Berter",
-   "sector": "Gornergrat",
-   "level": "black",
-   "status": "UNKNOWN"
   },
   {
    "name": "27 Snowpark",
@@ -831,5 +831,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-27T08:47:17+00:00"
+ "checked": "2026-12-27T09:07:24+00:00"
 }
