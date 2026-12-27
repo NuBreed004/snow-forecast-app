@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-27T11:44:00+01:00",
+ "updated": "2026-12-27T12:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -39,7 +39,7 @@
    "name": "TK Durance",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "TK Querelay",
@@ -360,7 +360,7 @@
    "name": "Chalvet",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Mandarine",
@@ -435,5 +435,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T10:47:17+00:00"
+ "checked": "2026-12-27T11:07:17+00:00"
 }
