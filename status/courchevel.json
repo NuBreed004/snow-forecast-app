@@ -14,7 +14,7 @@
   {
    "name": "Altiport",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -98,7 +98,7 @@
   {
    "name": "Ferme",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -152,7 +152,7 @@
   {
    "name": "Jardin Alpin",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -1041,5 +1041,5 @@
    "level": "green"
   }
  ],
- "checked": "2026-12-27T12:27:34+00:00"
+ "checked": "2026-12-27T12:47:19+00:00"
 }
