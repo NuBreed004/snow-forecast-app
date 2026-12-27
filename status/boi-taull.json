@@ -2,7 +2,7 @@
  "resort": "Boí Taüll",
  "operator": "FGC",
  "source": "https://pirineu365.cat/boitaull/en-directe/infoneu/",
- "updated": "2026-12-26T08:00:00+01:00",
+ "updated": "2026-12-27T08:00:00+01:00",
  "station": {
   "open": true
  },
@@ -26,12 +26,6 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "Telecadira Junior",
-   "sector": "Boí Taüll",
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Telecadira Roies",
    "sector": "Boí Taüll",
    "status": "OPEN",
@@ -53,6 +47,12 @@
    "name": "Telecadira Resort Express",
    "sector": "Boí Taüll",
    "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira Junior",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -329,5 +329,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-26T18:07:18+00:00"
+ "checked": "2026-12-27T06:07:18+00:00"
 }

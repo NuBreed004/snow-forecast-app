@@ -6,9 +6,9 @@
  "station": null,
  "lifts": [
   {
-   "name": "Panorama",
+   "name": "Alpen Quad",
    "sector": null,
-   "kind": "Lift",
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -66,10 +66,10 @@
    "status": "CLOSED"
   },
   {
-   "name": "Grat Quad",
+   "name": "Panorama",
    "sector": null,
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "kind": "Lift",
+   "status": "OPEN"
   },
   {
    "name": "Shirakaba 2",
@@ -120,12 +120,12 @@
    "status": "OPEN"
   },
   {
-   "name": "Alpen Quad",
+   "name": "Grat Quad",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   }
  ],
  "tz": "Asia/Tokyo",
- "checked": "2026-12-27T05:07:19+00:00"
+ "checked": "2026-12-27T06:07:18+00:00"
 }

@@ -2,17 +2,11 @@
  "resort": "Port Ainé",
  "operator": "FGC",
  "source": "https://pirineu365.cat/portaine/en-directe/infoneu/",
- "updated": "2026-12-26T08:35:00+01:00",
+ "updated": "2026-12-27T08:35:00+01:00",
  "station": {
   "open": true
  },
  "lifts": [
-  {
-   "name": "Cinta de la Font I",
-   "sector": "Port Ainé",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
   {
    "name": "Cinta de la Font II",
    "sector": "Port Ainé",
@@ -20,13 +14,19 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "TC Roní",
+   "name": "Cinta de la Font I",
+   "sector": "Port Ainé",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TSD Jet Cim",
    "sector": "Port Ainé",
    "status": "OPEN",
    "kind": "Chairlift"
   },
   {
-   "name": "TSD Jet Cim",
+   "name": "TC Roní",
    "sector": "Port Ainé",
    "status": "OPEN",
    "kind": "Chairlift"
@@ -55,7 +55,7 @@
   {
    "name": "Enllaç de Clots",
    "sector": "Port Ainé",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -203,5 +203,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-26T18:27:17+00:00"
+ "checked": "2026-12-27T06:07:18+00:00"
 }

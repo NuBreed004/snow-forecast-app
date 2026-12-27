@@ -2,7 +2,7 @@
  "resort": "Vallter",
  "operator": "FGC",
  "source": "https://pirineu365.cat/vallter/en-directe/infoneu/",
- "updated": "2026-12-26T08:00:00+01:00",
+ "updated": "2026-12-27T08:00:00+01:00",
  "station": {
   "open": true
  },
@@ -34,7 +34,7 @@
   {
    "name": "Morens I",
    "sector": "Vallter",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -58,7 +58,7 @@
   {
    "name": "Morens II",
    "sector": "Vallter",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   }
  ],
@@ -73,13 +73,13 @@
   {
    "name": "Pla Morens I",
    "sector": "Vallter",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Pla Morens II",
    "sector": "Vallter",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -149,5 +149,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-26T18:07:18+00:00"
+ "checked": "2026-12-27T06:07:18+00:00"
 }
