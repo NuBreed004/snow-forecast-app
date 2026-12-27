@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-27T14:25:00+01:00",
+ "updated": "2026-12-27T14:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -117,7 +117,7 @@
    "name": "Blauherd - Rothorn",
    "sector": "Sunnegga – Rothorn",
    "kind": "Cable car",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Tuftern - Tufternkumme",
@@ -174,30 +174,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Cretaz",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Pancheron",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Plan Maison - Cime Bianche Laghi",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Cime Bianche Laghi - Plateau Rosa",
-   "sector": "Breuil-Cervinia",
-   "kind": "Cable car",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Plan Maison",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -213,6 +189,30 @@
    "name": "Bontadini",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cretaz",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pancheron",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Plan Maison - Cime Bianche Laghi",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cime Bianche Laghi - Plateau Rosa",
+   "sector": "Breuil-Cervinia",
+   "kind": "Cable car",
    "status": "CLOSED"
   },
   {
@@ -684,61 +684,61 @@
    "name": "6a Testa-Bontadini",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "7a Ventina Alto",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "7 Ventina Ghiacciaio",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "7.0 Ventina Goillet",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "7.00 Ventina Bardoney 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "13 Ventina - Cieloalto",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "36 Gran Sometta 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "37 Gran Sometta 3",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "38 Gran Sometta 2",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "39 Gaspard",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "1m Raine Blanche Media",
@@ -837,5 +837,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T13:27:17+00:00"
+ "checked": "2026-12-27T13:47:19+00:00"
 }
