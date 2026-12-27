@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-27T13:08:00+01:00",
+ "updated": "2026-12-27T13:29:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -21,13 +21,13 @@
    "name": "TSD4 Gondrans",
    "sector": "Montgenèvre",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "TSF4 Prarial",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "TSF4 Montquitaine",
@@ -81,7 +81,7 @@
    "name": "Tmx Serre Thibaud",
    "sector": "Montgenèvre",
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "TK Alp",
@@ -435,5 +435,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T12:07:17+00:00"
+ "checked": "2026-12-27T12:27:34+00:00"
 }

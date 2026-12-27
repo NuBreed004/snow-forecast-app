@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-27T13:05:00+01:00",
+ "updated": "2026-12-27T13:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -48,15 +48,15 @@
    "status": "OPEN"
   },
   {
-   "name": "Hirli",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Matterhorn Glacier Ride II",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hirli",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -243,18 +243,6 @@
    "status": "OPEN"
   },
   {
-   "name": "53 Oberer Tiefbach",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "54 Hörnli",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "57 Aroleid",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
@@ -300,6 +288,18 @@
    "name": "85.2 Matterhorn Glacier Paradise",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "53 Oberer Tiefbach",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "54 Hörnli",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "black",
    "status": "CLOSED"
   },
   {
@@ -837,5 +837,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T12:07:17+00:00"
+ "checked": "2026-12-27T12:27:34+00:00"
 }
