@@ -20,13 +20,13 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "TSD La Roca",
+   "name": "TSD Bosc",
    "sector": "Espot",
    "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
-   "name": "TSD Bosc",
+   "name": "TSD La Roca",
    "sector": "Espot",
    "status": "OPEN",
    "kind": "Detachable chairlift"
@@ -49,13 +49,13 @@
   {
    "name": "Múixing",
    "sector": "Espot",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Accés al camí del llop",
    "sector": "Espot",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -73,13 +73,13 @@
   {
    "name": "Camí del Llop",
    "sector": "Espot",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Clots de la bassa",
    "sector": "Espot",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -91,13 +91,13 @@
   {
    "name": "L'Orri",
    "sector": "Espot",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "La Font",
    "sector": "Espot",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -133,7 +133,7 @@
   {
    "name": "La Rampa",
    "sector": "Espot",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -173,5 +173,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-27T06:47:18+00:00"
+ "checked": "2026-12-27T07:27:32+00:00"
 }

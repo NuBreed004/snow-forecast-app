@@ -8,24 +8,6 @@
  },
  "lifts": [
   {
-   "name": "TSC Torrent Negre",
-   "sector": "La Molina",
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "TSC El Llac",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "TS Roc Blanc",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
    "name": "TSC Fontcanaleta",
    "sector": "La Molina",
    "status": "CLOSED",
@@ -44,10 +26,22 @@
    "kind": "Chairlift"
   },
   {
-   "name": "CT Debutants",
+   "name": "TSC Torrent Negre",
    "sector": "La Molina",
    "status": "OPEN",
-   "kind": "Magic carpet"
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSC El Llac",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Roc Blanc",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
   },
   {
    "name": "CT Comabella",
@@ -68,10 +62,10 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "TSD Cap de Comella",
+   "name": "CT Debutants",
    "sector": "La Molina",
    "status": "OPEN",
-   "kind": "Detachable chairlift"
+   "kind": "Magic carpet"
   },
   {
    "name": "TSD Alabau",
@@ -80,10 +74,10 @@
    "kind": "Detachable chairlift"
   },
   {
-   "name": "TQ Sant Jordi",
+   "name": "TSD Cap de Comella",
    "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Drag lift"
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
   },
   {
    "name": "TQ. Set Fonts",
@@ -93,6 +87,12 @@
   },
   {
    "name": "TQ Pedró",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TQ Sant Jordi",
    "sector": "La Molina",
    "status": "CLOSED",
    "kind": "Drag lift"
@@ -403,7 +403,7 @@
   {
    "name": "Els Plans",
    "sector": "La Molina",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-27T07:07:25+00:00"
+ "checked": "2026-12-27T07:27:32+00:00"
 }
