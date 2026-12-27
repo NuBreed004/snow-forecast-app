@@ -2,9 +2,21 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-27T12:11:00+01:00",
+ "updated": "2026-12-27T12:31:00+01:00",
  "station": null,
  "lifts": [
+  {
+   "name": "D1 Reiterkogel I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "I1 Schönleitenbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
   {
    "name": "G1 Bernkogelbahn I",
    "sector": null,
@@ -60,30 +72,6 @@
    "status": "OPEN"
   },
   {
-   "name": "D1 Reiterkogel I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "I1 Schönleitenbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "I2 Schönleitenbahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "F2 Streuböden II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "B2 12er KOGEL II",
    "sector": null,
    "kind": "Gondola",
@@ -114,13 +102,13 @@
    "status": "OPEN"
   },
   {
-   "name": "A3 Westgipfelbahn I",
+   "name": "I2 Schönleitenbahn II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "L3 Steinbergbahn I",
+   "name": "F2 Streuböden II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -133,6 +121,18 @@
   },
   {
    "name": "B3 12er Express",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "A3 Westgipfelbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "L3 Steinbergbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -186,12 +186,6 @@
    "status": "OPEN"
   },
   {
-   "name": "C2 Spieleck 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "D2 Hasenauer 8er",
    "sector": null,
    "kind": "Chairlift",
@@ -199,6 +193,18 @@
   },
   {
    "name": "G2 Bernkogel 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C2 Spieleck 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "E3 Hochhörndl 4er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -234,7 +240,13 @@
    "status": "OPEN"
   },
   {
-   "name": "E3 Hochhörndl 4er",
+   "name": "I4 Polten 8er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H4 Panorama 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -246,13 +258,7 @@
    "status": "OPEN"
   },
   {
-   "name": "I4 Polten 8er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "H4 Panorama 6er",
+   "name": "B5 Zehner 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -282,19 +288,13 @@
    "status": "OPEN"
   },
   {
-   "name": "B5 Zehner 6er",
+   "name": "D6 Reiter-Ost 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
    "name": "L6 Muldenbahn 8er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "D6 Reiter-Ost 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -336,6 +336,12 @@
    "status": "OPEN"
   },
   {
+   "name": "F6 Zillstattlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "I6 Übungslift Viehhofen",
    "sector": null,
    "kind": "Drag lift",
@@ -343,12 +349,6 @@
   },
   {
    "name": "H6 Übungslift Kreuzkapelle",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "F6 Zillstattlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T11:07:17+00:00"
+ "checked": "2026-12-27T11:27:18+00:00"
 }

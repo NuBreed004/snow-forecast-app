@@ -2,7 +2,7 @@
  "resort": "Gourette",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/gourette/infos-neige",
- "updated": "2026-12-27T11:00:00+01:00",
+ "updated": "2026-12-27T11:20:00+01:00",
  "station": {
   "open": true,
   "hours": "Ley 08:00–18:00 · Station 09:00–17:30"
@@ -192,6 +192,12 @@
    "status": "OPEN"
   },
   {
+   "name": "La Combe",
+   "sector": "Secteur Pene Blanque",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "Les Myrtilles",
    "sector": "Secteur Pene Blanque",
    "level": "red",
@@ -216,5 +222,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-27T11:07:17+00:00"
+ "checked": "2026-12-27T11:27:18+00:00"
 }
