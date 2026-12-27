@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-27T12:45:00+01:00",
+ "updated": "2026-12-27T13:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -78,24 +78,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Blauherd - Rothorn",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Cable car",
-   "status": "OPEN"
-  },
-  {
-   "name": "Tuftern - Tufternkumme",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Tufternkumme - Rothorn",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Hublot-Express: Gant - Blauherd",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
@@ -130,6 +112,24 @@
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
    "status": "OPEN"
+  },
+  {
+   "name": "Blauherd - Rothorn",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Cable car",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Tuftern - Tufternkumme",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Gondola",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Tufternkumme - Rothorn",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Gondola",
+   "status": "UNKNOWN"
   },
   {
    "name": "Zermatt - Riffelalp",
@@ -420,31 +420,31 @@
    "name": "11 Rotweng oben",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "11 Rotweng unten",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "14 Kumme",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "15 Tufternkumme",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "19 Fluhalp",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "25 Berter",
@@ -837,5 +837,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T11:47:18+00:00"
+ "checked": "2026-12-27T12:07:17+00:00"
 }

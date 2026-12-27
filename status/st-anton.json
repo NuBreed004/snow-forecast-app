@@ -126,18 +126,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Schindlergratbahn",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Tanzbödenbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Übungslift Gampen I",
    "sector": null,
    "kind": "Drag lift",
@@ -198,6 +186,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Schindlergratbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
    "name": "Schöngrabenlift",
    "sector": null,
    "kind": "Drag lift",
@@ -207,6 +201,12 @@
    "name": "St. Christophbahn",
    "sector": null,
    "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tanzbödenbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
    "status": "CLOSED"
   },
   {
@@ -357,30 +357,6 @@
    "status": "OPEN"
   },
   {
-   "name": "40 Mattun",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "42 Kandahar - Kapall",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "43 Fasch",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "44 Gstans",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "50 Zammermoos - St. Anton",
    "sector": null,
    "level": "blue",
@@ -447,25 +423,7 @@
    "status": "OPEN"
   },
   {
-   "name": "61 Tanzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "62 Tanzböden Direkte",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "63 Osthang Einfahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "64 St. Christoph",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -474,18 +432,6 @@
    "name": "65 Maiensee",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "66 Arlbergpassroute",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "75 Arlbergfilmrinne",
-   "sector": null,
-   "level": "route",
    "status": "OPEN"
   },
   {
@@ -519,36 +465,6 @@
    "status": "OPEN"
   },
   {
-   "name": "86 Schindlerkar",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "87 Schindlerkar Steilhang",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "88 Untere Schweinströge",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "90 Mattunjoch",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "91 Knoppenkar",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
    "name": "100 Valfagehr",
    "sector": null,
    "level": "blue",
@@ -579,12 +495,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Piste Fun Slope",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "Piste Kindlisfeldlift",
    "sector": null,
    "level": "blue",
@@ -598,6 +508,12 @@
   },
   {
    "name": "Piste Nassereinlift",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piste Nasserein-Kinderpark",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -651,7 +567,61 @@
    "status": "CLOSED"
   },
   {
+   "name": "40 Mattun",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
    "name": "41 Kapall",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "42 Kandahar - Kapall",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "43 Fasch",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "44 Gstans",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "61 Tanzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "62 Tanzböden Direkte",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "64 St. Christoph",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "66 Arlbergpassroute",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "75 Arlbergfilmrinne",
    "sector": null,
    "level": "route",
    "status": "CLOSED"
@@ -660,6 +630,36 @@
    "name": "85 Valfagehrjoch",
    "sector": null,
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "86 Schindlerkar",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "87 Schindlerkar Steilhang",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "88 Untere Schweinströge",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "90 Mattunjoch",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "91 Knoppenkar",
+   "sector": null,
+   "level": "route",
    "status": "CLOSED"
   },
   {
@@ -711,7 +711,7 @@
    "status": "CLOSED"
   },
   {
-   "name": "Piste Nasserein-Kinderpark",
+   "name": "Piste Fun Slope",
    "sector": null,
    "level": "blue",
    "status": "CLOSED"
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T11:47:18+00:00"
+ "checked": "2026-12-27T12:07:17+00:00"
 }
