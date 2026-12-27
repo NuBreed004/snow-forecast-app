@@ -2,7 +2,7 @@
  "resort": "Niseko United",
  "operator": "Niseko United",
  "source": "https://www.niseko.ne.jp/en/niseko-lift-status/",
- "updated": "2026-12-26T23:34:17+00:00",
+ "updated": "2026-12-26T23:55:43+00:00",
  "station": null,
  "lifts": [
   {
@@ -27,7 +27,7 @@
    "name": "Ace Quad Lift #3",
    "sector": "Grand Hirafu",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Ace Pair Lift #4",
@@ -39,7 +39,7 @@
    "name": "King Sixpack Lift #3",
    "sector": "Grand Hirafu",
    "kind": "Lift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "King Single Lift #4",
@@ -57,7 +57,7 @@
    "name": "Swinging Monkey",
    "sector": "Grand Hirafu",
    "kind": "Lift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Hanazono Symphony Gondola",
@@ -141,7 +141,7 @@
    "name": "Dream Quad Lift #1",
    "sector": "Annupuri",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Jumbo Quad #1",
@@ -169,5 +169,5 @@
   }
  ],
  "tz": "Asia/Tokyo",
- "checked": "2026-12-26T23:47:17+00:00"
+ "checked": "2026-12-26T23:57:36+00:00"
 }
