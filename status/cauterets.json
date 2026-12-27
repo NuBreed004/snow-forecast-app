@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2026-12-27T16:20:00+01:00",
+ "updated": "2026-12-27T16:40:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -184,13 +184,13 @@
    "name": "Campanule",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Edelweiss",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Mahl Blanc",
@@ -220,7 +220,7 @@
    "name": "Orchis",
    "sector": "Cirque du Lys",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Génépi",
@@ -259,5 +259,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-27T16:27:19+00:00"
+ "checked": "2026-12-27T16:47:19+00:00"
 }
