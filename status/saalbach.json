@@ -2,9 +2,15 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-28T15:31:00+01:00",
+ "updated": "2026-12-28T15:51:00+01:00",
  "station": null,
  "lifts": [
+  {
+   "name": "E1 Reckmoos Nord I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
   {
    "name": "C1 Hochalmbahn",
    "sector": null,
@@ -61,12 +67,6 @@
   },
   {
    "name": "A1 Schattberg X-press I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "E1 Reckmoos Nord I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -132,6 +132,12 @@
    "status": "OPEN"
   },
   {
+   "name": "L4 Steinbergbahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "E4 Reckmoos Süd",
    "sector": null,
    "kind": "Gondola",
@@ -139,12 +145,6 @@
   },
   {
    "name": "B4 12er NORD",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "L4 Steinbergbahn II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -204,6 +204,12 @@
    "status": "OPEN"
   },
   {
+   "name": "H3 Turm 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "E3 Hochhörndl 4er",
    "sector": null,
    "kind": "Chairlift",
@@ -229,12 +235,6 @@
   },
   {
    "name": "I3 Schönleiten 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "H3 Turm 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -378,13 +378,13 @@
    "status": "OPEN"
   },
   {
-   "name": "A10 Bergfriedlift",
+   "name": "L10 Riederfeldlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
   },
   {
-   "name": "L10 Riederfeldlift",
+   "name": "A10 Bergfriedlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T14:27:21+00:00"
+ "checked": "2026-12-28T14:47:21+00:00"
 }
