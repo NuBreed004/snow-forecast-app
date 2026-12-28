@@ -2224,7 +2224,7 @@ async function avaUpdate(){
     }
   }catch(e){if(id===avaReq)$("asub").textContent="Avalanche bulletin unavailable right now";return}
   if(id!==avaReq)return;
-  const b=avaData.resorts[p.n];
+  let b=avaData.resorts[p.n];if(typeof b==="string")b=(avaData.regions||{})[b];
   if(!b){
     $("asub").textContent="No official avalanche bulletin";
     $("abody").innerHTML=`<p class="lmeta">No official avalanche warning service publishes a bulletin for this area that the app can show. Ask the resort's ski patrol about avalanche risk before you go off-piste.</p>`;return;

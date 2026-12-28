@@ -26,6 +26,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "status" / "avalanche.json"
@@ -72,6 +73,10 @@ RESORTS = {
     "Whistler Blackcomb": ("AVCAN", (50.06, -122.95)),
     "Niseko": ("JAN", 6), "Hakuba (Happo-one)": ("JAN", 2),
 }
+# The resorts added from OpenSkiMap, mapped by position: EAWS micro-region polygons (regions.avalanches.org),
+# avalanche.org forecast zones (US), Avalanche Canada's point forecast, and Japan Avalanche Network areas within 20 km.
+RESORTS.update({k: tuple(v) for k, v in json.loads((pathlib.Path(__file__).with_name("avalanche_more.json")).read_text(encoding="utf-8")).items()})
+
 LINKS = {  # the service's own bulletin page, when the feed's link is only a home page
     "FR": "https://meteofrance.com/meteo-montagne", "AT-07": "https://avalanche.report/bulletin/latest",
     "SLF": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/", "ES-CT": "https://bpa.icgc.cat/",
@@ -89,7 +94,10 @@ def fetch(url):
 
 
 def when(s):
-    return dt.datetime.fromisoformat(s.replace("Z", "+00:00")) if s else None
+    if not s:
+        return None
+    t = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+    return t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)  # a few services leave the zone out
 
 
 def bound(e, key):
@@ -113,7 +121,9 @@ def caaml(b, provider_key):
 
 def pick(bulletins, region, now):
     """The bulletin for this region valid now; else the next one to start; else the latest."""
-    mine = [b for b in bulletins if any(r.get("regionID") == region for r in b.get("regions", []))]
+    # A region split into sub-regions (IT-32-BZ-18 -> IT-32-BZ-18-01) takes its first sub-region's bulletin.
+    mine = [b for b in bulletins if any(r.get("regionID") == region for r in b.get("regions", []))] or \
+        [b for b in bulletins if any((r.get("regionID") or "").startswith(region + "-") for r in b.get("regions", []))]
     if not mine:
         return None
     valid = [b for b in mine if when(b["validTime"]["startTime"]) <= now <= when(b["validTime"]["endTime"])]
@@ -166,6 +176,26 @@ def jan(area, now):
             "provider": "Japan Avalanche Network", "link": "https://data.nadare.jp" + row.group(1), "kind": "current"}
 
 
+def avorg(zone, cache):
+    """avalanche.org: every US center's danger rating today, one map layer for all of them."""
+    if "AVORG" not in cache:
+        try:
+            cache["AVORG"] = {f["id"]: f["properties"] for f in json.loads(fetch("https://api.avalanche.org/v2/public/products/map-layer"))["features"]}
+        except Exception as e:
+            cache["AVORG"] = e
+    if isinstance(cache["AVORG"], Exception):
+        raise cache["AVORG"]
+    p = cache["AVORG"].get(zone)
+    if not p:
+        raise ValueError(f"zone {zone} not on the avalanche.org map")
+    tz = ZoneInfo(p.get("timezone") or "America/Denver")
+    iso = lambda s: dt.datetime.fromisoformat(s).replace(tzinfo=tz).isoformat() if s else None
+    level = p.get("danger_level") if isinstance(p.get("danger_level"), int) and p["danger_level"] > 0 else 0
+    return {"level": level, "ratings": [{"level": level, "above": None, "below": None, "period": "all_day"}], "problems": [],
+            "published": iso(p.get("start_date")), "from": iso(p.get("start_date")), "until": iso(p.get("end_date")),
+            "provider": p.get("center") or "avalanche.org", "link": p.get("link") or "https://avalanche.org/", "kind": "forecast"}
+
+
 def main():
     now = dt.datetime.now(dt.timezone.utc)
     cache, out, failed = {}, {}, []
@@ -173,8 +203,12 @@ def main():
         try:
             if src == "AVCAN":
                 out[name] = avcan(*region)
+                time.sleep(1)
             elif src == "JAN":
                 out[name] = jan(region, now)
+                time.sleep(1)
+            elif src == "AVORG":
+                out[name] = avorg(region, cache)
             else:
                 # One read per service, a failure included: the eight Catalan resorts asking again for a
                 # missing ES-CT bulletin got the host to refuse every later request (26 Dec 2026).
@@ -194,17 +228,23 @@ def main():
         except Exception as e:
             print(f"{name}: {type(e).__name__}: {e}", file=sys.stderr)
             failed.append(name)
-        time.sleep(1)
     old = json.loads(OUT.read_text()) if OUT.exists() else {"resorts": {}}
+    oldr = {n: old.get("regions", {}).get(b) if isinstance(b, str) else b for n, b in old["resorts"].items()}
     for name in failed:  # keep the last good bulletin; the app shows its validity time
-        if name in old["resorts"]:
-            out[name] = old["resorts"][name]
-    if out == old.get("resorts"):
+        if oldr.get(name):
+            out[name] = oldr[name]
+    if out == oldr:
         print("avalanche: no change")
     else:
+        # Resorts in one region share its bulletin: "resorts" names the key in "regions".
+        regions, resorts = {}, {}
+        for name, b in out.items():
+            key = f"{RESORTS[name][0]}:{json.dumps(RESORTS[name][1])}"
+            regions[key], resorts[name] = b, key
         OUT.parent.mkdir(exist_ok=True)
-        OUT.write_text(json.dumps({"checked": now.replace(microsecond=0).isoformat(), "resorts": out}, ensure_ascii=False, indent=1) + "\n")
-        print("avalanche: " + ", ".join(f"{n} {r['level']}" for n, r in out.items()))
+        OUT.write_text(json.dumps({"checked": now.replace(microsecond=0).isoformat(), "regions": regions, "resorts": resorts},
+                                  ensure_ascii=False, indent=1) + "\n")
+        print(f"avalanche: {len(out)} resorts, {len(regions)} bulletins")
     if failed:
         print("failed: " + ", ".join(failed), file=sys.stderr)
     return 1 if failed else 0
