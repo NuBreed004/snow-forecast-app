@@ -1,0 +1,253 @@
+{
+ "resort": "Sudelfeld - Bayrischzell",
+ "operator": "Bergbahnen Sudelfeld (Alpen Plus)",
+ "source": "https://sdds4.intermaps.com/alpenplus/detail_sudelfeld.aspx",
+ "updated": "2026-12-28T19:08:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "A Schwebelift Bayrischzell",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B Kitzlahner-4er-Sesselbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C Waldkopf-6er-Sesselbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D Sudelfeldkopf-8er-Sesselbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "E Schöngrat-3er-Sesselbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "F Rosengassenlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "H Vogelsanglift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "I Wallerlift Monte Gogo",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "J Mittleres Sudelfeldlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L Doppelschlepplift Wedellift 1",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L Doppelschlepplift Wedellift II",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "M Hotellift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "N Kinderland",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Berlin",
+ "runs": [
+  {
+   "name": "1a Waldkopf Fis",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "1b Waldkopf Variante",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "2 Westabfahrt Waldkopf",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 Familienabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "4 Sauhöll",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5 Hotelhang",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Bröselalmschuss",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Wedellift 1",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "7a Wedellift 2",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "8 Stockhang",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "9 Herrenabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "9a Einfahrt Talabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "10 Damenabfahrt 1",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Damenabfahrt 2",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "11a Mittleres Sudelfeld",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "12 Waller Mahd",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "13 Vogelsang",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14 Rosengasse",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "15 Schönauer",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "15a Rosengasse Skiweg",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "16 Jaga Mahd",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "16a Weiße Perle",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "17 Sudelfeldkopf",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "17a Sudelfeldkopf-Ost",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "17b Sudelfeldkopf",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "18 Grafenherbergschuss",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "19 Oswald Piste",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

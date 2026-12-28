@@ -1,0 +1,409 @@
+{
+ "resort": "Hirmentaz - Les Habères",
+ "operator": "Bellevaux-Hirmentaz / Les Habères (Ingénie)",
+ "source": "https://www.alpesduleman.com/bulletin-neige-hirmentaz.html",
+ "updated": "2026-12-28T08:26:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "TS des Rhodos",
+   "sector": "Remontées Mécaniques",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "TS des Souffles",
+   "sector": "Remontées Mécaniques",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "TS du Cheneau",
+   "sector": "Remontées Mécaniques",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "TK de la Plagne",
+   "sector": "Remontées Mécaniques",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "TK des Feulattes",
+   "sector": "Remontées Mécaniques",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fil neige des Fougères",
+   "sector": "Remontées Mécaniques",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "TK des Incarnes",
+   "sector": "Remontées Mécaniques",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "TK des Mottaz",
+   "sector": "Remontées Mécaniques",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "TK des Mouilles",
+   "sector": "Remontées Mécaniques",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "TK des Ouergnes",
+   "sector": "Remontées Mécaniques",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "TK des Sources",
+   "sector": "Remontées Mécaniques",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "TK du Corbeau",
+   "sector": "Remontées Mécaniques",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "TK du Perry",
+   "sector": "Remontées Mécaniques",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "TK Palet Roulant",
+   "sector": "Remontées Mécaniques",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "TS de la Frastaz",
+   "sector": "Remontées Mécaniques",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "TS des Crêtes",
+   "sector": "Remontées Mécaniques",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "TS du Darandet",
+   "sector": "Remontées Mécaniques",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "TK de l'Étang",
+   "sector": "Remontées Mécaniques",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "TK des Alpages",
+   "sector": "Remontées Mécaniques",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "TK du Bois Noir",
+   "sector": "Remontées Mécaniques",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "TK du Replan",
+   "sector": "Remontées Mécaniques",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fil neige (gratuit)",
+   "sector": "Remontées Mécaniques",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Liaison vers les Habères",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Ecureuil",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Fougère",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Le Perry",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Clus",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Fourmis",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Marmottes",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Palet Roulant",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Grands Prés",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Incarnes",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Mottaz",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Mouilles",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Myrtilles",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Ouergnes",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Tetraz",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Hirmentaz",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Golette - Snowpark",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Plagne",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Le Bordercross",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Airelles",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Brettaz",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Corbeaux",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La variante du Corbeau",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Droits",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Feulattes",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pin Sylvestre",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Rhodos",
+   "sector": "Pistes d'Hirmentaz",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Liaison vers Hirmentaz",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "L'Etang",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Perce neige",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Le Bois Noir",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Le Darandet",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Crêtes",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "La Forêt",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Routes",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "La Grolle",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Marmottes",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "La 1964",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Combe",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Le Replan",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Alpages",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Arrales",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Frastaz",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Fontaines",
+   "sector": "Pistes des Habères",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

@@ -1,0 +1,184 @@
+{
+ "resort": "Aussois",
+ "operator": "Aussois (Lumiplan)",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=aussois&lang=fr&isSoir=false",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "09:00–16:45"
+ },
+ "lifts": [
+  {
+   "name": "TSD Armoise",
+   "sector": "Aussois Alpin",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Grand Jeu",
+   "sector": "Aussois Alpin",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS Eterlou",
+   "sector": "Aussois Alpin",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Fournache",
+   "sector": "Aussois Alpin",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Charrière",
+   "sector": "Aussois Alpin",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Mulinière",
+   "sector": "Aussois Alpin",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Plan Sec",
+   "sector": "Aussois Alpin",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "L'Eterlou",
+   "sector": "Aussois Alpin",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "La Charrière",
+   "sector": "Aussois Alpin",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "La Mulinière",
+   "sector": "Aussois Alpin",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Le Jeu",
+   "sector": "Aussois Alpin",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Les Cotes",
+   "sector": "Aussois Alpin",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Chamois",
+   "sector": "Aussois Alpin",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "L'Armoise",
+   "sector": "Aussois Alpin",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "L'Ortet",
+   "sector": "Aussois Alpin",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "La Toutoune",
+   "sector": "Aussois Alpin",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Le Paerot",
+   "sector": "Aussois Alpin",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Léon",
+   "sector": "Aussois Alpin",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Bellecote",
+   "sector": "Aussois Alpin",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "La Choulliére",
+   "sector": "Aussois Alpin",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "La Cochette",
+   "sector": "Aussois Alpin",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "La Fournache",
+   "sector": "Aussois Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Stella",
+   "sector": "Aussois Alpin",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Sétives",
+   "sector": "Aussois Alpin",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Plan Sec",
+   "sector": "Aussois Alpin",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "La Roche",
+   "sector": "Aussois Alpin",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Le Col",
+   "sector": "Aussois Alpin",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Les Balmes",
+   "sector": "Aussois Alpin",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

@@ -1,0 +1,373 @@
+{
+ "resort": "Le Lioran",
+ "operator": "Le Lioran (Lumiplan)",
+ "source": "https://www.lelioran.com/hiver/bulletin-meteo-douverture-du-domaine/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "TPH Plomb Cantal",
+   "sector": "Prairie",
+   "status": "IN_PREVISION",
+   "kind": "Cable car"
+  },
+  {
+   "name": "TSD Buron du Baguet",
+   "sector": "Prairie",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS des Gardes",
+   "sector": "Prairie",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS du Remberter",
+   "sector": "Prairie",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK de la Gare",
+   "sector": "Prairie",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis Debutants",
+   "sector": "Prairie",
+   "status": "IN_PREVISION",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapis des Mouflets",
+   "sector": "Prairie",
+   "status": "IN_PREVISION",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TS Masseboeuf",
+   "sector": "Masseboeuf",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Prairie",
+   "sector": "Masseboeuf",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSD du Plomb",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS de la Combe",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telebaby Prat Bouc",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK du Refuge",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Jambe",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Puy du Rocher 1",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Puy du Rocher 2",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TS Rombiere",
+   "sector": "Rombiere",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Ch Neige Debutant",
+   "sector": "Prairie",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Ch Neige Mouflets",
+   "sector": "Prairie",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Familiale",
+   "sector": "Prairie",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Gare",
+   "sector": "Prairie",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Gentianes",
+   "sector": "Prairie",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Bois de Veyriere",
+   "sector": "Prairie",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Buron",
+   "sector": "Prairie",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Rocher du Cerf",
+   "sector": "Prairie",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Traversee",
+   "sector": "Prairie",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Dujon N°5",
+   "sector": "Prairie",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Gardes",
+   "sector": "Prairie",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Remberter",
+   "sector": "Prairie",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Font de Cere",
+   "sector": "Masseboeuf",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Retour",
+   "sector": "Masseboeuf",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Tunnel",
+   "sector": "Masseboeuf",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Stade Fageol",
+   "sector": "Masseboeuf",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Teton",
+   "sector": "Masseboeuf",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Masseboeuf",
+   "sector": "Masseboeuf",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Nouvelle",
+   "sector": "Masseboeuf",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Parallele",
+   "sector": "Masseboeuf",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Champ Prat de Bouc",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Prat de Bouc",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Puy du Rocher",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Bruyeres",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Genets",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Moutons",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Myrtilles",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Pas des Alpins",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Tombe du Pere",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Voie Romaine",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Blocs",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Cantal",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Creux",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Marmottes",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Mouflons",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Neve",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Sources",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Aiguillon",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Les Cretes",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Michel Dujon N°6",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Roches",
+   "sector": "Plomb - Prat de Bouc",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Piquet",
+   "sector": "Rombiere",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Griou",
+   "sector": "Rombiere",
+   "status": "CLOSED",
+   "level": "red"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

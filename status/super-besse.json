@@ -1,0 +1,343 @@
+{
+ "resort": "Super Besse",
+ "operator": "Super-Besse (Lumiplan)",
+ "source": "https://superbesse.com/domaine-skiable/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "TPH Perdrix",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "kind": "Cable car"
+  },
+  {
+   "name": "TSD Falaise",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS Bois du Loup",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Perce Neige",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Plaine des Moutons",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Bergerie",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Biche",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Bleue",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Col de Couhay",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Debutant",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Lac 1",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Lac 2",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Madalet",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Paillaret 1",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Paillaret 2",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Perdrix 1",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Perdrix 2",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis Lou Petiot",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapis Patinoire",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Espace Pioupiou",
+   "sector": "Ludique",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapis Lou Madeliot",
+   "sector": "Ludique",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Magic carpet"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Bois Joli Residences",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Bois Joli Station",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Chemin du Loup",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Debutant",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Ecole",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "LAC",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Savonnette",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Bergerie",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Capucin H",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Chambourguet",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Chemin de Ronde",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Digue",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Eboulis",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Grive",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Les 3 Filles",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Paillaret",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Source",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Tarafet",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Trappeurs",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Drozera",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Faucon",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Hermines",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "La Jaune",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Lys Martagon",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Mado",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Rene Chibret",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Signavoux",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Stade Perdrix",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Ancolie",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Biche",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Cascade",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Rocher",
+   "sector": "Tout Domaine",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Stade Desdames",
+   "sector": "Tout Domaine",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Torrent",
+   "sector": "Tout Domaine",
+   "status": "IN_PREVISION",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

@@ -1,0 +1,898 @@
+{
+ "resort": "Espace Haute Maurienne Vanoise",
+ "operator": "Haute Maurienne Vanoise (Lumiplan)",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=aussois&lang=fr&isSoir=false",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "09:00–16:45"
+ },
+ "lifts": [
+  {
+   "name": "TSD Armoise",
+   "sector": "Aussois",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Grand Jeu",
+   "sector": "Aussois",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS Eterlou",
+   "sector": "Aussois",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Fournache",
+   "sector": "Aussois",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Charrière",
+   "sector": "Aussois",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Mulinière",
+   "sector": "Aussois",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Plan Sec",
+   "sector": "Aussois",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "3000",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Andagne",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Vallonnet",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Barme",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Chalençon",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Lac 1",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Lac 2",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Moulinet",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Pierre Fendue",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Pré du Vas",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TC Arrondaz",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TS Charmasson",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Petit Vallon",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Chalets",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Challe",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Pigniers",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TSD Punta Bagna",
+   "sector": "Punta Bagna",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS Envers Col",
+   "sector": "Punta Bagna",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TC Le Mélezet",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TS Le Carrelet",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Norma 2",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK La Combe",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Fontaine aux oiseaux",
+   "sector": "Pra Pied de pistes",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Les Avenières",
+   "sector": "Pra Pied de pistes",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSD La Repose",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS L'Arlette",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Le Clot",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Les Granges",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Les Mélèzes",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK St Joseph",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TLC Pré Pinet",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "kind": "Magic carpet"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "L'Eterlou",
+   "sector": "Aussois",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "La Charrière",
+   "sector": "Aussois",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "La Mulinière",
+   "sector": "Aussois",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Le Jeu",
+   "sector": "Aussois",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Les Cotes",
+   "sector": "Aussois",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Chamois",
+   "sector": "Aussois",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "L'Armoise",
+   "sector": "Aussois",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "L'Ortet",
+   "sector": "Aussois",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "La Toutoune",
+   "sector": "Aussois",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Le Paerot",
+   "sector": "Aussois",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Léon",
+   "sector": "Aussois",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Bellecote",
+   "sector": "Aussois",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "La Choulliére",
+   "sector": "Aussois",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "La Cochette",
+   "sector": "Aussois",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "La Fournache",
+   "sector": "Aussois",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "La Stella",
+   "sector": "Aussois",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Sétives",
+   "sector": "Aussois",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Plan Sec",
+   "sector": "Aussois",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "La Roche",
+   "sector": "Aussois",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Le Col",
+   "sector": "Aussois",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Les Balmes",
+   "sector": "Aussois",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Alouette",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Bouvreuil",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Corneille",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Mésange",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Perdrix",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Poussin",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Accenteur",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bartavelle",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bergeronnette",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Chardonneret",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Chouette",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Circaète",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Coq",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Lagopède",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Polo Boniface",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Troglodyte",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Aiglon",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Choucas",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Epervier",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Faucon",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Niverolle",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pinson",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Tétras Lyre",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Aigle",
+   "sector": "Bonneval-sur-Arc",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Gypaète",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Tichodrome",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Chalets",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Pigniers",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Plateau 1",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Plateau 2",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Arolles",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Challe",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Chardon Bleu",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Charmasson",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Chôme",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Escargot",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Gentiane",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Lagopède",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Arrondaz",
+   "sector": "Plateau d'Arrondaz",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Bovenières",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Seuil",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Génépi",
+   "sector": "Plateau d'Arrondaz",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Souches",
+   "sector": "Plateau d'Arrondaz",
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Col",
+   "sector": "Punta Bagna",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Combe",
+   "sector": "Punta Bagna",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Crête",
+   "sector": "Punta Bagna",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Dolce Vita",
+   "sector": "Punta Bagna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Jeu",
+   "sector": "Punta Bagna",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Argentier",
+   "sector": "Punta Bagna",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Banked Slalom",
+   "sector": "Punta Bagna",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Fontaine Froide",
+   "sector": "Punta Bagna",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Lac",
+   "sector": "Punta Bagna",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Modanaise",
+   "sector": "Punta Bagna",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Pas du Roc",
+   "sector": "Punta Bagna",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Stade du Col",
+   "sector": "Punta Bagna",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Corniche",
+   "sector": "Punta Bagna",
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Punta Bagna",
+   "sector": "Punta Bagna",
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "La Combe",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Route de la Repose",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Les Gentianes",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Les Marmottes",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Adrenaline",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Carrelet",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "La Forêt",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Le Pracara",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Le Stade",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Le Tétras",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Les Crêtes",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Les Perdrix",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Norma 1",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Norma 2",
+   "sector": "Mélezet",
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Avenières",
+   "sector": "Pra Pied de pistes",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Fontaine aux oiseaux",
+   "sector": "Pra Pied de pistes",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Stade Fontaine",
+   "sector": "Pra Pied de pistes",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Grange 1",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Les Blanchons",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Retour des Granges",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Ste Anne",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Grange 2",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Les Myrtilles",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Les Piniers",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Mélèzes",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "L'Arlette",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Le Clot",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Les Cerfs",
+   "sector": "Repose",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Les Chalets",
+   "sector": "Repose",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Arcosses",
+   "sector": "Repose",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

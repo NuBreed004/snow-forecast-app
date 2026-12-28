@@ -1,0 +1,133 @@
+{
+ "resort": "Gletscher-Skigebiet Zugspitze",
+ "operator": "Bayerische Zugspitzbahn",
+ "source": "https://zugspitze.de/anlagen",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Seilbahn Zugspitze",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zahnradbahn",
+   "sector": null,
+   "kind": "Train",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zahnradbahn-Talstrecke",
+   "sector": null,
+   "kind": "Train",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gletscherbahn",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sonnenkar (6er-Sesselbahn)",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wetterwandeck (6er-Sesselbahn)",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skilift Weißes Tal",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Brunntallift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Europe/Berlin",
+ "runs": [
+  {
+   "name": "Aspen Run (1)",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Sonnenkar (2)",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Weißes Tal (3)",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Oberes Weißes Tal (4)",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Weißes Tal Süd (5)",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Zufahrt Sonnalpin (6)",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Wetterwandeck West (7)",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Wetterwandeck (8)",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Panoramaabfahrt (9)",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Super-G (10)",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Brunntal (11)",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Abfahrt Riffelriß (30)",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

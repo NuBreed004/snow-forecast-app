@@ -1,0 +1,331 @@
+{
+ "resort": "Les Orres",
+ "operator": "Les Orres",
+ "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes",
+ "updated": "2026-12-28T16:55:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Prélongis",
+   "sector": "Prelongis",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prévieux",
+   "sector": "Prelongis",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Riou Sec",
+   "sector": "Prelongis",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stade",
+   "sector": "Prelongis",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prébois",
+   "sector": "Bois Mean",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Galopins",
+   "sector": "Bois Mean",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Préclaux",
+   "sector": "Bois Mean",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bois Méan",
+   "sector": "Bois Mean",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pic Vert",
+   "sector": "Pic Vert",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Champ Lacas",
+   "sector": "Pic Vert",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pramouton",
+   "sector": "Pic Vert",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fontaines",
+   "sector": "Cretes",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crêtes",
+   "sector": "Cretes",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Portette",
+   "sector": "Cretes",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pousterle",
+   "sector": "Pousterle",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Génépi",
+   "sector": "Pousterle",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Fontaines",
+   "sector": "Prelongis",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Riou Sec",
+   "sector": "Prelongis",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Le détour",
+   "sector": "Prelongis",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Stade",
+   "sector": "Prelongis",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Bois Méan",
+   "sector": "Bois Mean",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Galopins",
+   "sector": "Bois Mean",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Marmottes",
+   "sector": "Bois Mean",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Prébois",
+   "sector": "Bois Mean",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Rolande",
+   "sector": "Bois Mean",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Edelweiss 1",
+   "sector": "Pic Vert",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Edelweiss 2",
+   "sector": "Pic Vert",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Silène",
+   "sector": "Pic Vert",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Orivette",
+   "sector": "Pic Vert",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Clos de Guis",
+   "sector": "Pic Vert",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Myrtilles",
+   "sector": "Pic Vert",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pralonguet",
+   "sector": "Pic Vert",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Ecureuil",
+   "sector": "Pic Vert",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Cairn",
+   "sector": "Cretes",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Coqs",
+   "sector": "Cretes",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Crêtes",
+   "sector": "Cretes",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bergerie",
+   "sector": "Cretes",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Cembros",
+   "sector": "Cretes",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Gentianes",
+   "sector": "Cretes",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Le Guet",
+   "sector": "Cretes",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Portette",
+   "sector": "Cretes",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Soldanelle",
+   "sector": "Cretes",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Blanchon",
+   "sector": "Cretes",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Horrible",
+   "sector": "Cretes",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Poussins",
+   "sector": "Pousterle",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Clos Sereis",
+   "sector": "Pousterle",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Faucon",
+   "sector": "Pousterle",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Génépi",
+   "sector": "Pousterle",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Grand Cabane",
+   "sector": "Pousterle",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Homme de Pierre",
+   "sector": "Pousterle",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Vallon des Fontaines",
+   "sector": "Pousterle",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Perdrix",
+   "sector": "Pousterle",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Pousterle",
+   "sector": "Pousterle",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

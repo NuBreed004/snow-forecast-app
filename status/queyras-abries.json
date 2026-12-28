@@ -1,0 +1,160 @@
+{
+ "resort": "Queyras - Haut-Guil (Abriès)",
+ "operator": "Queyras (Lumiplan)",
+ "source": "https://abries-queyras.com/pistes-abries.html",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "09:30–17:00"
+ },
+ "lifts": [
+  {
+   "name": "TSD Gilly",
+   "sector": "Abriès",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TK Aiguiller",
+   "sector": "Abriès",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Colette",
+   "sector": "Abriès",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK La Brune",
+   "sector": "Abriès",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Ruibon",
+   "sector": "Abriès",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tk Tempanel",
+   "sector": "Abriès",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Tempanel 1",
+   "sector": "Abriès",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Tempanel 2",
+   "sector": "Abriès",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Drayette",
+   "sector": "Abriès",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "La jonction de l'étang",
+   "sector": "Abriès",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lauze",
+   "sector": "Abriès",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Ponsole",
+   "sector": "Abriès",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Rogger Miegge",
+   "sector": "Abriès",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Viso",
+   "sector": "Abriès",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Colette",
+   "sector": "Abriès",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Draye",
+   "sector": "Abriès",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Rousine",
+   "sector": "Abriès",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Raccord bas",
+   "sector": "Abriès",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Raccord haut",
+   "sector": "Abriès",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Ruibon",
+   "sector": "Abriès",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Stade",
+   "sector": "Abriès",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Vallon",
+   "sector": "Abriès",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Valpreveyre",
+   "sector": "Abriès",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Brune",
+   "sector": "Abriès",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

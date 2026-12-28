@@ -1,0 +1,499 @@
+{
+ "resort": "Kopaonik",
+ "operator": "Skijališta Srbije",
+ "source": "https://www.skijalistasrbije.rs/en/lifts-and-slopes-kopaonik",
+ "updated": "2026-12-28T12:01:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Sunčana dolina",
+   "sector": "Kopaonik",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Malo jezero",
+   "sector": "Kopaonik",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Krst",
+   "sector": "Kopaonik",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pančićev vrh",
+   "sector": "Kopaonik",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Treska",
+   "sector": "Kopaonik",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Duboka 1",
+   "sector": "Kopaonik",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Karaman greben",
+   "sector": "Kopaonik",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mali karaman",
+   "sector": "Kopaonik",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mali karaman A",
+   "sector": "Kopaonik",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Marine vode",
+   "sector": "Kopaonik",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Marine vode A",
+   "sector": "Kopaonik",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Karaman",
+   "sector": "Kopaonik",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jaram",
+   "sector": "Kopaonik",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gobelja relej",
+   "sector": "Kopaonik",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gobelja",
+   "sector": "Kopaonik",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kneževske bare",
+   "sector": "Kopaonik",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Brzeće-Mali karaman",
+   "sector": "Kopaonik",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gvozdac",
+   "sector": "Kopaonik",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Duboka 2",
+   "sector": "Kopaonik",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Krčmar BMW",
+   "sector": "Kopaonik",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mašinac",
+   "sector": "Kopaonik",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vučak 2",
+   "sector": "Kopaonik",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snow park",
+   "sector": "Kopaonik",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bob na šinama",
+   "sector": "Kopaonik",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zipline",
+   "sector": "Kopaonik",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pokretna traka Jaram",
+   "sector": "Kopaonik",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tjubing",
+   "sector": "Kopaonik",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ski vrtić",
+   "sector": "Kopaonik",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dečji park",
+   "sector": "Kopaonik",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Avantura park",
+   "sector": "Kopaonik",
+   "kind": "Lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Europe/Belgrade",
+ "runs": [
+  {
+   "name": "Sunčana dolina 1",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunčana dolina 1a",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sunčana dolina 1b",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sunčana dolina 1c",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Malo jezero 2",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Krst 3",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Krst 3a",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pančićev vrh 4",
+   "sector": "Kopaonik",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pančićev vrh 4a",
+   "sector": "Kopaonik",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pančićev vrh 4b",
+   "sector": "Kopaonik",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pančićev vrh 4c",
+   "sector": "Kopaonik",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pančićev vrh 4d",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pančićev vrh 4e",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Треска 5",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Treska 5а",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Duboka 1 6",
+   "sector": "Kopaonik",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Duboka 1 6a",
+   "sector": "Kopaonik",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Duboka 1 6b",
+   "sector": "Kopaonik",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Duboka 1 6c",
+   "sector": "Kopaonik",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Karaman greben 7",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Karaman greben 7a",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Karaman Greben 7b",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Karaman Greben 7c",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mali karaman 8",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mali karaman 8a",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Marine vode 9",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Marine vode 9a",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Karaman 10",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jaram 11",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gobelja relej 12",
+   "sector": "Kopaonik",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gobelja relej 12a",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gobelja 13",
+   "sector": "Kopaonik",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gobelja 13a",
+   "sector": "Kopaonik",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gobelja 13b",
+   "sector": "Kopaonik",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gobelja 13c",
+   "sector": "Kopaonik",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gobelja 13d",
+   "sector": "Kopaonik",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gobelja 13e",
+   "sector": "Kopaonik",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gobelja 13f f.ride",
+   "sector": "Kopaonik",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kneževske bare 14",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bela reka 1 15",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bela reka 2 15a",
+   "sector": "Kopaonik",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gvozdac 19",
+   "sector": "Kopaonik",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gvozdac 19a f.ride",
+   "sector": "Kopaonik",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gvozdac 19b f.ride",
+   "sector": "Kopaonik",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gvozdac19 19c",
+   "sector": "Kopaonik",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Duboka 2 20",
+   "sector": "Kopaonik",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Krčmar BMW 21",
+   "sector": "Kopaonik",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Krčmar BMW 21a",
+   "sector": "Kopaonik",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mašinac 22",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Staza za nordijsko skijanje",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snow park",
+   "sector": "Kopaonik",
+   "level": "blue",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

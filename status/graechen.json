@@ -1,0 +1,133 @@
+{
+ "resort": "Grächen",
+ "operator": "Bergbahnen Grächen",
+ "source": "https://graechen.ch/de/Info-Service/Lifte",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Grächen-Hannigalp",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bärgji 1 Sektion",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Bärgji 2 Sektion",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Paradiesli",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Furggen 1",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Furggen 2",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Härdera 1",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Härdera 2",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stafel-Seetalhorn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Plattja",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "UNKNOWN"
+  }
+ ],
+ "tz": "Europe/Zurich",
+ "runs": [
+  {
+   "name": "Seetalhorn-Stafel",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stafel-Hannigalp",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hannigalp-Grächen",
+   "sector": null,
+   "level": "red",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Hannigalp-Paradiesli",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paradiesli-Bärgji",
+   "sector": null,
+   "level": "route",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Paradiesli",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "kl. Furggen - Waldtola",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Furggen-Hannigalp",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Härdera",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Furggen-Stafel",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

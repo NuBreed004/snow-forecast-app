@@ -1,0 +1,109 @@
+{
+ "resort": "IOX-AROSA",
+ "operator": "IOX-AROSA",
+ "source": "https://iox-arosa.jp/gelande",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "ゴンドラ",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "第１リフト",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "第２リフト",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "第３リフト",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "第４リフト",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "第５リフト",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "スノーエスカレーター",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Asia/Tokyo",
+ "runs": [
+  {
+   "name": "シャクナゲコ－ス（初級）",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "アサギリコ－ス（初級・中級）",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "ユウギリコース（中級）",
+   "sector": null,
+   "level": "red",
+   "status": "HOLD"
+  },
+  {
+   "name": "シラハギコース（中級）",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "エンジェルコ－ス（上級・中級）",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "ハミングコース（初級・中級）",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "ハイジコ－ス（初心者・初級者）",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "イオッティランド （ｽﾉｰｴｽｶﾚｰﾀｰ） 9:00～16:00",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "子どもゲレンデ",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

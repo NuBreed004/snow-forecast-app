@@ -1,0 +1,1093 @@
+{
+ "resort": "Laax",
+ "operator": "Weisse Arena Bergbahnen",
+ "source": "https://www.laax.com/de/map",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "SB 6 Alp Dado - Crest La Siala",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "GB 10 Sogn Martin - La Siala",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "SB 6 Lavadinas - Fuorcla Da Sagogn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "GB 8 Flims - Plaun (1.Sektion)",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "GB 8 Scansinas - Nagens (3.Sektion)",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "FlemX Foppa - Startgels",
+   "sector": null,
+   "kind": "Lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "SL Pipelift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "GB 8 Plaun - Scansinas (2.Sektion)",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "SL Nagens",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "GB 8 Fuorcla - Crap Masegn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "SB 6 Treis Palas - Crap Masegn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "SL Spaligna",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Caumasee",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "SB 6 Plaun - Crap Sogn Gion",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "SB 4 Falera - Curnius",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "FlemX Startgels - Segnes",
+   "sector": null,
+   "kind": "Lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "SL Vorab",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "SB 6 Scansinas - Mutta Rodunda",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "SB 4 Curnius - Crap Sogn Gion",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "GB 8 Fuorcla - Vorab",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "GB 12 Larnags - Curnius (2.Sektion)",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "GB 12 Laax Murschetg - Larnags (1.Sektion)",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "LSB 2 Crap Sogn Gion - Crap Masegn",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "SL Ils Plauns 1",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "SL Crap Lift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "FlemX Segnes - Nagens Sura",
+   "sector": null,
+   "kind": "Lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "SL Mughelslift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "LSB 1 Laax Murschetg - Crap Sogn Gion",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "FlemX Segnes - Cassons",
+   "sector": null,
+   "kind": "Lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "SL Ils Plauns 2",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "FlemX Flims - Foppa",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Zurich",
+ "runs": [
+  {
+   "name": "Crest la Siala - Crap Sogn Gion",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ils Plauns - Alp Dado",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Siala - Vorab",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vorab - Sogn Martin",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crap Masegn - Treis Palas",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Muladera",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crest la Siala - Crap Sogn Gion",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crest la Siala - Fuorcla",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Siala - Nagens/Segnes",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Natur Pipe",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vorab - Sogn Martin",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Verbindung Vorab - Scansinas",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Baywatch",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mutta Rodunda - Scansinas",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Spalegnalift Berg - Foppa",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Viwalti",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "No Name Park",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Verbindung Vorab - Scansinas",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crap Sogn Gion - Plaun",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nagens - Sogn Martin/Plaun",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Siala West - Fuorcla",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Startgels - Flims",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Siala - Vorab",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Siala West",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crap Masegn - Plaun",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Superpipe",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nagens - Alp Nagens",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nagens Sura - Nagens",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vorab Gletscher Rechts",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Falera Kinderland",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Flims Oberdorf",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crap Masegn - Plaun",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Siala West - Fuorcla",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mutta Rodunda - Sogn Martin",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Verbindung Vorab - Scansinas",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crap Sogn Gion - Plaun",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crap Sogn Gion - Plaun Rennpiste",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Siala - Nagens/Segnes",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crest La Siala - Alp Dado",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Verbindung Vorab - Nagens",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Spalegna",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crap Masegn - Fuorcla",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snowpark Ils Plauns",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Nagens - Sogn Martin/Plaun",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sogn Martin - Plaun",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mutta Rodunda - Nagens",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nagens - Plaun",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mutta Rodunda - Nagens Sura",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vorab - Sogn Martin",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mutta Rodunda - Nagens Sura",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "FIS",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nagens - Scansinas",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vorab - Fuorcla",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mutta Rodunda - Scansinas",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ladir Piste",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Treis Palas - Alp Dado",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fuorcla da Sagogn - Sogn Martin",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rene's langer Weg",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mutta Rodunda - Nagenssura",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Segnes - Startgels",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sogn Martin - Plaun",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fuorcla da Sagogn - Sogn Martin",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mutta Rodunda - Sogn Martin",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crap Sogn Gion - Curnius",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Startgels - Flims",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mutta Rodunda - Sogn Martin",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vorab Sattel - Lavadinas",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Startgels - Flims",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Curnius - LAAX",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vivorak",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Uno",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crest la Siala - Alp Dado",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panoramakurve Vorabgletscher Rechts",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fuorcla da Sagogn - Fuorcla",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nagens - Sogn Martin/Plaun",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mutta Rodunda - Scansinas",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nagens Sura - Nagens",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vorab Gletscher Rechts",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mutta Rodunda - Sogn Martin",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Curnius - LAAX",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Beginner Park",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Mutta Rodunda - Sogn Martin",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crap Sogn Gion - Ils Plauns",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crap Masegn - Plaun",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vorab - Sogn Martin",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Minipipe",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crap Sogn Gion - Crap Lift",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Scansinas zwischen den Bahnen",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Verbindung Vorab - Nagens",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nagens - Sogn Martin/Plaun",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nagens - Scansinas",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crest la Siala - Plaun",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vorab - Fuorcla",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Siala West - Fuorcla",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mutta Rodunda - Scansinas",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crap Sogn Gion - Curnius",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vorab - Sogn Martin",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Flims Kinderland",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Talabfahrt Stretg",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vorab Gletscher Links",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Foppa - Flims",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pign",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Japaner",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fuorcla da Sagogn - Sogn Martin",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ofen",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fuorcla da Sagogn - Sogn Martin",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pro Kicker Line",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vorab - Sogn Martin",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crap Masegn - Lavadinas",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vorab Gletscher",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Altes Trasse",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Curnius - Falera",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Steilhang Alp Dado",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vorabgletscher Rechts",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Übungsgelände Nagens",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crap Sogn Gion - Curnius",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crap Sogn Gion - Alp Dado",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "P 60 Quickline",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Siala West - Fuorcla",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "P60",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Laax Murschetg Kinderland",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Alp Dado - Curnius",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mutta Rodunda - Scansinas",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Verbindung Vorab - Nagens",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mutta Rodunda - Segnes",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crap Sogn Gion - Alp Dado",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vorab Gletscher",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Verbindung Vorab - Scansinas",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Foppa - Spalegna",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sogn Martin - Plaun",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Verbindung Vorab - Scansinas",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ils Plauns - Alp Dado",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Verbindung Vorab - Nagens",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Whoop de Doo",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crest la Siala - Fuorcla",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ils Plauns - Treis Palas",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mutta Rodunda - Scansinas",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Foppa - Spalegna",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Siala West",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nagens - Sogn Martin/Plaun",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sogn Martin - Plaun",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crap Masegn - Plaun",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fuorcla da Sagogn - Sogn Martin",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crest la Siala - Treis Palas",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Punt Gronda - Flims Waldhaus",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Siala - Mutta Rodunda",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sogn Martin - Plaun",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Flaschenhals",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mutta Rodunda - Nagens Sura",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

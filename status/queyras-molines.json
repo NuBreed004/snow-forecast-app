@@ -1,0 +1,262 @@
+{
+ "resort": "Queyras - Molines/Saint-Véran",
+ "operator": "Queyras (Lumiplan)",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=queyras&lang=fr&isSoir=false",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "09:20–17:00"
+ },
+ "lifts": [
+  {
+   "name": "TSF Cassettes",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF La Burge",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Amoureux",
+   "sector": "Molines / Saint-Véran",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Beauregard 1",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Beauregard 2",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Bouticari 1",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Bouticari 2",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Grand Serre",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Le Moulin",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Les Torres",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Madeleine",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Troïka",
+   "sector": "Molines / Saint-Véran",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Bambinos",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Forest",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Jonction basse",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Montlhéry",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Ramiers",
+   "sector": "Molines / Saint-Véran",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Bouticari Bleu",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Casses",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Clouzeaux",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Forest",
+   "sector": "Molines / Saint-Véran",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Gérabio",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Gourq",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Grand Serre",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Inglin",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Lampions - Retour Molines",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rhodos",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Ribettes",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "S du Chamois",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Barrigart",
+   "sector": "Molines / Saint-Véran",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Chamois",
+   "sector": "Molines / Saint-Véran",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Draye",
+   "sector": "Molines / Saint-Véran",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Ecureuil",
+   "sector": "Molines / Saint-Véran",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Jockeys",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Mandarine",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Ousselat",
+   "sector": "Molines / Saint-Véran",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pré Mean",
+   "sector": "Molines / Saint-Véran",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Rouge Bouticari",
+   "sector": "Molines / Saint-Véran",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Lièvre",
+   "sector": "Molines / Saint-Véran",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Sagnières",
+   "sector": "Molines / Saint-Véran",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Tétras",
+   "sector": "Molines / Saint-Véran",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

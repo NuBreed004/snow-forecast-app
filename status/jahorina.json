@@ -1,0 +1,247 @@
+{
+ "resort": "Jahorina olimpijski centar",
+ "operator": "OC Jahorina",
+ "source": "https://www.oc-jahorina.com/en/ski-info/",
+ "updated": "2026-12-28T16:30:53+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Gondola Poljice",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Gondola Partizan",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Six-seat chairlift Trnovo",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Six-seat chairlift Skočine",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Six-seat chairlift Ogorjelica",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Six-seat chairlift Rajska dolina",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Two-seat chairlift Ogorjelica",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Ski lift Poljice",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Ski lift Javor",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Ski lift Spust",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Ski lift Olimpik",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Ski lift Prača",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Ski lift Oštra glava",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Ski lift Trnovo",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "kind": "Lift"
+  }
+ ],
+ "tz": "Europe/Sarajevo",
+ "runs": [
+  {
+   "name": "Slope 1 – Poljice",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Slope 1a – Poljice",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Slope 1b – Poljice",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Slope 1c – Poljice",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Slope 2 – Ogorjelica 1",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Slope 2a – Ogorjelica 1",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Slope 3 – Ogorjelica 2",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Slope 3a – Ogorjelica 2",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Slope 3b – Ogorjelica 2",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Slope 4 – Rajska dolina",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Slope 4a – Rajska dolina",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Slope 4b – Rajska dolina",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Slope 5 – Olimpik",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Slope 5a – Olimpik",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Slope 6 – Skočine",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Slope 6a – Skočine",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Slope 6b – Skočine",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Slope 6c – Skočine",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Slope 7 – Lift Poljice",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Slope 8 – Novak Đoković",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Slope 8a – Novak Đoković",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Slope 8b – Novak Đoković",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Slope 9 – Trnovo",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Slope 9a – Trnovo",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Slope 9b – Trnovo",
+   "sector": "Jahorina",
+   "status": "CLOSED",
+   "level": "red"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

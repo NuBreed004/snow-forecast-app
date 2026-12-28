@@ -1,0 +1,133 @@
+{
+ "resort": "Skigebiet Söllereck",
+ "operator": "Oberstdorf Kleinwalsertal Bergbahnen",
+ "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Söllereckbahn",
+   "sector": "Söllereck",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Höllwieslift",
+   "sector": "Söllereck",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schrattenwangbahn",
+   "sector": "Söllereck",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ochsenhöflelift",
+   "sector": "Söllereck",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Söllis Winterwelt 1",
+   "sector": "Söllereck",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Söllis Winterwelt 2",
+   "sector": "Söllereck",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wannenköpflelift",
+   "sector": "Söllereck",
+   "kind": "Lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Europe/Berlin",
+ "runs": [
+  {
+   "name": "1 Familienabfahrt",
+   "sector": "Söllereck",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "3a Schrattenwang",
+   "sector": "Söllereck",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "2a Drückeberger",
+   "sector": "Söllereck",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "4a Ochsenhöfle",
+   "sector": "Söllereck",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Höllenritt",
+   "sector": "Söllereck",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "2b Panoramahang",
+   "sector": "Söllereck",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3b Hexenschuss",
+   "sector": "Söllereck",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "4b Slalomhang",
+   "sector": "Söllereck",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "9 Söllis Winterwelt",
+   "sector": "Söllereck",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "8 Zauberwald",
+   "sector": "Söllereck",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5 Himmelfahrt",
+   "sector": "Söllereck",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7a Wannebe",
+   "sector": "Söllereck",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7b Söllis Home-Run",
+   "sector": "Söllereck",
+   "level": "blue",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

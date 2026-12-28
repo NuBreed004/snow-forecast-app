@@ -1,0 +1,160 @@
+{
+ "resort": "Laguiole",
+ "operator": "Laguiole (Lumiplan)",
+ "source": "https://www.tourisme-en-aubrac.com/neige/station-de-laguiole/enneigement/",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "09:00–20:30"
+ },
+ "lifts": [
+  {
+   "name": "La Croix du Pal",
+   "sector": "La Source",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Les Murs",
+   "sector": "La Source",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Bouyssou 1",
+   "sector": "Le Bouyssou",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Bouyssou 2",
+   "sector": "Le Bouyssou",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Lac 1",
+   "sector": "Le Bouyssou",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Lac 2",
+   "sector": "Le Bouyssou",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Le Bosquet",
+   "sector": "Le Bouyssou",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Le Chalet",
+   "sector": "Le Bouyssou",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Télésucette",
+   "sector": "Le Bouyssou",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Le Montarquié",
+   "sector": "La Source",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "La Source",
+   "sector": "La Source",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Liaison Les Bruyères",
+   "sector": "La Source",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "La Source Blanche",
+   "sector": "La Source",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Murs",
+   "sector": "La Source",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Croix du Pal",
+   "sector": "La Source",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Les Framboisiers",
+   "sector": "La Source",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Front de Neige",
+   "sector": "Le Bouyssou",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Le Chalet",
+   "sector": "Le Bouyssou",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Le Lac 1",
+   "sector": "Le Bouyssou",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Le Lac 2",
+   "sector": "Le Bouyssou",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Dames",
+   "sector": "Le Bouyssou",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Silènes",
+   "sector": "Le Bouyssou",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Mélèzes",
+   "sector": "Le Bouyssou",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Sorbiers",
+   "sector": "Le Bouyssou",
+   "status": "CLOSED",
+   "level": "red"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

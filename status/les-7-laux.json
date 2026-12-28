@@ -1,0 +1,451 @@
+{
+ "resort": "Les 7 Laux",
+ "operator": "Les 7 Laux (Lumiplan)",
+ "source": "https://www.les7laux.com/hiver/ski-alpin-nordique-autres-glisses/ski/plan-des-pistes/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "TSD Bouquetins",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Chamois",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Gypaète",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSF Lac",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Ardoisière",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Lac",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Marmottons",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK P'tits Loups",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Piscine",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Plan",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSDC Grand Cerf",
+   "sector": "Pipay",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "TSF Eterlou",
+   "sector": "Pipay",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Blanchons",
+   "sector": "Pipay",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Marcassins",
+   "sector": "Pipay",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSD Aigle",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Oursière",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSF Pincerie",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Ecureuil",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Loups",
+   "sector": "Pleynet",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Soleil",
+   "sector": "Pleynet",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Tétras",
+   "sector": "Pleynet",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis Pleynet",
+   "sector": "Pleynet",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Chanterelle Prapoutel",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "P'tits Loups",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Plan",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Souchette inférieure",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Cabris",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Cèpe",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Girolle inférieure",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Russule",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Souchette supérieure",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Ardoisière",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Armillaire inférieure",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Armillaire supérieure",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Bolet",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Chamois inférieure",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Chamois Supérieure",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Clapierre inférieure",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Clapierre supérieure",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Girolle supérieure",
+   "sector": "Prapoutel",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Jas du lièvre",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Lac",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pouta inférieure",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Bédina",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Jasse",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Pouta supérieure",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Rhodos",
+   "sector": "Prapoutel",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Blanchons",
+   "sector": "Pipay",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Chanterelle Pipay",
+   "sector": "Pipay",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Marcassins",
+   "sector": "Pipay",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Charbonnière",
+   "sector": "Pipay",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "La Biche",
+   "sector": "Pipay",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Mataru inférieure",
+   "sector": "Pipay",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Mataru supérieure",
+   "sector": "Pipay",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Balcon",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Chanterelle Pleynet verte",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Oursons",
+   "sector": "Pleynet",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Coulemelle inférieure",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Coulemelle supérieure",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Crêt Granier",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Oursière",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Plan du Pra inférieure",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rosée des prés",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Chanterelle Pleynet rouge",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Oursière inférieure",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Oursière supérieure",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Plan du Pra supérieure",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Roche noire",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "L'évêque",
+   "sector": "Pleynet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Plan du Pra",
+   "sector": "Pleynet",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Vallons du Pra",
+   "sector": "Pleynet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Parcours de la taupe",
+   "sector": "Itinéraires Ludiques",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Parcours de l'écureuil",
+   "sector": "Itinéraires Ludiques",
+   "status": "CLOSED",
+   "level": "blue"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}
