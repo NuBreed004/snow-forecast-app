@@ -2,9 +2,15 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-28T14:33:00+01:00",
+ "updated": "2026-12-28T14:53:00+01:00",
  "station": null,
  "lifts": [
+  {
+   "name": "G1 Bernkogelbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
   {
    "name": "F1 Streuböden I",
    "sector": null,
@@ -61,12 +67,6 @@
   },
   {
    "name": "I1 Schönleitenbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "G1 Bernkogelbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -204,6 +204,12 @@
    "status": "OPEN"
   },
   {
+   "name": "D3 Rosswald 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "G3 Wetterkreuz 6er",
    "sector": null,
    "kind": "Chairlift",
@@ -229,12 +235,6 @@
   },
   {
    "name": "E3 Hochhörndl 4er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "D3 Rosswald 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -306,13 +306,13 @@
    "status": "OPEN"
   },
   {
-   "name": "F8 Maiskopf 6er",
+   "name": "L8 Almbahn 4er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
-   "name": "L8 Almbahn 4er",
+   "name": "F8 Maiskopf 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -336,6 +336,12 @@
    "status": "OPEN"
   },
   {
+   "name": "B6 Seekarlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "I6 Übungslift Viehhofen",
    "sector": null,
    "kind": "Drag lift",
@@ -349,12 +355,6 @@
   },
   {
    "name": "F6 Zillstattlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "B6 Seekarlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T13:27:17+00:00"
+ "checked": "2026-12-28T13:47:30+00:00"
 }
