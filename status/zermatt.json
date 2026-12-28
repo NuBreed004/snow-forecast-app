@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-28T10:05:00+01:00",
+ "updated": "2026-12-28T10:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -78,6 +78,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Blauherd - Rothorn",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
    "name": "Hublot-Express: Gant - Blauherd",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
@@ -112,12 +118,6 @@
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
    "status": "OPEN"
-  },
-  {
-   "name": "Blauherd - Rothorn",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Cable car",
-   "status": "UNKNOWN"
   },
   {
    "name": "Tuftern - Tufternkumme",
@@ -420,31 +420,31 @@
    "name": "11 Rotweng oben",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "11 Rotweng unten",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "14 Kumme",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "15 Tufternkumme",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "19 Fluhalp",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "25 Berter",
@@ -837,5 +837,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-28T09:07:21+00:00"
+ "checked": "2026-12-28T09:27:19+00:00"
 }
