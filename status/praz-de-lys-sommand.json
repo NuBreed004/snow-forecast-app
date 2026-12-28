@@ -1,0 +1,502 @@
+{
+ "resort": "Praz de Lys Sommand",
+ "operator": "Praz de Lys Sommand (Lumiplan)",
+ "source": "https://www.prazdelys-sommand.com/explorer/la-station/le-domaine-skiable/infos-pistes/",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "09:00–16:45"
+ },
+ "lifts": [
+  {
+   "name": "TSF Brésy",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Haut Fleury",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Praz l'Evêque",
+   "sector": "Praz de Lys",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Roy",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Véran",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Betex",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Canevet",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Hôtel",
+   "sector": "Praz de Lys",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Planey",
+   "sector": "Praz de Lys",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Chevaly Droit",
+   "sector": "Praz de Lys Debutant",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Chevaly Gauche",
+   "sector": "Praz de Lys Debutant",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Jora",
+   "sector": "Praz de Lys Debutant",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis de Beuloz",
+   "sector": "Praz de Lys Debutant",
+   "status": "IN_PREVISION",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TSF Col de Sommand",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Pierres Rouges",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Buchilles",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Crinta",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Echerus",
+   "sector": "Sommand",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Fleury",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Mouille Noire",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Platières",
+   "sector": "Sommand",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Farquet",
+   "sector": "Sommand Debutant",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis de la Mary",
+   "sector": "Sommand Debutant",
+   "status": "IN_PREVISION",
+   "kind": "Magic carpet"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Accès Planey",
+   "sector": "Praz de Lys",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Brésy",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Canevet",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Chalune",
+   "sector": "Praz de Lys",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Gentiane",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Hôtel",
+   "sector": "Praz de Lys",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lagopède",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Le Lys Blanc",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Les Betex",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Les Clarines",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Les Pavés",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Les Terrasses",
+   "sector": "Praz de Lys",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Tétras depuis bas TSF Véran",
+   "sector": "Praz de Lys",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Tétras depuis haut TSF Praz l'Evêque",
+   "sector": "Praz de Lys",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Marmotte",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Perdrix",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Piste du Lac",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Retour Hôtel",
+   "sector": "Praz de Lys",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "La Combe",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Les Mouflons",
+   "sector": "Praz de Lys",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Munes",
+   "sector": "Praz de Lys",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Sonnailles",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Roy",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Véran",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "la Face",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Piste du Haut-Fleury",
+   "sector": "Praz de Lys",
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Planey",
+   "sector": "Praz de Lys",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Beuloz",
+   "sector": "Praz de Lys Debutant",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Chevaly",
+   "sector": "Praz de Lys Debutant",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Espace ludique de Jora",
+   "sector": "Praz de Lys Debutant",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Jora",
+   "sector": "Praz de Lys Debutant",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Accès Fleury",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Buchilles",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Chemin des Moniteurs",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Col de Sommand",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Fleury B",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Ima",
+   "sector": "Sommand",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "La Droséra",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Les Coqs",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Les Fattes",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Les Granges",
+   "sector": "Sommand",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Mottes",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Les Sapins",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Pierre Rouge",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Serpentine",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Accès Mouflons",
+   "sector": "Sommand",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Chamois",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Fleury",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "La Platière",
+   "sector": "Sommand",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Mouille Noire",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Roche Pallud",
+   "sector": "Sommand",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Echerus",
+   "sector": "Sommand",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "La Combe Perret",
+   "sector": "Sommand",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Le Vélard",
+   "sector": "Sommand",
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Eterlou",
+   "sector": "Sommand Debutant",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Farquet",
+   "sector": "Sommand Debutant",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "La Clochette",
+   "sector": "Sommand Debutant",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "La Mary",
+   "sector": "Sommand Debutant",
+   "status": "IN_PREVISION",
+   "level": "green"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

@@ -1,0 +1,229 @@
+{
+ "resort": "Leukerbad (Torrent)",
+ "operator": "Torrent-Bahnen Leukerbad-Albinen",
+ "source": "https://leukerbad.ch/anlagen",
+ "updated": "2026-12-28T20:33:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Leukerbad - Rinderhütte",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Flaschen - Torrentalp",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Torrentalp - Rinderhütte",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Schwalbennest",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Kumme",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Rinderhalde",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Rinderhütte Kinderland",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Leukerbad - Gemmi",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Daubensee - Gemmi",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Thermi",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Känguru",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Schlange",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Pinguin",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Bär",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  }
+ ],
+ "tz": "Europe/Zurich",
+ "runs": [
+  {
+   "name": "2 Kumme",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "5 Schwalbennest",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "1 Gonenstein",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "1a Rennpiste",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 Rinderhalde",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Torrenthotel",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "8 Plampulet",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "9 Lingelen",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Torrentalp",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "12 Planedri",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "13 Waldpiste FIS",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3a Reservoir",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "4 Alter Stafel FIS",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "14 Flaschenhalde",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "15 Talabfahrt nach Leukerbad",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "16 Talstation",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "20 Freeride Direttissima",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "21 Freeride Tschantamaria",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "22 Freeride Torrentstafel",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "1 Obere Sektion",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 Untere Sektion",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "2 Waldpiste",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

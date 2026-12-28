@@ -1,0 +1,328 @@
+{
+ "resort": "Domaine Autrans - Méaudre",
+ "operator": "Domaine Autrans - Méaudre (Lumiplan)",
+ "source": "https://station.autrans-meaudre.fr/fr/meteoinfos-neige-ouverture/",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "09:00–17:00"
+ },
+ "lifts": [
+  {
+   "name": "Télésiège de la Quoi",
+   "sector": "Autrans Alpin",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Téléski des Crêtes",
+   "sector": "Autrans Alpin",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Téléski Baby",
+   "sector": "Autrans Alpin",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Téléski du Mortier",
+   "sector": "Autrans Alpin",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Téléski Grande Brêche 1",
+   "sector": "Autrans Alpin",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Téléski Grande Brêche 2",
+   "sector": "Autrans Alpin",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Jardin d'enfants ESF",
+   "sector": "Autrans Alpin",
+   "status": "IN_PREVISION",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Télésiège de la Forêt",
+   "sector": "Meaudre Alpin",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Télésiège du Gonçon",
+   "sector": "Meaudre Alpin",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Téléski des Cimes",
+   "sector": "Meaudre Alpin",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Téléski du Chatelard 1",
+   "sector": "Meaudre Alpin",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Téléski du Chatelard 2",
+   "sector": "Meaudre Alpin",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Téléski du Petit Chatelard",
+   "sector": "Meaudre Alpin",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Téléski Ecureuil",
+   "sector": "Meaudre Alpin",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Jardin d'enfants ESF",
+   "sector": "Meaudre Alpin",
+   "status": "OPEN",
+   "kind": "Rope tow"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Espace Débutant - Alisier",
+   "sector": "Autrans Alpin",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Espace Débutant - Baby",
+   "sector": "Autrans Alpin",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Espace Débutant - Fardolat",
+   "sector": "Autrans Alpin",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Espace Débutant - Jardin enfants ESF",
+   "sector": "Autrans Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Espace Débutant - Route Molière depuis GB 2",
+   "sector": "Autrans Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Espace Débutant - Tunnel",
+   "sector": "Autrans Alpin",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Route de la Molière",
+   "sector": "Autrans Alpin",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Marmottes",
+   "sector": "Autrans Alpin",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Marmottons",
+   "sector": "Autrans Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Morticot depuis TK Crêtes",
+   "sector": "Autrans Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Morticot depuis TK Mortier",
+   "sector": "Autrans Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Stade",
+   "sector": "Autrans Alpin",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Anémone depuis TK Crêtes",
+   "sector": "Autrans Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Anémone depuis TS La Quoi",
+   "sector": "Autrans Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Chatelans depuis la Quoi",
+   "sector": "Autrans Alpin",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Quoi",
+   "sector": "Autrans Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Scialet",
+   "sector": "Autrans Alpin",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Chevreuil",
+   "sector": "Autrans Alpin",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Chevreuil accès intermédiaire",
+   "sector": "Autrans Alpin",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Ecole écureuil",
+   "sector": "Meaudre Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Ecole petit chatelard",
+   "sector": "Meaudre Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Espace Débutant - Crocus",
+   "sector": "Meaudre Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Espace Débutant - Gentiane",
+   "sector": "Meaudre Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Espace Débutant - Narcisses",
+   "sector": "Meaudre Alpin",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Jardin enfants ESF",
+   "sector": "Meaudre Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les petits Loups Bas",
+   "sector": "Meaudre Alpin",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Les petits Loups Haut",
+   "sector": "Meaudre Alpin",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Chevreuil",
+   "sector": "Meaudre Alpin",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Ecureuil",
+   "sector": "Meaudre Alpin",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Gélinotte",
+   "sector": "Meaudre Alpin",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Marmottes",
+   "sector": "Meaudre Alpin",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Blanchot",
+   "sector": "Meaudre Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Chamois bas",
+   "sector": "Meaudre Alpin",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Chamois haut",
+   "sector": "Meaudre Alpin",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Gélinotte",
+   "sector": "Meaudre Alpin",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Ours",
+   "sector": "Meaudre Alpin",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Itinéraire du Cerf",
+   "sector": "Meaudre Alpin",
+   "status": "IN_PREVISION",
+   "level": null
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

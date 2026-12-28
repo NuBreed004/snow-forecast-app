@@ -1,0 +1,169 @@
+{
+ "resort": "Les Grands Montets",
+ "operator": "Compagnie du Mont-Blanc (Lumiplan)",
+ "source": "https://www.chamonix.com/infos-live",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "TC Plan Joran",
+   "sector": "Grands Montets",
+   "status": "IN_PREVISION",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TC Lognan",
+   "sector": "Grands Montets",
+   "status": "IN_PREVISION",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TC Bochard",
+   "sector": "Grands Montets",
+   "status": "IN_PREVISION",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TSD la Herse",
+   "sector": "Grands Montets",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS Retour Pendant",
+   "sector": "Grands Montets",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSD Tabe",
+   "sector": "Grands Montets",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TK Petit Marmottons",
+   "sector": "Grands Montets",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Marmottons",
+   "sector": "Grands Montets",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TPH Grands Montets",
+   "sector": "Grands Montets",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Cable car"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Pylones Bas",
+   "sector": "Grands Montets",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Blanchots",
+   "sector": "Grands Montets",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Variante Hotel",
+   "sector": "Grands Montets",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Chamois",
+   "sector": "Grands Montets",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Remuaz",
+   "sector": "Grands Montets",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Bochard Haut",
+   "sector": "Grands Montets",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Bochard Bas",
+   "sector": "Grands Montets",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Combes",
+   "sector": "Grands Montets",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pierre A Ric",
+   "sector": "Grands Montets",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Arolles",
+   "sector": "Grands Montets",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Coqs",
+   "sector": "Grands Montets",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Tabe",
+   "sector": "Grands Montets",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Pradian",
+   "sector": "Grands Montets",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Marmottons",
+   "sector": "Grands Montets",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Croix de Lognan",
+   "sector": "Grands Montets",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Le Pré",
+   "sector": "Grands Montets",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Ecuries",
+   "sector": "Grands Montets",
+   "status": "OPEN",
+   "level": "green"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

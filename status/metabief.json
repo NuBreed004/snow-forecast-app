@@ -1,0 +1,247 @@
+{
+ "resort": "Metabief - Mont d'or",
+ "operator": "Métabief (Lumiplan)",
+ "source": "https://www.station-metabief.com/fr/domaine",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "TSD Morond",
+   "sector": "Métabief",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSF Berche",
+   "sector": "Métabief",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSF Troupezy",
+   "sector": "Métabief",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Berche",
+   "sector": "Métabief",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Citerne",
+   "sector": "Métabief",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Pres-midi 1",
+   "sector": "Métabief",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Pres-midi 2",
+   "sector": "Métabief",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Tertre",
+   "sector": "Métabief",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSF Paradis",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Bellevue 1",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Bellevue 2",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Super 1",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Super 2",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Bois du Roi",
+   "sector": "Métabief",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Chneau",
+   "sector": "Métabief",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Familiale",
+   "sector": "Métabief",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Pre-midi",
+   "sector": "Métabief",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Berche",
+   "sector": "Métabief",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Combe",
+   "sector": "Métabief",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Liaison",
+   "sector": "Métabief",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Ptite Bleue",
+   "sector": "Métabief",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Tertre",
+   "sector": "Métabief",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Canons a neige",
+   "sector": "Métabief",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Printemps",
+   "sector": "Métabief",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Troupezy",
+   "sector": "Métabief",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Renversee",
+   "sector": "Métabief",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Campanule",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Fraisier",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Renard",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Anemone",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Chamois",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Chevreuil",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Gentiane",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lys",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Belette",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Corniche",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Dahu",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Eglantine",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Marmotte",
+   "sector": "Super Longevilles",
+   "status": "CLOSED",
+   "level": "red"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

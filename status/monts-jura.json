@@ -1,0 +1,346 @@
+{
+ "resort": "Lélex",
+ "operator": "Station des Monts Jura (Lumiplan)",
+ "source": "https://www.paysdegex-montsjura.com/station-monts-jura/se-preparer/bulletin-neige-ouvertures-des-pistes/",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "08:45–16:45"
+ },
+ "lifts": [
+  {
+   "name": "TSCD Montrond",
+   "sector": "La Faucille",
+   "status": "IN_PREVISION",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TK Gelinottes",
+   "sector": "La Faucille",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Gentianes",
+   "sector": "La Faucille",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Myrtilles",
+   "sector": "La Faucille",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TS Val Mijoux",
+   "sector": "Mijoux",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TK Melezes",
+   "sector": "Mijoux",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Naz",
+   "sector": "Menthières",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Rendu",
+   "sector": "Menthières",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis Montoiseau",
+   "sector": "Menthières",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TC Catheline",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TC Fierney",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TSCD Bergers",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TS Loges",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TK Babette",
+   "sector": "Lélex - Crozet",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Baby Monthoisey",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Jardin",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Monthoisey",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Muiset",
+   "sector": "Lélex - Crozet",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Source",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Martre",
+   "sector": "La Faucille",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Myrtilles",
+   "sector": "La Faucille",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Gelinottes",
+   "sector": "La Faucille",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Grand Tetras",
+   "sector": "La Faucille",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Mainaz",
+   "sector": "La Faucille",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Stade",
+   "sector": "La Faucille",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Tia-Tia",
+   "sector": "La Faucille",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Tiercelet",
+   "sector": "La Faucille",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Coucou",
+   "sector": "La Faucille",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Egravines",
+   "sector": "Mijoux",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Liaison Mijoux",
+   "sector": "Mijoux",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Melezes",
+   "sector": "Mijoux",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Rendu",
+   "sector": "Menthières",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Sapins",
+   "sector": "Menthières",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Naz",
+   "sector": "Menthières",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Anemones",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Campanules",
+   "sector": "Lélex - Crozet",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Fieret",
+   "sector": "Lélex - Crozet",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Jardin",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Lys",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Narcisses",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Pimprenelles",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Clarines",
+   "sector": "Lélex - Crozet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Cretes",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Crocus",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Gentianes",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Myosotis",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Pres",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Ancienne Bleue",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Asters",
+   "sector": "Lélex - Crozet",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Bellevue",
+   "sector": "Lélex - Crozet",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Bruyeres",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Oeillets",
+   "sector": "Lélex - Crozet",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Rhodos",
+   "sector": "Lélex - Crozet",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Edgar",
+   "sector": "Lélex - Crozet",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Perillat",
+   "sector": "Lélex - Crozet",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

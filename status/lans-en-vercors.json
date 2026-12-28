@@ -1,0 +1,286 @@
+{
+ "resort": "Montagnes de Lans",
+ "operator": "Montagnes de Lans (Lumiplan)",
+ "source": "https://www.vercors-experience.com/infos-pistes-ouverture-enneigement-lans-en-vercors.html",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "09:00–17:00"
+ },
+ "lifts": [
+  {
+   "name": "La Sapiniere",
+   "sector": "Premiere Trace",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Le Grand Jassinet",
+   "sector": "Premiere Trace",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Le Grand Jassinet Bis",
+   "sector": "Premiere Trace",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Le Petit Jassinet",
+   "sector": "Premiere Trace",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Le Petit Jassinet Bis",
+   "sector": "Premiere Trace",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "La Sierre",
+   "sector": "Deuxieme Trace",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Les Martagons",
+   "sector": "Deuxieme Trace",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Combe des Virets",
+   "sector": "Les Virets",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Les Virets",
+   "sector": "Les Virets",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Les Bachassons",
+   "sector": "Roche Rousse",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Les Trois Buissons",
+   "sector": "Roche Rousse",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Roche Rousse",
+   "sector": "Roche Rousse",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "L'Edelweiss",
+   "sector": "Premiere Trace",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Le Faon",
+   "sector": "Premiere Trace",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Le Lievre Bas",
+   "sector": "Premiere Trace",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Furets",
+   "sector": "Premiere Trace",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Gelinottes",
+   "sector": "Premiere Trace",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Marmottes",
+   "sector": "Premiere Trace",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Sorbiers",
+   "sector": "Premiere Trace",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les Melezes",
+   "sector": "Premiere Trace",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Le Lievre",
+   "sector": "Deuxieme Trace",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Combe Fangeat",
+   "sector": "Deuxieme Trace",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Chamois Bas",
+   "sector": "Deuxieme Trace",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Ecureuils",
+   "sector": "Deuxieme Trace",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Gentianes Bas",
+   "sector": "Deuxieme Trace",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Martagons",
+   "sector": "Deuxieme Trace",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Le Belvedere",
+   "sector": "Les Virets",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Chamois",
+   "sector": "Les Virets",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Chevreuils",
+   "sector": "Les Virets",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Chevreuils Bas",
+   "sector": "Les Virets",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Les Eterlous",
+   "sector": "Les Virets",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Gentianes Bleues",
+   "sector": "Les Virets",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Perdrix",
+   "sector": "Les Virets",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Gentianes",
+   "sector": "Les Virets",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Gentianes Milieu",
+   "sector": "Les Virets",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "L'Hirondelle",
+   "sector": "Roche Rousse",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Bartavelles",
+   "sector": "Roche Rousse",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "L'Ours",
+   "sector": "Roche Rousse",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "L'Oursonne",
+   "sector": "Roche Rousse",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Oursons",
+   "sector": "Roche Rousse",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Oursons Bas",
+   "sector": "Roche Rousse",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Stade de Slalom",
+   "sector": "Roche Rousse",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Les Tetras",
+   "sector": "Roche Rousse",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "La Combe Oursiere",
+   "sector": "Roche Rousse",
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Le Coq de Bruyere",
+   "sector": "Roche Rousse",
+   "status": "OPEN",
+   "level": null
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

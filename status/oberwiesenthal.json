@@ -1,0 +1,133 @@
+{
+ "resort": "Skigebiet Oberwiesenthal",
+ "operator": "Fichtelberg Schwebebahn / Skigebiet Oberwiesenthal",
+ "source": "https://othal.de/wp-json/feratel/v1/fulldata",
+ "updated": "2026-12-28T08:25:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "A Seilschwebebahn",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "B Vierersesselbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C Kleiner Fichtelberg Kurvenlift - Lift 2",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D Nachtskilauf - Lift 5",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "E Himmelsleiterlift - Lift 4",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "G Höhenlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zauberteppich",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Berlin",
+ "runs": [
+  {
+   "name": "2 Fichtelberg - Talstation Seilschwebebahn",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 Fichtelberg - Talstation Seilschwebebahn",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "4 Kleiner Fichtelberg - Talstation Kurvenlift",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "5 Kleiner Fichtelberg - Talstation Kurvenlift",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Kleiner Fichtelberg - Talstation Großer Sessellift",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7 Kleiner Fichtelberg - Talstation Großer Sessellift",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "8 Skihang (Nachtskilauf mit Flutlicht)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "9 Fichtelberg - Talstation Himmelsleiterlift",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "10 Fichtelberg - Talstation Himmelsleiterlift",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "R Rennstrecke unter der Schwebebahn",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "TW Trainingstrecke am Wäldchen",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skipiste am Zauberteppich",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skipiste am Höhenlift",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

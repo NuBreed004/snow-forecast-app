@@ -1,0 +1,253 @@
+{
+ "resort": "Gérardmer",
+ "operator": "Gérardmer Ski",
+ "source": "https://www.gerardmer-ski.com/fr/meteo-enneigement?hiver=1",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Petite Mauselaine",
+   "sector": "Front de neige",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tremplin",
+   "sector": "Front de neige",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Pré Didier",
+   "sector": "Front de neige",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Grand Haut",
+   "sector": "Grand-haut",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Grand Haut",
+   "sector": "Grand-haut",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Pré Lynx 1",
+   "sector": "Grand-haut",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Pré Lynx 2",
+   "sector": "Grand-haut",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Goutte",
+   "sector": "Grand-haut",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Crête",
+   "sector": "Grand-haut",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Grouvelin",
+   "sector": "Chaume Francis",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Chaume Francis 1",
+   "sector": "Chaume Francis",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Chaume Francis 2",
+   "sector": "Chaume Francis",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Reinette",
+   "sector": "Chaume Francis",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Les 17",
+   "sector": "Chaume Francis",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Les Hêtres 1",
+   "sector": "Grouvelin",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Les Hêtres 2",
+   "sector": "Grouvelin",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Sommet",
+   "sector": "Grouvelin",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Les Chaumes",
+   "sector": "Grouvelin",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Front de neige petite Mauselaine",
+   "sector": "Front de neige",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Le renard",
+   "sector": "Grand-haut",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "La Souris",
+   "sector": "Grand-haut",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Le Loup",
+   "sector": "Grand-haut",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Le Lynx",
+   "sector": "Grand-haut",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Le Tétras",
+   "sector": "Grand-haut",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Stade de slalom",
+   "sector": "Grand-haut",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Le Cerf",
+   "sector": "Grand-haut",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "L'Ecureuil",
+   "sector": "Chaume Francis",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Le Sanglier",
+   "sector": "Chaume Francis",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Les Chevreuils",
+   "sector": "Chaume Francis",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Le lièvre",
+   "sector": "Chaume Francis",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "L'Aigle",
+   "sector": "Chaume Francis",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Le Chamois",
+   "sector": "Chaume Francis",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Le Sanglier",
+   "sector": "Chaume Francis",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Le Cabri (Snowpark)",
+   "sector": "Chaume Francis",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Mur du Chevreuil",
+   "sector": "Chaume Francis",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "La Fourmi",
+   "sector": "Grouvelin",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "La Marmotte",
+   "sector": "Grouvelin",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "L'Ourson",
+   "sector": "Grouvelin",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Le Faon",
+   "sector": "Grouvelin",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Le Hibou",
+   "sector": "Grouvelin",
+   "status": "CLOSED",
+   "level": "green"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

@@ -1,0 +1,295 @@
+{
+ "resort": "Les Rousses",
+ "operator": "Station des Rousses",
+ "source": "https://www.lesrousses.com/sejourner/informations-pratique/infos-pistes-station-des-rousses/infos-pistes-ski-alpin/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Dappes/Dôle",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jouvenceaux",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Balancier",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Dappes/Tuffes",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Baby Balancier",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Baby Beauregard",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Baby Reculet",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Darbella",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jouvencelles",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Léseneys",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tuffes",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tapis Jouv",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Serra",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Baby Dahut",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Serra",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Marmots",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Baby Balancier",
+   "sector": null,
+   "level": "green",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Baby Jouvencelles",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Balcons de la Dôle",
+   "sector": null,
+   "level": "green",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Beauregard",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Darbella",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gaston Cottet",
+   "sector": null,
+   "level": "green",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Jouvencelles",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Liaison Darbella – Jouvencelles",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Liaison Dôle – Tuffes",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Liaison Jouvencelles – Darbella",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tobbogan de Rouxy",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Baby Reculet-dessous",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Les Combes",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Les Tétras",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Liaison Cuvaloup",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nathalie Bouvier",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Balancier",
+   "sector": null,
+   "level": "red",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Devers des Tuffes",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Franco-Suisse",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Les Lésines",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Reculet-Dessus",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vincent Gauthier",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dahut",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Marmots",
+   "sector": null,
+   "level": "green",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Auvernes",
+   "sector": null,
+   "level": "blue",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Serra (bleue)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Liaison Muriel Mandrillon – Auvernes bleue",
+   "sector": null,
+   "level": "red",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Muriel Mandrillon",
+   "sector": null,
+   "level": "red",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Serra (rouge)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Auvernes",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Serra (front de neige)",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

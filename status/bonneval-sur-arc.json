@@ -1,0 +1,232 @@
+{
+ "resort": "Bonneval-sur-Arc",
+ "operator": "Bonneval-sur-Arc (Lumiplan)",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=bonneval-sur-arc&lang=fr&isSoir=false",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "09:00–16:50"
+ },
+ "lifts": [
+  {
+   "name": "3000",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Andagne",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Vallonnet",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Barme",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Chalençon",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Lac 1",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Lac 2",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Moulinet",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Pierre Fendue",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Pré du Vas",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Alouette",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Bouvreuil",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Corneille",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Mésange",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Perdrix",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Poussin",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Accenteur",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bartavelle",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bergeronnette",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Chardonneret",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Chouette",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Circaète",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Coq",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Lagopède",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Polo Boniface",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Troglodyte",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Aiglon",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Choucas",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Epervier",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Faucon",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Niverolle",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pinson",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Tétras Lyre",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Aigle",
+   "sector": "Bonneval sur Arc",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Gypaète",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Tichodrome",
+   "sector": "Bonneval sur Arc",
+   "status": "OPEN",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

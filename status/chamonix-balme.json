@@ -1,0 +1,307 @@
+{
+ "resort": "Balme - Vallorcine",
+ "operator": "Compagnie du Mont-Blanc (Lumiplan)",
+ "source": "https://www.chamonix.com/infos-live",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "TC Charamillon",
+   "sector": "Domaine de Balme",
+   "status": "IN_PREVISION",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TC Vallorcine",
+   "sector": "Domaine de Balme",
+   "status": "IN_PREVISION",
+   "kind": "Gondola"
+  },
+  {
+   "name": "TSD Autannes",
+   "sector": "Domaine de Balme",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Tete de Balme",
+   "sector": "Domaine de Balme",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TK Aiguillette",
+   "sector": "Domaine de Balme",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Arve",
+   "sector": "Domaine de Balme",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Col",
+   "sector": "Domaine de Balme",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Plan des Reines",
+   "sector": "Domaine de Balme",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK des Posettes",
+   "sector": "Domaine de Balme",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Mini Vormaine",
+   "sector": "La Vormaine",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Vormaine 1",
+   "sector": "La Vormaine",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Vormaine 2",
+   "sector": "La Vormaine",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Vormaine 3",
+   "sector": "La Vormaine",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Poya 1",
+   "sector": "Poya",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Poya 2",
+   "sector": "Poya",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Fil Neige Poya",
+   "sector": "Poya",
+   "status": "OPEN",
+   "kind": "Rope tow"
+  },
+  {
+   "name": "Tlc Poya",
+   "sector": "Poya",
+   "status": "IN_PREVISION",
+   "kind": "Rope tow"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Caisets",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Ecuries",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Liaison Ecurie",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "COL",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Stade",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Arve",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Liaison Balme",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Solonges Bas",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Retour Charamillon",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Solonges Haut",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Alpages",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Bechat",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Aiguillette",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Posettes",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Creches",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Esserts Haut",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Esserts Bas",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Liaison Esserts",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Variante Esserts",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Belle Place Haut",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Belle Place Bas",
+   "sector": "Domaine de Balme",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Marmottes",
+   "sector": "Domaine de Balme",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Foret Verte",
+   "sector": "Domaine de Balme",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Grands Champs",
+   "sector": "La Vormaine",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Les CRYS",
+   "sector": "La Vormaine",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Mini Vormaine",
+   "sector": "La Vormaine",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Moraine",
+   "sector": "La Vormaine",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Fil Neige Poya Verte",
+   "sector": "Poya",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Poya 1 Bleue",
+   "sector": "Poya",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Poya 1 Rouge",
+   "sector": "Poya",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Poya 2 Rouge",
+   "sector": "Poya",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Poya 2 Noire",
+   "sector": "Poya",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

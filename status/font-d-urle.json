@@ -1,0 +1,244 @@
+{
+ "resort": "Font d'Urle Chaud Clapier",
+ "operator": "Les stations de la Drôme (Lumiplan)",
+ "source": "https://www.lesstationsdeladrome.fr/ouverture/",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": null
+ },
+ "lifts": [
+  {
+   "name": "Cairn",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Chaud Clapier (débutant)",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Combe",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Ecole (débutant)",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Forêt",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Lapiaz (débutant)",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Lutin (débutant)",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Parking (débutant)",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Ecureuil (débutant et luge)",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Eterlou, tapis ESF",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Dahu (débutant)",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "kind": "Rope tow"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Brudour",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Chaud Clapier (débutant)",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Dahu (débutant)",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Ecole (débutant)",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Ecureuil (débutant)",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Jardin d'Enfants ESF",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Lapiaz (débutant)",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Liaison Ecureuil - Foret",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Liaison Lapiaz Lutins",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Lutins (débutant)",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Parking (débutant)",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Renardeau (débutant) piste ludique !",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Retour Caisse (débutant)",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Variante Renardeau",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Dolomie",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Forêt",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Le Loup",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Les Mouflons",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Liaison Combe - Loup",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Liaison loup mouflon",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Marmotte",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Ouvala",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Boarder Cross",
+   "sector": "Font d'Urle",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Combe",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Gélinotte",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Lièvre Blanc",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Donf d'Urle",
+   "sector": "Font d'Urle",
+   "status": "OPEN",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

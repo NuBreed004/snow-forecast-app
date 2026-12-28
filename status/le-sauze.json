@@ -1,0 +1,178 @@
+{
+ "resort": "Le Sauze 1400 / Le Super-Sauze 1700",
+ "operator": "Le Sauze (Lumiplan)",
+ "source": "https://www.sauze.com/ski/bulletin-neige/",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "09:00–16:50"
+ },
+ "lifts": [
+  {
+   "name": "TSF Sauze",
+   "sector": "Sauze",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Bologne",
+   "sector": "Sauze",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Les Clots",
+   "sector": "Sauze",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Pré-Guérin",
+   "sector": "Sauze",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Savonnette I",
+   "sector": "Sauze",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Savonnette II",
+   "sector": "Sauze",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSD6 Brec",
+   "sector": "Super-Sauze",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TK Brec II",
+   "sector": "Super-Sauze",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Les Vallons",
+   "sector": "Super-Sauze",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Petit-Brec",
+   "sector": "Super-Sauze",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis débutant Pré-L'Adroit",
+   "sector": "Super-Sauze",
+   "status": "IN_PREVISION",
+   "kind": "Magic carpet"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "C",
+   "sector": "Sauze",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "La Savonnette",
+   "sector": "Sauze",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Les Fadas",
+   "sector": "Sauze",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Grande C",
+   "sector": "Sauze",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "B",
+   "sector": "Sauze",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Bas de B",
+   "sector": "Sauze",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Les Cabanes",
+   "sector": "Sauze",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Petit Brec",
+   "sector": "Super-Sauze",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Pré L'Adroit",
+   "sector": "Super-Sauze",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Les 3 Canards",
+   "sector": "Super-Sauze",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Carole Merle",
+   "sector": "Super-Sauze",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "La Rose",
+   "sector": "Super-Sauze",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Les Bois",
+   "sector": "Super-Sauze",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Les Grands Vallons",
+   "sector": "Super-Sauze",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Liaison La Rente",
+   "sector": "Super-Sauze",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Stade de Géant",
+   "sector": "Super-Sauze",
+   "status": "CLOSED",
+   "level": "red"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

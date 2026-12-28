@@ -1,0 +1,295 @@
+{
+ "resort": "La Bresse - Hohneck",
+ "operator": "La Bresse Hohneck, Labellemontagne (Lumiplan)",
+ "source": "https://labresse.labellemontagne.com/fr/ouverture-des-pistes/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Belle Hutte",
+   "sector": "Artimont",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Grand Artimont",
+   "sector": "Artimont",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "La Casquette",
+   "sector": "Artimont",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Chitelet 1",
+   "sector": "Chitelet-Goulet",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Chitelet 2",
+   "sector": "Chitelet-Goulet",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Goulet 1",
+   "sector": "Chitelet-Goulet",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Goulet 2",
+   "sector": "Chitelet-Goulet",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "La Lande",
+   "sector": "La Lande-Kastelberg",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Petit Artimont 1",
+   "sector": "La Lande-Kastelberg",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Kastelberg 1",
+   "sector": "La Lande-Kastelberg",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Kastelberg 2",
+   "sector": "La Lande-Kastelberg",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Vologne Express",
+   "sector": "Vologne",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Les Feignes",
+   "sector": "Vologne",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tapis Gretel",
+   "sector": "Vologne",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapis Hansel",
+   "sector": "Vologne",
+   "status": "IN_PREVISION",
+   "kind": "Magic carpet"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Casquette",
+   "sector": "Artimont",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Crete",
+   "sector": "Artimont",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Liaison",
+   "sector": "Artimont",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Opoualand",
+   "sector": "Artimont",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Belle Hutte",
+   "sector": "Artimont",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Blanchemer",
+   "sector": "Artimont",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "L'Anicé",
+   "sector": "Artimont",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Gaby Curlen",
+   "sector": "Artimont",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Noire",
+   "sector": "Artimont",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Bascule",
+   "sector": "Chitelet-Goulet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Bourvil Haute",
+   "sector": "Chitelet-Goulet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Chitelet Bleu",
+   "sector": "Chitelet-Goulet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Goulet Bleu",
+   "sector": "Chitelet-Goulet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Chitelet Rouge",
+   "sector": "Chitelet-Goulet",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Goulet Rouge",
+   "sector": "Chitelet-Goulet",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Jonction",
+   "sector": "Chitelet-Goulet",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Chaume",
+   "sector": "La Lande-Kastelberg",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Duchesse",
+   "sector": "La Lande-Kastelberg",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Goutte",
+   "sector": "La Lande-Kastelberg",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Kastelberg",
+   "sector": "La Lande-Kastelberg",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Kastelberg var.",
+   "sector": "La Lande-Kastelberg",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Feigne",
+   "sector": "La Lande-Kastelberg",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Lande",
+   "sector": "La Lande-Kastelberg",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Petit Artimont",
+   "sector": "La Lande-Kastelberg",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Stade de Slalom",
+   "sector": "La Lande-Kastelberg",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Surplombante",
+   "sector": "La Lande-Kastelberg",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Traversee",
+   "sector": "La Lande-Kastelberg",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Ecole",
+   "sector": "Vologne",
+   "status": "IN_PREVISION",
+   "level": "green"
+  },
+  {
+   "name": "Bourvil",
+   "sector": "Vologne",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Grandes Gueules",
+   "sector": "Vologne",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Mur",
+   "sector": "Vologne",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Schuss",
+   "sector": "Vologne",
+   "status": "CLOSED",
+   "level": "red"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

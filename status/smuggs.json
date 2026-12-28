@@ -1,0 +1,559 @@
+{
+ "resort": "Smugglers' Notch Resort",
+ "operator": "Smugglers' Notch Resort",
+ "source": "https://www.smuggs.com/conditions/winter-report/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Mogul Mouse's Magic Lift",
+   "sector": "Morse",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Morse Highlands Lift",
+   "sector": "Morse",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sir Henry's Glider Lift",
+   "sector": "Morse",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Village Lift",
+   "sector": "Morse",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sterling Lift",
+   "sector": "Sterling",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sterling T-Bar Lift",
+   "sector": "Sterling",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Madonna I Lift",
+   "sector": "Madonna",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Madonna II Lift open 8:30 – 4:00",
+   "sector": "Madonna",
+   "kind": "Lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/New_York",
+ "runs": [
+  {
+   "name": "Curley's Cutback",
+   "sector": "Morse",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Dixie's Knoll",
+   "sector": "Morse",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Evaporator",
+   "sector": "Morse",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Garden Path",
+   "sector": "Morse",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Hibernator",
+   "sector": "Morse",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Howie’s Wanderer",
+   "sector": "Morse",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Log Jam",
+   "sector": "Morse",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Lower Morse Liftline",
+   "sector": "Morse",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Magic Learning Trail",
+   "sector": "Morse",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Midway",
+   "sector": "Morse",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Meadowlark",
+   "sector": "Morse",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Sam's Run",
+   "sector": "Morse",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Sir Henry's Learning Hill",
+   "sector": "Morse",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Snow Snake",
+   "sector": "Morse",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Timberrr!",
+   "sector": "Morse",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Upper Morse Liftline",
+   "sector": "Morse",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Burton Riglet Park",
+   "sector": "Morse",
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "Log Jam Terrain Park",
+   "sector": "Morse",
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "Hangman's",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Birch Run",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Black Bear",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Black Snake",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Bootlegger",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Chute",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Crossover",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Deer Run Glades",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Full Nelson",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Hangman's Drop",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Harvey's Hideaway",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Highlander Glades",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Jolly Rodger",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Exhibition",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Pipeline",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Rumrunner",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Pipeline Escape",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Pirate's Plank",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Poacher's Woods",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Powder Keg",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Practice Slope",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Sherwood Forest",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Smugglers' Alley",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Snake Bite",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Thomke's",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Thomke's Express",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Treasure Run",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Upper Exhibition",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Upper Pipeline",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Upper Rumrunner",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Birch Run Terrain Park",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "The Zone Terrain Park",
+   "sector": "Sterling",
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "Lower Chilcoot",
+   "sector": "Madonna",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bermuda",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Black Hole",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "Catwalk",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Dan's Ford",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Doc Dempsey's Glades",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Father Bob's",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Freefall",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Gary B's NW Passage",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Goat Path",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Knight's Revenge",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Catwalk",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Drifter",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lower F.I.S.",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Liftline",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "McPherson's",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Moonshiner's Glades",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Mulcahy's Link",
+   "sector": "Madonna",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Norwegian Woods",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Playground",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Red Fox Glades",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Robin's Run",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Ruthie's",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Shakedown",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "The Shire",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Shuttle",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Three Mountain Glades",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Upper Chilcoot",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Upper Drifter",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Upper F.I.S.",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Upper Liftline",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Waterfall",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Knight's Revenge Gladed Park",
+   "sector": "Madonna",
+   "status": "CLOSED",
+   "level": null
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

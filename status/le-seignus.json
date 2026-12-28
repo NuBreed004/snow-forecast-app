@@ -1,0 +1,148 @@
+{
+ "resort": "Val d'Allos - Le Seignus",
+ "operator": "Le Seignus (Lumiplan)",
+ "source": "https://www.seignus-allos.fr/fr/",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "09:00–16:45"
+ },
+ "lifts": [
+  {
+   "name": "TSD 6 Clos Bertrand",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TS Font Frede",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Autapie I",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Autapie II",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Adret",
+   "sector": "Le Seignus -",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Champons",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Champons Bas",
+   "sector": "Le Seignus -",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Cretes",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Dahut",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Font Frede",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Granges",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "LYS",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Melezes",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "level": "blue"
+  },
+  {
+   "name": "Liaison",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Perce-Neige",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Pre Long",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Serre",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Vallons",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "level": "red"
+  },
+  {
+   "name": "Abreuvoir",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Clappe",
+   "sector": "Le Seignus -",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Goulet",
+   "sector": "Le Seignus -",
+   "status": "IN_PREVISION",
+   "level": "black"
+  },
+  {
+   "name": "Thune",
+   "sector": "Le Seignus -",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

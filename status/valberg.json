@@ -1,0 +1,478 @@
+{
+ "resort": "Domaine skiable Valberg",
+ "operator": "Valberg (Lumiplan)",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=valberg&lang=fr&isSoir=false",
+ "updated": null,
+ "station": {
+  "open": true,
+  "hours": "09:00–16:55"
+ },
+ "lifts": [
+  {
+   "name": "TS Barzès",
+   "sector": "Barzès",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Pra Brûlé",
+   "sector": "Barzès",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Raton",
+   "sector": "Barzès",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Bellecombe",
+   "sector": "Beuil",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Bosquet",
+   "sector": "Beuil",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK La Condamine",
+   "sector": "Beuil",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TS Clos de Maty",
+   "sector": "Croix du Sapet",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Croix du Sapet",
+   "sector": "Croix du Sapet",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Vasson",
+   "sector": "Croix du Sapet",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Dreccia",
+   "sector": "Dreccia",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Cinivières",
+   "sector": "Dreccia",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TSD Eguilles",
+   "sector": "Eguilles",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Télécorde liaison Saint Jean-Eguilles",
+   "sector": "Eguilles",
+   "status": "CLOSED",
+   "kind": "Rope tow"
+  },
+  {
+   "name": "Tapis Garibeuil",
+   "sector": "Garibeuil",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "TK Collet de Burles",
+   "sector": "Les Launes",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Launes",
+   "sector": "Les Launes",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Olympic",
+   "sector": "Les Launes",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Saint Jean",
+   "sector": "Les Launes",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TS Cimes de Ragès",
+   "sector": "Tête du Sapet",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TK Combe Sainte Marie",
+   "sector": "Tête du Sapet",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Tête du Sapet",
+   "sector": "Tête du Sapet",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Paris",
+ "runs": [
+  {
+   "name": "Aigles",
+   "sector": "Barzès",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Bartavelles",
+   "sector": "Barzès",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Blanchons",
+   "sector": "Barzès",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Faucons",
+   "sector": "Barzès",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Grives",
+   "sector": "Barzès",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Lagopèdes",
+   "sector": "Barzès",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Coqs de Bruyère",
+   "sector": "Barzès",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Débutants Beuil",
+   "sector": "Beuil",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Pinsons Beuil",
+   "sector": "Beuil",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Gros Vallon",
+   "sector": "Beuil",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Géants Rouge",
+   "sector": "Beuil",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Serres",
+   "sector": "Beuil",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Géants Noire",
+   "sector": "Beuil",
+   "status": "OUT_OF_PERIOD",
+   "level": "black"
+  },
+  {
+   "name": "Clot de Maty",
+   "sector": "Croix du Sapet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Joubarbes",
+   "sector": "Croix du Sapet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Anémones",
+   "sector": "Croix du Sapet",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Campanules",
+   "sector": "Croix du Sapet",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Cytises",
+   "sector": "Croix du Sapet",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Lys Martagon",
+   "sector": "Croix du Sapet",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Soldanelles",
+   "sector": "Croix du Sapet",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Violettes",
+   "sector": "Croix du Sapet",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "X-Campanules",
+   "sector": "Croix du Sapet",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Liaison Dreccia-Tête",
+   "sector": "Dreccia",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Renards",
+   "sector": "Dreccia",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Biches",
+   "sector": "Dreccia",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Chevreuils",
+   "sector": "Dreccia",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Face de Dreccia",
+   "sector": "Dreccia",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "KL",
+   "sector": "Dreccia",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Mouflons",
+   "sector": "Dreccia",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Bouquetins",
+   "sector": "Dreccia",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Chamois",
+   "sector": "Dreccia",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Centaurées",
+   "sector": "Eguilles",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Liaison Eguilles-Dreccia",
+   "sector": "Eguilles",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Framboises",
+   "sector": "Eguilles",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Tony",
+   "sector": "Eguilles",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "X-Tony",
+   "sector": "Eguilles",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "La Noire",
+   "sector": "Eguilles",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Chemin des Fouines",
+   "sector": "Garibeuil",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Gentianes",
+   "sector": "Garibeuil",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Liaison Vasson",
+   "sector": "Garibeuil",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Myosotis",
+   "sector": "Garibeuil",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Alouettes",
+   "sector": "Les Launes",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Débutants Launes",
+   "sector": "Les Launes",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Pinsons Launes",
+   "sector": "Les Launes",
+   "status": "OUT_OF_PERIOD",
+   "level": "green"
+  },
+  {
+   "name": "Liaison Launes-Beuil",
+   "sector": "Les Launes",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Mésanges",
+   "sector": "Les Launes",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Pigeons",
+   "sector": "Les Launes",
+   "status": "OUT_OF_PERIOD",
+   "level": "blue"
+  },
+  {
+   "name": "Cailles",
+   "sector": "Les Launes",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Perdrix",
+   "sector": "Les Launes",
+   "status": "OUT_OF_PERIOD",
+   "level": "red"
+  },
+  {
+   "name": "Crêtes",
+   "sector": "Tête du Sapet",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Combe Sainte Marie",
+   "sector": "Tête du Sapet",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Lupins",
+   "sector": "Tête du Sapet",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Chardons",
+   "sector": "Tête du Sapet",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Genêts",
+   "sector": "Tête du Sapet",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Vallée Blanche",
+   "sector": "Tête du Sapet",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Jean Pazzi",
+   "sector": "Tête du Sapet",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}

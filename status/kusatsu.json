@@ -1,0 +1,85 @@
+{
+ "resort": "Kusatsu Onsen Ski Resort",
+ "operator": "Kusatsu Onsen Ski Resort",
+ "source": "https://www.932-onsen.com/winter/course/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "パルスゴンドラ天狗",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "天狗山高速クワッド",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "天狗山ファミリーペアリフト",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "しゃくなげ高速クワッド",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "青葉山第1ペアリフト",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "青葉山第2ペアリフト",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "スノーエスカレーター",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Asia/Tokyo",
+ "runs": [
+  {
+   "name": "しゃくなげコース",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "かもしかコース",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "R292コース",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "夏道コース",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "夏道チャレンジ",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:47:38+00:00"
+}
