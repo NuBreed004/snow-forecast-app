@@ -22,7 +22,9 @@ import pathlib
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from zoneinfo import ZoneInfo
 
 import lift_history
@@ -1294,6 +1296,11 @@ PROVIDERS = {"npy": p_npy, "mta": p_mta, "snowspace": p_snowspace, "arlberg": p_
 PROVIDERS.update({"dipuleon": p_dipuleon, "altocampoo": p_altocampoo, "valdesqui": p_valdesqui, "valgrande": p_valgrande,
                   "fuentes": p_fuentes, "valdezcaray": p_valdezcaray, "manzaneda": p_manzaneda})
 
+# More sources, one file per region in tools/liftsrc/. Each file runs in this module's namespace, so it can use
+# fetch(), clean(), kind_of() and the providers above, and adds its own entries to SOURCES and PROVIDERS.
+for _f in sorted((ROOT / "tools" / "liftsrc").glob("*.py")):
+    exec(compile(_f.read_text(encoding="utf-8"), str(_f), "exec"), globals())
+
 
 def in_hours(src, now):
     local = now.astimezone(ZoneInfo(src.get("tz", "Europe/Paris")))
@@ -1308,24 +1315,46 @@ def main():
     OUT.mkdir(exist_ok=True)
     now = dt.datetime.now(dt.timezone.utc)
     pick = args.only.split(",") if args.only else list(SOURCES)
-    failed, first, seen = [], True, {}
+    failed, seen = [], {}
     history, history_changed = lift_history.load(), False
-    for rid in pick:
-        src, path = SOURCES[rid], OUT / f"{rid}.json"
-        if not args.all and not args.only and path.exists() and not in_hours(src, now):
-            continue
-        if not first:
-            time.sleep(3)  # one page at a time, gently
-        first = False
+    due = [rid for rid in pick if args.all or args.only or not (OUT / f"{rid}.json").exists() or in_hours(SOURCES[rid], now)]
+
+    # One worker per host: each host is read one page at a time, a few seconds apart; different hosts in parallel.
+    def read(rid):
+        src = SOURCES[rid]
         try:
             lifts, runs, updated, station = PROVIDERS[src["provider"]](src)
             # An empty list that the resort does not mark as withheld means the page changed.
             if lifts == [] or runs == []:
                 raise ValueError(f"{len(lifts or [])} lifts and {len(runs or []) if runs != NONE else '-'} runs found: the page changed")
+            return rid, (lifts, runs, updated, station), None
         except Exception as e:  # keep the last good file
-            print(f"{rid}: {type(e).__name__}: {e}", file=sys.stderr)
+            return rid, None, e
+
+    def host_lane(rids):
+        out = []
+        for i, rid in enumerate(rids):
+            if i:
+                time.sleep(3)
+            out.append(read(rid))
+        return out
+
+    lanes = {}
+    for rid in due:
+        lanes.setdefault(SOURCES[rid].get("host") or urllib.parse.urlsplit(SOURCES[rid]["url"]).hostname, []).append(rid)
+    results = {}
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        for chunk in pool.map(host_lane, lanes.values()):
+            for rid, res, err in chunk:
+                results[rid] = (res, err)
+    for rid in due:
+        src, path = SOURCES[rid], OUT / f"{rid}.json"
+        res, err = results[rid]
+        if err:
+            print(f"{rid}: {type(err).__name__}: {err}", file=sys.stderr)
             failed.append(rid)
             continue
+        lifts, runs, updated, station = res
         doc = {"resort": src["resort"], "operator": src["operator"], "source": src["url"], "updated": updated,
                "station": station, "lifts": lifts, "tz": src.get("tz", "Europe/Paris")}
         if runs != NONE:
