@@ -25,6 +25,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
 
@@ -84,9 +85,22 @@ LINKS = {  # the service's own bulletin page, when the feed's link is only a hom
 LEVEL = {"low": 1, "moderate": 2, "considerable": 3, "high": 4, "very_high": 5}
 
 
+DOWN = set()  # hosts that did not answer this run: not asked again until the next run
+
+
 def fetch(url):
+    host = urllib.parse.urlsplit(url).hostname
+    if host in DOWN:
+        raise urllib.error.URLError(f"{host} did not answer earlier in this run")
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "gzip"})
-    with urllib.request.urlopen(req, timeout=40) as r:
+    try:
+        r = urllib.request.urlopen(req, timeout=20)
+    except urllib.error.HTTPError:
+        raise
+    except (urllib.error.URLError, TimeoutError, ConnectionError):
+        DOWN.add(host)
+        raise
+    with r:
         body = r.read()
         if body[:2] == b"\x1f\x8b":
             body = gzip.decompress(body)
@@ -198,6 +212,12 @@ def avorg(zone, cache):
 
 def main():
     now = dt.datetime.now(dt.timezone.utc)
+    # Services publish a few times a day: once an hour is enough, and it keeps the shared EAWS host from refusing us.
+    if OUT.exists() and "--now" not in sys.argv:
+        last = json.loads(OUT.read_text()).get("read")
+        if last and now - dt.datetime.fromisoformat(last) < dt.timedelta(minutes=55):
+            print("avalanche: read less than an hour ago, not due")
+            return 0
     cache, out, failed = {}, {}, []
     for name, (src, region) in RESORTS.items():
         try:
@@ -235,6 +255,8 @@ def main():
         if oldr.get(name):
             out[name] = oldr[name]
     if out == oldr:
+        old["read"] = now.replace(microsecond=0).isoformat()  # when the services were last asked
+        OUT.write_text(json.dumps(old, ensure_ascii=False, indent=1) + "\n")
         print("avalanche: no change")
     else:
         # Resorts in one region share its bulletin: "resorts" names the key in "regions".
@@ -243,8 +265,8 @@ def main():
             key = f"{RESORTS[name][0]}:{json.dumps(RESORTS[name][1])}"
             regions[key], resorts[name] = b, key
         OUT.parent.mkdir(exist_ok=True)
-        OUT.write_text(json.dumps({"checked": now.replace(microsecond=0).isoformat(), "regions": regions, "resorts": resorts},
-                                  ensure_ascii=False, indent=1) + "\n")
+        OUT.write_text(json.dumps({"checked": now.replace(microsecond=0).isoformat(), "read": now.replace(microsecond=0).isoformat(),
+                                   "regions": regions, "resorts": resorts}, ensure_ascii=False, indent=1) + "\n")
         print(f"avalanche: {len(out)} resorts, {len(regions)} bulletins")
     if failed:
         print("failed: " + ", ".join(failed), file=sys.stderr)

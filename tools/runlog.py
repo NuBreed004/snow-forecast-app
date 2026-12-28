@@ -39,7 +39,8 @@ def main():
         "at": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
         "trigger": a.trigger,
         "lifts": a.lift, "lifts_failed": failed(a.lift_log),
-        "avalanche": a.ava, "avalanche_failed": failed(a.ava_log),
+        "avalanche": "not due" if "not due" in (open(a.ava_log).read() if a.ava_log and os.path.exists(a.ava_log) else "") else a.ava,
+        "avalanche_failed": failed(a.ava_log),
         "run": a.run,
     }
     w = pathlib.Path(a.watchdog) if a.watchdog else None

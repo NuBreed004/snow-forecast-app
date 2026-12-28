@@ -22,7 +22,9 @@ def services():
     try:
         sys.path.insert(0, str(pathlib.Path(__file__).parent))
         import avalanche
-        return {name: src for name, (src, _) in avalanche.RESORTS.items()}
+        # The EAWS services are files on one host: when it does not answer, that is one failure, not thirty.
+        own = {"SLF", "AVCAN", "JAN", "AVORG"}
+        return {name: src if src in own else "EAWS (static.avalanche.report)" for name, (src, _) in avalanche.RESORTS.items()}
     except Exception:
         return {}
 
@@ -61,12 +63,15 @@ def main():
     runs = [json.loads(l) for l in LOG.read_text().splitlines() if l.strip()]
     if not runs:
         return 0
-    problems, svc = [], services()
+    problems, svc, runs_all = [], services(), runs
     for kind, field in (("lift status", "lifts_failed"), ("avalanche bulletin service", "avalanche_failed")):
         for s in runs[-1].get(field, []):
             print(f"::warning::{kind.replace(' service', '')} not read this run: {s}")
         if field == "avalanche_failed":
-            runs = by_service(runs, field, svc)
+            # Runs that did not read the bulletins (read once an hour) neither break nor extend a streak.
+            runs = [r for r in by_service(runs, field, svc) if r.get("avalanche") != "not due"] or runs[-1:]
+            if runs_all[-1].get("avalanche") == "not due":
+                continue
         now = runs[-1].get(field, [])
         if len(now) >= (lift_many() if field == "lifts_failed" else MANY):
             problems.append(f"{len(now)} {kind}{'s' if kind.endswith('service') else ' sources'} failed in this run: {', '.join(now)}")
