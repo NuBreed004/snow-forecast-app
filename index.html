@@ -288,12 +288,14 @@ html.cs-lock,html.cs-lock body{overflow:hidden}
 #pick label{display:flex;flex-direction:column;gap:4px;font-size:.8125rem;color:var(--mute);font-weight:600}
 #pick select,#pick input{border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;width:100%}
 #pick .col{display:flex;flex-direction:column;gap:12px}
-#results{border:1px solid var(--line);border-radius:10px;max-height:240px;overflow:auto;background:var(--bg)}
+#results{border:1px solid var(--line);border-radius:10px;max-height:340px;overflow:auto;background:var(--bg)}
 #results button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);color:var(--ink);border-radius:0;padding:0 12px}
 #results button:hover{background:var(--panel2)}
 .maptop{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 #pick .seg{background:var(--bg);border-color:var(--line)}#pick .seg button{color:var(--ink)}#pick .seg button:hover{background:var(--panel2)}
 #map{height:400px;border-radius:12px;border:1px solid var(--line);z-index:0}
+#results .rhead{display:block;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);padding:8px 12px 2px}
+#results button small{color:var(--mute);font-weight:400}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.8125rem;color:var(--mute)}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:0}
 .leaflet-container{font:inherit}
@@ -478,9 +480,9 @@ footer a{padding-block:12px}
     <div class="col">
       <h2>Choose a resort</h2>
       <div id="favbox" hidden><span class="lbl">Favorites</span><ul class="favlist" id="favlist"></ul></div>
-      <label>From the list<select id="resort"></select></label>
-      <label>Or search any mountain town<input id="q" type="search" placeholder="Gudauri, Livigno, Hakuba…" autocomplete="off" enterkeyhint="search"></label>
+      <label>Search a resort or any mountain town<input id="q" type="search" placeholder="Zermatt, Niseko, Vail, Shymbulak…" autocomplete="off" enterkeyhint="search"></label>
       <div id="results" hidden></div>
+      <label>Or pick from the list<select id="resort"></select></label>
     </div>
     <div class="col opts">
       <label>Weather model<select id="model">
@@ -2564,18 +2566,29 @@ async function pickPlaceInner(name,lat,lon){
   if(id!==reqId)return;
   place={n:name,lat,lon,...el};store.place=place;save();selDay=null;data=null;load();
 }
+// Search: the app's resorts at once (accents and case ignored, any word of the name, region or note), then towns from Open-Meteo.
 let tmr;
+const fold=t=>(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
+const RIDX=RESORTS.map(r=>fold(`${r.n} ${r.r} ${r.note||""}`));
+function resortHits(q){
+  const w=fold(q).split(" ").filter(Boolean);if(!w.length)return [];
+  const hits=[];RESORTS.forEach((r,i)=>{const t=" "+RIDX[i];if(w.every(x=>t.includes(" "+x))){const n=fold(r.n);hits.push([n.startsWith(w[0])?0:n.includes(w[0])?1:2,r.x?1:0,i])}});
+  return hits.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||RESORTS[a[2]].n.localeCompare(RESORTS[b[2]].n)).slice(0,8).map(h=>h[2]);
+}
+function showResults(local,towns,busy){
+  const own=local.map(i=>{const r=RESORTS[i];return `<button data-r="${i}"><b>${esc(r.n)}</b> <small>${esc(r.r)} · ${r.bot}–${r.top} m</small></button>`}).join("");
+  const tw=towns===null?(busy?`<button disabled>Looking for towns…</button>`:""):towns.length?`<span class="rhead">Towns</span>`+towns.map((x,i)=>`<button data-i="${i}">${esc(x.name)}, ${esc(x.admin1||"")} ${esc(x.country||"")} · ${esc(x.elevation??"?")} m</button>`).join(""):(local.length?"":`<button disabled>No matches</button>`);
+  $("results").innerHTML=(local.length?`<span class="rhead">Resorts</span>`+own:"")+tw;$("results").hidden=false;
+  $("results").onclick=ev=>{const b=ev.target.closest("button[data-r],button[data-i]");if(!b)return;$("results").hidden=true;$("q").value="";
+    if(b.dataset.r!=null)choose(RESORTS[+b.dataset.r]);else{const x=towns[+b.dataset.i];pickPlace(x.name,x.latitude,x.longitude)}};
+}
 $("q").addEventListener("input",()=>{clearTimeout(tmr);const q=$("q").value.trim();if(q.length<2){$("results").hidden=true;return}
+  const local=resortHits(q);showResults(local,null,true);
   tmr=setTimeout(async()=>{
-    try{
-      const j=await getJSON(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=8&format=json`);
-      const r=j.results||[];
-      $("results").innerHTML=r.length?r.map((x,i)=>`<button data-i="${i}">${esc(x.name)}, ${esc(x.admin1||"")} ${esc(x.country||"")} · ${esc(x.elevation??"?")} m</button>`).join(""):`<button disabled>No matches</button>`;
-      $("results").hidden=false;
-      $("results").onclick=ev=>{const btn=ev.target.closest("button[data-i]");if(!btn)return;const x=r[+btn.dataset.i];
-        $("results").hidden=true;$("q").value="";pickPlace(x.name,x.latitude,x.longitude)};
-    }catch(e){$("results").innerHTML=`<button disabled>Search failed</button>`;$("results").hidden=false}
-  },300)});
+    try{const j=await getJSON(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=6&format=json`);
+      if($("q").value.trim()===q)showResults(local,j.results||[])}
+    catch(e){if($("q").value.trim()===q)showResults(local,[])}
+  },400)});
 
 // A resort's card on a map: what it is, its next days and lifts, and a button to open it.
 function resortPopup(r,m){
