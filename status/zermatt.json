@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-28T15:05:00+01:00",
+ "updated": "2026-12-28T15:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -114,12 +114,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Eja - Breitenboden",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Patrullarve",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
@@ -130,6 +124,12 @@
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
    "status": "OPEN"
+  },
+  {
+   "name": "Eja - Breitenboden",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
   },
   {
    "name": "Zermatt - Riffelalp",
@@ -165,10 +165,16 @@
    "name": "Gant - Hohtälli",
    "sector": "Gornergrat",
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Breuil-Cervinia - Plan Maison",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cretaz",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "OPEN"
@@ -207,12 +213,6 @@
    "name": "Cime Bianche Laghi - Plateau Rosa",
    "sector": "Breuil-Cervinia",
    "kind": "Cable car",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Cretaz",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
    "status": "CLOSED"
   },
   {
@@ -837,5 +837,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T14:07:20+00:00"
+ "checked": "2026-12-28T14:27:21+00:00"
 }
