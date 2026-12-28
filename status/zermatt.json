@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-28T11:05:00+01:00",
+ "updated": "2026-12-28T11:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -84,6 +84,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Tuftern - Tufternkumme",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tufternkumme - Rothorn",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Hublot-Express: Gant - Blauherd",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
@@ -118,18 +130,6 @@
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
    "status": "OPEN"
-  },
-  {
-   "name": "Tuftern - Tufternkumme",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Tufternkumme - Rothorn",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
   },
   {
    "name": "Zermatt - Riffelalp",
@@ -837,5 +837,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-28T10:07:18+00:00"
+ "checked": "2026-12-28T10:27:18+00:00"
 }

@@ -545,6 +545,12 @@
   {
    "name": "103 Mittelstation–Rauz-Stuben",
    "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "103 Mittelstation–Rauz-Stuben",
+   "sector": null,
    "level": "red",
    "status": "OPEN"
   },
@@ -699,12 +705,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "103 Mittelstation–Rauz-Stuben",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "104 Mittelstation - Passage - Stuben",
    "sector": null,
    "level": "red",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T08:27:23+00:00"
+ "checked": "2026-12-28T10:27:18+00:00"
 }

@@ -8,6 +8,18 @@
  },
  "lifts": [
   {
+   "name": "TSC Torrent Negre",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSC El Llac",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
    "name": "TS Roc Blanc",
    "sector": "La Molina",
    "status": "CLOSED",
@@ -29,18 +41,6 @@
    "name": "TSC Trampolí",
    "sector": "La Molina",
    "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "TSC Torrent Negre",
-   "sector": "La Molina",
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "TSC El Llac",
-   "sector": "La Molina",
-   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -68,15 +68,15 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "TSD Alabau",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Detachable chairlift"
-  },
-  {
    "name": "TSD Cap de Comella",
    "sector": "La Molina",
    "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Alabau",
+   "sector": "La Molina",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-28T10:07:18+00:00"
+ "checked": "2026-12-28T10:27:18+00:00"
 }
