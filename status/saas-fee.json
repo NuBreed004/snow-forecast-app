@@ -9,67 +9,67 @@
    "name": "Metro Alpin",
    "sector": null,
    "kind": "Train",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Alpin Express I",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Alpin Express II",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Felskinn",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Hannig",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Längfluh",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Plattjen",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Spielboden",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Spielboden 2. Sektion",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Längfluh Sessel",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Morenia",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Allalin 2",
@@ -123,13 +123,13 @@
    "name": "Mittaghorn",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Panoramalift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Stafelwald 1",
@@ -141,7 +141,7 @@
    "name": "Stafelwald 2",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Zurich",
@@ -162,13 +162,13 @@
    "name": "02 Galen (rot)",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "02 Galen (schwarz)",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "02a Wang",
@@ -192,7 +192,7 @@
    "name": "04 Egginer (2)",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "04 Stollenausgang",
@@ -204,7 +204,7 @@
    "name": "04a Ritzi",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "04b Gletschergrotte",
@@ -228,13 +228,13 @@
    "name": "05a Eiskristall",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "06 Moräne",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "06a Kanonenrohr",
@@ -258,31 +258,31 @@
    "name": "08 Mittaghorn",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "09 Egginerjoch",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "10 Weisse Meile",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "10a Feechatz-Piste",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "10b Gletscherband",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "10c",
@@ -294,7 +294,7 @@
    "name": "11 Längfluh",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "11a Spielboden",
@@ -306,7 +306,7 @@
    "name": "11b Oberer Spielboden",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "13 Weisse Perle",
@@ -324,25 +324,25 @@
    "name": "17a Gletscherpromenade",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "18 Metro",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "19 Allalin",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "19b Derbyschuss",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "20 Stafelwald",
@@ -357,5 +357,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-27T14:07:19+00:00"
+ "checked": "2026-12-28T07:07:21+00:00"
 }

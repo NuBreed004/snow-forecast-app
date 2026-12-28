@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T23:07:31+00:00",
+ "checked": "2026-12-28T07:14:40+00:00",
  "resorts": {
   "Chamonix": {
    "level": 2,
@@ -1845,6 +1845,681 @@
    "kind": "forecast",
    "region": "ES-AR-03"
   },
+  "Flachau": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "gliding_snow",
+     "above": null,
+     "below": 2000,
+     "aspects": [
+      "W",
+      "SW",
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "S",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-27T16:00:00+00:00",
+   "from": "2026-12-27T16:00:00+00:00",
+   "until": "2026-12-28T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-08"
+  },
+  "St. Anton am Arlberg": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "W",
+      "E",
+      "NW",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "gliding_snow",
+     "above": null,
+     "below": 2400,
+     "aspects": [
+      "W",
+      "E",
+      "S",
+      "SW",
+      "SE"
+     ]
+    }
+   ],
+   "published": "2026-12-27T16:00:00+00:00",
+   "from": "2026-12-27T16:00:00+00:00",
+   "until": "2026-12-28T16:00:00+00:00",
+   "provider": "LWD Tirol",
+   "link": "https://avalanche.report/bulletin/latest",
+   "kind": "forecast",
+   "region": "AT-07-07"
+  },
+  "Zermatt": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "wind_slab",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T07:00:00Z",
+   "from": "2026-12-28T07:00:00Z",
+   "until": "2026-12-28T16:00:00Z",
+   "provider": "SLF",
+   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
+   "kind": "forecast",
+   "region": "CH-4222"
+  },
+  "Verbier (4 Vallées)": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T07:00:00Z",
+   "from": "2026-12-28T07:00:00Z",
+   "until": "2026-12-28T16:00:00Z",
+   "provider": "SLF",
+   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
+   "kind": "forecast",
+   "region": "CH-4115"
+  },
+  "Saas-Fee": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "wind_slab",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T07:00:00Z",
+   "from": "2026-12-28T07:00:00Z",
+   "until": "2026-12-28T16:00:00Z",
+   "provider": "SLF",
+   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
+   "kind": "forecast",
+   "region": "CH-4223"
+  },
+  "Davos Klosters": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T07:00:00Z",
+   "from": "2026-12-28T07:00:00Z",
+   "until": "2026-12-28T16:00:00Z",
+   "provider": "SLF",
+   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
+   "kind": "forecast",
+   "region": "CH-5123"
+  },
+  "St. Moritz (Corviglia)": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 3,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2400,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2400,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T07:00:00Z",
+   "from": "2026-12-28T07:00:00Z",
+   "until": "2026-12-28T16:00:00Z",
+   "provider": "SLF",
+   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
+   "kind": "forecast",
+   "region": "CH-7114"
+  },
+  "Lech Zürs": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": 2000,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": 2000,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "NW",
+      "E",
+      "W"
+     ]
+    },
+    {
+     "type": "wind_slab",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "N",
+      "SW",
+      "SE",
+      "NE",
+      "NW",
+      "E",
+      "S",
+      "W"
+     ]
+    },
+    {
+     "type": "gliding_snow",
+     "above": null,
+     "below": 2400,
+     "aspects": [
+      "N",
+      "SW",
+      "SE",
+      "NE",
+      "NW",
+      "E",
+      "S",
+      "W"
+     ]
+    }
+   ],
+   "published": "2026-12-27T16:00:00+00:00",
+   "from": "2026-12-27T16:00:00+00:00",
+   "until": "2026-12-28T16:00:00+00:00",
+   "provider": "LWD Vorarlberg",
+   "link": "https://warnung.vorarlberg.at/vtgdb/dist/index.html#//lwd_lagebericht_en.html",
+   "kind": "forecast",
+   "region": "AT-08-03-01"
+  },
+  "Saalbach Hinterglemm": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "gliding_snow",
+     "above": null,
+     "below": 2000,
+     "aspects": [
+      "W",
+      "SW",
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "S",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-27T16:00:00+00:00",
+   "from": "2026-12-27T16:00:00+00:00",
+   "until": "2026-12-28T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-14"
+  },
+  "Sölden": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": 2200,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": 2200,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "W",
+      "E",
+      "NW",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "gliding_snow",
+     "above": null,
+     "below": 2400,
+     "aspects": [
+      "W",
+      "E",
+      "S",
+      "SW",
+      "SE"
+     ]
+    }
+   ],
+   "published": "2026-12-27T16:00:00+00:00",
+   "from": "2026-12-27T16:00:00+00:00",
+   "until": "2026-12-28T16:00:00+00:00",
+   "provider": "LWD Tirol",
+   "link": "https://avalanche.report/bulletin/latest",
+   "kind": "forecast",
+   "region": "AT-07-20"
+  },
+  "Obergurgl-Hochgurgl": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": 2200,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": 2200,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "W",
+      "E",
+      "NW",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "gliding_snow",
+     "above": null,
+     "below": 2400,
+     "aspects": [
+      "W",
+      "E",
+      "S",
+      "SW",
+      "SE"
+     ]
+    }
+   ],
+   "published": "2026-12-27T16:00:00+00:00",
+   "from": "2026-12-27T16:00:00+00:00",
+   "until": "2026-12-28T16:00:00+00:00",
+   "provider": "LWD Tirol",
+   "link": "https://avalanche.report/bulletin/latest",
+   "kind": "forecast",
+   "region": "AT-07-21"
+  },
+  "Whistler Blackcomb": {
+   "level": 3,
+   "ratings": [],
+   "bands": [
+    {
+     "name": "Alpine",
+     "level": 3
+    },
+    {
+     "name": "Treeline",
+     "level": 3
+    },
+    {
+     "name": "Below Treeline",
+     "level": 2
+    }
+   ],
+   "problems": [
+    {
+     "type": "stormslab"
+    }
+   ],
+   "published": "2026-12-27T23:00:00Z",
+   "from": "2026-12-27T23:00:00Z",
+   "until": "2026-12-28T23:00:00Z",
+   "provider": "Avalanche Canada",
+   "link": "https://avalanche.ca/forecasts/7276bd02-a8f4-46e7-8689-5de94c75a143_b265b1642c6184aabe3ce5cab103bb7abeee9cfc0833e82898ecb7eca50b2ef7",
+   "kind": "forecast",
+   "region": null
+  },
+  "Niseko": {
+   "level": 3,
+   "ratings": [],
+   "bands": [
+    {
+     "name": "Alpine",
+     "level": 3
+    },
+    {
+     "name": "Treeline",
+     "level": 3
+    },
+    {
+     "name": "Below treeline",
+     "level": 2
+    }
+   ],
+   "problems": [],
+   "published": "2026-12-28T05:00:00+09:00",
+   "from": "2026-12-28T05:00:00+09:00",
+   "until": "2026-12-29T05:00:00+09:00",
+   "provider": "Japan Avalanche Network",
+   "link": "https://data.nadare.jp/avalanche_informations/11762",
+   "kind": "current",
+   "region": null
+  },
+  "Hakuba (Happo-one)": {
+   "level": 3,
+   "ratings": [],
+   "bands": [
+    {
+     "name": "Alpine",
+     "level": 3
+    },
+    {
+     "name": "Treeline",
+     "level": 2
+    },
+    {
+     "name": "Below treeline",
+     "level": 0
+    }
+   ],
+   "problems": [],
+   "published": "2026-12-28T06:00:00+09:00",
+   "from": "2026-12-28T06:00:00+09:00",
+   "until": "2026-12-29T06:00:00+09:00",
+   "provider": "Japan Avalanche Network",
+   "link": "https://data.nadare.jp/avalanche_informations/11761",
+   "kind": "current",
+   "region": null
+  },
+  "Baqueira Beret": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 3,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "SW",
+      "E",
+      "W",
+      "NW",
+      "N",
+      "SE",
+      "NE",
+      "S"
+     ]
+    },
+    {
+     "type": "new_snow",
+     "above": 1500,
+     "below": null,
+     "aspects": [
+      "SW",
+      "E",
+      "W",
+      "NW",
+      "N",
+      "SE",
+      "NE",
+      "S"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "E",
+      "W",
+      "NW",
+      "N",
+      "NE"
+     ]
+    }
+   ],
+   "published": "2026-12-22T16:00:00+00:00",
+   "from": "2026-12-22T16:00:00+00:00",
+   "until": "2026-12-23T16:00:00+00:00",
+   "provider": "Centre de Lauegi d'Aran",
+   "link": "https://lauegi.report/en",
+   "kind": "forecast",
+   "region": "ES-CT-L-01"
+  },
   "La Molina": {
    "level": 2,
    "ratings": [
@@ -2194,149 +2869,18 @@
    "kind": "forecast",
    "region": "ES-CT-PR"
   },
-  "Flachau": {
+  "Krvavec": {
    "level": 2,
    "ratings": [
     {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "gliding_snow",
+     "level": 1,
      "above": null,
      "below": 2000,
-     "aspects": [
-      "W",
-      "SW",
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "S",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-27T16:00:00+00:00",
-   "from": "2026-12-27T16:00:00+00:00",
-   "until": "2026-12-28T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-08"
-  },
-  "St. Anton am Arlberg": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
      "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "W",
-      "E",
-      "NW",
-      "NE",
-      "N"
-     ]
     },
     {
-     "type": "gliding_snow",
-     "above": null,
-     "below": 2400,
-     "aspects": [
-      "W",
-      "E",
-      "S",
-      "SW",
-      "SE"
-     ]
-    }
-   ],
-   "published": "2026-12-27T16:00:00+00:00",
-   "from": "2026-12-27T16:00:00+00:00",
-   "until": "2026-12-28T16:00:00+00:00",
-   "provider": "LWD Tirol",
-   "link": "https://avalanche.report/bulletin/latest",
-   "kind": "forecast",
-   "region": "AT-07-07"
-  },
-  "Zermatt": {
-   "level": 2,
-   "ratings": [
-    {
      "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "wind_slab",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-27T16:00:00Z",
-   "from": "2026-12-27T16:00:00Z",
-   "until": "2026-12-28T16:00:00Z",
-   "provider": "SLF",
-   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-   "kind": "forecast",
-   "region": "CH-4222"
-  },
-  "Verbier (4 Vallées)": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
+     "above": 2000,
      "below": null,
      "period": "all_day"
     }
@@ -2347,315 +2891,34 @@
      "above": 2000,
      "below": null,
      "aspects": [
+      "E",
+      "SW",
       "N",
       "NE",
-      "E",
-      "SE",
+      "W",
       "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-27T16:00:00Z",
-   "from": "2026-12-27T16:00:00Z",
-   "until": "2026-12-28T16:00:00Z",
-   "provider": "SLF",
-   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-   "kind": "forecast",
-   "region": "CH-4115"
-  },
-  "Saas-Fee": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "wind_slab",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-27T16:00:00Z",
-   "from": "2026-12-27T16:00:00Z",
-   "until": "2026-12-28T16:00:00Z",
-   "provider": "SLF",
-   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-   "kind": "forecast",
-   "region": "CH-4223"
-  },
-  "Davos Klosters": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-27T16:00:00Z",
-   "from": "2026-12-27T16:00:00Z",
-   "until": "2026-12-28T16:00:00Z",
-   "provider": "SLF",
-   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-   "kind": "forecast",
-   "region": "CH-5123"
-  },
-  "St. Moritz (Corviglia)": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 3,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2400,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "SW",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2400,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "SW",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-27T16:00:00Z",
-   "from": "2026-12-27T16:00:00Z",
-   "until": "2026-12-28T16:00:00Z",
-   "provider": "SLF",
-   "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-   "kind": "forecast",
-   "region": "CH-7114"
-  },
-  "Saalbach Hinterglemm": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "W",
       "NW",
-      "E",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "gliding_snow",
-     "above": null,
-     "below": 2000,
-     "aspects": [
-      "W",
-      "SW",
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "S",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-27T16:00:00+00:00",
-   "from": "2026-12-27T16:00:00+00:00",
-   "until": "2026-12-28T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-14"
-  },
-  "Sölden": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": 2200,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": 2200,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "W",
-      "E",
-      "NW",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "gliding_snow",
-     "above": null,
-     "below": 2400,
-     "aspects": [
-      "W",
-      "E",
-      "S",
-      "SW",
       "SE"
      ]
-    }
-   ],
-   "published": "2026-12-27T16:00:00+00:00",
-   "from": "2026-12-27T16:00:00+00:00",
-   "until": "2026-12-28T16:00:00+00:00",
-   "provider": "LWD Tirol",
-   "link": "https://avalanche.report/bulletin/latest",
-   "kind": "forecast",
-   "region": "AT-07-20"
-  },
-  "Obergurgl-Hochgurgl": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": 2200,
-     "period": "all_day"
     },
-    {
-     "level": 3,
-     "above": 2200,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
     {
      "type": "persistent_weak_layers",
-     "above": 2200,
+     "above": null,
      "below": null,
      "aspects": [
-      "W",
-      "E",
-      "NW",
+      "N",
       "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "gliding_snow",
-     "above": null,
-     "below": 2400,
-     "aspects": [
-      "W",
-      "E",
-      "S",
-      "SW",
-      "SE"
+      "NW"
      ]
     }
    ],
    "published": "2026-12-27T16:00:00+00:00",
    "from": "2026-12-27T16:00:00+00:00",
    "until": "2026-12-28T16:00:00+00:00",
-   "provider": "LWD Tirol",
-   "link": "https://avalanche.report/bulletin/latest",
+   "provider": "ARSO METEO",
+   "link": "https://meteo.arso.gov.si/met/en/weather/bulletin/mountain/avalanche/bulletin/",
    "kind": "forecast",
-   "region": "AT-07-21"
+   "region": "SI-3"
   },
   "Livigno": {
    "level": 3,
@@ -2824,269 +3087,6 @@
    "link": "https://avalanche.report",
    "kind": "forecast",
    "region": "IT-32-TN-04"
-  },
-  "Whistler Blackcomb": {
-   "level": 3,
-   "ratings": [],
-   "bands": [
-    {
-     "name": "Alpine",
-     "level": 3
-    },
-    {
-     "name": "Treeline",
-     "level": 3
-    },
-    {
-     "name": "Below Treeline",
-     "level": 2
-    }
-   ],
-   "problems": [
-    {
-     "type": "stormslab"
-    }
-   ],
-   "published": "2026-12-27T23:00:00Z",
-   "from": "2026-12-27T23:00:00Z",
-   "until": "2026-12-28T23:00:00Z",
-   "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/7276bd02-a8f4-46e7-8689-5de94c75a143_b265b1642c6184aabe3ce5cab103bb7abeee9cfc0833e82898ecb7eca50b2ef7",
-   "kind": "forecast",
-   "region": null
-  },
-  "Niseko": {
-   "level": 3,
-   "ratings": [],
-   "bands": [
-    {
-     "name": "Alpine",
-     "level": 3
-    },
-    {
-     "name": "Treeline",
-     "level": 3
-    },
-    {
-     "name": "Below treeline",
-     "level": 2
-    }
-   ],
-   "problems": [],
-   "published": "2026-12-28T05:00:00+09:00",
-   "from": "2026-12-28T05:00:00+09:00",
-   "until": "2026-12-29T05:00:00+09:00",
-   "provider": "Japan Avalanche Network",
-   "link": "https://data.nadare.jp/avalanche_informations/11762",
-   "kind": "current",
-   "region": null
-  },
-  "Hakuba (Happo-one)": {
-   "level": 3,
-   "ratings": [],
-   "bands": [
-    {
-     "name": "Alpine",
-     "level": 3
-    },
-    {
-     "name": "Treeline",
-     "level": 2
-    },
-    {
-     "name": "Below treeline",
-     "level": 0
-    }
-   ],
-   "problems": [],
-   "published": "2026-12-28T06:00:00+09:00",
-   "from": "2026-12-28T06:00:00+09:00",
-   "until": "2026-12-29T06:00:00+09:00",
-   "provider": "Japan Avalanche Network",
-   "link": "https://data.nadare.jp/avalanche_informations/11761",
-   "kind": "current",
-   "region": null
-  },
-  "Baqueira Beret": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 3,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "SW",
-      "E",
-      "W",
-      "NW",
-      "N",
-      "SE",
-      "NE",
-      "S"
-     ]
-    },
-    {
-     "type": "new_snow",
-     "above": 1500,
-     "below": null,
-     "aspects": [
-      "SW",
-      "E",
-      "W",
-      "NW",
-      "N",
-      "SE",
-      "NE",
-      "S"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "E",
-      "W",
-      "NW",
-      "N",
-      "NE"
-     ]
-    }
-   ],
-   "published": "2026-12-22T16:00:00+00:00",
-   "from": "2026-12-22T16:00:00+00:00",
-   "until": "2026-12-23T16:00:00+00:00",
-   "provider": "Centre de Lauegi d'Aran",
-   "link": "https://lauegi.report/en",
-   "kind": "forecast",
-   "region": "ES-CT-L-01"
-  },
-  "Krvavec": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": 2000,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": 2000,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "E",
-      "SW",
-      "N",
-      "NE",
-      "W",
-      "S",
-      "NW",
-      "SE"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-27T16:00:00+00:00",
-   "from": "2026-12-27T16:00:00+00:00",
-   "until": "2026-12-28T16:00:00+00:00",
-   "provider": "ARSO METEO",
-   "link": "https://meteo.arso.gov.si/met/en/weather/bulletin/mountain/avalanche/bulletin/",
-   "kind": "forecast",
-   "region": "SI-3"
-  },
-  "Lech Zürs": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": 2000,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": 2000,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "NW",
-      "E",
-      "W"
-     ]
-    },
-    {
-     "type": "wind_slab",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "N",
-      "SW",
-      "SE",
-      "NE",
-      "NW",
-      "E",
-      "S",
-      "W"
-     ]
-    },
-    {
-     "type": "gliding_snow",
-     "above": null,
-     "below": 2400,
-     "aspects": [
-      "N",
-      "SW",
-      "SE",
-      "NE",
-      "NW",
-      "E",
-      "S",
-      "W"
-     ]
-    }
-   ],
-   "published": "2026-12-27T16:00:00+00:00",
-   "from": "2026-12-27T16:00:00+00:00",
-   "until": "2026-12-28T16:00:00+00:00",
-   "provider": "LWD Vorarlberg",
-   "link": "https://warnung.vorarlberg.at/vtgdb/dist/index.html#//lwd_lagebericht_en.html",
-   "kind": "forecast",
-   "region": "AT-08-03-01"
   }
  }
 }
