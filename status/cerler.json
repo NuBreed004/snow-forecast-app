@@ -2,7 +2,7 @@
  "resort": "Cerler",
  "operator": "Aramón",
  "source": "https://www.aramon.com/cerler/partes/parteNieve",
- "updated": "2026-12-28T09:43:00+01:00",
+ "updated": "2026-12-28T10:46:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -26,7 +26,7 @@
   {
    "name": "Rincón del Cielo",
    "sector": "Sector Cerler",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
@@ -203,13 +203,13 @@
   {
    "name": "La Liebre",
    "sector": "Sector Cerler",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Labert",
    "sector": "Sector Cerler",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -573,5 +573,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-28T08:47:18+00:00"
+ "checked": "2026-12-28T09:47:20+00:00"
 }

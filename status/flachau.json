@@ -465,25 +465,37 @@
  "tz": "Europe/Vienna",
  "runs": [
   {
+   "name": "1a Übungspiste Piggyjet",
+   "sector": "Flachau",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "1b Übungspiste Hofleitenjet",
+   "sector": "Flachau",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
    "name": "2 Abfahrt Skiweg (Starjet 2 Bergstation bis Spacejet 2 Talstation)",
    "sector": "Flachau",
    "status": "OPEN",
    "level": "blue"
   },
   {
-   "name": "Bingojet Übungspiste",
+   "name": "5c Übungspiste Dinojet",
    "sector": "Flachau",
    "status": "OPEN",
    "level": "blue"
   },
   {
-   "name": "Dinojet Übungspiste",
+   "name": "5d Übungspiste Speedyjet",
    "sector": "Flachau",
    "status": "OPEN",
    "level": "blue"
   },
   {
-   "name": "Hofleiten Übungspiste",
+   "name": "5f Minijet",
    "sector": "Flachau",
    "status": "OPEN",
    "level": "blue"
@@ -543,7 +555,7 @@
    "level": "blue"
   },
   {
-   "name": "Piggyjet Übungspiste",
+   "name": "5b Übungspiste Bingojet",
    "sector": "Flachau",
    "status": "CLOSED",
    "level": "blue"
@@ -553,18 +565,6 @@
    "sector": "Flachau",
    "status": "CLOSED",
    "level": "blue"
-  },
-  {
-   "name": "Speedyjet Übungspiste",
-   "sector": "Flachau",
-   "status": "CLOSED",
-   "level": "blue"
-  },
-  {
-   "name": "5a Zeitmessstrecke",
-   "sector": "Flachau",
-   "status": "CLOSED",
-   "level": "red"
   },
   {
    "name": "7 Abfahrt Spacejet 3 (rechts)",
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-28T08:47:18+00:00"
+ "checked": "2026-12-28T09:47:20+00:00"
 }
