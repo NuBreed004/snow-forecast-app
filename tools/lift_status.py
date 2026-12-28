@@ -1301,7 +1301,7 @@ PROVIDERS.update({"dipuleon": p_dipuleon, "altocampoo": p_altocampoo, "valdesqui
 # Each file has its own namespace, so helpers with the same name in two files do not replace each other; a source id
 # or provider name used twice stops the job.
 for _f in sorted((ROOT / "tools" / "liftsrc").glob("*.py")):
-    _ns = {k: v for k, v in globals().items() if not k.startswith("_")}
+    _ns = {k: v for k, v in globals().items() if k not in ("_f", "_ns", "_have", "_mine", "_what", "_twice")}
     _ns["SOURCES"], _ns["PROVIDERS"] = dict(SOURCES), dict(PROVIDERS)  # a file may look up what is already there
     exec(compile(_f.read_text(encoding="utf-8"), str(_f), "exec"), _ns)
     for _have, _mine, _what in ((SOURCES, _ns["SOURCES"], "source"), (PROVIDERS, _ns["PROVIDERS"], "provider")):
