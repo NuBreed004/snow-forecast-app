@@ -155,7 +155,7 @@ Still images are shown only where the resort's official page has no player; the 
 
 **Sources outside the official pages.** For the last resorts the cameras were found elsewhere but play from their owners: Gudauri (YouTube lives of Vitamin Cafe, Hotel Carpe Diem's ipcamlive, found via gudauri.com), San Isidro (YouTube live of the local portal San Isidro • NET), and the Georgian state resorts (MTA's own webcam page, `mta.ski/en/webcams`, shown whole, since its snapshot images may not be shown elsewhere).
 
-Four resorts have no camera that can be shown here. The Webcams button still opens the in-app view, which says why:
+Four resorts have no camera that can be shown here. The Webcams button still opens the in-app view, which says why and has a button to the resort's webcam page or, where none is known, a web search (opens in a new tab):
 - Leitariegos: the official sites refuse automated requests.
 - Rosa Khutor: its cameras play only inside its own site.
 - Bourg d'Oueil: no webcam exists.
