@@ -268,8 +268,8 @@ def p_pgri(src):
     return lifts, runs or NONE, updated, None
 
 
-SOURCES["wisp"] = {"resort": "Wisp Resort", "provider": "pgri", "operator": "Wisp Resort", "url": "https://www.wispresort.com/mountain-report-cams/", "tz": "America/New_York"}
-PROVIDERS["pgri"] = p_pgri
+SOURCES["wisp"] = {"resort": "Wisp Resort", "provider": "pgri_wisp", "operator": "Wisp Resort", "url": "https://www.wispresort.com/mountain-report-cams/", "tz": "America/New_York"}
+PROVIDERS["pgri_wisp"] = p_pgri
 
 
 # ---------- Cannon Mountain (NH state park): the report page's __NEXT_DATA__ carries lifts and trails ----------

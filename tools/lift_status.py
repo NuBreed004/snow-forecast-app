@@ -1298,8 +1298,17 @@ PROVIDERS.update({"dipuleon": p_dipuleon, "altocampoo": p_altocampoo, "valdesqui
 
 # More sources, one file per region in tools/liftsrc/. Each file runs in this module's namespace, so it can use
 # fetch(), clean(), kind_of() and the providers above, and adds its own entries to SOURCES and PROVIDERS.
+# Each file has its own namespace, so helpers with the same name in two files do not replace each other; a source id
+# or provider name used twice stops the job.
 for _f in sorted((ROOT / "tools" / "liftsrc").glob("*.py")):
-    exec(compile(_f.read_text(encoding="utf-8"), str(_f), "exec"), globals())
+    _ns = {k: v for k, v in globals().items() if not k.startswith("_")}
+    _ns["SOURCES"], _ns["PROVIDERS"] = {}, {}
+    exec(compile(_f.read_text(encoding="utf-8"), str(_f), "exec"), _ns)
+    for _have, _new, _what in ((SOURCES, _ns["SOURCES"], "source"), (PROVIDERS, _ns["PROVIDERS"], "provider")):
+        _twice = set(_have) & set(_new)
+        if _twice:
+            raise SystemExit(f"{_f.name}: {_what} defined twice: {', '.join(sorted(_twice))}")
+        _have.update(_new)
 
 
 def in_hours(src, now):

@@ -638,3 +638,7 @@ SOURCES.update({
 # Off for now: out of season with undated figures (Antillanca, Las Leñas); the source answers with a bot check or an empty page from time to time (Kimberley, Mount Washington), 28 Dec 2026
 for _k in ('antillanca', 'las-lenas', 'kimberley', 'mount-washington'):
     SOURCES.pop(_k, None)
+
+# Off for now: the feed answers with a bot check from time to time (Nakiska), 28 Dec 2026
+for _k in ('nakiska',):
+    SOURCES.pop(_k, None)
