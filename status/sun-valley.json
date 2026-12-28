@@ -9,7 +9,7 @@
    "name": "Broadway",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Lookout",
@@ -63,7 +63,7 @@
    "name": "Seattle Ridge",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Challenger",
@@ -81,82 +81,82 @@
  "tz": "America/Denver",
  "runs": [
   {
-   "name": "Bowl Lane",
-   "sector": "Bowls",
-   "level": "green",
-   "status": "OPEN"
-  },
-  {
-   "name": "Broadway Face",
-   "sector": "Bowls",
-   "level": "green",
-   "status": "OPEN"
-  },
-  {
-   "name": "Easter Bowl",
-   "sector": "Bowls",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "Gun Tower Lane",
-   "sector": "Bowls",
-   "level": "green",
-   "status": "OPEN"
-  },
-  {
-   "name": "Kaitlyn's Bowl",
-   "sector": "Bowls",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "Lefty Bowl",
-   "sector": "Bowls",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "Little Easter Bowl",
-   "sector": "Bowls",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "Lookout Bowl",
-   "sector": "Bowls",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "Lookout Lane",
    "sector": "Bowls",
    "level": "green",
    "status": "OPEN"
   },
   {
+   "name": "Bowl Lane",
+   "sector": "Bowls",
+   "level": "green",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Broadway Face",
+   "sector": "Bowls",
+   "level": "green",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Easter Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Gun Tower Lane",
+   "sector": "Bowls",
+   "level": "green",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Kaitlyn's Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Lefty Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Little Easter Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Lookout Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
    "name": "Mayday Bowl",
    "sector": "Bowls",
    "level": "black",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Mid Christmas Bowl",
    "sector": "Bowls",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Mid Inhibition",
    "sector": "Bowls",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sigi's Bowl",
    "sector": "Bowls",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Cold Springs Cut Off",
@@ -468,61 +468,61 @@
    "name": "Broadway",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Byron's Park",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Christin's Silver",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Fire Trail",
    "sector": "Seattle Ridge",
    "level": "black",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Gretchen's Gold",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Hour Glass",
    "sector": "Seattle Ridge",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Leigh Lane",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Lower Broadway",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Muffy's Medals",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "29 Turns",
    "sector": "Sunrise",
    "level": "black",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Numbers",
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T21:07:22+00:00"
+ "checked": "2026-12-28T21:47:20+00:00"
 }
