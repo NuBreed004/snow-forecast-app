@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-28T09:05:00+01:00",
+ "updated": "2026-12-28T09:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -180,6 +180,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Pancheron",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Plan Maison",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -205,12 +211,6 @@
   },
   {
    "name": "Bontadini",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Pancheron",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "UNKNOWN"
@@ -519,13 +519,31 @@
    "status": "OPEN"
   },
   {
+   "name": "27 Snowpark",
+   "sector": "Breuil-Cervinia",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "5a Plan Maison - Plan Torrette",
    "sector": "Breuil-Cervinia",
    "level": "blue",
    "status": "OPEN"
   },
   {
+   "name": "8bis Baby la Vieille 2",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "11 Gran Roc - Pre de Veau",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "29bis Alpe Giomein 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "OPEN"
@@ -567,21 +585,39 @@
    "status": "OPEN"
   },
   {
+   "name": "8 Baby la Vieille 1",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "14 Baby Cretaz",
    "sector": "Breuil-Cervinia",
    "level": "blue",
    "status": "OPEN"
   },
   {
+   "name": "24 Pancheron",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "26 Rocce Nere 1",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "29 Rocce Bianche",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "6a Testa-Bontadini",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "27 Snowpark",
-   "sector": "Breuil-Cervinia",
-   "level": "black",
    "status": "UNKNOWN"
   },
   {
@@ -609,21 +645,9 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "8bis Baby la Vieille 2",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "10 Alpe Giomein 2",
    "sector": "Breuil-Cervinia",
    "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "29bis Alpe Giomein 1",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
    "status": "UNKNOWN"
   },
   {
@@ -663,12 +687,6 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "8 Baby la Vieille 1",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "13 Ventina - Cieloalto",
    "sector": "Breuil-Cervinia",
    "level": "red",
@@ -684,24 +702,6 @@
    "name": "21 Cieloalto 1",
    "sector": "Breuil-Cervinia",
    "level": "black",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "24 Pancheron",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "26 Rocce Nere 1",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "29 Rocce Bianche",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
    "status": "UNKNOWN"
   },
   {
@@ -837,5 +837,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-28T08:07:19+00:00"
+ "checked": "2026-12-28T08:27:23+00:00"
 }

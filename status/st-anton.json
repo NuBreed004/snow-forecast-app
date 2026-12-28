@@ -60,12 +60,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Kapallbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Kindlisfeldlift",
    "sector": null,
    "kind": "Drag lift",
@@ -162,12 +156,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Schöngrabenlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "St. Christophbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -214,6 +202,18 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
+  },
+  {
+   "name": "Kapallbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Schöngrabenlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
   },
   {
    "name": "Vallugabahn I",
@@ -360,24 +360,6 @@
    "name": "40 Mattun",
    "sector": null,
    "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "42 Kandahar - Kapall",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "43 Fasch",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "44 Gstans",
-   "sector": null,
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -597,6 +579,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Piste Fun Slope",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "Piste Kindlisfeldlift",
    "sector": null,
    "level": "blue",
@@ -675,6 +663,24 @@
    "status": "CLOSED"
   },
   {
+   "name": "42 Kandahar - Kapall",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "43 Fasch",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "44 Gstans",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "91 Knoppenkar",
    "sector": null,
    "level": "route",
@@ -711,17 +717,11 @@
    "status": "CLOSED"
   },
   {
-   "name": "Piste Fun Slope",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "108 Direktzufahrt Albona",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T08:07:19+00:00"
+ "checked": "2026-12-28T08:27:23+00:00"
 }

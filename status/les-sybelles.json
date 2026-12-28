@@ -647,7 +647,7 @@
   {
    "name": "Boardercross la Toussuire",
    "sector": "L'Ouillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1151,19 +1151,19 @@
   {
    "name": "Bouyans",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Combe du Coin",
    "sector": "Saint Colomban des Villards",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Grand Creux",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1175,7 +1175,7 @@
   {
    "name": "Liaison Bellard",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1187,13 +1187,13 @@
   {
    "name": "Liaison Techette",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Ormet Inferieur B",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1205,19 +1205,19 @@
   {
    "name": "Plan Fin",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Techette",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Col de Bellard",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1229,7 +1229,7 @@
   {
    "name": "La Culaz",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1245,5 +1245,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-28T08:07:19+00:00"
+ "checked": "2026-12-28T08:27:23+00:00"
 }
