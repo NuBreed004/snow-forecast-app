@@ -23,7 +23,7 @@
   {
    "name": "TK du Roc",
    "sector": "Joue du Loup",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -41,7 +41,7 @@
   {
    "name": "TK Serre-Lacroix",
    "sector": "Joue du Loup",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -59,19 +59,19 @@
   {
    "name": "TSD Sommarel",
    "sector": "Sommarel",
-   "status": "IN_PREVISION",
+   "status": "DELAYED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSF Génépy",
    "sector": "Sommarel",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "TK Clos des Martins",
    "sector": "Sommarel",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -113,7 +113,7 @@
   {
    "name": "TK Cros",
    "sector": "Superdevoluy",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -140,7 +140,7 @@
   {
    "name": "D-Izzy Land",
    "sector": "Joue du Loup",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -206,13 +206,13 @@
   {
    "name": "Envers",
    "sector": "Joue du Loup",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Fontaine",
    "sector": "Joue du Loup",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -290,7 +290,7 @@
   {
    "name": "Loy",
    "sector": "Sommarel",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -302,7 +302,7 @@
   {
    "name": "Sarrazins",
    "sector": "Sommarel",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -462,5 +462,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-28T08:27:23+00:00"
+ "checked": "2026-12-28T08:47:18+00:00"
 }

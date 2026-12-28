@@ -98,7 +98,7 @@
   {
    "name": "10 EUB Panorama Link",
    "sector": "Wagrain",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -186,6 +186,18 @@
    "kind": "Lift"
   },
   {
+   "name": "21 Grafenbergbahn 1",
+   "sector": "Wagrain",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "22 Grafenbergbahn 2",
+   "sector": "Wagrain",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
    "name": "23a Schlepplift Grafenberg",
    "sector": "Wagrain",
    "status": "OPEN",
@@ -211,18 +223,6 @@
   },
   {
    "name": "Tubingbahn",
-   "sector": "Wagrain",
-   "status": "CLOSED",
-   "kind": "Lift"
-  },
-  {
-   "name": "21 Grafenbergbahn 1",
-   "sector": "Wagrain",
-   "status": "CLOSED",
-   "kind": "Lift"
-  },
-  {
-   "name": "22 Grafenbergbahn 2",
    "sector": "Wagrain",
    "status": "CLOSED",
    "kind": "Lift"
@@ -294,12 +294,6 @@
    "kind": "Lift"
   },
   {
-   "name": "10 EUB Panorama Link",
-   "sector": "Flachauwinkl-Kleinarl",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
    "name": "6 SB Absolut Shuttle",
    "sector": "Flachauwinkl-Kleinarl",
    "status": "OPEN",
@@ -364,6 +358,12 @@
    "sector": "Flachauwinkl-Kleinarl",
    "status": "OPEN",
    "kind": "Magic carpet"
+  },
+  {
+   "name": "10 EUB Panorama Link",
+   "sector": "Flachauwinkl-Kleinarl",
+   "status": "CLOSED",
+   "kind": "Lift"
   },
   {
    "name": "Schwarzwandbahn",
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-28T08:27:23+00:00"
+ "checked": "2026-12-28T08:47:18+00:00"
 }
