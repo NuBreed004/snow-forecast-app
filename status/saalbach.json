@@ -2,7 +2,7 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-28T07:33:00+01:00",
+ "updated": "2026-12-28T07:53:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -162,12 +162,6 @@
    "status": "OPEN"
   },
   {
-   "name": "E5 TirolS I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "A6 Schattberg Sprinter",
    "sector": null,
    "kind": "Gondola",
@@ -184,6 +178,12 @@
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
+  },
+  {
+   "name": "E5 TirolS I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
   },
   {
    "name": "D2 Hasenauer 8er",
@@ -477,15 +477,9 @@
    "status": "OPEN"
   },
   {
-   "name": "Run 108",
+   "name": "Run 107b",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "Run 108a",
-   "sector": null,
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -502,6 +496,12 @@
   },
   {
    "name": "Run 110",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run 110a",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -1131,13 +1131,13 @@
    "status": "CLOSED"
   },
   {
-   "name": "Run 107b",
+   "name": "Run 108",
    "sector": null,
    "level": "blue",
    "status": "CLOSED"
   },
   {
-   "name": "Run 110a",
+   "name": "Run 108a",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T06:27:38+00:00"
+ "checked": "2026-12-28T06:47:30+00:00"
 }
