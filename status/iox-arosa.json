@@ -21,7 +21,7 @@
    "name": "第２リフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "第３リフト",
@@ -45,7 +45,7 @@
    "name": "スノーエスカレーター",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   }
  ],
  "tz": "Asia/Tokyo",
@@ -66,7 +66,7 @@
    "name": "ユウギリコース（中級）",
    "sector": null,
    "level": "red",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "シラハギコース（中級）",
@@ -96,7 +96,7 @@
    "name": "イオッティランド （ｽﾉｰｴｽｶﾚｰﾀｰ） 9:00～16:00",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "子どもゲレンデ",
@@ -105,5 +105,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-28T19:47:38+00:00"
+ "checked": "2026-12-28T22:50:14+00:00"
 }
