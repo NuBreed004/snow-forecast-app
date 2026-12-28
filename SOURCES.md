@@ -128,18 +128,30 @@ Cameras play in their operators' own embeddable players, taken from each resort'
 
 | Player | Cameras |
 |---|---|
-| Skaping (`www.skaping.com`) | 86 |
-| Webcam-HD (`app.webcam-hd.com`) | 46 |
-| Roundshot (`*.roundshot.com`) | 17 |
-| Vision Environnement | 11 |
-| Viewsurf (`pv.viewsurf.com`) | 5 |
-| WhatsUpCams | 5 |
-| YouTube live | 3 |
-| feratel webtv | 16 |
-| foto-webcam.eu | 2 |
+| Skaping (`www.skaping.com`) | 120 |
+| Webcam-HD (`app.webcam-hd.com`) | 70 |
+| feratel webtv (`webtv.feratel.com`) | 66 |
+| Roundshot (`*.roundshot.com`) | 50 |
+| Viewsurf (`pv.viewsurf.com`, `broadcast.viewsurf.com`) | 26 |
+| Panomax (`*.panomax.com`) | 22 |
+| Vision Environnement | 21 |
+| ipcamlive (Astún, others) | 13 |
+| YouTube live | 10 |
 | rtsp.me (Valgrande-Pajares, Manzaneda) | 9 |
+| Brownrice (Whistler, from whistler.com) | 8 |
+| neos360 (Superbagnères time-lapse clips, Guzet) | 7 |
+| WhatsUpCams | 5 |
+| foto-webcam.eu | 5 |
+| CamStreamer (Alto Campoo, Isola 2000) | 4 |
+| Tikee, 3Cat, Funivie Campiglio | 3 |
+| Still images the resort refreshes (Masella, Valdezcaray, Valdesquí, La Covatilla, Fuentes de Invierno, La Pinilla) | 22 |
 
-Resorts without embedded cameras open a webcam page on skiresort.com (OnTheSnow for Bakuriani) or a web search. These are links only.
+Still images are shown only where the resort's official page has no player; the app reloads them every 5 minutes. A player or image is used only if it allows being shown on another site (no `X-Frame-Options`, no `frame-ancestors`, no `Cross-Origin-Resource-Policy: same-site`).
+
+Ten resorts have no camera that can be shown here, and open a webcam page on skiresort.com or a web search (links only):
+- Gudauri, Bakuriani, Goderdzi, Hatsvali, Tetnuldi: mta.ski's snapshots forbid display on other sites (`Cross-Origin-Resource-Policy: same-site`).
+- San Isidro, Leitariegos, Rosa Khutor: the official sites refuse automated requests, so their cameras could not be checked.
+- Bourg d'Oueil: no official webcam. Sheregesh: no official site with webcams.
 
 ## 6. Official piste maps (links only)
 
