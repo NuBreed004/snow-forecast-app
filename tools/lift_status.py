@@ -1302,13 +1302,13 @@ PROVIDERS.update({"dipuleon": p_dipuleon, "altocampoo": p_altocampoo, "valdesqui
 # or provider name used twice stops the job.
 for _f in sorted((ROOT / "tools" / "liftsrc").glob("*.py")):
     _ns = {k: v for k, v in globals().items() if not k.startswith("_")}
-    _ns["SOURCES"], _ns["PROVIDERS"] = {}, {}
+    _ns["SOURCES"], _ns["PROVIDERS"] = dict(SOURCES), dict(PROVIDERS)  # a file may look up what is already there
     exec(compile(_f.read_text(encoding="utf-8"), str(_f), "exec"), _ns)
-    for _have, _new, _what in ((SOURCES, _ns["SOURCES"], "source"), (PROVIDERS, _ns["PROVIDERS"], "provider")):
-        _twice = set(_have) & set(_new)
+    for _have, _mine, _what in ((SOURCES, _ns["SOURCES"], "source"), (PROVIDERS, _ns["PROVIDERS"], "provider")):
+        _twice = sorted(k for k in _have if k in _mine and _mine[k] is not _have[k])
         if _twice:
-            raise SystemExit(f"{_f.name}: {_what} defined twice: {', '.join(sorted(_twice))}")
-        _have.update(_new)
+            raise SystemExit(f"{_f.name}: {_what} defined twice: {', '.join(_twice)}")
+        _have.update({k: v for k, v in _mine.items() if k not in _have})
 
 
 def in_hours(src, now):
