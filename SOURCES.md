@@ -126,32 +126,40 @@ The avalanche.report files are fetched for today and tomorrow, and the bulletin 
 
 Cameras play in their operators' own embeddable players, taken from each resort's official webcam page; nothing is copied or re-hosted. The full list, one link per camera, is `CAMS` in `index.html`.
 
-| Player | Cameras |
-|---|---|
-| Skaping (`www.skaping.com`) | 120 |
-| Webcam-HD (`app.webcam-hd.com`) | 70 |
-| feratel webtv (`webtv.feratel.com`) | 66 |
-| Roundshot (`*.roundshot.com`) | 50 |
-| Viewsurf (`pv.viewsurf.com`, `broadcast.viewsurf.com`) | 26 |
-| Panomax (`*.panomax.com`) | 22 |
-| Vision Environnement | 21 |
-| ipcamlive (Astún, others) | 13 |
-| YouTube live | 10 |
-| rtsp.me (Valgrande-Pajares, Manzaneda) | 9 |
-| Brownrice (Whistler, from whistler.com) | 8 |
-| neos360 (Superbagnères time-lapse clips, Guzet) | 7 |
-| WhatsUpCams | 5 |
-| foto-webcam.eu | 5 |
-| CamStreamer (Alto Campoo, Isola 2000) | 4 |
-| Tikee, 3Cat, Funivie Campiglio | 3 |
-| Still images the resort refreshes (Masella, Valdezcaray, Valdesquí, La Covatilla, Fuentes de Invierno, La Pinilla) | 22 |
+113 of 117 resorts have cameras in the app (470 cameras).
+
+| Player | Cameras | With a tile picture |
+|---|---|---|
+| Skaping (`www.skaping.com`) | 120 | 113 |
+| Webcam-HD (`app.webcam-hd.com`) | 70 | 61 |
+| feratel webtv (`webtv.feratel.com`) | 66 | 35 |
+| Roundshot (`*.roundshot.com`) | 50 | 50 |
+| Viewsurf (`pv.viewsurf.com`, `broadcast.viewsurf.com`) | 26 | 0 |
+| Panomax (`*.panomax.com`) | 22 | 22 |
+| Vision Environnement | 21 | 15 |
+| ipcamlive | 14 | 0 |
+| YouTube live | 13 | 13 |
+| rtsp.me (Valgrande-Pajares, Manzaneda) | 9 | 7 |
+| Brownrice (Whistler, from whistler.com) | 8 | 8 |
+| neos360 (Superbagnères time-lapse clips, Guzet) | 7 | 1 |
+| WhatsUpCams | 5 | 4 |
+| foto-webcam.eu | 5 | 5 |
+| MTA webcam page (`mta.ski`, Georgian state resorts) | 5 | 0 |
+| CamStreamer (Alto Campoo, Isola 2000) | 4 | 0 |
+| Tikee, 3Cat, Funivie Campiglio | 3 | 1 |
+| Still images the resort refreshes (Masella, Valdezcaray, Valdesquí, La Covatilla, Fuentes de Invierno, La Pinilla) | 22 | 22 |
 
 Still images are shown only where the resort's official page has no player; the app reloads them every 5 minutes. A player or image is used only if it allows being shown on another site (no `X-Frame-Options`, no `frame-ancestors`, no `Cross-Origin-Resource-Policy: same-site`).
 
-Ten resorts have no camera that can be shown here, and open a webcam page on skiresort.com or a web search (links only):
-- Gudauri, Bakuriani, Goderdzi, Hatsvali, Tetnuldi: mta.ski's snapshots forbid display on other sites (`Cross-Origin-Resource-Policy: same-site`).
-- San Isidro, Leitariegos, Rosa Khutor: the official sites refuse automated requests, so their cameras could not be checked.
-- Bourg d'Oueil: no official webcam. Sheregesh: no official site with webcams.
+**Tile pictures.** A camera's tile shows the latest frame that its operator publishes, loaded fresh every 5 minutes: Skaping `api.skaping.com/media/getLatest`, Roundshot `<sub>.roundshot.com/cams/<id>/thumbnail`, Panomax `live-image.panomax.com/cams/<id>/recent_reduced.jpg`, Webcam-HD `app.webcam-hd.com/api/webcam-image/…/small_…`, Vision Environnement `/live/modules/timelapse/capture…`, foto-webcam.eu `current/400.jpg`, WhatsUpCams snapshots, Brownrice snapshots, YouTube `hqdefault_live.jpg` (from oEmbed), feratel thumbnails as the resort's page links them. Each URL was found in what the player or the resort's page serves. Tiles without such a picture (Viewsurf, ipcamlive, video-only Skaping cameras, most feratel ones) keep the drawn mountains; a picture that fails falls back to them too.
+
+**Sources outside the official pages.** For the last resorts the cameras were found elsewhere but play from their owners: Gudauri (YouTube lives of Vitamin Cafe, Hotel Carpe Diem's ipcamlive, found via gudauri.com), San Isidro (YouTube live of the local portal San Isidro • NET), and the Georgian state resorts (MTA's own webcam page, `mta.ski/en/webcams`, shown whole, since its snapshot images may not be shown elsewhere).
+
+Four resorts have no camera that can be shown here. The Webcams button still opens the in-app view, which says why:
+- Leitariegos: the official sites refuse automated requests.
+- Rosa Khutor: its cameras play only inside its own site.
+- Bourg d'Oueil: no webcam exists.
+- Sheregesh: no official webcam page; the hotel cameras found are offline.
 
 ## 6. Official piste maps (links only)
 
