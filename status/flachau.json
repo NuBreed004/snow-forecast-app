@@ -132,12 +132,6 @@
    "kind": "Gondola"
   },
   {
-   "name": "Rote 8er Gondel 2",
-   "sector": "Wagrain",
-   "status": "OPEN",
-   "kind": "Gondola"
-  },
-  {
    "name": "Sonntagskogelbahn 2",
    "sector": "Wagrain",
    "status": "OPEN",
@@ -151,12 +145,6 @@
   },
   {
    "name": "Sonntagskogelbahn 1",
-   "sector": "Wagrain",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
-   "name": "14 Topliner - Mulde",
    "sector": "Wagrain",
    "status": "OPEN",
    "kind": "Lift"
@@ -219,6 +207,18 @@
    "name": "23b Übungslift Grafenberg",
    "sector": "Wagrain",
    "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Rote 8er Gondel 2",
+   "sector": "Wagrain",
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
+   "name": "14 Topliner - Mulde",
+   "sector": "Wagrain",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-27T07:27:32+00:00"
+ "checked": "2026-12-28T07:47:18+00:00"
 }

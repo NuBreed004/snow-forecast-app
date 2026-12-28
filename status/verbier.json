@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2026-12-28T08:26:00+01:00",
+ "updated": "2026-12-28T08:32:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -444,7 +444,7 @@
    "name": "Col des Mines",
    "sector": "Verbier",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Combe",
@@ -570,7 +570,7 @@
    "name": "Vallon d'Arbi",
    "sector": "Verbier",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Combe du Nord",
@@ -714,7 +714,7 @@
    "name": "Bambino",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Cabane",
@@ -726,7 +726,7 @@
    "name": "Cheminée",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Combatseline",
@@ -792,7 +792,7 @@
    "name": "Inalpe",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Jean-Pierre-rouge",
@@ -852,7 +852,7 @@
    "name": "Les Chottes",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Crêtes",
@@ -864,7 +864,7 @@
    "name": "Les Drus",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Masses",
@@ -876,7 +876,7 @@
    "name": "Les Mayens",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Matze",
@@ -912,7 +912,7 @@
    "name": "Novelly",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Patiefray",
@@ -936,7 +936,7 @@
    "name": "Piste de l'Ours",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Plan du Fou - Les Fontaines",
@@ -1038,7 +1038,7 @@
    "name": "Tsa",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Variante Pracondu",
@@ -1047,5 +1047,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-28T07:27:20+00:00"
+ "checked": "2026-12-28T07:47:18+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Formigal",
  "operator": "Aramón",
  "source": "https://www.aramon.com/formigal-panticosa/partes/parteNieve",
- "updated": "2026-12-28T07:45:00+01:00",
+ "updated": "2026-12-28T08:43:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -86,7 +86,7 @@
   {
    "name": "Peña Blanca",
    "sector": "Izas - Sarrios",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Rope tow"
   },
   {
@@ -167,7 +167,7 @@
   {
    "name": "Peñablanca",
    "sector": "Sextas-Tres Hombres",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -509,7 +509,7 @@
   {
    "name": "El Garmet",
    "sector": "Anayet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -747,5 +747,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-28T06:47:30+00:00"
+ "checked": "2026-12-28T07:47:18+00:00"
 }
