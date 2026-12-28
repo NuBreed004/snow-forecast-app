@@ -108,12 +108,6 @@
    "kind": "Lift"
   },
   {
-   "name": "15 Kogelalmbahn",
-   "sector": "Wagrain",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
    "name": "Rote 8er Gondel 1",
    "sector": "Wagrain",
    "status": "OPEN",
@@ -195,6 +189,12 @@
    "name": "23b Übungslift Grafenberg",
    "sector": "Wagrain",
    "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "15 Kogelalmbahn",
+   "sector": "Wagrain",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -1341,5 +1341,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-28T13:07:20+00:00"
+ "checked": "2026-12-28T13:27:17+00:00"
 }
