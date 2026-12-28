@@ -2,7 +2,7 @@
  "resort": "Bakuriani",
  "operator": "Mountain Trails Agency",
  "source": "https://mta.ski/en/resorts/bakuriani",
- "updated": "2026-12-27T19:00:00+00:00",
+ "updated": "2026-12-28T05:46:54.817009+00:00",
  "station": null,
  "lifts": [
   {
@@ -15,7 +15,7 @@
    "name": "Kokhta-Plato",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Half Pipe",
@@ -27,13 +27,13 @@
    "name": "Nodo",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Mitarbi",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Mitarbi 3",
@@ -57,7 +57,7 @@
    "name": "Mitarbi 2",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Slope Style",
@@ -75,7 +75,7 @@
    "name": "Ski Cross",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   }
  ],
  "tz": "Asia/Tbilisi",
@@ -315,5 +315,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T03:07:20+00:00"
+ "checked": "2026-12-28T05:47:18+00:00"
 }
