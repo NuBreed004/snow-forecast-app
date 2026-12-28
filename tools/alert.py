@@ -4,7 +4,8 @@
 A single source that fails once (a timeout, a DNS hiccup) is only logged. The run fails when
 - the same source failed REPEAT runs in a row in logs/runs.jsonl (then again every DAILY
   failed runs in a row, about once a day, not on every run while it stays broken), or
-- MANY or more sources failed in this run (a network problem on the runner, or a broken script).
+- MANY or more sources failed in this run (a network problem on the runner, or a broken script); for lift
+  status, MANY or a tenth of all lift sources, whichever is more.
 Avalanche failures are counted by bulletin service, not by resort: one service that has not
 published yet (eight Catalan resorts share ICGC's) is one source, not eight.
 The watchdog of the cron-job.org trigger fails its own step and is not handled here.
@@ -24,6 +25,15 @@ def services():
         return {name: src for name, (src, _) in avalanche.RESORTS.items()}
     except Exception:
         return {}
+
+
+def lift_many():
+    try:
+        sys.path.insert(0, str(pathlib.Path(__file__).parent))
+        import lift_status
+        return max(MANY, len(lift_status.SOURCES) // 10)
+    except Exception:
+        return MANY
 
 
 def by_service(runs, field, svc):
@@ -58,7 +68,7 @@ def main():
         if field == "avalanche_failed":
             runs = by_service(runs, field, svc)
         now = runs[-1].get(field, [])
-        if len(now) >= MANY:
+        if len(now) >= (lift_many() if field == "lifts_failed" else MANY):
             problems.append(f"{len(now)} {kind}{'s' if kind.endswith('service') else ' sources'} failed in this run: {', '.join(now)}")
         for src in now:
             n = streak(runs, field, src)
