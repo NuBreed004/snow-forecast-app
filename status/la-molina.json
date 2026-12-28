@@ -44,12 +44,6 @@
    "kind": "Chairlift"
   },
   {
-   "name": "CT Johan Cruyff",
-   "sector": "La Molina",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
    "name": "CT Debutants",
    "sector": "La Molina",
    "status": "OPEN",
@@ -68,15 +62,21 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "TSD Alabau",
+   "name": "CT Johan Cruyff",
    "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Detachable chairlift"
+   "status": "OPEN",
+   "kind": "Magic carpet"
   },
   {
    "name": "TSD Cap de Comella",
    "sector": "La Molina",
    "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Alabau",
+   "sector": "La Molina",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-28T17:07:24+00:00"
+ "checked": "2026-12-28T17:27:18+00:00"
 }
