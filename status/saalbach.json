@@ -2,23 +2,17 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-28T19:12:00+01:00",
+ "updated": "2026-12-28T19:31:00+01:00",
  "station": null,
  "lifts": [
   {
-   "name": "D1b Reiterkogel II",
+   "name": "B1 12er KOGEL I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
    "name": "H1 Kohlmaisbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "B1 12er KOGEL I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -72,6 +66,12 @@
    "status": "OPEN"
   },
   {
+   "name": "D1b Reiterkogel II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "I2 Schönleitenbahn II",
    "sector": null,
    "kind": "Gondola",
@@ -84,13 +84,13 @@
    "status": "OPEN"
   },
   {
-   "name": "H2 Kohlmaisbahn II",
+   "name": "B2 12er KOGEL II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "B2 12er KOGEL II",
+   "name": "H2 Kohlmaisbahn II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -114,12 +114,6 @@
    "status": "OPEN"
   },
   {
-   "name": "L3 Steinbergbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "F3 Doischberg",
    "sector": null,
    "kind": "Gondola",
@@ -133,6 +127,12 @@
   },
   {
    "name": "A3 Westgipfelbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "L3 Steinbergbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -204,12 +204,6 @@
    "status": "OPEN"
   },
   {
-   "name": "G3 Wetterkreuz 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "C3 Hochalm 6er",
    "sector": null,
    "kind": "Chairlift",
@@ -235,6 +229,12 @@
   },
   {
    "name": "D3 Rosswald 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "G3 Wetterkreuz 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -336,12 +336,6 @@
    "status": "OPEN"
   },
   {
-   "name": "I6 Übungslift Viehhofen",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "H6 Übungslift Kreuzkapelle",
    "sector": null,
    "kind": "Drag lift",
@@ -355,6 +349,12 @@
   },
   {
    "name": "B6 Seekarlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "I6 Übungslift Viehhofen",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T18:07:39+00:00"
+ "checked": "2026-12-28T18:27:20+00:00"
 }
