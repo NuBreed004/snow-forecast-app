@@ -2,16 +2,16 @@
  "resort": "Valgrande-Pajares",
  "operator": "Valgrande-Pajares (Principado de Asturias)",
  "source": "https://www.valgrande-pajares.com/parte-de-nieve-meteo/",
- "updated": "2026-12-28T08:29:00+01:00",
+ "updated": null,
  "station": {
-  "open": true
+  "open": false
  },
  "lifts": [
   {
    "name": "Telecabina Cuetu Negru",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Telesquí Fuente la Reina",
@@ -29,7 +29,7 @@
    "name": "Telesilla Brañillín",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Telesilla Valle del Sol",
@@ -74,7 +74,7 @@
    "name": "El Baby",
    "sector": "Cuitu Negru",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Hoya Cueto Negro",
@@ -281,5 +281,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T07:27:20+00:00"
+ "checked": "2026-12-28T15:27:18+00:00"
 }

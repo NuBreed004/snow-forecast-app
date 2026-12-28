@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2026-12-28T14:15:00+01:00",
+ "updated": "2026-12-28T17:55:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -13,7 +13,7 @@
    "sector": "Cirque du Lys",
    "kind": "Gondola",
    "status": "OPEN",
-   "wait": 6
+   "wait": 3
   },
   {
    "name": "Crêtes",
@@ -31,7 +31,7 @@
    "name": "Grand-Barbat",
    "sector": "Cirque du Lys",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Touyarolles",
@@ -97,7 +97,7 @@
    "name": "Clot Long",
    "sector": "Pont d'Espagne",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   }
  ],
  "tz": "Europe/Paris",
@@ -136,7 +136,7 @@
    "name": "Crêtes",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Dryade",
@@ -184,7 +184,7 @@
    "name": "Campanule",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Edelweiss",
@@ -256,8 +256,8 @@
    "name": "Tremplin",
    "sector": "Pont d'Espagne",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-28T14:27:21+00:00"
+ "checked": "2026-12-28T18:07:39+00:00"
 }

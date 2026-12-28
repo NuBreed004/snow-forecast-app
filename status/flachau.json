@@ -12,6 +12,12 @@
    "kind": "Lift"
   },
   {
+   "name": "Spacejet 3",
+   "sector": "Flachau",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
    "name": "Starjet 3",
    "sector": "Flachau",
    "status": "OPEN",
@@ -84,12 +90,6 @@
    "kind": "Lift"
   },
   {
-   "name": "Spacejet 3",
-   "sector": "Flachau",
-   "status": "CLOSED",
-   "kind": "Lift"
-  },
-  {
    "name": "5a SL Lackner",
    "sector": "Flachau",
    "status": "CLOSED",
@@ -108,7 +108,31 @@
    "kind": "Lift"
   },
   {
+   "name": "15 Kogelalmbahn",
+   "sector": "Wagrain",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Seilbahn Flying Mozart 1",
+   "sector": "Wagrain",
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Seilbahn Flying Mozart 2",
+   "sector": "Wagrain",
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
    "name": "Rote 8er Gondel 1",
+   "sector": "Wagrain",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Rote 8er Gondel 2",
    "sector": "Wagrain",
    "status": "OPEN",
    "kind": "Gondola"
@@ -127,6 +151,12 @@
   },
   {
    "name": "Sonntagskogelbahn 1",
+   "sector": "Wagrain",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "14 Topliner - Mulde",
    "sector": "Wagrain",
    "status": "OPEN",
    "kind": "Lift"
@@ -189,36 +219,6 @@
    "name": "23b Übungslift Grafenberg",
    "sector": "Wagrain",
    "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
-   "name": "15 Kogelalmbahn",
-   "sector": "Wagrain",
-   "status": "CLOSED",
-   "kind": "Lift"
-  },
-  {
-   "name": "Seilbahn Flying Mozart 1",
-   "sector": "Wagrain",
-   "status": "CLOSED",
-   "kind": "Cable car"
-  },
-  {
-   "name": "Seilbahn Flying Mozart 2",
-   "sector": "Wagrain",
-   "status": "CLOSED",
-   "kind": "Cable car"
-  },
-  {
-   "name": "Rote 8er Gondel 2",
-   "sector": "Wagrain",
-   "status": "CLOSED",
-   "kind": "Gondola"
-  },
-  {
-   "name": "14 Topliner - Mulde",
-   "sector": "Wagrain",
-   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -368,19 +368,7 @@
   {
    "name": "Schwarzwandbahn",
    "sector": "Zauchensee",
-   "status": "IN_PREVISION",
-   "kind": "Lift"
-  },
-  {
-   "name": "Gamskogelbahn II",
-   "sector": "Zauchensee",
-   "status": "IN_PREVISION",
-   "kind": "Lift"
-  },
-  {
-   "name": "Highliner II",
-   "sector": "Zauchensee",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -397,6 +385,18 @@
   },
   {
    "name": "Gamskogelbahn I",
+   "sector": "Zauchensee",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Gamskogelbahn II",
+   "sector": "Zauchensee",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Highliner II",
    "sector": "Zauchensee",
    "status": "OPEN",
    "kind": "Lift"
@@ -1341,5 +1341,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-28T14:07:20+00:00"
+ "checked": "2026-12-28T16:27:20+00:00"
 }
