@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-28T09:39:00+01:00",
+ "updated": "2026-12-28T09:49:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -122,13 +122,13 @@
   {
    "name": "Aulon",
    "sector": "Espiaube",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Lita",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -449,7 +449,7 @@
   {
    "name": "Les Tours",
    "sector": "Espiaube",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-28T08:47:18+00:00"
+ "checked": "2026-12-28T09:07:21+00:00"
 }

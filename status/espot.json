@@ -8,22 +8,16 @@
  },
  "lifts": [
   {
-   "name": "Debutants II",
-   "sector": "Espot",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
    "name": "Debutants I",
    "sector": "Espot",
    "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
-   "name": "TSD La Roca",
+   "name": "Debutants II",
    "sector": "Espot",
    "status": "OPEN",
-   "kind": "Detachable chairlift"
+   "kind": "Magic carpet"
   },
   {
    "name": "TSD Bosc",
@@ -32,9 +26,15 @@
    "kind": "Detachable chairlift"
   },
   {
+   "name": "TSD La Roca",
+   "sector": "Espot",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
    "name": "TK La Font",
    "sector": "Espot",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   }
  ],
@@ -97,7 +97,7 @@
   {
    "name": "La Font",
    "sector": "Espot",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -173,5 +173,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-28T08:47:18+00:00"
+ "checked": "2026-12-28T09:07:21+00:00"
 }
