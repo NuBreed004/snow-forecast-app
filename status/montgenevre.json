@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-28T17:07:00+01:00",
+ "updated": "2026-12-28T17:28:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -258,7 +258,7 @@
    "name": "Baisses",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Montquitaine",
@@ -270,7 +270,7 @@
    "name": "Alpet",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Reservoir",
@@ -282,7 +282,7 @@
    "name": "Querelay",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pharo rouge",
@@ -402,7 +402,7 @@
    "name": "Observatoire",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Chauvet noire (réservée compétition)",
@@ -435,5 +435,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-28T16:07:36+00:00"
+ "checked": "2026-12-28T16:27:20+00:00"
 }

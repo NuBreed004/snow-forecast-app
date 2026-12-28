@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-28T16:48:00+01:00",
+ "updated": "2026-12-28T17:13:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Adet",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -32,7 +32,7 @@
   {
    "name": "Ecole",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -44,13 +44,13 @@
   {
    "name": "Kid Park",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Ludette",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -128,7 +128,7 @@
   {
    "name": "Lita",
    "sector": "Espiaube",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -140,13 +140,13 @@
   {
    "name": "Télécabine Espiaube",
    "sector": "Espiaube",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
    "name": "Forêt",
    "sector": "Espiaube",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   }
  ],
@@ -155,7 +155,7 @@
   {
    "name": "Balcon Cabane",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -185,7 +185,7 @@
   {
    "name": "Chemin du Garlitz",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -209,19 +209,19 @@
   {
    "name": "Desman",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Echarpe",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Ecole",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -239,19 +239,19 @@
   {
    "name": "Garlitz",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Ludette",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Mickeys",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -275,7 +275,7 @@
   {
    "name": "Kidpark",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-28T16:07:36+00:00"
+ "checked": "2026-12-28T16:27:20+00:00"
 }
