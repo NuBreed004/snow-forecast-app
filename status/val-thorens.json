@@ -26,7 +26,7 @@
   {
    "name": "Bouchet",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "Face Nord",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -275,7 +275,7 @@
   {
    "name": "Bouchet",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -371,7 +371,7 @@
   {
    "name": "Coraia",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -705,5 +705,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-28T09:47:20+00:00"
+ "checked": "2026-12-28T12:18:57+00:00"
 }

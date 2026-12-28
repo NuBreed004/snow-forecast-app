@@ -114,18 +114,6 @@
    "kind": "Lift"
   },
   {
-   "name": "Seilbahn Flying Mozart 1",
-   "sector": "Wagrain",
-   "status": "OPEN",
-   "kind": "Cable car"
-  },
-  {
-   "name": "Seilbahn Flying Mozart 2",
-   "sector": "Wagrain",
-   "status": "OPEN",
-   "kind": "Cable car"
-  },
-  {
    "name": "Rote 8er Gondel 1",
    "sector": "Wagrain",
    "status": "OPEN",
@@ -208,6 +196,18 @@
    "sector": "Wagrain",
    "status": "OPEN",
    "kind": "Lift"
+  },
+  {
+   "name": "Seilbahn Flying Mozart 1",
+   "sector": "Wagrain",
+   "status": "CLOSED",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Seilbahn Flying Mozart 2",
+   "sector": "Wagrain",
+   "status": "CLOSED",
+   "kind": "Cable car"
   },
   {
    "name": "Rote 8er Gondel 2",
@@ -368,7 +368,7 @@
   {
    "name": "Schwarzwandbahn",
    "sector": "Zauchensee",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -1341,5 +1341,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-28T10:07:18+00:00"
+ "checked": "2026-12-28T12:18:57+00:00"
 }
