@@ -12,18 +12,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Albonabahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Albonagratbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Angerlift",
    "sector": null,
    "kind": "Drag lift",
@@ -156,12 +144,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Schindlergratbahn",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Schöngrabenlift",
    "sector": null,
    "kind": "Drag lift",
@@ -198,12 +180,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Valfagehrbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Walchlift",
    "sector": null,
    "kind": "Drag lift",
@@ -214,6 +190,30 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
+  },
+  {
+   "name": "Albonabahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Albonagratbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Schindlergratbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Valfagehrbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
   },
   {
    "name": "Vallugabahn I",
@@ -513,12 +513,6 @@
    "status": "OPEN"
   },
   {
-   "name": "85 Valfagehrjoch",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "86 Schindlerkar",
    "sector": null,
    "level": "route",
@@ -543,12 +537,6 @@
    "status": "OPEN"
   },
   {
-   "name": "100 Valfagehr",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "102 Rauztobel",
    "sector": null,
    "level": "blue",
@@ -568,18 +556,6 @@
   },
   {
    "name": "104 Mittelstation - Passage - Stuben",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "106 Albona",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "107 Sonnleiten",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -693,6 +669,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "85 Valfagehrjoch",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "91 Knoppenkar",
    "sector": null,
    "level": "route",
@@ -702,6 +684,12 @@
    "name": "92 Vallugagrat",
    "sector": null,
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "100 Valfagehr",
+   "sector": null,
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -717,11 +705,23 @@
    "status": "CLOSED"
   },
   {
+   "name": "106 Albona",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "107 Sonnleiten",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "108 Direktzufahrt Albona",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T12:28:50+00:00"
+ "checked": "2026-12-28T13:07:20+00:00"
 }
