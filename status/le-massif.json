@@ -15,7 +15,7 @@
    "name": "Grande-Pointe Express",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Tapis magique base",
@@ -27,7 +27,7 @@
    "name": "Tapis magique sommet",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Maillard Express",
@@ -39,7 +39,7 @@
    "name": "Massif Express (Télécabine)",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Téléski secteur débutant base",
@@ -423,5 +423,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T19:47:38+00:00"
+ "checked": "2026-12-28T21:07:22+00:00"
 }
