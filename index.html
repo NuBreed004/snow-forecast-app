@@ -102,7 +102,7 @@ h1{font-size:2.75rem}
 .tile{display:flex;flex-direction:column;text-align:left;padding:0;overflow:hidden;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:12px}
 .tile:hover{border-color:var(--mute)}
 .tile[aria-pressed=true]{border-color:var(--snow);box-shadow:0 0 0 2px var(--snow)}
-.nocam{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 12px}.nocam b{display:block;font-size:1.0625rem;margin-bottom:6px}.nocam p{margin:0 0 10px;color:var(--mute)}
+#cams{min-height:100vh;min-height:100dvh}.nocam{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 12px}.nocam b{display:block;font-size:1.0625rem;margin-bottom:6px}.nocam p{margin:0 0 10px;color:var(--mute)}.nocam .nocamgo{display:flex;justify-content:center;align-items:center;gap:8px;width:100%;min-height:48px;margin-top:6px;background:var(--snow);color:#fff;border:0;border-radius:12px;font-weight:600;text-decoration:none}.nocam .nocamgo .ico{width:20px;height:20px}.nocam .nocamhint{margin:8px 0 0;font-size:.8125rem;text-align:center}
 .thumb{aspect-ratio:16/9;width:100%;background:linear-gradient(180deg,#2b5278 0%,#9fc2df 62%,#e8f1f8 100%);position:relative;overflow:hidden;display:block}
 .thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .thumb svg.m{position:absolute;inset:auto 0 0 0;width:100%;height:62%}
@@ -1680,7 +1680,8 @@ function renderCams(){
   $("nocam").hidden=!!list.length;$("viewer").hidden=!list.length;
   if(!list.length){
     $("camh").textContent=`Webcams · ${place.n}`;$("camsub").textContent="No camera to show here yet.";$("tiles").innerHTML="";
-    $("nocam").innerHTML=`<b>No live camera can be shown in the app</b><p>${esc(NOCAM[place.n]||"We found no camera from this resort that can be played inside another site.")}</p>${place.cam?`<p><a href="${esc(place.cam)}" target="_blank" rel="noopener">Webcams on ${esc(host(place.cam))}</a></p>`:""}`;
+    $("nocam").innerHTML=`<b>No live camera can be shown in the app</b><p>${esc(NOCAM[place.n]||"We found no camera from this resort that can be played inside another site.")}</p>${(()=>{const u=place.cam||`https://www.google.com/search?q=${encodeURIComponent(place.n+" ski webcam live")}`;
+      return `<a class="btn nocamgo" href="${esc(u)}" target="_blank" rel="noopener"><svg class="ico"><use href="#i-cam"/></svg><span>${place.cam?`Watch on ${esc(host(place.cam))}`:"Find webcams on the web"}</span></a><p class="nocamhint">Opens in a new tab.</p>`})()}`;
     $("camnote").textContent="";return;
   }
   $("camh").textContent=`Webcams · ${place.n}`;
