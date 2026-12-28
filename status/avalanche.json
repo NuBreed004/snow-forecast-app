@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T07:14:40+00:00",
+ "checked": "2026-12-28T12:54:10+00:00",
  "resorts": {
   "Chamonix": {
    "level": 2,
@@ -1845,6 +1845,290 @@
    "kind": "forecast",
    "region": "ES-AR-03"
   },
+  "La Molina": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-29T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-VN"
+  },
+  "Masella": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-29T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-VN"
+  },
+  "Vall de Núria": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-29T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-TF"
+  },
+  "Vallter": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-29T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-TF"
+  },
+  "Espot": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": 2200,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 1,
+     "above": null,
+     "below": 2200,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-29T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-PA"
+  },
+  "Port Ainé": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": 2200,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 1,
+     "above": null,
+     "below": 2200,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-29T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-PA"
+  },
+  "Boí Taüll": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": 2200,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 1,
+     "above": null,
+     "below": 2200,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-29T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-RF"
+  },
+  "Port del Comte": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-29T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-PR"
+  },
   "Flachau": {
    "level": 2,
    "ratings": [
@@ -1935,6 +2219,57 @@
    "link": "https://avalanche.report/bulletin/latest",
    "kind": "forecast",
    "region": "AT-07-07"
+  },
+  "Krvavec": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": 2000,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": 2000,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "E",
+      "SW",
+      "N",
+      "NE",
+      "W",
+      "S",
+      "NW",
+      "SE"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-27T16:00:00+00:00",
+   "from": "2026-12-27T16:00:00+00:00",
+   "until": "2026-12-28T16:00:00+00:00",
+   "provider": "ARSO METEO",
+   "link": "https://meteo.arso.gov.si/met/en/weather/bulletin/mountain/avalanche/bulletin/",
+   "kind": "forecast",
+   "region": "SI-3"
   },
   "Zermatt": {
    "level": 2,
@@ -2161,74 +2496,6 @@
    "kind": "forecast",
    "region": "CH-7114"
   },
-  "Lech Zürs": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": 2000,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": 2000,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "NW",
-      "E",
-      "W"
-     ]
-    },
-    {
-     "type": "wind_slab",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "N",
-      "SW",
-      "SE",
-      "NE",
-      "NW",
-      "E",
-      "S",
-      "W"
-     ]
-    },
-    {
-     "type": "gliding_snow",
-     "above": null,
-     "below": 2400,
-     "aspects": [
-      "N",
-      "SW",
-      "SE",
-      "NE",
-      "NW",
-      "E",
-      "S",
-      "W"
-     ]
-    }
-   ],
-   "published": "2026-12-27T16:00:00+00:00",
-   "from": "2026-12-27T16:00:00+00:00",
-   "until": "2026-12-28T16:00:00+00:00",
-   "provider": "LWD Vorarlberg",
-   "link": "https://warnung.vorarlberg.at/vtgdb/dist/index.html#//lwd_lagebericht_en.html",
-   "kind": "forecast",
-   "region": "AT-08-03-01"
-  },
   "Saalbach Hinterglemm": {
    "level": 2,
    "ratings": [
@@ -2376,6 +2643,118 @@
    "kind": "forecast",
    "region": "AT-07-21"
   },
+  "Livigno": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": 2200,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": 2200,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "W",
+      "SW",
+      "N",
+      "NW",
+      "NE",
+      "SE",
+      "S",
+      "E"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "W",
+      "SW",
+      "N",
+      "NW",
+      "NE",
+      "SE",
+      "S",
+      "E"
+     ]
+    }
+   ],
+   "published": "2026-12-27T16:00:00+00:00",
+   "from": "2026-12-27T23:00:00+00:00",
+   "until": "2026-12-28T23:00:00+00:00",
+   "provider": "AINEVA Lombardia",
+   "link": "https://bollettini-en.aineva.it",
+   "kind": "forecast",
+   "region": "IT-25-SO-03"
+  },
+  "Bormio": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": 2200,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": 2200,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "W",
+      "SW",
+      "N",
+      "NW",
+      "NE",
+      "SE",
+      "S",
+      "E"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "W",
+      "SW",
+      "N",
+      "NW",
+      "NE",
+      "SE",
+      "S",
+      "E"
+     ]
+    }
+   ],
+   "published": "2026-12-27T16:00:00+00:00",
+   "from": "2026-12-27T23:00:00+00:00",
+   "until": "2026-12-28T23:00:00+00:00",
+   "provider": "AINEVA Lombardia",
+   "link": "https://bollettini-en.aineva.it",
+   "kind": "forecast",
+   "region": "IT-25-SO-03"
+  },
   "Whistler Blackcomb": {
    "level": 3,
    "ratings": [],
@@ -2520,366 +2899,17 @@
    "kind": "forecast",
    "region": "ES-CT-L-01"
   },
-  "La Molina": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-26T00:00:00+01:00",
-   "from": "2026-12-27T00:00:00+01:00",
-   "until": "2026-12-28T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-VN"
-  },
-  "Masella": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-26T00:00:00+01:00",
-   "from": "2026-12-27T00:00:00+01:00",
-   "until": "2026-12-28T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-VN"
-  },
-  "Vall de Núria": {
-   "level": 1,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-26T00:00:00+01:00",
-   "from": "2026-12-27T00:00:00+01:00",
-   "until": "2026-12-28T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-TF"
-  },
-  "Vallter": {
-   "level": 1,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-26T00:00:00+01:00",
-   "from": "2026-12-27T00:00:00+01:00",
-   "until": "2026-12-28T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-TF"
-  },
-  "Espot": {
-   "level": 2,
+  "Lech Zürs": {
+   "level": 3,
    "ratings": [
     {
      "level": 2,
-     "above": 2200,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 1,
-     "above": null,
-     "below": 2200,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "wind_slab",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "E",
-      "SE",
-      "S",
-      "SW"
-     ]
-    }
-   ],
-   "published": "2026-12-26T00:00:00+01:00",
-   "from": "2026-12-27T00:00:00+01:00",
-   "until": "2026-12-28T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-PA"
-  },
-  "Port Ainé": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 2,
-     "above": 2200,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 1,
-     "above": null,
-     "below": 2200,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "wind_slab",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "E",
-      "SE",
-      "S",
-      "SW"
-     ]
-    }
-   ],
-   "published": "2026-12-26T00:00:00+01:00",
-   "from": "2026-12-27T00:00:00+01:00",
-   "until": "2026-12-28T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-PA"
-  },
-  "Boí Taüll": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 2,
-     "above": 2200,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 1,
-     "above": null,
-     "below": 2200,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "wind_slab",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "E",
-      "SE",
-      "S",
-      "SW"
-     ]
-    }
-   ],
-   "published": "2026-12-26T00:00:00+01:00",
-   "from": "2026-12-27T00:00:00+01:00",
-   "until": "2026-12-28T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-RF"
-  },
-  "Port del Comte": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-26T00:00:00+01:00",
-   "from": "2026-12-27T00:00:00+01:00",
-   "until": "2026-12-28T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-PR"
-  },
-  "Krvavec": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
      "above": null,
      "below": 2000,
      "period": "all_day"
     },
     {
-     "level": 2,
+     "level": 3,
      "above": 2000,
      "below": null,
      "period": "all_day"
@@ -2887,150 +2917,55 @@
    ],
    "problems": [
     {
+     "type": "persistent_weak_layers",
+     "above": 2000,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "NW",
+      "E",
+      "W"
+     ]
+    },
+    {
      "type": "wind_slab",
      "above": 2000,
      "below": null,
      "aspects": [
-      "E",
-      "SW",
       "N",
+      "SW",
+      "SE",
       "NE",
-      "W",
-      "S",
       "NW",
-      "SE"
+      "E",
+      "S",
+      "W"
      ]
     },
     {
-     "type": "persistent_weak_layers",
+     "type": "gliding_snow",
      "above": null,
-     "below": null,
+     "below": 2400,
      "aspects": [
       "N",
+      "SW",
+      "SE",
       "NE",
-      "NW"
+      "NW",
+      "E",
+      "S",
+      "W"
      ]
     }
    ],
    "published": "2026-12-27T16:00:00+00:00",
    "from": "2026-12-27T16:00:00+00:00",
    "until": "2026-12-28T16:00:00+00:00",
-   "provider": "ARSO METEO",
-   "link": "https://meteo.arso.gov.si/met/en/weather/bulletin/mountain/avalanche/bulletin/",
+   "provider": "LWD Vorarlberg",
+   "link": "https://warnung.vorarlberg.at/vtgdb/dist/index.html#//lwd_lagebericht_en.html",
    "kind": "forecast",
-   "region": "SI-3"
-  },
-  "Livigno": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": 2200,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": 2200,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "W",
-      "SW",
-      "N",
-      "NW",
-      "NE",
-      "SE",
-      "S",
-      "E"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "W",
-      "SW",
-      "N",
-      "NW",
-      "NE",
-      "SE",
-      "S",
-      "E"
-     ]
-    }
-   ],
-   "published": "2026-12-27T16:00:00+00:00",
-   "from": "2026-12-27T23:00:00+00:00",
-   "until": "2026-12-28T23:00:00+00:00",
-   "provider": "AINEVA Lombardia",
-   "link": "https://bollettini-en.aineva.it",
-   "kind": "forecast",
-   "region": "IT-25-SO-03"
-  },
-  "Bormio": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": 2200,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": 2200,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "W",
-      "SW",
-      "N",
-      "NW",
-      "NE",
-      "SE",
-      "S",
-      "E"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "W",
-      "SW",
-      "N",
-      "NW",
-      "NE",
-      "SE",
-      "S",
-      "E"
-     ]
-    }
-   ],
-   "published": "2026-12-27T16:00:00+00:00",
-   "from": "2026-12-27T23:00:00+00:00",
-   "until": "2026-12-28T23:00:00+00:00",
-   "provider": "AINEVA Lombardia",
-   "link": "https://bollettini-en.aineva.it",
-   "kind": "forecast",
-   "region": "IT-25-SO-03"
+   "region": "AT-08-03-01"
   },
   "Madonna di Campiglio": {
    "level": 3,
