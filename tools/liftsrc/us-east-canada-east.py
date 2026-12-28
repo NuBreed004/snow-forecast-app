@@ -453,3 +453,7 @@ SOURCES["saddleback"] = {"resort": "Saddleback Mountain", "provider": "saddlebac
                          "url": "https://www.saddlebackmaine.com/mountain-report/",
                          "api": "https://saddlebackapi.netlify.app/.netlify/functions/getAll", "tz": "America/New_York"}
 PROVIDERS["saddleback"] = p_saddleback
+
+# Off for now: answers 403 to GitHub's runners (Smugglers' Notch), 28 Dec 2026
+for _k in ('smuggs',):
+    SOURCES.pop(_k, None)
