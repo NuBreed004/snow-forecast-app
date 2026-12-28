@@ -98,7 +98,7 @@
   {
    "name": "10 EUB Panorama Link",
    "sector": "Wagrain",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -294,6 +294,12 @@
    "kind": "Lift"
   },
   {
+   "name": "10 EUB Panorama Link",
+   "sector": "Flachauwinkl-Kleinarl",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
    "name": "6 SB Absolut Shuttle",
    "sector": "Flachauwinkl-Kleinarl",
    "status": "OPEN",
@@ -358,12 +364,6 @@
    "sector": "Flachauwinkl-Kleinarl",
    "status": "OPEN",
    "kind": "Magic carpet"
-  },
-  {
-   "name": "10 EUB Panorama Link",
-   "sector": "Flachauwinkl-Kleinarl",
-   "status": "CLOSED",
-   "kind": "Lift"
   },
   {
    "name": "Schwarzwandbahn",
@@ -1341,5 +1341,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-28T13:27:17+00:00"
+ "checked": "2026-12-28T14:07:20+00:00"
 }
