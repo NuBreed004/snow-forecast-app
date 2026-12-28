@@ -218,7 +218,7 @@ def main():
                                       if src == "SLF" else eaws(src, now))
                     except Exception as e:
                         cache[src] = e
-                    time.sleep(3)  # one service after another, gently: the shared host refuses a quick burst
+                    time.sleep(6)  # one service after another, gently: the shared host refuses a quick burst
                 if isinstance(cache[src], Exception):
                     raise cache[src]
                 b = pick(cache[src], region, now)
