@@ -1,0 +1,1237 @@
+{
+ "resort": "Copper Mountain",
+ "operator": "Copper Mountain",
+ "source": "https://www.coppercolorado.com/the-mountain/conditions-weather/snow-report/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Easy Rider",
+   "sector": "Beginner Learning",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Glide",
+   "sector": "West",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mountain Chief",
+   "sector": "Copper Bowl",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Black Jack",
+   "sector": "Copper Bowl",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Three Bears",
+   "sector": "Tucker Mountain",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Storm King",
+   "sector": "Spaulding & Resolution",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Resolution",
+   "sector": "Spaulding & Resolution",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sierra",
+   "sector": "Union Peak",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rendezvous",
+   "sector": "Union Peak",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Celebrity Ridge",
+   "sector": "Union Peak",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pitchfork",
+   "sector": "Beginner Learning",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gem",
+   "sector": "Beginner Learning",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "American Eagle",
+   "sector": "Center",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Super Bee",
+   "sector": "East",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stinger/Tubing Hill",
+   "sector": "East",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alpine",
+   "sector": "East",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Woodward Express",
+   "sector": "West",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Timberline Express",
+   "sector": "West",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Slingshot",
+   "sector": "West",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rugrat",
+   "sector": "West",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lumberjack",
+   "sector": "West",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kokomo Express",
+   "sector": "West",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Excelerator",
+   "sector": "Center",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "American Flyer",
+   "sector": "Center",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "Far East",
+   "sector": "East",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Too Much",
+   "sector": "East",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Triple Treat",
+   "sector": "East",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Formidable",
+   "sector": "East",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Black Bear Glade",
+   "sector": "East",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Free Fall Glade",
+   "sector": "East",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Treble Cliff",
+   "sector": "East",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bee Traverse",
+   "sector": "East",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rosi's Run",
+   "sector": "East",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Home Run",
+   "sector": "East",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Overlode",
+   "sector": "East",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ore Deal",
+   "sector": "East",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Green Acres",
+   "sector": "Beginner Learning",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Green Acres Progression Park",
+   "sector": "Woodward Mountain Park",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Oh No (U)",
+   "sector": "East",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Oh No (L)",
+   "sector": "East",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Drain Pipe",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Triple Zero",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Double Zero",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cabin Chute",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sawtooth",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Highline",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hodson's Cut",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Spaulding Glades",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Andy's Encore (U)",
+   "sector": "East",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Andy's Encore (L)",
+   "sector": "East",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skid Road",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "West Encore",
+   "sector": "East",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Slot Car Track",
+   "sector": "East",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Collage (U)",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Collage (L)",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "EZ Rider/Learning Area",
+   "sector": "Beginner Learning",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Frank's Fave",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bouncer (U)",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bouncer (L)",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "17 Glade",
+   "sector": "Center",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Copperopolis",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nastar",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Brennan's Grin",
+   "sector": "Center",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "CDL's Trail #20",
+   "sector": "Center",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mine Dump",
+   "sector": "Center",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ptarmigan",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hallelujah",
+   "sector": "Center",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hallelujah Ridge",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bariloche",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Spaulding Ridge",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boardwalk",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Park Place",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Marvin Garden",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Calendar Chute",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Patrol Chute",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cornice Chute",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "So Fine",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Atlantic Cornice",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pacific Cornice",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rhapsody",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Main Vein",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Superpipe on Main Vein",
+   "sector": "Woodward Mountain Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summer Hike Park",
+   "sector": "Woodward Mountain Park",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fair Play",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Foul Play",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bittersweet (U)",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bittersweet (L)",
+   "sector": "Center",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Leap Frog (U)",
+   "sector": "Center",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Leap Frog (L)",
+   "sector": "Center",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Carefree (U)",
+   "sector": "Center",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Carefree (L)",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Liberty",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Loverly",
+   "sector": "Center",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Central Park on Loverly",
+   "sector": "Woodward Mountain Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Loverly Lane",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Loverly Lane Park",
+   "sector": "Woodward Mountain Park",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bridgeway",
+   "sector": "Center",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kid’s Arena",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Scooter",
+   "sector": "West",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vein Glory (U)",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pipe Dream on Vein Glory",
+   "sector": "Woodward Mountain Park",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vein Glory (L)",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hidden Vein",
+   "sector": "West",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snodeal",
+   "sector": "West",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Feelin'",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Coppertone",
+   "sector": "Center",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sail Away Glades",
+   "sector": "Center",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "See and Ski",
+   "sector": "Center",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "I-Dropper",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Minor Matter",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Woodwinds",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Woodwinds Traverse",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Timber Road",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "High Point",
+   "sector": "Center",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Family Cross on High Point",
+   "sector": "Woodward Mountain Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Family Cross",
+   "sector": "Center",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "American Flyer",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Peace Park on American Flyer Trail",
+   "sector": "Woodward Mountain Park",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Moz",
+   "sector": "West",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Burn",
+   "sector": "West",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Copperfield",
+   "sector": "West",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Windsong",
+   "sector": "West",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bucksaw",
+   "sector": "West",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jacque's Pique",
+   "sector": "West",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tempo",
+   "sector": "West",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Soliloquy",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Log Chute",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roundabout (U)",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roundabout (L)",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Koko's Progression Park on Roundabout",
+   "sector": "Woodward Mountain Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Miner’s Progression Park on Roundabout",
+   "sector": "Woodward Mountain Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kokomo Glade",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fairway",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prospector",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "West Ten Mile",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Clear Cut",
+   "sector": "West",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "I-Way",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wheeler Creek",
+   "sector": "Union Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Union Gap",
+   "sector": "Union Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sluice",
+   "sector": "Center",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Sluice",
+   "sector": "Center",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Union Park",
+   "sector": "Union Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Endeavor",
+   "sector": "Union Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Revenge (L)",
+   "sector": "Union Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Revenge (U)",
+   "sector": "Union Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Timber Ridge",
+   "sector": "Union Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Guthrie’s Chute",
+   "sector": "Union Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gold Digger",
+   "sector": "Union Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Colman's Retreat",
+   "sector": "Union Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Far West",
+   "sector": "Union Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Union Meadows",
+   "sector": "Union Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Road",
+   "sector": "Center",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Road Traverse",
+   "sector": "Center",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "High Point Bypass",
+   "sector": "Center",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jackstraw Trees",
+   "sector": "West",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lyman Lane",
+   "sector": "West",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pinecone Alley",
+   "sector": "West",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Enchanted Forest",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lillie G Traverse",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lillie G (U)",
+   "sector": "Spaulding & Resolution",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lillie G (L)",
+   "sector": "Copper Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rattler",
+   "sector": "Copper Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alicante",
+   "sector": "Copper Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Colorado Boulevard",
+   "sector": "Copper Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Golden Crest",
+   "sector": "Copper Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Julie's Vision",
+   "sector": "Copper Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Six Shooter",
+   "sector": "Copper Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Matchless",
+   "sector": "Copper Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bradley's Plunge",
+   "sector": "Copper Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Schaefer's",
+   "sector": "Copper Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Iron Mask",
+   "sector": "Copper Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lallarookn",
+   "sector": "Copper Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Otto Bahn",
+   "sector": "Copper Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Buzzard's Alley",
+   "sector": "Union Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Union Peak",
+   "sector": "Union Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kaboom",
+   "sector": "Union Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Trees",
+   "sector": "Union Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Spillway",
+   "sector": "Center",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Enchanted Forest",
+   "sector": "Center",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ute Overlook",
+   "sector": "Center",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Slip Not",
+   "sector": "Center",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Looking Glass",
+   "sector": "Center",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Looking Glass",
+   "sector": "Center",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cache Glades",
+   "sector": "Center",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Boulderado",
+   "sector": "Tucker Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Boulderado Hike Back",
+   "sector": "Tucker Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Valentine's",
+   "sector": "Tucker Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Denverite",
+   "sector": "Tucker Mountain",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "The Springs",
+   "sector": "Tucker Mountain",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Ram's Run",
+   "sector": "Tucker Mountain",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Buffalo Stampede",
+   "sector": "Tucker Mountain",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "The Taco",
+   "sector": "Tucker Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Western Slope",
+   "sector": "Tucker Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Falcon Alley",
+   "sector": "Tucker Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Summit Stash",
+   "sector": "Tucker Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Aerie/PHQ (Route 1)",
+   "sector": "Uphill Trails",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Carefree/Highpoint (Route 2)",
+   "sector": "Uphill Trails",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chickaree Way (Route 3)",
+   "sector": "Uphill Trails",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lewis Ranch (Route 4)",
+   "sector": "Uphill Trails",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Copperfield (Route 5)",
+   "sector": "Uphill Trails",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Soliloquy (Route 6)",
+   "sector": "Uphill Trails",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Union Meadows (Route 7)",
+   "sector": "Uphill Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Ten Mile (Route 8)",
+   "sector": "Uphill Trails",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Black Mamba",
+   "sector": "Mountain Biking",
+   "level": "black",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

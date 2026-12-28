@@ -1,0 +1,1323 @@
+{
+ "resort": "Palisades Tahoe Olympic Valley",
+ "operator": "Palisades Tahoe",
+ "source": "https://www.palisadestahoe.com/mountain-information/mountain-report",
+ "updated": "2026-12-28T11:11:53-08:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "Headwall Express",
+   "sector": "Palisades Peak",
+   "kind": "Detachable chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Siberia Express",
+   "sector": "Palisades Peak",
+   "kind": "Detachable chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Wa She Shu",
+   "sector": "Palisades Peak",
+   "kind": "Detachable chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Big Blue Express",
+   "sector": "Emigrant Peak",
+   "kind": "Detachable chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Emigrant",
+   "sector": "Emigrant Peak",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Funitel",
+   "sector": "Emigrant Peak",
+   "kind": "Cable car",
+   "status": "HOLD"
+  },
+  {
+   "name": "Gold Coast Express",
+   "sector": "Emigrant Peak",
+   "kind": "Detachable chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Aerial Tram",
+   "sector": "High Camp",
+   "kind": "Cable car",
+   "status": "HOLD"
+  },
+  {
+   "name": "Bailey's Beach",
+   "sector": "High Camp",
+   "kind": "Chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Belmont",
+   "sector": "High Camp",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Broken Arrow",
+   "sector": "High Camp",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "High Camp Carpet",
+   "sector": "High Camp",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mountain Meadow",
+   "sector": "High Camp",
+   "kind": "Chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Silverado",
+   "sector": "High Camp",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Granite Chief",
+   "sector": "Granite Peak",
+   "kind": "Chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Shirley Lake Express",
+   "sector": "Granite Peak",
+   "kind": "Detachable chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Solitude",
+   "sector": "Granite Peak",
+   "kind": "Chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Ahsoka",
+   "sector": "Snow King Peak",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Far East Express",
+   "sector": "Snow King Peak",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "First Venture",
+   "sector": "Snow King Peak",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Red Dog",
+   "sector": "Snow King Peak",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Resort Chair",
+   "sector": "Snow King Peak",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Base to Base Gondola to Alpine",
+   "sector": "KT Peak",
+   "kind": "Gondola",
+   "status": "HOLD"
+  },
+  {
+   "name": "Exhibition",
+   "sector": "KT Peak",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "KT-22 Express",
+   "sector": "KT Peak",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Olympic Lady",
+   "sector": "KT Peak",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/Los_Angeles",
+ "runs": [
+  {
+   "name": "Bill's Boardwalk",
+   "sector": "Palisades Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bullet",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chicken Bowl",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chimney",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "CII Ridge",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Classic",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cornice Bowl",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Extra",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Garbage Chutes",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Groove Tube",
+   "sector": "Palisades Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Headwall Face",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hogsback",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Horse Trails",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hourglass",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jagged Edge",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Killy's",
+   "sector": "Palisades Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kitchen Wall",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Light Towers",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Main",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "National",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Newport",
+   "sector": "Palisades Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Norm's",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "North Bowl",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Racers",
+   "sector": "Palisades Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ridge Run",
+   "sector": "Palisades Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Siberia Bowl",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Siberia Lift Line",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Siberia Ridge",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Slot",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sun Bowl",
+   "sector": "Palisades Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "To Mountain Run",
+   "sector": "Palisades Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Yellow Trail",
+   "sector": "Palisades Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Backside",
+   "sector": "Emigrant Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Emigrant Face",
+   "sector": "Emigrant Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Emigrant Gully",
+   "sector": "Emigrant Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Funnel",
+   "sector": "Emigrant Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gold Coast",
+   "sector": "Emigrant Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gold Coast Face",
+   "sector": "Emigrant Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jimmy Heuga Raceway",
+   "sector": "Emigrant Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mainline Pocket",
+   "sector": "Emigrant Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Monument Ridge",
+   "sector": "Emigrant Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mystery",
+   "sector": "Emigrant Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ramp Run",
+   "sector": "Emigrant Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Riviera",
+   "sector": "Emigrant Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snow Flower",
+   "sector": "Emigrant Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Mora",
+   "sector": "Emigrant Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Akja Cache Pockets",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bailey's Cirque",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Billy's",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Broken Arrow",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Burkhart's",
+   "sector": "High Camp",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fatal Attraction",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gate 1",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gate 2",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gate 3",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gate 4",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gate 5",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gate 6",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gate 7",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gate 8",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hanging Gardens",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Home Run",
+   "sector": "High Camp",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jake's",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kathmandu",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kima's Paw",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Land Bridge",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Larkspur",
+   "sector": "High Camp",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Yosemite",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lost Lake Loop",
+   "sector": "High Camp",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Yellow",
+   "sector": "High Camp",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lupine",
+   "sector": "High Camp",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Medusa",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Monkey Flower",
+   "sector": "High Camp",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mountain Run",
+   "sector": "High Camp",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mules Ear",
+   "sector": "High Camp",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Olympic High",
+   "sector": "High Camp",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Oregon Trail",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Packers",
+   "sector": "High Camp",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Poppy",
+   "sector": "High Camp",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powerline Face",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Shooting Star",
+   "sector": "High Camp",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Spring Bowl",
+   "sector": "High Camp",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stump Farm",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Summer Road",
+   "sector": "High Camp",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summer Road Pockets",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sunnyside",
+   "sector": "High Camp",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Swale",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Far Side",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tower 12 Cliffs",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tower 16",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trail 90",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tram Bowl",
+   "sector": "High Camp",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "American River Traverse",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Arete",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Atkinson's - 3rd Tree",
+   "sector": "Granite Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Attic",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Backside Exit",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Black Forest",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bottleneck Gully",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Break It Out",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Carnell's",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Corkscrew",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crooks' Gulch",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Freeway",
+   "sector": "Granite Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Granite Chief Peak",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hidden Bowl",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "High Traverse",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "High Voltage",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hill's - 2nd Tree",
+   "sector": "Granite Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Inside Ledge",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Joe's Garage",
+   "sector": "Granite Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Juniper Ledge",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Little Rock Pile",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Magoos",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Main Backside",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Marillac's - 5th Tree",
+   "sector": "Granite Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Meadow Ledge",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mid Meadow",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Paradise Alley",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Punch Bowl",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rainbow Bowl",
+   "sector": "Granite Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Reuter's - 6th Tree",
+   "sector": "Granite Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rock Pile",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sam's Sun Runs",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Shirley Bowl",
+   "sector": "Granite Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snag Ledge",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Standteiner's - 4th Tree",
+   "sector": "Granite Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Teenage Wasteland",
+   "sector": "Granite Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tomlinson's - 1st Tree",
+   "sector": "Granite Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "To Solitude",
+   "sector": "Granite Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Meadow",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Voltage Ledge",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "White Pine Ledge",
+   "sector": "Granite Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Champs Elysees",
+   "sector": "Snow King Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Christmas Tree",
+   "sector": "Snow King Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Costello's",
+   "sector": "Snow King Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cushman's",
+   "sector": "Snow King Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Knob Hill",
+   "sector": "Snow King Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lake View",
+   "sector": "Snow King Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Champs Elysees",
+   "sector": "Snow King Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Dog Leg",
+   "sector": "Snow King Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Montezuma's",
+   "sector": "Snow King Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paris Glades",
+   "sector": "Snow King Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pioneer",
+   "sector": "Snow King Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Poulsen's Gully",
+   "sector": "Snow King Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Red Dog Face",
+   "sector": "Snow King Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Red Dog Glades",
+   "sector": "Snow King Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Secret Garden",
+   "sector": "Snow King Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Start Me Up",
+   "sector": "Snow King Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Strainer",
+   "sector": "Snow King Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Dog Leg",
+   "sector": "Snow King Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Valley View",
+   "sector": "Snow King Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "2nd West Face",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "3rd",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "4th",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "5th",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alt 75",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Arnie's",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chute 75",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dead Tree",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Downhill Cliffs",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Face Cliffs",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Face Gully",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Street",
+   "sector": "KT Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Enchanted Forest",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fingers",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "GS Bowl",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "GS Cliffs",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Heidi's",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Heidi's Glades",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Julia's Gold",
+   "sector": "KT Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "McConkey's",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Moseley's",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nose",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nose Chutes",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powder Horn",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Red Dog Ridge",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Red Trail",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rock Garden",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Saddle",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Saddle Face",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schimmelpfennig Bowl",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Strawberry Fields",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tamara's",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tom's Tumble",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Waterfall Gully",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Women's Downhill",
+   "sector": "KT Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Belmont Park",
+   "sector": "Terrain Parks",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gold Coast Park",
+   "sector": "Terrain Parks",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "High Camp Start Park",
+   "sector": "Terrain Parks",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Riviera Boardercross",
+   "sector": "Terrain Parks",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "SnoVentures Start Park",
+   "sector": "Terrain Parks",
+   "level": null,
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

@@ -1,0 +1,637 @@
+{
+ "resort": "Angel Fire Resort",
+ "operator": "Angel Fire Resort",
+ "source": "https://www.angelfireresort.com/trail-and-lift-status/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Angel Express",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Chile Express",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Lift #1",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Lift #3",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Polar Coaster Carpet",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Rakes Rider",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Ski School Carpet",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Southwest Flyer",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "Angel Food",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Bominable",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Crossover",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Dream Catcher",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Fly Home",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Fly Way",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Go Round",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Gully Cut-Off",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Hallelujah",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Headin' Home",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "High Road",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Highway",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "La Bajada",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Lower Bodacious",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Lower La Bajada",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Lower Leon's Lane",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Middle Bodacious",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Old Bo'",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Ridge Run",
+   "sector": null,
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Short Fuse",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Texas Flats",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Alley",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Arriba",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Aspen Lane",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Baa-Da-Boom",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Bodacious",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Corkscrew",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Domingo",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "El Sol",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Exhibition",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Fat City",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Fire Escape",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Free Flight",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Gusto Grande",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Heaven Sent",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Heck No",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Hully Gully",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "I-25",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Index",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Jasper's",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Joe's Road",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Kofler's Run",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Leon's Lane",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Domingo",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Fat City",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Free Flight",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Hari Kari",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Lower I-25",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Jasper's",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Minder Binder",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Nice Day",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Prospector",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lucky #7",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Malpais",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Mick's",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Middle",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Middle Domingo",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Motherlode",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Park Avenue",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Pinky",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Prospector",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Ring",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Rip Cord",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Short Cut",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Thumb",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Angel's Plunge",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Arriba's Pitch",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Baa-Da-Bing",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Bear Glade",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Bodacious Pitch",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "C-4",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Charisma",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Deer Glade",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Detonator",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Eagle Glade",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Elk Glade",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Glory Hole",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Grouse Blitz",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Hari Kari",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Hell's Bells",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Johnny's Run",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Minder Binder",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Moe's Road",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Nice Day",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Nitro",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Shane's Glade",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Sluice Box",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Upper Domingo",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Upper El Sol",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Hell's Gate",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Maxwell's Grant",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Silver Chute",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Turbulence",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Liberation Park",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "Sweet Street",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "Tank 9 Terrain Park",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

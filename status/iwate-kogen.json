@@ -1,0 +1,127 @@
+{
+ "resort": "Iwate Kogen Snow Park",
+ "operator": "Iwate Kogen Snow Park",
+ "source": "https://iwatekogen.jp/gelande/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "ゴンドラ",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "第１ペア パラレルリフトa",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "第１ペア パラレルリフトb",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "第２ペアリフト",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "第３ペアリフト",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "第４ペアリフト",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "高速リフト",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  }
+ ],
+ "tz": "Asia/Tokyo",
+ "runs": [
+  {
+   "name": "1) W1",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "2) W2",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "3) W3",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "4) W4",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "5) E1",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "6) E2",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "7) E3",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "8) E4",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "9) E5",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "10) ファミリーゲレンデ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "ファミリーエリア",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "ビギナーズエリア",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "green"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

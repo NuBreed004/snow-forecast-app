@@ -1,0 +1,41 @@
+{
+ "resort": "Powderhorn",
+ "operator": "Powderhorn",
+ "source": "https://www.powderhorn.com/conditions/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Wild West Express",
+   "sector": "West End",
+   "status": "CLOSED",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Easy Rider",
+   "sector": "Beginner",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Explorer Conveyor",
+   "sector": "Beginner",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Discovery Conveyor",
+   "sector": "Beginner",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Flat Top Flyer",
+   "sector": "Flat Top Flyer",
+   "status": "OPEN",
+   "kind": "Lift"
+  }
+ ],
+ "tz": "America/Denver",
+ "checked": "2026-12-28T19:27:20+00:00"
+}

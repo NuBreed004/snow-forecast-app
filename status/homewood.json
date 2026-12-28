@@ -1,0 +1,457 @@
+{
+ "resort": "Homewood Ski Area",
+ "operator": "Homewood Mountain Resort",
+ "source": "https://skihomewood.com/snowreport/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Ellis Chair",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Homewood Gondola",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Old Homewood Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Quail Chair",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "South Carpet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mama Bear",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bear Cub",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Los_Angeles",
+ "runs": [
+  {
+   "name": "Rainbow Ridge",
+   "sector": "Ellis Chair",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Homeward Bound",
+   "sector": "Ellis Chair",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cassandra's Crossing",
+   "sector": "Ellis Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hidden Vein",
+   "sector": "Ellis Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "High Grade",
+   "sector": "Ellis Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hoop's",
+   "sector": "Ellis Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Ego Alley",
+   "sector": "Ellis Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Noonchester Traverse",
+   "sector": "Ellis Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Second Creek",
+   "sector": "Ellis Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Smooth Cruise",
+   "sector": "Ellis Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Glades",
+   "sector": "Ellis Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Third Creek",
+   "sector": "Ellis Chair",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big Dipper",
+   "sector": "Ellis Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blow Off",
+   "sector": "Ellis Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cedar Ridge",
+   "sector": "Ellis Chair",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dutch Treat",
+   "sector": "Ellis Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ego Alley",
+   "sector": "Ellis Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hobbit Land",
+   "sector": "Ellis Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ivory Face",
+   "sector": "Ellis Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Dipper",
+   "sector": "Ellis Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Show Off",
+   "sector": "Ellis Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Shoulder",
+   "sector": "Ellis Chair",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "White Lightning",
+   "sector": "Ellis Chair",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "55' Chutes",
+   "sector": "Ellis Chair",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Main Cirque",
+   "sector": "Ellis Chair",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wally's Folly",
+   "sector": "Ellis Chair",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Joyride",
+   "sector": "Homewood Gondola",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Smooth Ride",
+   "sector": "Homewood Gondola",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chute",
+   "sector": "Homewood Gondola",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cradle",
+   "sector": "Homewood Gondola",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Last Resort",
+   "sector": "Homewood Gondola",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lombard Street",
+   "sector": "Homewood Gondola",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Northern Return",
+   "sector": "Homewood Gondola",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ore Car",
+   "sector": "Homewood Gondola",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shaft",
+   "sector": "Homewood Gondola",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tailings",
+   "sector": "Homewood Gondola",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Glory Hole",
+   "sector": "Homewood Gondola",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jimmy's Run",
+   "sector": "Homewood Gondola",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Race Course",
+   "sector": "Homewood Gondola",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Face",
+   "sector": "Homewood Gondola",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bonanza",
+   "sector": "Old Homewood Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kolby's Escape",
+   "sector": "Old Homewood Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lake Louise",
+   "sector": "Old Homewood Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Miner's Delight",
+   "sector": "Old Homewood Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pot O' Gold",
+   "sector": "Old Homewood Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wash Pan",
+   "sector": "Old Homewood Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gilbert's Gulch",
+   "sector": "Old Homewood Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Juniper",
+   "sector": "Old Homewood Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lasky Lane",
+   "sector": "Old Homewood Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Lake Louise",
+   "sector": "Old Homewood Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nugget",
+   "sector": "Old Homewood Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Woody Fellers",
+   "sector": "Old Homewood Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Homeward Bound",
+   "sector": "Quail Chair",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Overload",
+   "sector": "Quail Chair",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "El Capitan",
+   "sector": "Quail Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jug Handle",
+   "sector": "Quail Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Martin's Lane",
+   "sector": "Quail Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mighty Fine",
+   "sector": "Quail Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prospector",
+   "sector": "Quail Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Short Cut",
+   "sector": "Quail Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunnyside",
+   "sector": "Quail Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Double Trouble",
+   "sector": "Quail Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Drain Pipe",
+   "sector": "Quail Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Exhibition",
+   "sector": "Quail Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Spillway",
+   "sector": "Quail Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Children's Lesson Area",
+   "sector": "South Carpet",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Slider",
+   "sector": "Mama Bear",
+   "level": "green",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

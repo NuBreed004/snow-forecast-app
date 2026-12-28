@@ -1,0 +1,1303 @@
+{
+ "resort": "Snowbird",
+ "operator": "Snowbird",
+ "source": "https://www.snowbird.com/the-mountain/mountain-report/lift-trail-report/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Aerial Tram",
+   "sector": "Peruvian Gulch",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Peruvian",
+   "sector": "Peruvian Gulch",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Peruvian Tunnel",
+   "sector": "Mineral Basin",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chickadee",
+   "sector": "Peruvian Gulch",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Cloud",
+   "sector": "Gad Valley",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mineral Basin",
+   "sector": "Mineral Basin",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Baldy",
+   "sector": "Mineral Basin",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chickadee Conveyor",
+   "sector": "Peruvian Gulch",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gad 2",
+   "sector": "Gad Valley",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gadzoom",
+   "sector": "Gad Valley",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mid-Gad",
+   "sector": "Gad Valley",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wilbere",
+   "sector": "Gad Valley",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Baby Thunder",
+   "sector": "Gad Valley",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Baby Thunder Conveyor",
+   "sector": "Gad Valley",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "49er Gully",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Adager",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alice Avenue",
+   "sector": "Gad Valley",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alimony Chutes",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Altar Bowl",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bananas",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Barry Barry Steep",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bass Benches",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bass Highway",
+   "sector": "Gad Valley",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bassanova",
+   "sector": "Mineral Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bicarbonate Gully",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Creek Road (Gad Valley)",
+   "sector": "Lower Gad Valley Trails",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Observation Point Trail",
+   "sector": "Lower Gad Valley Trails",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dick Bass Highway",
+   "sector": "Lower Gad Valley Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "White Pine Connector Trail",
+   "sector": "Lower Gad Valley Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Baby Thunder Trail",
+   "sector": "Lower Gad Valley Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dean's Delight",
+   "sector": "Lower Gad Valley Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mid-Way Trail",
+   "sector": "Lower Gad Valley Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mark Malu Trail",
+   "sector": "Upper Gad Valley Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Regulator Trail",
+   "sector": "Upper Gad Valley Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gad 2 Road",
+   "sector": "Upper Gad Valley Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big MTN Trail",
+   "sector": "Upper Gad Valley Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mineral Basin Road",
+   "sector": "Mineral Basin Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wildflower Trail",
+   "sector": "Mineral Basin Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sunday Saddle Road",
+   "sector": "Mineral Basin Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Powder Paradise Trail",
+   "sector": "Mineral Basin Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sugarloaf Connector Road",
+   "sector": "Mineral Basin Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blackjack Road",
+   "sector": "Lower Peruvian Gulch Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Creek Road (Peruvian Gulch)",
+   "sector": "Lower Peruvian Gulch Trails",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rothman Way",
+   "sector": "Lower Peruvian Gulch Trails",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little MTN Trail",
+   "sector": "Lower Peruvian Gulch Trails",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blackjack Return",
+   "sector": "Lower Peruvian Gulch Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chauner's Loop",
+   "sector": "Lower Peruvian Gulch Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mt. Baldy Trail",
+   "sector": "Upper Peruvian Gulch Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cirque Trail",
+   "sector": "Upper Peruvian Gulch Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Peruvian Gulch Road",
+   "sector": "Upper Peruvian Gulch Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sugarloaf Pass Road",
+   "sector": "Mineral Basin Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Old Hollywood",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Binx's Bumper",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bird's Nest",
+   "sector": "Mineral Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Black Forest",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blackjack Gully",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blackjack Traverse",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blue Angel",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blue By You",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bluebell",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bonar's Pass",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tiny Tiger",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lazy Susan",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mini Miners' Camp",
+   "sector": "Gad Valley",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "West 2nd South",
+   "sector": "Gad Valley",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "W. 2nd Short",
+   "sector": "Gad Valley",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Street",
+   "sector": "Gad Valley",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Thunder Junction",
+   "sector": "Gad Valley",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Madam Annie's",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "W. 2nd S. On-Ramp",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Organ Grinder",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "S.t.h.",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tricep",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Bassackwards",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gad Gully",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gadzooks",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Election",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Bassackwards",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gad 2 Return",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Low Saddle",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Exit Gully",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "High Saddle",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mushroom Land",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "White Rabbit",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Defiance Ledge",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Figure 8 Bowl",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Thunder Alley",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Temptation Chutes",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ted's Bowl",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Tiger Tail",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Middle Tiger Tail",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mozzarella Bowl",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boundary Bowl",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Red Lens Line",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Tiger Tail",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Thunder Bowl",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Road to Provo",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Old Ladies",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shireen",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mark Malu Fork",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rasta Chutes",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Knucklehead Traverse",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hoop's",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Come From Behind Gully",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Goblin Gully",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fields Cutoff",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cirque Traverse",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gad Chutes",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Restaurant Roll",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wilbere Bowl",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wilma's",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Regulator Johnson",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pucker Brush",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Old Same Place",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Regulator Gully",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roger's Run",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Middle Bassackwards",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Carbonate",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Get Serious Chutes",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jones Avenue",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sneaky Pete",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Big Emma",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Middle Emma",
+   "sector": "Gad Valley",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Emma",
+   "sector": "Gad Valley",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fluffy Bunny",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wilbere Ridge",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bryce's Run",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cat Crew Cutoff",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wilbere Cutoff",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Creek Road",
+   "sector": "Gad Valley",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Miner's Road",
+   "sector": "Gad Valley",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Harper's Ferry",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Harper's Ferry East",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Primrose Path",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Great Scott",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Cirque",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Middle Cirque",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Cirque",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Glen's",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tower 3",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dalton's Draw",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Route 4 Gully",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Mach Schnell",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Mach Schnell",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chip's Bypass",
+   "sector": "Peruvian Gulch",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hot Lips Gully",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Primrose Split",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mid-Baldy Traverse",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Middle Chip's Run",
+   "sector": "Peruvian Gulch",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hubba Bubba",
+   "sector": "Peruvian Gulch",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Silver Fox",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Silver Fox",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Middle Men's",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hot Foot Gully",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Route 2 Cliffs",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jack Dog",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chip's Run/Phone 3 Road",
+   "sector": "Peruvian Gulch",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Phone 3 Shot",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chip's Face",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Oh My God",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Willows",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Chip's",
+   "sector": "Peruvian Gulch",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Primrose Path",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rothman Way",
+   "sector": "Peruvian Gulch",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chip's Access",
+   "sector": "Peruvian Gulch",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Condo Bypass",
+   "sector": "Peruvian Gulch",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lightning Tree Gully",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Whodunnit",
+   "sector": "Peruvian Gulch",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Who Cares",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chickadee",
+   "sector": "Peruvian Gulch",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chickadee Chutes",
+   "sector": "Peruvian Gulch",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Richie's Run",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Endoras",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bookmark Gully",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bookends Bowl",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Path to Paradise",
+   "sector": "Mineral Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Junior's Powder Paradise",
+   "sector": "Mineral Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nash Flora Lode",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lone Star",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "High Stakes",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Not Quite Corn",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Double Down",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lupine Loop",
+   "sector": "Mineral Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Niagra",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gheen Gully",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Limber Pines",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fossil Chutes",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chamonix Bowl",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chamonix Chutes",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Claim Jumper",
+   "sector": "Mineral Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Luckey Boy",
+   "sector": "Mineral Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Split Rock Gully",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ski Patrol Gully",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tail Feathers",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Center of Gravity",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fields of Glory",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "West Baldy",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "High Baldy Traverse",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Keyhole Chute",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Venus Line",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silver Dipper",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Thanks for the Memories",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Willows",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Keyhole",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gun Towers",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Westward Ho (from Alta)",
+   "sector": "Peruvian Gulch",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Chip's Run",
+   "sector": "Peruvian Gulch",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lowest Bassackwards",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower White Diamonds",
+   "sector": "Mineral Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bookends Traverse",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper White Diamonds",
+   "sector": "Mineral Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cliff Access",
+   "sector": "Peruvian Gulch",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "W. 2nd Long",
+   "sector": "Gad Valley",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Elbow Proper",
+   "sector": "Gad Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Fin",
+   "sector": "Gad Valley",
+   "level": "black",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

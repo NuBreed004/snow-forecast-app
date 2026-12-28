@@ -1,0 +1,970 @@
+{
+ "resort": "Sunday River",
+ "operator": "Sunday River (Boyne Resorts)",
+ "source": "https://www.sundayriver.com/mountain-report",
+ "updated": "2026-12-28T14:51:20Z",
+ "station": {
+  "open": true,
+  "hours": "08:00–15:30"
+ },
+ "lifts": [
+  {
+   "name": "Little White Cap Quad #11",
+   "sector": "White Cap",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "White Cap Quad #9",
+   "sector": "White Cap",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "White Heat Quad #10",
+   "sector": "White Cap",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Locke Mountain Triple #4",
+   "sector": "Locke Mountain",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alera Group Competition Lift #5",
+   "sector": "Locke Mountain",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Barker 6 #1",
+   "sector": "Barker Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chondola #7",
+   "sector": "South Ridge",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "South Ridge Express #2",
+   "sector": "South Ridge",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Sundance Surface Lift #16",
+   "sector": "South Ridge",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Middle Sundance Surface Lift #17",
+   "sector": "South Ridge",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Sundance Surface Lift #18",
+   "sector": "South Ridge",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Merrill Hill Triple #19",
+   "sector": "Merrill Hill",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Spruce Peak Triple #8",
+   "sector": "Spruce Peak",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "North Peak Express #6",
+   "sector": "North Peak",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Aurora Peak Quad #12",
+   "sector": "Aurora Peak",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Quantum Leap Triple #3",
+   "sector": "Aurora Peak",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "OZ Quad #15",
+   "sector": "OZ",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jordan 8 Lift #14",
+   "sector": "Jordan Bowl",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jordan Mountain Double #13",
+   "sector": "Jordan Bowl",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/New_York",
+ "runs": [
+  {
+   "name": "Bear Paw",
+   "sector": "White Cap",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cutback",
+   "sector": "White Cap",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Green Cheese",
+   "sector": "White Cap",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Moonstruck",
+   "sector": "White Cap",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Roadrunner",
+   "sector": "White Cap",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Village Trail",
+   "sector": "White Cap",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Assumption",
+   "sector": "White Cap",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cutoff",
+   "sector": "White Cap",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Heat's Off",
+   "sector": "White Cap",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Heat's On",
+   "sector": "White Cap",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jibe",
+   "sector": "White Cap",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tempest (Lower)",
+   "sector": "White Cap",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Salvation",
+   "sector": "White Cap",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Starburst",
+   "sector": "White Cap",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Starlight",
+   "sector": "White Cap",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wildfire",
+   "sector": "White Cap",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Obsession",
+   "sector": "White Cap",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snowbound",
+   "sector": "White Cap",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Starstruck",
+   "sector": "White Cap",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Starwood",
+   "sector": "White Cap",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tempest (Upper)",
+   "sector": "White Cap",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Chutzpah",
+   "sector": "White Cap",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Hard Ball",
+   "sector": "White Cap",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Chutzpah",
+   "sector": "White Cap",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Hard Ball",
+   "sector": "White Cap",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Shock Wave",
+   "sector": "White Cap",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "White Heat",
+   "sector": "White Cap",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cascades",
+   "sector": "Locke Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Goat Path",
+   "sector": "Locke Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Sunday Punch",
+   "sector": "Locke Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bim's Whim",
+   "sector": "Locke Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jim's Whim",
+   "sector": "Locke Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Locke Line",
+   "sector": "Locke Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Monday Mourning",
+   "sector": "Locke Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Poma Road",
+   "sector": "Locke Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "T2",
+   "sector": "Locke Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tightwire",
+   "sector": "Locke Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Cut",
+   "sector": "Locke Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Three Mile Trail",
+   "sector": "Barker Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ecstasy",
+   "sector": "Barker Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jungle Road",
+   "sector": "Barker Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lazy River",
+   "sector": "Barker Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Upper Cut",
+   "sector": "Barker Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rocking Chair",
+   "sector": "Barker Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sluice",
+   "sector": "Barker Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Southpaw",
+   "sector": "Barker Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sunday Punch",
+   "sector": "Barker Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tourist Trap",
+   "sector": "Barker Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Last Tango",
+   "sector": "Barker Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Right Stuff",
+   "sector": "Barker Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Agony",
+   "sector": "Barker Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hollywood",
+   "sector": "Barker Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Top Gun",
+   "sector": "Barker Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Broadway",
+   "sector": "South Ridge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Double Dipper",
+   "sector": "South Ridge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Street",
+   "sector": "South Ridge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Chondi Line",
+   "sector": "South Ridge",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Lazy River",
+   "sector": "South Ridge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mixing Bowl",
+   "sector": "South Ridge",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Northway",
+   "sector": "South Ridge",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ridge Express",
+   "sector": "South Ridge",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ridge Run",
+   "sector": "South Ridge",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Second Thoughts",
+   "sector": "South Ridge",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Spectator",
+   "sector": "South Ridge",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sundance",
+   "sector": "South Ridge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Outta Here",
+   "sector": "South Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Brilliant",
+   "sector": "Merrill Hill",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Double Refraction",
+   "sector": "Merrill Hill",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Spectra",
+   "sector": "Merrill Hill",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Prism",
+   "sector": "Merrill Hill",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Aludra",
+   "sector": "Spruce Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lights Out",
+   "sector": "Spruce Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sirius",
+   "sector": "Spruce Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Thataway",
+   "sector": "Spruce Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "American Express",
+   "sector": "Spruce Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Exit Left",
+   "sector": "Spruce Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Risky Business",
+   "sector": "Spruce Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Overdraft",
+   "sector": "Spruce Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Risky Business",
+   "sector": "Spruce Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Downdraft",
+   "sector": "Spruce Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gnarnia",
+   "sector": "Spruce Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Backside",
+   "sector": "North Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Broadway Connection",
+   "sector": "North Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dream Maker",
+   "sector": "North Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Exit Right",
+   "sector": "North Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Polaris",
+   "sector": "North Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Second Mile",
+   "sector": "North Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ski Back",
+   "sector": "North Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3D",
+   "sector": "North Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Absolutely",
+   "sector": "North Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Enchanted Forest",
+   "sector": "North Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Escapade",
+   "sector": "North Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grand Rapids",
+   "sector": "North Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Last Mile",
+   "sector": "North Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Downdraft",
+   "sector": "North Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Peak Easy",
+   "sector": "North Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "T72",
+   "sector": "North Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Chondi Line",
+   "sector": "North Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Yetiville",
+   "sector": "North Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower North Woods",
+   "sector": "North Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Northern Exposure",
+   "sector": "North Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper North Woods",
+   "sector": "North Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Borealis",
+   "sector": "Aurora Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sensation",
+   "sector": "Aurora Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Northern Lights",
+   "sector": "Aurora Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paradigm",
+   "sector": "Aurora Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Witch Way",
+   "sector": "Aurora Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Airglow",
+   "sector": "Aurora Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Black Hole",
+   "sector": "Aurora Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Celestial",
+   "sector": "Aurora Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Quantum Leap",
+   "sector": "Aurora Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Super Nova",
+   "sector": "Aurora Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Airglow",
+   "sector": "Aurora Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Vortex",
+   "sector": "Aurora Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Vortex",
+   "sector": "Aurora Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cowardly Lion",
+   "sector": "OZ",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cyclone",
+   "sector": "OZ",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "State Fair",
+   "sector": "OZ",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Emerald City",
+   "sector": "OZ",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eureka",
+   "sector": "OZ",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Flying Monkey",
+   "sector": "OZ",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lost Princess",
+   "sector": "OZ",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Poppy Fields",
+   "sector": "OZ",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ruby Palace",
+   "sector": "OZ",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tin Woodsman",
+   "sector": "OZ",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Boots Off",
+   "sector": "Jordan Bowl",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boots On",
+   "sector": "Jordan Bowl",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grand Avenue",
+   "sector": "Jordan Bowl",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kansas",
+   "sector": "Jordan Bowl",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lollapalooza",
+   "sector": "Jordan Bowl",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roundabout",
+   "sector": "Jordan Bowl",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Excalibur",
+   "sector": "Jordan Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Firestar",
+   "sector": "Jordan Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rogue Angel",
+   "sector": "Jordan Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blind Ambition",
+   "sector": "Jordan Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Double Blind",
+   "sector": "Jordan Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Caramba",
+   "sector": "Jordan Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Caramba",
+   "sector": "Jordan Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Wizard's Gulch",
+   "sector": "Jordan Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Wizard's Gulch",
+   "sector": "Jordan Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

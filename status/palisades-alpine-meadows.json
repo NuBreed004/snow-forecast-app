@@ -1,0 +1,747 @@
+{
+ "resort": "Palisades Tahoe Alpine Meadows",
+ "operator": "Palisades Tahoe",
+ "source": "https://www.palisadestahoe.com/mountain-information/mountain-report",
+ "updated": "2026-12-28T11:04:00-08:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "Alpine Bowl Chair",
+   "sector": "Summit Peak",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Base to Base Gondola to Palisades",
+   "sector": "Summit Peak",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big Carpet",
+   "sector": "Summit Peak",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kangaroo",
+   "sector": "Summit Peak",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roundhouse",
+   "sector": "Summit Peak",
+   "kind": "Detachable chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Summit Express",
+   "sector": "Summit Peak",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Yellow",
+   "sector": "Summit Peak",
+   "kind": "Chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Lakeview",
+   "sector": "Scott/Lakeview Peak",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Meadow",
+   "sector": "Scott/Lakeview Peak",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Scott",
+   "sector": "Scott/Lakeview Peak",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Subway",
+   "sector": "Scott/Lakeview Peak",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Treeline Cirque",
+   "sector": "Scott/Lakeview Peak",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sherwood Express",
+   "sector": "Sherwood Bowl",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/Los_Angeles",
+ "runs": [
+  {
+   "name": "Alpine Bowl",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Banana Chute",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Beaver Bowl",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bernie's Bowl",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big Bend Bowl",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big Bend Keyhole",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Boomerang",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "CB Chute",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Charity",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "CK Bench",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "D5",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "D6",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "D7",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "D8",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dance Floor",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Runout",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Estelle Bowl",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fall Line",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grouse Rock",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grouse Saddle",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gunner's Knob",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "High Traverse",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "High Yellow Face",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "High Yellow Gully",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hot Wheels Gully",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Idiot's Delight",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kangaroo Main Run",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kangaroo Ridge",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Keyhole Slopes",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ladies' Slalom",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Loop Road",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Beaver Entrance",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Saddle",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nick's Run",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "North Peril",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Palisades",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Peril Ridge",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pete's Peril",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Poma Rocks",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pond Slope",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rock Garden",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sandy's Corner",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sherwood Creek",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "South Beaver",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "S.P. Bowl",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sun Bowl",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sunspot",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sympathy Face",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Terry's Return",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Buttress",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Face",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Face Cliffs",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Keyhole",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Three Sisters",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Top Alpine Bowl",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Saddle",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Weasel One",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Waterfall",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Werner's Schuss",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "West Runout",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wolverine",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wolverine Bowl",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wolverine Saddle",
+   "sector": "Summit Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Yellow Trail",
+   "sector": "Summit Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Art's Knob",
+   "sector": "Scott/Lakeview Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bobby's Run",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chute That Seldom Slides",
+   "sector": "Scott/Lakeview Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Counterweight Gully",
+   "sector": "Scott/Lakeview Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "East Creek",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Return Road",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Expert Shortcut",
+   "sector": "Scott/Lakeview Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gentian Gully",
+   "sector": "Scott/Lakeview Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hidden Knolls",
+   "sector": "Scott/Lakeview Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lakeview to Weasel",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Leisure Lane",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower 40 Face",
+   "sector": "Scott/Lakeview Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower 40 Gully",
+   "sector": "Scott/Lakeview Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Meadow Beginner Area",
+   "sector": "Scott/Lakeview Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mountain View",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Our Father",
+   "sector": "Scott/Lakeview Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Outer Limits",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Promised Land",
+   "sector": "Scott/Lakeview Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Return Road",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Scott Chute",
+   "sector": "Scott/Lakeview Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Scott Meadow",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Scott Ridge",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Scotty's Beam",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sherwood Cliffs",
+   "sector": "Scott/Lakeview Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skateboard Alley",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Standard Run",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Subway Beginner Area",
+   "sector": "Scott/Lakeview Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Subway Cirque",
+   "sector": "Scott/Lakeview Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Summer Road",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tiegel",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "To Lakeview",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Twilight Zone",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Weasel Run",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Winter Road",
+   "sector": "Scott/Lakeview Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "East Gully",
+   "sector": "Sherwood Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Maid Marian",
+   "sector": "Sherwood Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nottingham's Notch",
+   "sector": "Sherwood Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ray's Rut",
+   "sector": "Sherwood Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Reily's Run",
+   "sector": "Sherwood Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Robin Hood",
+   "sector": "Sherwood Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sherwood Face",
+   "sector": "Sherwood Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sherwood Run",
+   "sector": "Sherwood Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "South Face",
+   "sector": "Sherwood Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "South Face Access",
+   "sector": "Sherwood Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Gully",
+   "sector": "Sherwood Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

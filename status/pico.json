@@ -1,0 +1,421 @@
+{
+ "resort": "Pico Mountain Resort",
+ "operator": "Pico Mountain (POWDR)",
+ "source": "https://picomountain.com/lifts-and-trails-status",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Outpost Rope Tow",
+   "sector": "Outpost",
+   "kind": "Rope tow",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Summit Express Quad",
+   "sector": "Summit",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Pico Triple",
+   "sector": "Little Pico",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Golden Express Quad",
+   "sector": "Golden",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bonanza Carpet I",
+   "sector": "Bonanza",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bonanza Carpet II",
+   "sector": "Bonanza",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Knomes Knoll Triple",
+   "sector": "Knomes Knoll",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/New_York",
+ "runs": [
+  {
+   "name": "Bronco",
+   "sector": "Outpost",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Doozie",
+   "sector": "Outpost",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lasso",
+   "sector": "Outpost",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Outlaw",
+   "sector": "Outpost",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Outpost Run",
+   "sector": "Outpost",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pipeline",
+   "sector": "Outpost",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sidewinder",
+   "sector": "Outpost",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stampede",
+   "sector": "Outpost",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "That A Way",
+   "sector": "Outpost",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wrangler",
+   "sector": "Outpost",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Birch Glades",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Birch Woods",
+   "sector": "Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Charlie's Highway",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Easy Street",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Forty-Niner",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Giant Killer - Lower",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Giant Killer - Upper",
+   "sector": "Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "K.A. - Lower",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "K.A. - Mid",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "K.A. - Upper",
+   "sector": "Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "K.A. Glade - Upper",
+   "sector": "Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Sunset 71",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mid Pike",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mid Pike Glades",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Poma Loop",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Poma Woods",
+   "sector": "Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Summit Glade East",
+   "sector": "Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Summit Glade West",
+   "sector": "Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Summit Glades",
+   "sector": "Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sunset Schuss",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sunset Woods",
+   "sector": "Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Pike",
+   "sector": "Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Pike Glades",
+   "sector": "Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Sunset 71",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "A Slope - Cutoff",
+   "sector": "Little Pico",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "A Slope - Lower",
+   "sector": "Little Pico",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "A Slope - Upper",
+   "sector": "Little Pico",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "B Slope",
+   "sector": "Little Pico",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "B Slope - Cutoff",
+   "sector": "Little Pico",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bushwacker",
+   "sector": "Little Pico",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "C Slope",
+   "sector": "Little Pico",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Exhibition",
+   "sector": "Little Pico",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Home Run - Lower",
+   "sector": "Little Pico",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Home Run - Upper",
+   "sector": "Little Pico",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Peekaboo",
+   "sector": "Little Pico",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Expressway",
+   "sector": "Golden",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fools Gold",
+   "sector": "Golden",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gold Rush - Lower",
+   "sector": "Golden",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gold Rush - Upper",
+   "sector": "Golden",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Pike",
+   "sector": "Golden",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panhandler",
+   "sector": "Golden",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Prospector",
+   "sector": "Golden",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Swinger",
+   "sector": "Golden",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bonanza 1",
+   "sector": "Bonanza",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bonanza 2",
+   "sector": "Bonanza",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "GLM",
+   "sector": "Bonanza",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ace of Clubs",
+   "sector": "Knomes Knoll",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lift Line",
+   "sector": "Knomes Knoll",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sundowner",
+   "sector": "Knomes Knoll",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Draw",
+   "sector": "Knomes Knoll",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Triple Slope",
+   "sector": "Knomes Knoll",
+   "level": "green",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

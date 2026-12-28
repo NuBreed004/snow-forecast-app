@@ -1,0 +1,277 @@
+{
+ "resort": "Wisp Resort",
+ "operator": "Wisp Resort",
+ "source": "https://www.wispresort.com/mountain-report-cams/",
+ "updated": "2026-12-28T06:58:00-05:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Chair 1",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chair 2",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 3",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 4",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chair 5",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chair 6",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chair 7",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Central Park Handle Tow",
+   "sector": null,
+   "kind": "Rope tow",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sunset Carpet 1",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunset Carpet 2",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/New_York",
+ "runs": [
+  {
+   "name": "Happy Camper",
+   "sector": "Front Side Trails",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Possum",
+   "sector": "Front Side Trails",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wisp Trail",
+   "sector": "Front Side Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sunset Boulevard",
+   "sector": "Front Side Trails",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bear Paw",
+   "sector": "Front Side Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Beaver",
+   "sector": "Front Side Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Boulder Run",
+   "sector": "Front Side Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Deer Run",
+   "sector": "Front Side Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fox Way",
+   "sector": "Front Side Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grouse Way",
+   "sector": "Front Side Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Long View",
+   "sector": "Front Side Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Muskrat",
+   "sector": "Front Side Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Randall's Run",
+   "sector": "Front Side Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Roadrunner",
+   "sector": "Front Side Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Central Park",
+   "sector": "Front Side Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Devil's Drop",
+   "sector": "Front Side Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Squirrel Cage",
+   "sector": "Front Side Trails",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Face",
+   "sector": "Front Side Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Central Park Terrain",
+   "sector": "Front Side Trails",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Backbone Pass",
+   "sector": "North Camp Trails",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big Dipper",
+   "sector": "North Camp Trails",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Little Dipper",
+   "sector": "North Camp Trails",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Logger's Way",
+   "sector": "North Camp Trails",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ridge Run",
+   "sector": "North Camp Trails",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ace's Run",
+   "sector": "North Camp Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Slider",
+   "sector": "North Camp Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Whip Saw",
+   "sector": "North Camp Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Over The Edge",
+   "sector": "North Camp Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Down Under",
+   "sector": "East Ridge Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bobcat Bowl",
+   "sector": "East Ridge Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eye Opener",
+   "sector": "East Ridge Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Highline Pass",
+   "sector": "East Ridge Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Main Street",
+   "sector": "East Ridge Trails",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Odin's Chute",
+   "sector": "East Ridge Trails",
+   "level": "black",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

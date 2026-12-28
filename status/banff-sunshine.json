@@ -1,0 +1,919 @@
+{
+ "resort": "Banff Sunshine Village",
+ "operator": "Sunshine Village",
+ "source": "https://www.skibanff.com/the-mountain/mountain-report/lifts-trails-report",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Goat's Eye Express Quad",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gondola",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Great Divide Express Quad",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jackrabbit Fixed Grip Quad",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mitey Mite Conveyor",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Standish Express Quad",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Strawberry Express Quad",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Super Angel Luxury Express Six Pack",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Teepee Town Luxury Express Quad",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tiny Tigers Conveyor",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wawa Fixed Grip Quad",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wolverine Express Quad",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Edmonton",
+ "runs": [
+  {
+   "name": "Banff Ave",
+   "sector": "Goat's Eye Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cayuse Creek",
+   "sector": "Goat's Eye Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Corral Cut-off",
+   "sector": "Goat's Eye Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cottontail",
+   "sector": "Goat's Eye Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Forget Me Not",
+   "sector": "Goat's Eye Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Juniper",
+   "sector": "Goat's Eye Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kid's Play",
+   "sector": "Goat's Eye Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kid's Play Terrain Park",
+   "sector": "Goat's Eye Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Larch Glade",
+   "sector": "Goat's Eye Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Miss Gratz",
+   "sector": "Goat's Eye Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powerline",
+   "sector": "Goat's Eye Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "B-Line",
+   "sector": "Goat's Eye Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bluebell",
+   "sector": "Goat's Eye Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chicken",
+   "sector": "Goat's Eye Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Christmas Tree",
+   "sector": "Goat's Eye Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eagle",
+   "sector": "Goat's Eye Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Canyon",
+   "sector": "Goat's Eye Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Raptor",
+   "sector": "Goat's Eye Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Roller Coaster",
+   "sector": "Goat's Eye Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Scapegoat",
+   "sector": "Goat's Eye Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sergie's Shortcut",
+   "sector": "Goat's Eye Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Short and Sweet",
+   "sector": "Goat's Eye Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stampeders Way",
+   "sector": "Goat's Eye Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunshine Coast",
+   "sector": "Goat's Eye Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Canyon",
+   "sector": "Goat's Eye Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wildfire",
+   "sector": "Goat's Eye Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wolverine",
+   "sector": "Goat's Eye Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Afterburner",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cleavage",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eagle Creek",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ewe First",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fall Line",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fire Weed",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gladerunner",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Goat Chicken Glade",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Goat Chicken Gully",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Goat Sucker Glade",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Goat's Head Soup",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jackrabbit",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Middle Canyon",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mother In Law",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rolling Thunder",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sasquatch",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sky Dive",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Supermodel",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Big Woody",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tower 30",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Trapper's Trail",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wolverine Liftline",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eagle Glades",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Farside",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Freefall",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hell's Kitchen",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Renegade",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stampede",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Think Again",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wild West",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wildside",
+   "sector": "Goat's Eye Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Assiniboine Trail",
+   "sector": "Lookout Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Green Run",
+   "sector": "Lookout Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grizzly",
+   "sector": "Lookout Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Packers",
+   "sector": "Lookout Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pilgrims",
+   "sector": "Lookout Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Slush Cup",
+   "sector": "Lookout Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Yellowhead",
+   "sector": "Lookout Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Barners",
+   "sector": "Lookout Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boutry's Bowl",
+   "sector": "Lookout Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bronze Ecstasy",
+   "sector": "Lookout Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cherub",
+   "sector": "Lookout Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Highway One",
+   "sector": "Lookout Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Red 90",
+   "sector": "Lookout Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "South Divide",
+   "sector": "Lookout Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Springhill Terrain Park",
+   "sector": "Lookout Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "World Cup Downhill",
+   "sector": "Lookout Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Yellowhead North",
+   "sector": "Lookout Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Angel Flight",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big Angel",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Boundary Bowl",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bushwackers",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bye Bye Bowl",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Divide Terrain Park",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gold Ecstasy",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Horto's Revenge",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Little Angel",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "N. Pocket",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "North Divide",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "OS Pitch",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piste Noir",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rock Ledges",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "S. Pocket",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Schoolmarm",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silver Ecstasy",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "South 205",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Teepee Town Liftline",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Shoulder",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "TP Main Chutes",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Viking Ridge",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Delirium Dive",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grizzly Terrain Park",
+   "sector": "Lookout Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Angel Gully",
+   "sector": "Mount Standish",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Borderline",
+   "sector": "Mount Standish",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Creek Run",
+   "sector": "Mount Standish",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Meadow Park",
+   "sector": "Mount Standish",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mitey Mite Learning Area",
+   "sector": "Mount Standish",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prune Pickers Pass",
+   "sector": "Mount Standish",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rock Isle Road",
+   "sector": "Mount Standish",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Springhill",
+   "sector": "Mount Standish",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Dell Valley",
+   "sector": "Mount Standish",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tiny Tigers Learning Area",
+   "sector": "Mount Standish",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bunkers",
+   "sector": "Mount Standish",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Bunkers",
+   "sector": "Mount Standish",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snowsnake",
+   "sector": "Mount Standish",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Strawberry Face",
+   "sector": "Mount Standish",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Strawberry Surprise",
+   "sector": "Mount Standish",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Strawberry Terrain Park",
+   "sector": "Mount Standish",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tilton Trail",
+   "sector": "Mount Standish",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tin Can Alley",
+   "sector": "Mount Standish",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wawa Bowl",
+   "sector": "Mount Standish",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Big Bunkers",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Birdcage",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dirty Little Corner",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Donkey's Tail",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Garbage Chutes",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Headwall",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jerry's Run",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Laryx",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Old T-Bar",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paris Basin",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paris One",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paris Two",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shaken Not Stirred",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Showboat",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sidewall",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Standish",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Standish Face",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Star Trek",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Waterfall",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tin Can Trees",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Virgins",
+   "sector": "Mount Standish",
+   "level": "black",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

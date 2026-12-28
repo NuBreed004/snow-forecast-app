@@ -1,0 +1,645 @@
+{
+ "resort": "Solitude Mountain Resort",
+ "operator": "Solitude Mountain Resort",
+ "source": "https://solitudemountain.com/mountain-and-village/conditions-and-maps",
+ "updated": "2026-12-28T11:13:46-07:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "Link",
+   "sector": "Moonbeam Area",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Moonbeam Express",
+   "sector": "Moonbeam Area",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Magic Carpet",
+   "sector": "Moonbeam Area",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Soli Parks Tow",
+   "sector": "Moonbeam Area",
+   "kind": "Rope tow",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eagle Express",
+   "sector": "Eagle Ridge",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powderhorn II",
+   "sector": "Eagle Ridge",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Apex Express",
+   "sector": "Solitude Canyon",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunrise",
+   "sector": "Solitude Canyon",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summit Express",
+   "sector": "Solitude Canyon",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Honeycomb Return",
+   "sector": "Honeycomb Canyon",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "Dean's Dash",
+   "sector": "Moonbeam Area",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Street",
+   "sector": "Moonbeam Area",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Home Run",
+   "sector": "Moonbeam Area",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Last Run",
+   "sector": "Moonbeam Area",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Dollie",
+   "sector": "Moonbeam Area",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Same Street",
+   "sector": "Moonbeam Area",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tude Dudes",
+   "sector": "Moonbeam Area",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Tude Dudes Terrain Park",
+   "sector": "Moonbeam Area",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Abba's Alley",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blue Spruce",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Challenger",
+   "sector": "Eagle Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Concord",
+   "sector": "Eagle Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Diamond Lane",
+   "sector": "Eagle Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eagle Ridge",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fleet Street",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fluid Drive",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gary's Glade",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grumble Lower",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grumble Upper",
+   "sector": "Eagle Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hal's Hollow",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Inspiration Lower",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Inspiration Upper",
+   "sector": "Eagle Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Main Street",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Main Street Terrain Park",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Olympia",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paradise",
+   "sector": "Eagle Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paradise Lost",
+   "sector": "Eagle Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Post Card",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rhapsody",
+   "sector": "Eagle Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rumble Lower",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rumble Upper",
+   "sector": "Eagle Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Serenity Lower",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Serenity Upper",
+   "sector": "Eagle Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shady Lane",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stumble Lower",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stumble Upper",
+   "sector": "Eagle Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sundancer Lower",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sundancer Upper",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunshine Bowl",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "TBD",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vertigo",
+   "sector": "Eagle Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wall Street",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wanderer",
+   "sector": "Eagle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alta Bird",
+   "sector": "Solitude Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Back Door",
+   "sector": "Solitude Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Broadway",
+   "sector": "Solitude Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cathedral Cirque",
+   "sector": "Solitude Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Corner Chute",
+   "sector": "Solitude Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dynamite",
+   "sector": "Solitude Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Front Door",
+   "sector": "Solitude Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Headwall Forest",
+   "sector": "Solitude Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Liberty",
+   "sector": "Solitude Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Middle Slope",
+   "sector": "Solitude Canyon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Milk Run",
+   "sector": "Solitude Canyon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mine",
+   "sector": "Solitude Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "North Star",
+   "sector": "Solitude Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Parachute",
+   "sector": "Solitude Canyon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Polaris",
+   "sector": "Solitude Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powderhorn Cirque",
+   "sector": "Solitude Canyon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Roller Coaster",
+   "sector": "Solitude Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Scree Slope",
+   "sector": "Solitude Canyon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sensation",
+   "sector": "Solitude Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shaft",
+   "sector": "Solitude Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "SolBright",
+   "sector": "Solitude Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "South Star",
+   "sector": "Solitude Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summit Access East",
+   "sector": "Solitude Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summit Access West",
+   "sector": "Solitude Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Timberline",
+   "sector": "Solitude Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zip-A-Dee",
+   "sector": "Solitude Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Black Bess",
+   "sector": "Honeycomb Canyon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Black Forest",
+   "sector": "Honeycomb Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boundary Chutes",
+   "sector": "Honeycomb Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Buckeye Junior",
+   "sector": "Honeycomb Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crystal Point",
+   "sector": "Honeycomb Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Here Be Dragons",
+   "sector": "Honeycomb Canyon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Honeycomb Return",
+   "sector": "Honeycomb Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Memorial Chutes",
+   "sector": "Honeycomb Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Navarone",
+   "sector": "Honeycomb Canyon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "No Man's Land",
+   "sector": "Honeycomb Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prince of Wales",
+   "sector": "Honeycomb Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Queen Bess",
+   "sector": "Honeycomb Canyon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Voltaire",
+   "sector": "Honeycomb Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Woodlawn",
+   "sector": "Honeycomb Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Barrett's Glade",
+   "sector": "Evergreen Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dead Tree",
+   "sector": "Evergreen Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Evening Star",
+   "sector": "Evergreen Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Evergreen Chutes",
+   "sector": "Evergreen Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Highway to Heaven",
+   "sector": "Highway to Heaven",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Black Bess Chutes",
+   "sector": "Fantasy Ridge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Honeycomb Chutes",
+   "sector": "Fantasy Ridge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cabin Loop",
+   "sector": "Nordic",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Creek Bottom",
+   "sector": "Nordic",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Redman Loop",
+   "sector": "Nordic",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Silver Lake Loop",
+   "sector": "Nordic",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Solitude Trail",
+   "sector": "Nordic",
+   "level": null,
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

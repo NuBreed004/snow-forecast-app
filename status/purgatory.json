@@ -1,0 +1,769 @@
+{
+ "resort": "Purgatory Resort",
+ "operator": "Purgatory Resort",
+ "source": "https://www.purgatory.ski/mountain/weather-conditions-webcams/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Purgatory Express #1",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Engineer Double #2",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Hermosa Park Express #3",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Twilight Double #4",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grizzly Double #5",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Needles Triple #6",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Graduate Triple #7",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Legends Express #8",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Columbine Triple #9",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ski School Magic Carpet #10",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Columbine Magic Carpet #11",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Colorado Couloir",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "Lower Pandemonium",
+   "sector": "Frontside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Yellow Brick Road",
+   "sector": "Frontside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bottom Catharsis",
+   "sector": "Frontside",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cherub",
+   "sector": "Frontside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Exodus",
+   "sector": "Frontside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Hades",
+   "sector": "Frontside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paradise",
+   "sector": "Frontside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tinker’s Dam",
+   "sector": "Frontside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tinker’s Dam Detour",
+   "sector": "Frontside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "When",
+   "sector": "Frontside",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mark’s Park",
+   "sector": "Frontside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Catharsis",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pandemonium",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sheol",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Styx",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "777",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Brimstone",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Hades",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "666 (formerly No Mercy)",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Catharsis",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Pandemonium",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sun Dog",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Monkey Launch Chutes",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Monkey Brains",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Monkey Gulley",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gelande",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tribulation",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Animas City",
+   "sector": "Frontside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Bank",
+   "sector": "Frontside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mercy",
+   "sector": "Frontside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sa’s Psyche",
+   "sector": "Frontside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Walk-a-lot",
+   "sector": "Frontside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Who",
+   "sector": "Frontside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "El Diablo",
+   "sector": "Frontside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Limbo",
+   "sector": "Frontside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Westfork",
+   "sector": "Frontside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "What",
+   "sector": "Frontside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Limbo Alley",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ambassadors Glade",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Annie’s Angels Tread",
+   "sector": "Frontside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Columbine",
+   "sector": "Frontside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Divinity",
+   "sector": "Frontside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Divinity",
+   "sector": "Frontside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nature Trail",
+   "sector": "Frontside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pinkerton Toll Road",
+   "sector": "Frontside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Demon",
+   "sector": "Frontside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Demon",
+   "sector": "Frontside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Bank",
+   "sector": "Frontside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Li’l Toot",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Virgil’s Traverse",
+   "sector": "Frontside",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ferryman",
+   "sector": "Frontside",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Charon",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dark Wood",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Redemption",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Abandon Hope",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Treachery",
+   "sector": "Frontside",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Apprentice",
+   "sector": "Columbine Beginner Area",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Graduate",
+   "sector": "Columbine Beginner Area",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ph.D.",
+   "sector": "Columbine Beginner Area",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Professor",
+   "sector": "Columbine Beginner Area",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Flume",
+   "sector": "Columbine Beginner Area",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skiway",
+   "sector": "Columbine Beginner Area",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper BD&M",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower BD&M",
+   "sector": "Backside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hermosa Parkway",
+   "sector": "Backside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nirvana",
+   "sector": "Backside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silvertip",
+   "sector": "Backside",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Airmail",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Bank",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boogie",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Harris Hill Run",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Peace",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Harris Park (glades)",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Salvation",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Where",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zinfandel",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cool It",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snag",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Deadspike",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Path to Peace",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Bull Run",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crazy Joe’s",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Deadspike",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grizzly Gulley",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gunsight",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gutless",
+   "sector": "Backside",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wapiti",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Yote’s Chute",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Bull Run",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Elevator Shaft",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chet’s",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cathedral Tree Way",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gateway",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Joan’s Jubilee",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Legends",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Legends Bypass",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Pauls Park",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Major Fun",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sally’s Run",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vincent’s",
+   "sector": "Backside",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blackburn’s Bash",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boudreaux’s",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Elliott’s",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hoody’s",
+   "sector": "Backside",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "James’ Gang",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kim Kim",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Paul’s Park",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Poet’s Glade",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ray’s Ridge",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Siegele Street",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bottom’s Chute",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dirty’s Secret",
+   "sector": "Backside",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "McCormack’s Maze",
+   "sector": "Backside",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sicklicious",
+   "sector": "Backside",
+   "level": "black",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

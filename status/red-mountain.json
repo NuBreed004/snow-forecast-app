@@ -1,0 +1,703 @@
+{
+ "resort": "Red Mountain Resort",
+ "operator": "RED Mountain Resort",
+ "source": "https://www.redresort.com/snow-report/report-data",
+ "updated": "2026-12-28T10:42:00-07:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Magic Carpet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "T-Bar",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Red Chair (2)",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silverlode Chair (quad)",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Topping Creek Chair (triple)",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Motherlode Chair (triple)",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paradise Chair (triple)",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grey Chair (quad)",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kirkup Cat (opens Jan 15)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/Vancouver",
+ "runs": [
+  {
+   "name": "Magic Carpet Slope",
+   "sector": "Red Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "T-Bar Slope",
+   "sector": "Red Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Back Trail",
+   "sector": "Red Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dale's Trail",
+   "sector": "Red Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Face of Red",
+   "sector": "Red Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower War Eagle",
+   "sector": "Red Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sally's Alley",
+   "sector": "Red Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Red Towers",
+   "sector": "Red Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Steilhang",
+   "sector": "Red Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "War Eagle",
+   "sector": "Red Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hole in the Wall",
+   "sector": "Red Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Poochies Trees",
+   "sector": "Red Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Cliff",
+   "sector": "Red Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "War Eagle Trees",
+   "sector": "Red Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Aladar's Alley",
+   "sector": "Lower Granite Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Corky's Field",
+   "sector": "Lower Granite Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Corky's Road",
+   "sector": "Lower Granite Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Huckleberry Flats",
+   "sector": "Lower Granite Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blue Bird",
+   "sector": "Lower Granite Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nestegg",
+   "sector": "Lower Granite Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Northern Belle",
+   "sector": "Lower Granite Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panhandle",
+   "sector": "Lower Granite Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Red Eagle",
+   "sector": "Lower Granite Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Topping Traverse",
+   "sector": "Lower Granite Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ardis Way",
+   "sector": "Grey Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cracker Jack",
+   "sector": "Grey Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Faceplant",
+   "sector": "Grey Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Golden Dawn",
+   "sector": "Grey Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Madhouse",
+   "sector": "Grey Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Surprise",
+   "sector": "Grey Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Topping Towers",
+   "sector": "Grey Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boardwalk",
+   "sector": "Paradise Basin",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Street",
+   "sector": "Granite Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rino's Run",
+   "sector": "Granite Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Southside Road",
+   "sector": "Granite Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stagger By",
+   "sector": "Granite Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Turkey Alley",
+   "sector": "Granite Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Belle",
+   "sector": "Granite Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shortcuts",
+   "sector": "Granite Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Beer Belly",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bombshack Trees",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Buffalo Ridge",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Centre Star",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Granite Towers",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jumbo",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jumbo Gully",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jumbo Traverse",
+   "sector": "Paradise Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Link's Line",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Main Run",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Papoose Bowl",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powder Fields",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powder Fields Traverse",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Slides Traverse",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tom's Run",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "1st Slide",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "2nd Slide",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "3rd Slide",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Booty's Run",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cambodia",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Capt Jack's Trees",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Coolers",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Doug's Run",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hans Run",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "High Spirits",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ledges",
+   "sector": "Paradise Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Needles",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Oil Can",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pale Face",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roots Meadows",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sara's Chute",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shoulder",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Orchards",
+   "sector": "Granite Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Buckeye",
+   "sector": "Paradise Basin",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ledges Traverse",
+   "sector": "Paradise Basin",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ridge Road",
+   "sector": "Paradise Basin",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silver Sheep",
+   "sector": "Paradise Basin",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sourdough Alley",
+   "sector": "Paradise Basin",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vaseline Alley",
+   "sector": "Paradise Basin",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gambler",
+   "sector": "Paradise Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Inagadavida",
+   "sector": "Paradise Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mini Bowls",
+   "sector": "Paradise Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ruby Monday",
+   "sector": "Paradise Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Southern Belle",
+   "sector": "Paradise Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Southern Comfort",
+   "sector": "Paradise Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alder Gully",
+   "sector": "Paradise Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gamblers Towers",
+   "sector": "Paradise Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Maggie's Farm",
+   "sector": "Paradise Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ruby Tuesday",
+   "sector": "Paradise Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Long May You Run",
+   "sector": "Grey Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Topping Street",
+   "sector": "Grey Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chipotle's",
+   "sector": "Grey Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Corduroy",
+   "sector": "Grey Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cory's run",
+   "sector": "Grey Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Get Up Stand Up (Upper)",
+   "sector": "Grey Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Get Up Stand Up (Lower)",
+   "sector": "Grey Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Juiced",
+   "sector": "Grey Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Bones",
+   "sector": "Grey Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schulz Trees",
+   "sector": "Grey Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Toba Trees",
+   "sector": "Grey Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ez Rider",
+   "sector": "Grey Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Taz",
+   "sector": "Grey Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Unknown Legends",
+   "sector": "Grey Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Chute Show",
+   "sector": "Grey Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dr Feel Good",
+   "sector": "Mount Kirkup",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Free as a Bird",
+   "sector": "Mount Kirkup",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Search and Destroy",
+   "sector": "Mount Kirkup",
+   "level": "black",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

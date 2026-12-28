@@ -1,0 +1,1162 @@
+{
+ "resort": "Sugarloaf",
+ "operator": "Sugarloaf (Boyne Resorts)",
+ "source": "https://www.sugarloaf.com/mountain-report",
+ "updated": "2026-12-28T15:22:59Z",
+ "station": {
+  "open": true,
+  "hours": "08:30–14:50"
+ },
+ "lifts": [
+  {
+   "name": "Moose-calator",
+   "sector": "Base Area",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sawduster",
+   "sector": "Base Area",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snubber",
+   "sector": "Base Area",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skidway",
+   "sector": "Base Area",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Double Runner East",
+   "sector": "Double Runner",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Double Runner West",
+   "sector": "Double Runner",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "SuperQuad",
+   "sector": "SuperQuad",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "CVA/Colby T-Bar",
+   "sector": "SuperQuad",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skyline",
+   "sector": "Skyline",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "#3 T-Bar/Bateau",
+   "sector": "Skyline",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Whiffletree SuperQuad",
+   "sector": "Whiffletree",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "King Pine",
+   "sector": "King Pine",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Timberline",
+   "sector": "Timberline",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bucksaw Express",
+   "sector": "West Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "West Mountain",
+   "sector": "West Mountain",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/New_York",
+ "runs": [
+  {
+   "name": "Snowbrook",
+   "sector": "Base Area",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Landing",
+   "sector": "Base Area",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Birches",
+   "sector": "Base Area",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boardwalk",
+   "sector": "Double Runner",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Narrow Gauge",
+   "sector": "Double Runner",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Winter's Way",
+   "sector": "Double Runner",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Middle Narrow Gauge",
+   "sector": "Double Runner",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Picaroon",
+   "sector": "Double Runner",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schipper's Streak",
+   "sector": "Double Runner",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tote Road X-Cut",
+   "sector": "Double Runner",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Alice's Winterland Glade",
+   "sector": "Double Runner",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Branding Ax Glade",
+   "sector": "SuperQuad",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bridle Chain",
+   "sector": "SuperQuad",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Candy Side",
+   "sector": "SuperQuad",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Double Bitter",
+   "sector": "SuperQuad",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gin Pole",
+   "sector": "SuperQuad",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hayburner",
+   "sector": "SuperQuad",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Haywire",
+   "sector": "SuperQuad",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kickback",
+   "sector": "SuperQuad",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "King's Landing",
+   "sector": "SuperQuad",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Binder",
+   "sector": "SuperQuad",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Competition Hill",
+   "sector": "SuperQuad",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Double Bitter",
+   "sector": "SuperQuad",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Sheer Boom",
+   "sector": "SuperQuad",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Skidder",
+   "sector": "SuperQuad",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Tote Road",
+   "sector": "SuperQuad",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Peavy X-Cut",
+   "sector": "SuperQuad",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pinch",
+   "sector": "SuperQuad",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sheer Boom",
+   "sector": "SuperQuad",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sidewinder",
+   "sector": "SuperQuad",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Swedish Fiddle Glade",
+   "sector": "SuperQuad",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Competition Hill",
+   "sector": "SuperQuad",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Spurline",
+   "sector": "SuperQuad",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Skidder",
+   "sector": "SuperQuad",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blade Glade",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cant Hook Glade",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cribworks",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gondi Glade",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gondola Line",
+   "sector": "Skyline",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kerf Glade",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Bubblecuffer",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Spillway",
+   "sector": "Skyline",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Midstation X-Cut",
+   "sector": "Skyline",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pick Pole",
+   "sector": "Skyline",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sluice Chute",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sluice Headwall",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sluice",
+   "sector": "Skyline",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Spillway X-Cut",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stump Shot",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tote Road",
+   "sector": "Skyline",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Binder",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Bubblecuffer",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Double Bitter",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Gondola Line",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Narrow Gauge",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Spillway",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Winter's Way",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wedge",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Sluice Chute",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "White Nitro",
+   "sector": "Skyline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blueberry's Grove Glade",
+   "sector": "Whiffletree",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Broccoli Garden Glade",
+   "sector": "Whiffletree",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Condo X-Cut",
+   "sector": "Whiffletree",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cross Haul",
+   "sector": "Whiffletree",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Buckboard",
+   "sector": "Whiffletree",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skybound",
+   "sector": "Whiffletree",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Yard",
+   "sector": "Whiffletree",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jackpot Glade",
+   "sector": "Whiffletree",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jill Poke",
+   "sector": "Whiffletree",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lombard X-Cut",
+   "sector": "Whiffletree",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Cruiser",
+   "sector": "Whiffletree",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Pole Line",
+   "sector": "Whiffletree",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Rookie River Glade",
+   "sector": "Whiffletree",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Springboard",
+   "sector": "Whiffletree",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Stub's Trail",
+   "sector": "Whiffletree",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Whiffletree",
+   "sector": "Whiffletree",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Moose Alley",
+   "sector": "Whiffletree",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rollway",
+   "sector": "Whiffletree",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Slasher",
+   "sector": "Whiffletree",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stub's Glade",
+   "sector": "Whiffletree",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tohaul",
+   "sector": "Whiffletree",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Buckboard",
+   "sector": "Whiffletree",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Cruiser",
+   "sector": "Whiffletree",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Pole Line",
+   "sector": "Whiffletree",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Rookie River Glade",
+   "sector": "Whiffletree",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Springboard",
+   "sector": "Whiffletree",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Stub's Trail",
+   "sector": "Whiffletree",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Whiffletree",
+   "sector": "Whiffletree",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Drop Line",
+   "sector": "Whiffletree",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Boomer Glade",
+   "sector": "King Pine",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Choker",
+   "sector": "King Pine",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Flume",
+   "sector": "King Pine",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fred's Pitch Glade",
+   "sector": "King Pine",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Haulback",
+   "sector": "King Pine",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Boomauger",
+   "sector": "King Pine",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Misery Whip",
+   "sector": "King Pine",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Old Winter's Way",
+   "sector": "King Pine",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ramdown",
+   "sector": "King Pine",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ripsaw",
+   "sector": "King Pine",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Boomauger",
+   "sector": "King Pine",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Widowmaker",
+   "sector": "King Pine",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Adrenaline Rush",
+   "sector": "Snowfields™ Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Awesome",
+   "sector": "Snowfields™ Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ball and Chain",
+   "sector": "Snowfields™ Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bubblecuffer Ext",
+   "sector": "Snowfields™ Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Extreme Chute",
+   "sector": "Snowfields™ Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gondola Line Ext",
+   "sector": "Snowfields™ Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hard Tack",
+   "sector": "Snowfields™ Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hell's Gate",
+   "sector": "Snowfields™ Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "High Rigger",
+   "sector": "Snowfields™ Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ignitor",
+   "sector": "Snowfields™ Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jagger",
+   "sector": "Snowfields™ Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Powder Keg",
+   "sector": "Snowfields™ Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pure Heat",
+   "sector": "Snowfields™ Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "White Nitro Ext",
+   "sector": "Snowfields™ Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Winter's Way Ext",
+   "sector": "Snowfields™ Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Barber Chair Glade",
+   "sector": "Timberline",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Binder Ext",
+   "sector": "Timberline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Buckskin",
+   "sector": "Timberline",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cinder Hoe",
+   "sector": "Timberline",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Timberline",
+   "sector": "Timberline",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Narrow Gauge Ext",
+   "sector": "Timberline",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tin Pants",
+   "sector": "Timberline",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tote Road Ext",
+   "sector": "Timberline",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Timberline",
+   "sector": "Timberline",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skid Road",
+   "sector": "Timberline",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Beaver Tail",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Beaver Tail",
+   "sector": "West Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Birch Hook",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boomscooter",
+   "sector": "West Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bucksaw",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bucksaw X-Cut",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chipper",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Feller Buncher",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Good Chance X-Cut",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cutter",
+   "sector": "West Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Greenhorn Glade",
+   "sector": "West Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hatchet",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Horseshoe",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Knot Bumper",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Glancer",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Scoot",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower West Mountain",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Windrow",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Middle Scoot",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pulaski",
+   "sector": "West Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Raker Tooth Glade",
+   "sector": "West Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ram Pasture Glade",
+   "sector": "West Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Twitcher",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Glancer",
+   "sector": "West Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Scoot",
+   "sector": "West Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper West Mountain",
+   "sector": "West Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Windrow",
+   "sector": "West Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Whistle Punk",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Windrow Ext.",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "WMXCut",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Yarder",
+   "sector": "West Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Androscoggin Glade",
+   "sector": "Brackett Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Birler Glade One",
+   "sector": "Brackett Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Birler Glade Two",
+   "sector": "Brackett Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Edger Glade One",
+   "sector": "Brackett Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Edger Glade Two",
+   "sector": "Brackett Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Slashfire",
+   "sector": "Brackett Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sweeper Glade One",
+   "sector": "Brackett Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sweeper Glade Two",
+   "sector": "Brackett Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cant Dog One",
+   "sector": "Brackett Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cant Dog Two",
+   "sector": "Brackett Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rough Cut Glade",
+   "sector": "Brackett Basin",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Red Horse Glade",
+   "sector": "Brackett Basin",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blacksmith Glade",
+   "sector": "Brackett Basin",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "High Ball Glade",
+   "sector": "Brackett Basin",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Little Androscoggin Glade",
+   "sector": "Brackett Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Logging Road",
+   "sector": "Brackett Basin",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kennebec Glade",
+   "sector": "Brackett Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Golden Road",
+   "sector": "Brackett Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eastern Territory",
+   "sector": "Brackett Basin",
+   "level": "black",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

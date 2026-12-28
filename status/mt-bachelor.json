@@ -1,0 +1,1249 @@
+{
+ "resort": "Mt. Bachelor",
+ "operator": "Mt. Bachelor",
+ "source": "https://www.mtbachelor.com/the-mountain/lift-trail-report/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Chipmunk Carpet",
+   "sector": "FRONTSIDE",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Pine",
+   "sector": "FRONTSIDE",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pine Marten",
+   "sector": "FRONTSIDE",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Red Chair",
+   "sector": "FRONTSIDE",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skyliner Express",
+   "sector": "FRONTSIDE",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alpenglow",
+   "sector": "EASTSIDE",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cloudchaser",
+   "sector": "EASTSIDE",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Early Riser",
+   "sector": "EASTSIDE",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lava Tube",
+   "sector": "EASTSIDE",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rainbow",
+   "sector": "EASTSIDE",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summit",
+   "sector": "SUMMIT",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sunrise",
+   "sector": "EASTSIDE",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Northwest",
+   "sector": "WESTSIDE",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Outback",
+   "sector": "WESTSIDE",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Pine (Summer)",
+   "sector": "DOWNHILL BIKE PARK",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pine Marten (Summer)",
+   "sector": "DOWNHILL BIKE PARK",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/Los_Angeles",
+ "runs": [
+  {
+   "name": "Avalanche (Lower)",
+   "sector": "FRONTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Avalanche (Upper)",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Avalanche West",
+   "sector": "FRONTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Canyon (lower)",
+   "sector": "FRONTSIDE",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Canyon (upper)",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cary's Runway",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cliff's Run",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cliffhanger (lower)",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cliffhanger (middle)",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cliffhanger (upper)",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Coffee",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Coffee West",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Corkscrew",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "DSQ",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ed's Garden (upper)",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grotto",
+   "sector": "FRONTSIDE",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Home Run",
+   "sector": "FRONTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Iceberg (lower)",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Iceberg (upper)",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Leeway (lower)",
+   "sector": "FRONTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Leeway (upper)",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Canyon",
+   "sector": "FRONTSIDE",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Old Skyliner",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Olympian",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Olympian Shuttle",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Outback Way",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Red Liftline",
+   "sector": "FRONTSIDE",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Red Shuttle",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shorty",
+   "sector": "FRONTSIDE",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skyliner Liftline",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summit Crossover",
+   "sector": "FRONTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunshine",
+   "sector": "FRONTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Thunderbird",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tippy Toe",
+   "sector": "FRONTSIDE",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "West Boundary",
+   "sector": "FRONTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "West Village Getback",
+   "sector": "FRONTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alpenglow",
+   "sector": "EASTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Backside Bowls & Glades",
+   "sector": "SUMMIT",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bev's East",
+   "sector": "SUMMIT",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Beverly Hills",
+   "sector": "SUMMIT",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bluebird",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Carnival (lower)",
+   "sector": "EASTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Carnival (upper)",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cirque Bowl",
+   "sector": "SUMMIT",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cirrus",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Clark's Jay",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cloudchaser Access",
+   "sector": "EASTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cloudchaser Crossover",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Convergence Zone",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cow's Face",
+   "sector": "SUMMIT",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Day Break",
+   "sector": "EASTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dilly Dally Alley",
+   "sector": "EASTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Early Riser",
+   "sector": "EASTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Bowls",
+   "sector": "EASTSIDE",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Catchline",
+   "sector": "EASTSIDE",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Healy",
+   "sector": "SUMMIT",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Flying Dutchman (lower)",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Flying Dutchman (upper)",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Green Flash",
+   "sector": "EASTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Healy Heights",
+   "sector": "SUMMIT",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hemlock",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "High Pressure",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hourglass",
+   "sector": "SUMMIT",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "I-5 (lower)",
+   "sector": "EASTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "I-5 (upper)",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jet Stream (lower)",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jet Stream (upper)",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Low Pressure",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Marshmallow",
+   "sector": "EASTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Morning Glory",
+   "sector": "EASTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pine Cone",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pinnacles",
+   "sector": "SUMMIT",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Roostertail",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chicken Foot",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Serengeti Plains",
+   "sector": "SUMMIT",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sun Dog",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunrise Getback (lower)",
+   "sector": "EASTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunrise Getback (middle)",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunrise Getback (upper)",
+   "sector": "SUMMIT",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Low East",
+   "sector": "EASTSIDE",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Moraine",
+   "sector": "SUMMIT",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wanoga Way (lower)",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wanoga Way (upper)",
+   "sector": "SUMMIT",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Ridge",
+   "sector": "SUMMIT",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "White Bark",
+   "sector": "EASTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "21 Road",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Atkeson's Zoom (lower)",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Atkeson's Zoom (upper)",
+   "sector": "WESTSIDE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Aussie Alley",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boomerang (lower)",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boomerang (upper)",
+   "sector": "WESTSIDE",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Brookie's Run (lower)",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Brookie's Run (upper)",
+   "sector": "WESTSIDE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bushwacker",
+   "sector": "WESTSIDE",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chadalak",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Devil's Backbone (lower)",
+   "sector": "WESTSIDE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Devil's East",
+   "sector": "WESTSIDE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Devil's West",
+   "sector": "WESTSIDE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Downunder",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Downunder West (lower)",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Downunder West (upper)",
+   "sector": "WESTSIDE",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ed's Garden (lower)",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fish Hawk Wing",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Huckleberry Picker",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kangaroo (lower)",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kangaroo (upper)",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Melbourne",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Northwest Connection",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Northwest Crossover",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Osprey Way (lower)",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Osprey Way (middle)",
+   "sector": "WESTSIDE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Osprey Way (upper)",
+   "sector": "WESTSIDE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snapshot Alley",
+   "sector": "WESTSIDE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snapshot Bowl",
+   "sector": "WESTSIDE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sparks Lake Bowl",
+   "sector": "WESTSIDE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sparks Lake Run (lower)",
+   "sector": "WESTSIDE",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sparks Lake Run (upper)",
+   "sector": "WESTSIDE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Bowls & Glades",
+   "sector": "WESTSIDE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Catchline",
+   "sector": "WESTSIDE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cinder Cone Route",
+   "sector": "UPHILL ROUTES",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pine Marten Route",
+   "sector": "UPHILL ROUTES",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summit Route",
+   "sector": "UPHILL ROUTES",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Beginner's Luck Loop",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Common Corridor",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dan's Drop",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Early Riser",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Back Loop",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Up",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "First Time Around Loop",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gaining Ground",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Leslie's Lunge",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Devecka's Dive",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Jay's Way",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Maiden's Bluff",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Oli's Alley",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Oval",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rich's Range Loop",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Screamer",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Soccer Field",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Kicker",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Todd Creek",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Devecka's Dive",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Jay's Way",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Warm Up Loop",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Waterfall",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Woody's Way Loop",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zig Zag Loop",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Big Wood",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blade Runner",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cone Run",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "DSM (Dark Side of the Moon)",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "FTL (First Timer Line)",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hanger",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hot Dust",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Last Chance",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lava Flow (lower)",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lava Flow (upper)",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rattlesnake (lower)",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rattlesnake (upper)",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Redline",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rockfall",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skills Development Area - Advanced",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skills Development Area - Beginner",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Swizzlestick",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Way Out",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Start Park",
+   "sector": "WOODWARD MOUNTAIN PARKS",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Volcano Adventure Zone",
+   "sector": "EASTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rainbow Adventure Zone",
+   "sector": "EASTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Short Sands",
+   "sector": "WOODWARD MOUNTAIN PARKS",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Cannon Beach",
+   "sector": "WOODWARD MOUNTAIN PARKS",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Pacific City",
+   "sector": "WOODWARD MOUNTAIN PARKS",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Seaside",
+   "sector": "WOODWARD MOUNTAIN PARKS",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Peace Park",
+   "sector": "WOODWARD MOUNTAIN PARKS",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Halfpipe",
+   "sector": "WOODWARD MOUNTAIN PARKS",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "The Point",
+   "sector": "WOODWARD MOUNTAIN PARKS",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Yellow Snowshoe Trail",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Orange Snowshoe Trail",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Red Snowshoe Trail",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Red Snowshoe Trail (Extension)",
+   "sector": "NORDIC + SNOWSHOE",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Evergreen Hiking Trail",
+   "sector": "HIKING",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Summit Crossover Hiking Trail",
+   "sector": "HIKING",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fly Creek Hiking Trail",
+   "sector": "HIKING",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Summit East Hiking Trail",
+   "sector": "HIKING",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Ridge Hiking Trail",
+   "sector": "HIKING",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rope Tow Hiking Trail",
+   "sector": "HIKING",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Northwest Crossover Hiking Trail",
+   "sector": "HIKING",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Enchanted Forest",
+   "sector": "EASTSIDE",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Progression Park",
+   "sector": "WOODWARD MOUNTAIN PARKS",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Dipper",
+   "sector": "DOWNHILL BIKE PARK",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Common Corridor",
+   "sector": "UPHILL ROUTES",
+   "level": "green",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

@@ -1,0 +1,41 @@
+{
+ "resort": "Aspen Highlands",
+ "operator": "Aspen Skiing Company",
+ "source": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Exhibition",
+   "sector": "Lower Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Thunderbowl",
+   "sector": "Lower Mountain",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cloud Nine",
+   "sector": "Mid Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Deep Temerity",
+   "sector": "Temerity",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Loge Peak",
+   "sector": "Upper Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Denver",
+ "checked": "2026-12-28T19:27:20+00:00"
+}

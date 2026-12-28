@@ -1,0 +1,613 @@
+{
+ "resort": "Sundance Resort",
+ "operator": "Sundance Mountain Resort",
+ "source": "https://www.sundanceresort.com/mountain-report/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Outlaw Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jake's",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wildwood",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stairway",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Electric Horseman",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Red's",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Flathead",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Magic Carpet 1",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Magic Carpet 2",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Magic Carpet 3",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "Beginner Area",
+   "sector": "Front Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bandit",
+   "sector": "Front Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Broadway",
+   "sector": "Front Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Center Isle",
+   "sector": "Front Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Stampede",
+   "sector": "Front Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Outlaw Trail",
+   "sector": "Front Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Red Canyon",
+   "sector": "Front Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stampede",
+   "sector": "Front Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Flatnose",
+   "sector": "Front Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Maverick",
+   "sector": "Front Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Montoya",
+   "sector": "Front Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panorama",
+   "sector": "Front Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Rollers",
+   "sector": "Front Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Top Gun",
+   "sector": "Front Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Top Gun Bowl",
+   "sector": "Front Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Marmot Gulch",
+   "sector": "Front Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wedding Ring",
+   "sector": "Front Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Warren Miller's Beyond The Edge",
+   "sector": "Front Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cotton Mouth",
+   "sector": "Front Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Aperture",
+   "sector": "Mid Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Draw",
+   "sector": "Mid Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunnyside",
+   "sector": "Mid Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Refuge",
+   "sector": "Mid Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sidewinder",
+   "sector": "Mid Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bluebird",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Brightside",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Honey Butter",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hot Bread",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Beaver Dam",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lone Pine",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Amy's Ridge",
+   "sector": "Back Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bearclaw",
+   "sector": "Back Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cassidy's Traverse",
+   "sector": "Back Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Diamond Back",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Diamond Back Cat Track",
+   "sector": "Back Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Expedition",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Boot Hill",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Last Chance",
+   "sector": "Back Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fiddlesticks",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Long Hollow",
+   "sector": "Back Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roundup",
+   "sector": "Back Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wildflower",
+   "sector": "Back Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Styx",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Close But No Cigar",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Badlands",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bishop's Bowl",
+   "sector": "Bishop's Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bishop's Bowl Gate 1",
+   "sector": "Bishop's Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bishop's Bowl Gate 2",
+   "sector": "Bishop's Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bishop's Bowl Gate 3",
+   "sector": "Bishop's Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bishop's Bowl Gate 4",
+   "sector": "Bishop's Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bishop's Bowl Gate 5",
+   "sector": "Bishop's Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Storyteller",
+   "sector": "Upper Storyteller",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Storyteller",
+   "sector": "Lower Storyteller",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bishop's Cat Track",
+   "sector": "Bishop's Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pipeline",
+   "sector": "Lower Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pipeline Cat Track",
+   "sector": "Lower Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pipeline Gully 2",
+   "sector": "Lower Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pipeline Gully 3",
+   "sector": "Lower Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pipeline Gully 4",
+   "sector": "Lower Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pipeline Gully 5",
+   "sector": "Lower Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Fan",
+   "sector": "Lower Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tombstone",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grizzly Ridge",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Grizzly Ridge",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Redfinger",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Redfinger Ridge",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Drop Out",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grizzly Bowl",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Junior's",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hawkeye",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Quickdraw",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "No Excuse",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hill's Headwall",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Freddie's",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Holman's Hollow",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snow Stake",
+   "sector": "Back Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shauna's",
+   "sector": "Upper Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Shauna's Secret",
+   "sector": "Upper Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jamie's Run",
+   "sector": "Lower Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Sting",
+   "sector": "Lower Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tango",
+   "sector": "Lower Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wonderboy",
+   "sector": "Lower Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vertigo",
+   "sector": "Lower Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bowl 1",
+   "sector": "Lower Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bowl 2",
+   "sector": "Lower Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bowl 3",
+   "sector": "Lower Storyteller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stampede",
+   "sector": "Terrain Parks",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Maverick",
+   "sector": "Terrain Parks",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Moonrise",
+   "sector": "Terrain Parks",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Pump Track",
+   "sector": "Terrain Parks",
+   "level": null,
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

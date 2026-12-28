@@ -1,0 +1,267 @@
+{
+ "resort": "Snow Valley Mountain Resort",
+ "operator": "Big Bear Mountain Resort",
+ "source": "https://www.bigbearmountainresort.com/mountain-information",
+ "updated": "2026-12-28T08:29:39-08:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "Chair 1",
+   "sector": "Snow Valley",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 2",
+   "sector": "Snow Valley",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 3",
+   "sector": "Snow Valley",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 6",
+   "sector": "Snow Valley",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 8",
+   "sector": "Snow Valley",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chair 9",
+   "sector": "Snow Valley",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chair 11",
+   "sector": "Snow Valley",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chair 12",
+   "sector": "Snow Valley",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chair 13",
+   "sector": "Snow Valley",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mc 16",
+   "sector": "Snow Valley",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Los_Angeles",
+ "runs": [
+  {
+   "name": "Big Bowl",
+   "sector": "Snow Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bobcat Alley",
+   "sector": "Snow Valley",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bubble Gum",
+   "sector": "Snow Valley",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cat Track",
+   "sector": "Snow Valley",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Coyote Flats",
+   "sector": "Snow Valley",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eagle Flats",
+   "sector": "Snow Valley",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Bowl",
+   "sector": "Snow Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Slide",
+   "sector": "Snow Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Graduation",
+   "sector": "Snow Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lake Run",
+   "sector": "Snow Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Little Bowl",
+   "sector": "Snow Valley",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Wine Rock",
+   "sector": "Snow Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mambo Alley",
+   "sector": "Snow Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nord Valley",
+   "sector": "Snow Valley",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pipeline",
+   "sector": "Snow Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Quickie",
+   "sector": "Snow Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Race Peak",
+   "sector": "Snow Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Richard's",
+   "sector": "Snow Valley",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Show Me",
+   "sector": "Snow Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Show Off",
+   "sector": "Snow Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snake Run",
+   "sector": "Snow Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snow Bowl",
+   "sector": "Snow Valley",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Surprise Run",
+   "sector": "Snow Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Chute",
+   "sector": "Snow Valley",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The EDGE",
+   "sector": "Snow Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Face",
+   "sector": "Snow Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Hideout",
+   "sector": "Snow Valley",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Ladder",
+   "sector": "Snow Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Thunder Mountain",
+   "sector": "Snow Valley",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Wine Rock",
+   "sector": "Snow Valley",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "West Run",
+   "sector": "Snow Valley",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Slide",
+   "sector": "Snow Valley",
+   "level": "blue",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

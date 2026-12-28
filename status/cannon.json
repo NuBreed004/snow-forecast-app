@@ -1,0 +1,679 @@
+{
+ "resort": "Cannon Mountain",
+ "operator": "Cannon Mountain (New Hampshire State Parks)",
+ "source": "https://www.cannonmt.com/mountain-report",
+ "updated": "2026-12-28T12:38:45-05:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Cannonball Quad Chair",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Peabody Express Quad",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zoomer Triple",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tuckerbrook Quad",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eagle Cliff Triple Chair",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Brookside Triple",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mittersill Double",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Valar T-Bar",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Huckerbrook Handle Tow",
+   "sector": null,
+   "kind": "Rope tow",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/New_York",
+ "runs": [
+  {
+   "name": "David's Detour",
+   "sector": "Upper Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Profile",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skylight",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Taft Slalom",
+   "sector": "Upper Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tramway",
+   "sector": "Upper Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Cannon",
+   "sector": "Upper Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Hardscrabble",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Ravine",
+   "sector": "Upper Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vista Way",
+   "sector": "Upper Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bear Paw",
+   "sector": "Tuckerbrook",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Brookside",
+   "sector": "Tuckerbrook",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Coyote Crossing",
+   "sector": "Tuckerbrook",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Deer Run",
+   "sector": "Tuckerbrook",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fleitman Trail, Upper",
+   "sector": "Tuckerbrook",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fleitman Trail, Lower",
+   "sector": "Tuckerbrook",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fox Tail",
+   "sector": "Tuckerbrook",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Huckerbrook",
+   "sector": "Tuckerbrook",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Moose Alley",
+   "sector": "Tuckerbrook",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rabbit Path",
+   "sector": "Tuckerbrook",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Raven Ridge",
+   "sector": "Tuckerbrook",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Turkey Trot",
+   "sector": "Tuckerbrook",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big Link",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blueball",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bypass",
+   "sector": "Mid Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chute",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Easy Link",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Extension",
+   "sector": "Mid Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Goat Path",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Gremlin",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Gremlin",
+   "sector": "Mid Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Cannon",
+   "sector": "Mid Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Hardscrabble",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Ravine",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Middle Cannon",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Middle Hardscrabble",
+   "sector": "Mid Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Middle Hardscrabble Cut-thru",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Middle Ravine",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Missing Link",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Parkway",
+   "sector": "Mid Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Red Ball, Upper",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Red Ball, Lower",
+   "sector": "Mid Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rock Garden",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Short Fuse",
+   "sector": "Mid Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Spookie",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stinky Street",
+   "sector": "Mid Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Time Zone",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Toss-Up Freestyle Terrain",
+   "sector": "Mid Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Turnpike, Upper",
+   "sector": "Mid Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Turnpike, Lower",
+   "sector": "Mid Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Avalanche",
+   "sector": "Front Five",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Banshee",
+   "sector": "Front Five",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Banshee Cut-thru",
+   "sector": "Front Five",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Banshee Lift Line",
+   "sector": "Front Five",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gary's",
+   "sector": "Front Five",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jasper's Hideaway",
+   "sector": "Front Five",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lakeside",
+   "sector": "Front Five",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mickey's Margin",
+   "sector": "Front Five",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Paulie's Folly",
+   "sector": "Front Five",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ride Around",
+   "sector": "Front Five",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rocket",
+   "sector": "Front Five",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skateway",
+   "sector": "Front Five",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tram Cutback",
+   "sector": "Front Five",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zoomalanche",
+   "sector": "Front Five",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zoomer",
+   "sector": "Front Five",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zoomer Lift Line",
+   "sector": "Front Five",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Access Trail",
+   "sector": "Mittersill",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Baron's Run, Lower",
+   "sector": "Mittersill",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Baron's Run, Upper",
+   "sector": "Mittersill",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cannonball",
+   "sector": "Mittersill",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Christiana Slope",
+   "sector": "Mittersill",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dragons' Drop",
+   "sector": "Mittersill",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lift Line",
+   "sector": "Mittersill",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "North Slope",
+   "sector": "Mittersill",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ridge Run",
+   "sector": "Mittersill",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skyline",
+   "sector": "Mittersill",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Taft Training Slope",
+   "sector": "Mittersill",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Saddle",
+   "sector": "Mittersill",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Track Track",
+   "sector": "Mittersill",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Way Back",
+   "sector": "Mittersill",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Amazon",
+   "sector": "Glades",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Animal Glade",
+   "sector": "Glades",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Banshee Glade",
+   "sector": "Glades",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bobcat Glade",
+   "sector": "Glades",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Candyland",
+   "sector": "Glades",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "DJ's Tramline",
+   "sector": "Glades",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Echo Woods Glade",
+   "sector": "Glades",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Global Warming Glade",
+   "sector": "Glades",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Go Green Glade",
+   "sector": "Glades",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Golden Birches",
+   "sector": "Glades",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Idiot's Delight",
+   "sector": "Glades",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kinsman Glade",
+   "sector": "Glades",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lakeview Glade",
+   "sector": "Glades",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lil' Bertha",
+   "sector": "Glades",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lost Boys Glade",
+   "sector": "Glades",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mushroom Glade",
+   "sector": "Glades",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Peregrine Parkway Glade",
+   "sector": "Glades",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Robin's Nest Glade",
+   "sector": "Glades",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snowmakers' Glade",
+   "sector": "Glades",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Creek",
+   "sector": "Glades",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Turnpike Glade",
+   "sector": "Glades",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Whiskey Towne",
+   "sector": "Glades",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wicked Haahhd",
+   "sector": "Glades",
+   "level": "black",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

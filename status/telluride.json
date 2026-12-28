@@ -1,0 +1,895 @@
+{
+ "resort": "Telluride Ski Area",
+ "operator": "Telluride Ski Resort",
+ "source": "https://tellurideskiresort.com/snow-report/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Free Gondola – Town to MV",
+   "sector": "Village",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chondola",
+   "sector": "Meadows",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Childrens Magic Carpet",
+   "sector": "Village",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Adult Magic Carpet",
+   "sector": "Meadows",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Village Express",
+   "sector": "Village",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Polar Queen Express",
+   "sector": "Polar Queen",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Apex Lift",
+   "sector": "Apex",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lift 7",
+   "sector": "Front Side",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Oak Street Lift",
+   "sector": "Front Side",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Plunge Lift",
+   "sector": "Plunge",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunshine Express",
+   "sector": "Sunshine",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "UTE Park",
+   "sector": "Sunshine",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prospect Express",
+   "sector": "Prospect Bowl",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lynx",
+   "sector": "Prospect Bowl",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gold Hill Express",
+   "sector": "Gold Hill",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Revelation Lift",
+   "sector": "Revelation Bowl",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "North Meadows Carpet",
+   "sector": "Meadows",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "Meadows – South",
+   "sector": "Chondola",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Meadows – North",
+   "sector": "Chondola",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Peaks",
+   "sector": "Chondola",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Children’s Magic Carpet",
+   "sector": "Childrens Magic Carpet",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Adult Magic Carpet",
+   "sector": "Adult Magic Carpet",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hermit",
+   "sector": "Village Express",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hoot Brown Terrain Park – Lower",
+   "sector": "Village Express",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hoot Brown Hike Park",
+   "sector": "Village Express",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nastar",
+   "sector": "Village Express",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Misty Maiden – Upper",
+   "sector": "Village Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Misty Maiden – Lower",
+   "sector": "Village Express",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Misty Maiden – Middle",
+   "sector": "Village Express",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Butterfly",
+   "sector": "Village Express",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Boomerang – Upper",
+   "sector": "Village Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boomerang – Middle",
+   "sector": "Village Express",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pick ‘n Gad",
+   "sector": "Village Express",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Peek-a-boo",
+   "sector": "Village Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hoot Brown Terrain Park – Upper",
+   "sector": "Village Express",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Ophir Loop",
+   "sector": "Polar Queen Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stormin’ Norman",
+   "sector": "Polar Queen Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dew Drop – Drain",
+   "sector": "Polar Queen Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dew Drop",
+   "sector": "Polar Queen Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cake Walk – Upper",
+   "sector": "Polar Queen Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cake Walk – Lower",
+   "sector": "Polar Queen Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alta",
+   "sector": "Polar Queen Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ophir Loop",
+   "sector": "Polar Queen Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Polar Queen",
+   "sector": "Polar Queen Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Happy Thought",
+   "sector": "Apex Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "See Forever (Lift 6 to Lift 7)",
+   "sector": "Apex Lift",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silver Glade",
+   "sector": "Apex Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sully’s",
+   "sector": "Apex Lift",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Giant Steps",
+   "sector": "Apex Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chongo’s",
+   "sector": "Apex Lift",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Apex",
+   "sector": "Apex Lift",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Allais Alley",
+   "sector": "Apex Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zulu Queen",
+   "sector": "Apex Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cimarron – Middle",
+   "sector": "Lift 7",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kids Hill",
+   "sector": "Lift 7",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Milk Run",
+   "sector": "Lift 7",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "North Chute",
+   "sector": "Lift 7",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pandora",
+   "sector": "Lift 7",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stumper",
+   "sector": "Lift 7",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cimarron – Upper",
+   "sector": "Lift 7",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Telluride Trail – Lower (below Easy Out)",
+   "sector": "Lift 7",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Telluride Trail – Upper (above Easy Out)",
+   "sector": "Lift 7",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "O’Riley’s",
+   "sector": "Lift 7",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mine Shaft (below Bail Out)",
+   "sector": "Oak Street Lift",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Bail Out",
+   "sector": "Oak Street Lift",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jaws",
+   "sector": "Oak Street Lift",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mine Shaft",
+   "sector": "Oak Street Lift",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cats Paw",
+   "sector": "Oak Street Lift",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bail Out",
+   "sector": "Oak Street Lift",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Joint Point",
+   "sector": "Plunge Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kant-Mak-M",
+   "sector": "Plunge Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Last Chance",
+   "sector": "Plunge Lift",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Log Pile",
+   "sector": "Plunge Lift",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mammoth",
+   "sector": "Plunge Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Satisfaction",
+   "sector": "Plunge Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Spiral Stairs",
+   "sector": "Plunge Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Out",
+   "sector": "Plunge Lift",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "East Drain",
+   "sector": "Plunge Lift",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Captain Jack’s",
+   "sector": "Plunge Lift",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bushwacker – Upper",
+   "sector": "Plunge Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bushwacker – Lower",
+   "sector": "Plunge Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "West Drain",
+   "sector": "Plunge Lift",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Power Line",
+   "sector": "Plunge Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Plunge – Lower",
+   "sector": "Plunge Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Plunge",
+   "sector": "Plunge Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Heritage Trail",
+   "sector": "Sunshine Express",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grouse Glade",
+   "sector": "Sunshine Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Holy Cow",
+   "sector": "Sunshine Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Marmot",
+   "sector": "Sunshine Express",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Runaway Train",
+   "sector": "Sunshine Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Enchanted Forest",
+   "sector": "Sunshine Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sundance",
+   "sector": "Sunshine Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nellie",
+   "sector": "UTE Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "UTE Park",
+   "sector": "UTE Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Beginner Park",
+   "sector": "UTE Park",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Magnolia",
+   "sector": "Prospect Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prospect Woods",
+   "sector": "Prospect Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rock & Roll",
+   "sector": "Prospect Express",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rockslide",
+   "sector": "Prospect Express",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sandia",
+   "sector": "Prospect Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Roll",
+   "sector": "Prospect Express",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Prospect Creek",
+   "sector": "Prospect Express",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jackpot",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jello’s Bowl",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lakeview",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mountain Quail",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nice Chute",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Review",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Roy Boy",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Senior’s",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Rosa",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Genevieve",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Electric Shock",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dihedral Face",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dihedral Chute",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crystal",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Confidence",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Audrey",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunrise",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sweet Martha",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Palmyra Basin",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zipper",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wildcat",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Westlake",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tram Shot",
+   "sector": "Prospect Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Little Rose",
+   "sector": "Gold Hill Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Millions",
+   "sector": "Gold Hill Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "See Forever (Lift 14 to Lift 6)",
+   "sector": "Gold Hill Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Electra",
+   "sector": "Gold Hill Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dynamo",
+   "sector": "Gold Hill Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Buzz’s Glade",
+   "sector": "Gold Hill Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Andy’s Gold",
+   "sector": "Gold Hill Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Woozley’s Way – Lower",
+   "sector": "Gold Hill Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Fans",
+   "sector": "Gold Hill Express (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "See Forever – Upper",
+   "sector": "Revelation Lift",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Liberty Bell",
+   "sector": "Revelation Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Majestic",
+   "sector": "Revelation Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silvercloud",
+   "sector": "Revelation Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gold Hill 1",
+   "sector": "Revelation Lift",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bee’s Run",
+   "sector": "Revelation Lift",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gold Hill 2",
+   "sector": "Revelation Lift (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gold Hill 6",
+   "sector": "Revelation Lift (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gold Hill 7",
+   "sector": "Revelation Lift (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gold Hill 8",
+   "sector": "Revelation Lift (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gold Hill 9",
+   "sector": "Revelation Lift (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gold Hill 10",
+   "sector": "Revelation Lift (Hike-To Terrain)",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "North Meadows Carpet",
+   "sector": "North Meadows Carpet",
+   "level": "green",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

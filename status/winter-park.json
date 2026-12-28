@@ -1,0 +1,1203 @@
+{
+ "resort": "Winter Park Resort",
+ "operator": "Winter Park Resort",
+ "source": "https://www.winterparkresort.com/the-mountain/mountain-report",
+ "updated": "2026-12-28T04:58:42-07:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "Arrow",
+   "sector": "Winter Park",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cabriolet",
+   "sector": "Winter Park",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Comet",
+   "sector": "Winter Park",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Discovery",
+   "sector": "Winter Park",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Endeavour",
+   "sector": "Winter Park",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Explorer Express",
+   "sector": "Winter Park",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gemini Express",
+   "sector": "Winter Park",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gondola",
+   "sector": "Winter Park",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hi-Lonesome Express",
+   "sector": "Winter Park",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lariat",
+   "sector": "Winter Park",
+   "kind": "Rope tow",
+   "status": "OPEN"
+  },
+  {
+   "name": "Looking Glass",
+   "sector": "Winter Park",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Meteor",
+   "sector": "Winter Park",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Olympia Express",
+   "sector": "Winter Park",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prospector Express",
+   "sector": "Winter Park",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Spirit",
+   "sector": "Winter Park",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Challenger",
+   "sector": "Mary Jane",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Galloping Goose",
+   "sector": "Mary Jane",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Iron Horse",
+   "sector": "Mary Jane",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pony Express",
+   "sector": "Mary Jane",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunnyside Express",
+   "sector": "Mary Jane",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Super Gauge Express",
+   "sector": "Mary Jane",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panoramic Express",
+   "sector": "Parsenn Bowl",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wild Spur Express",
+   "sector": "Vasquez Ridge",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wild Spur Express Mid-Way Station",
+   "sector": "Vasquez Ridge",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eagle Wind",
+   "sector": "Eagle Wind",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cirque Sled",
+   "sector": "The Cirque",
+   "kind": "Lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "Allan Phipps",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ambush",
+   "sector": "Winter Park",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Balch",
+   "sector": "Winter Park",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bill Wilsons Way",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bobcat",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bradleys Bash",
+   "sector": "Winter Park",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Brians Run",
+   "sector": "Winter Park",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Butchs Breezeway",
+   "sector": "Winter Park",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cheshire Cat",
+   "sector": "Winter Park",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Cranmer",
+   "sector": "Winter Park",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dilly Dally Alley",
+   "sector": "Winter Park",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dormouse",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Way",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Engeldive",
+   "sector": "Winter Park",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "High Lonesome Trail",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hobo Alley",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hook Up",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hughes",
+   "sector": "Winter Park",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Jabberwocky",
+   "sector": "Winter Park",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jack Kendrick",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Larry Sale",
+   "sector": "Winter Park",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Pierre",
+   "sector": "Winter Park",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Lonesome Whistle Lower",
+   "sector": "Winter Park",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lonesome Whistle Upper",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Hughes",
+   "sector": "Winter Park",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Parkway",
+   "sector": "Winter Park",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mad Tea Party",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "March Hare",
+   "sector": "Winter Park",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "March Hare Upper",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Marmot Flats",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mock Turtle",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mulligans Mile",
+   "sector": "Winter Park",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Norwegian",
+   "sector": "Winter Park",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Outrigger Trail",
+   "sector": "Winter Park",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Over n Underwood",
+   "sector": "Winter Park",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Parkway",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Porcupine",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Quick Getaway",
+   "sector": "Winter Park",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rendezvous",
+   "sector": "Winter Park",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rettas Run",
+   "sector": "Winter Park",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ski Papa",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sorensen Park",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Switchyard",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Turnpike",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Turnpike - Parkway Bypass",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tweedle Dee",
+   "sector": "Winter Park",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tweedle Dum",
+   "sector": "Winter Park",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Village Way - Mountain Road",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Village Way - Parkway Bypass",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Village Way - Switchyard to Mountain Road",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Village Way - Tunnel to Parkway",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vista Dome",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vista Dome Cutoff",
+   "sector": "Winter Park",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Whistlestop",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "White Rabbit",
+   "sector": "Winter Park",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "White Rabbit Lower",
+   "sector": "Winter Park",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ashcat",
+   "sector": "Terrain Park",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bouncer",
+   "sector": "Terrain Park",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gangway",
+   "sector": "Terrain Park",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Railyard",
+   "sector": "Terrain Park",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rail Yard®, including Halfpipe",
+   "sector": "Terrain Park",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Re-railer",
+   "sector": "Terrain Park",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Starter Park",
+   "sector": "Terrain Park",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Arrowhead Loop Lower",
+   "sector": "Mary Jane",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Arrowhead Loop Upper",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Awe Chute",
+   "sector": "Mary Jane",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Baldys Chute",
+   "sector": "Mary Jane",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bellmar Bowl",
+   "sector": "Mary Jane",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Better Not",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bluebell",
+   "sector": "Mary Jane",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boiler",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Brakeman",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Branch Line",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cannonball",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Columbine Lower",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Columbine Upper",
+   "sector": "Mary Jane",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Corona Way",
+   "sector": "Mary Jane",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Corridor Mary Jane to Winter Park",
+   "sector": "Mary Jane",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Coupler",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Derailer",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Drunken Frenchman",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Edelweiss",
+   "sector": "Mary Jane",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Freeriders",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gandy Dancer",
+   "sector": "Mary Jane",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Golden Spike",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hole in the Wall",
+   "sector": "Mary Jane",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Iron Horse Trail",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jeffs Chute",
+   "sector": "Mary Jane",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Key Hole",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Little Ten",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Long Haul",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mary Jane",
+   "sector": "Mary Jane",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mary Jane Upper",
+   "sector": "Mary Jane",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Narrow Gauge",
+   "sector": "Mary Jane",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Needles Eye",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Olympia Spur",
+   "sector": "Mary Jane",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Outhouse",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Phantom Bridge",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pine Cliffs",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pony Express Trail",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Railbender",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rainbow Cut",
+   "sector": "Mary Jane",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Riflesight Notch",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rollins Ridge",
+   "sector": "Mary Jane",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Roundhouse",
+   "sector": "Mary Jane",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roundhouse Face",
+   "sector": "Mary Jane",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Roundhouse Upper",
+   "sector": "Mary Jane",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Runaway",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Shoo Fly",
+   "sector": "Mary Jane",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Short Haul",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sidetrack",
+   "sector": "Mary Jane",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sleeper",
+   "sector": "Mary Jane",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sleepy Hollow",
+   "sector": "Mary Jane",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sluice Box",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sober Englishman",
+   "sector": "Mary Jane",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sterling Way",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Super Gauge Trail",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tie Siding",
+   "sector": "Mary Jane",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Trestle",
+   "sector": "Mary Jane",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Village Way - Switchyard",
+   "sector": "Mary Jane",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wildwood Glade",
+   "sector": "Mary Jane",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Calypso",
+   "sector": "Parsenn Bowl",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fireberry Glade",
+   "sector": "Parsenn Bowl",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Forever Eva",
+   "sector": "Parsenn Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Forget-Me-Not",
+   "sector": "Parsenn Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Johnstones Junction",
+   "sector": "Parsenn Bowl",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Juniper",
+   "sector": "Parsenn Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kinnikinnic",
+   "sector": "Parsenn Bowl",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Larkspur",
+   "sector": "Parsenn Bowl",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lupin",
+   "sector": "Parsenn Bowl",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Paintbrush",
+   "sector": "Parsenn Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Parrys Peek",
+   "sector": "Parsenn Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Primrose",
+   "sector": "Parsenn Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sky Pilot",
+   "sector": "Parsenn Bowl",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Village Way - Bowl",
+   "sector": "Parsenn Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Willets Way",
+   "sector": "Parsenn Bowl",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Aces & Eights",
+   "sector": "Vasquez Ridge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big Valley",
+   "sector": "Vasquez Ridge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Buckaroo",
+   "sector": "Vasquez Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chuck Wagon",
+   "sector": "Vasquez Ridge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Gambler",
+   "sector": "Vasquez Ridge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gunbarrel",
+   "sector": "Vasquez Ridge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Egress",
+   "sector": "Vasquez Ridge",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Quickdraw",
+   "sector": "Vasquez Ridge",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Shootout",
+   "sector": "Vasquez Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stagecoach",
+   "sector": "Vasquez Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sundance",
+   "sector": "Vasquez Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tinhorn",
+   "sector": "Vasquez Ridge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wagon Train",
+   "sector": "Vasquez Ridge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wild Spur Trail Lower",
+   "sector": "Vasquez Ridge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Wild Spur Trail Upper",
+   "sector": "Vasquez Ridge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Belle Fourche",
+   "sector": "Eagle Wind",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Black Coal",
+   "sector": "Eagle Wind",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eagle Wind",
+   "sector": "Eagle Wind",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Left Hand",
+   "sector": "Eagle Wind",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Little Raven",
+   "sector": "Eagle Wind",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Medicine Man",
+   "sector": "Eagle Wind",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sharpnose",
+   "sector": "Eagle Wind",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Thunderbird",
+   "sector": "Eagle Wind",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Thunderbird Traverse",
+   "sector": "Eagle Wind",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "100s",
+   "sector": "The Cirque",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Alphabet Chutes",
+   "sector": "The Cirque",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eldorado",
+   "sector": "The Cirque",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jelly Roll",
+   "sector": "The Cirque",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jelly Roll Glades",
+   "sector": "The Cirque",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rollover",
+   "sector": "The Cirque",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Shadow Chute",
+   "sector": "The Cirque",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "South Basin",
+   "sector": "The Cirque",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "South Headwall",
+   "sector": "The Cirque",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Egress",
+   "sector": "The Cirque",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Waterfall",
+   "sector": "The Cirque",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Headwall",
+   "sector": "The Cirque",
+   "level": null,
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

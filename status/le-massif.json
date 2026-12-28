@@ -1,0 +1,427 @@
+{
+ "resort": "Le Massif",
+ "operator": "Le Massif de Charlevoix",
+ "source": "https://www.lemassif.com/fr/montagne/hiver/remontees-pistes-et-damage",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Camp-Boule Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grande-Pointe Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tapis magique base",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tapis magique sommet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Maillard Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Massif Express (Télécabine)",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Téléski secteur débutant base",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Téléski secteur débutant sommet",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Toronto",
+ "runs": [
+  {
+   "name": "Brise-Glace",
+   "sector": "Secteur débutant",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Pente-École",
+   "sector": "Secteur débutant",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Prélude",
+   "sector": "Secteur débutant",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Desjardins (Bas)",
+   "sector": "Camp-Boule",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Gagné",
+   "sector": "Camp-Boule",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Jean-Noël",
+   "sector": "Camp-Boule",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Bouchard",
+   "sector": "Camp-Boule",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Desjardins (Haut)",
+   "sector": "Camp-Boule",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Grande-Pointe",
+   "sector": "Camp-Boule",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Pellerin",
+   "sector": "Camp-Boule",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Rigolette (Sous-bois)",
+   "sector": "Camp-Boule",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Simard",
+   "sector": "Camp-Boule",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Dominique-Maltais (Sous-bois)",
+   "sector": "Camp-Boule",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Tremblay",
+   "sector": "Camp-Boule",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Fortin (Sous-bois)",
+   "sector": "Camp-Boule",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L'Ancienne",
+   "sector": "Grande-Pointe",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "L'Échouage",
+   "sector": "Grande-Pointe",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Combe (Haut)",
+   "sector": "Grande-Pointe",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Coulée",
+   "sector": "Grande-Pointe",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Marée",
+   "sector": "Grande-Pointe",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Racine",
+   "sector": "Grande-Pointe",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Batture",
+   "sector": "Grande-Pointe",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Bordage",
+   "sector": "Grande-Pointe",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Combe (Bas)",
+   "sector": "Grande-Pointe",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Crique",
+   "sector": "Grande-Pointe",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Gagnon",
+   "sector": "Grande-Pointe",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Martine",
+   "sector": "Grande-Pointe",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Misaine (Haut)",
+   "sector": "Grande-Pointe",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Petite-Rivière",
+   "sector": "Grande-Pointe",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Prairie",
+   "sector": "Grande-Pointe",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Richard",
+   "sector": "Grande-Pointe",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L'Anguille",
+   "sector": "Grande-Pointe",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L'Estran (Sous-bois)",
+   "sector": "Grande-Pointe",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Cabaret",
+   "sector": "Grande-Pointe",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Cale-Sèche (sous-bois)",
+   "sector": "Grande-Pointe",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Coursive (Sous-bois)",
+   "sector": "Grande-Pointe",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Dérive",
+   "sector": "Grande-Pointe",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Dufour",
+   "sector": "Grande-Pointe",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Misaine (Bas)",
+   "sector": "Grande-Pointe",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Pioché",
+   "sector": "Grande-Pointe",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Pointue",
+   "sector": "Grande-Pointe",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Tourelle (Sous-bois)",
+   "sector": "Grande-Pointe",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Vieille-Côte (Sous-bois)",
+   "sector": "Grande-Pointe",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Chaudière (Sous-bois)",
+   "sector": "Grande-Pointe",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Le Mur",
+   "sector": "Grande-Pointe",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Goélette",
+   "sector": "Maillard",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L'Ancrage",
+   "sector": "Maillard",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L'Archipel",
+   "sector": "Maillard",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L'Abattis",
+   "sector": "Maillard",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L'Écore",
+   "sector": "Maillard",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L'Écoutille",
+   "sector": "Maillard",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Charlevoix accès D (Bas)",
+   "sector": "Maillard",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Couillon",
+   "sector": "Maillard",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Fénomène",
+   "sector": "Maillard",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L'Artimon (Sous-bois)",
+   "sector": "Maillard",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La 42 (Bas)",
+   "sector": "Maillard",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La 42 (Haut)",
+   "sector": "Maillard",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Charlevoix accès C (Haut)",
+   "sector": "Maillard",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "La Moussaillon",
+   "sector": "Parc à neige",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hors-piste - secteur 1,2,3,4",
+   "sector": "Secteur hors-piste",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hors-piste - secteur 5",
+   "sector": "Secteur hors-piste",
+   "level": "black",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

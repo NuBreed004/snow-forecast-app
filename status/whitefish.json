@@ -1,0 +1,805 @@
+{
+ "resort": "Whitefish Mountain Resort",
+ "operator": "Whitefish Mountain Resort",
+ "source": "https://skiwhitefish.com/snowreport/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Chair 1 - Big Mountain Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 2 - Swift Creek Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 3 - Tenderfoot",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 4 - Snow Ghost Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 5 - East Rim",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 6 - Base Lodge",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 7 - Big Creek Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 8 - Hellroaring",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 9 - Easy Rider",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 11 - Flower Point",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bigfoot T-Bar 2",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big Easy Carpet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "2 Easy Carpet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Terrain Parks",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "1000 Turns",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bad Rock",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bench Runs",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Big Ravine",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Corkscrew",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Inspiration",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Over the Hill Gang",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ptarmigan Bowl",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Russ's Street",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Toni Matt",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bad Medicine",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Big Face",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Big Twig",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cal's Country",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chappy Hour",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chute",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Out",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Elephant's Graveyard",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Elkweed",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fault 2",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fault 3",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Good Medicine",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Haskill Slide",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Headwall",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Heep Steep",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Larch",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Bavaria",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Middle Fork",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Movie Land",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "No Name",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "North Bowl Face",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powder Bowl",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schmidt's Chute",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Langley",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ed's Run",
+   "sector": "Chair 2 - Swift Creek Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hellroaring",
+   "sector": "Chair 2 - Swift Creek Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hibernation",
+   "sector": "Chair 2 - Swift Creek Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Home Again",
+   "sector": "Chair 2 - Swift Creek Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Interstate",
+   "sector": "Chair 2 - Swift Creek Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mully's",
+   "sector": "Chair 2 - Swift Creek Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nice Day",
+   "sector": "Chair 2 - Swift Creek Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ranger Trail",
+   "sector": "Chair 2 - Swift Creek Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Swift Creek",
+   "sector": "Chair 2 - Swift Creek Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Heaven",
+   "sector": "Chair 2 - Swift Creek Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sandi's",
+   "sector": "Chair 2 - Swift Creek Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wood Lot",
+   "sector": "Chair 2 - Swift Creek Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Central Avenue",
+   "sector": "Chair 3 - Tenderfoot",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hailey's",
+   "sector": "Chair 3 - Tenderfoot",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hope Slope",
+   "sector": "Chair 3 - Tenderfoot",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ski Way",
+   "sector": "Chair 3 - Tenderfoot",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alpinglow Alley",
+   "sector": "Chair 3 - Tenderfoot",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Expressway",
+   "sector": "Chair 4 - Snow Ghost Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hogan's",
+   "sector": "Chair 4 - Snow Ghost Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hogan's East",
+   "sector": "Chair 4 - Snow Ghost Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Friends of Langley",
+   "sector": "Chair 4 - Snow Ghost Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Langley",
+   "sector": "Chair 4 - Snow Ghost Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powder Trap",
+   "sector": "Chair 4 - Snow Ghost Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Three Stooges",
+   "sector": "Chair 4 - Snow Ghost Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Moe Mentum",
+   "sector": "Chair 5 - East Rim",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Don's Descent",
+   "sector": "Chair 5 - East Rim",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Rim",
+   "sector": "Chair 5 - East Rim",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Rim Face",
+   "sector": "Chair 5 - East Rim",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Evan's Heaven",
+   "sector": "Chair 5 - East Rim",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "First Creek",
+   "sector": "Chair 5 - East Rim",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lee's Way",
+   "sector": "Chair 5 - East Rim",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Moose",
+   "sector": "Chair 5 - East Rim",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "N.b.c.",
+   "sector": "Chair 5 - East Rim",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Whitey's",
+   "sector": "Chair 5 - East Rim",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Barndance",
+   "sector": "Chair 6 - Base Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chipmunk",
+   "sector": "Chair 6 - Base Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Huckleberry Patch",
+   "sector": "Chair 6 - Base Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Caribou",
+   "sector": "Chair 7 - Big Creek Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Goat Haunt",
+   "sector": "Chair 7 - Big Creek Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gray Wolf",
+   "sector": "Chair 7 - Big Creek Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silvertip",
+   "sector": "Chair 7 - Big Creek Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Whitetail",
+   "sector": "Chair 7 - Big Creek Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Big Horn",
+   "sector": "Chair 7 - Big Creek Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Black Bear",
+   "sector": "Chair 7 - Big Creek Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "George's Gorge",
+   "sector": "Chair 7 - Big Creek Express",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hollywood",
+   "sector": "Chair 7 - Big Creek Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kodiak",
+   "sector": "Chair 7 - Big Creek Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Marmot",
+   "sector": "Chair 7 - Big Creek Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Glory Hole",
+   "sector": "Chair 8 - Hellroaring",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hell Fire",
+   "sector": "Chair 8 - Hellroaring",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lacy Lane",
+   "sector": "Chair 8 - Hellroaring",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chet's Stache",
+   "sector": "Chair 8 - Hellroaring",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Connie's Coulee",
+   "sector": "Chair 8 - Hellroaring",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gray's Golf Course",
+   "sector": "Chair 8 - Hellroaring",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pat's Ride",
+   "sector": "Chair 8 - Hellroaring",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Picture Chutes",
+   "sector": "Chair 8 - Hellroaring",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "RadJack",
+   "sector": "Chair 8 - Hellroaring",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Short but Sweet",
+   "sector": "Chair 8 - Hellroaring",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sling Shot",
+   "sector": "Chair 8 - Hellroaring",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Teepee",
+   "sector": "Chair 8 - Hellroaring",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Back 9",
+   "sector": "Chair 8 - Hellroaring",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wing and a Prayer",
+   "sector": "Chair 8 - Hellroaring",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Inspiration",
+   "sector": "Chair 9 - Easy Rider",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Under Easy",
+   "sector": "Chair 9 - Easy Rider",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Inside Road",
+   "sector": "Chair 11 - Flower Point",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "One Grand Parade",
+   "sector": "Chair 11 - Flower Point",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ridge Run",
+   "sector": "Chair 11 - Flower Point",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Big Creek",
+   "sector": "Chair 11 - Flower Point",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hidden Meadow",
+   "sector": "Chair 11 - Flower Point",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "North Fork",
+   "sector": "Chair 11 - Flower Point",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Outside Road",
+   "sector": "Chair 11 - Flower Point",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lodi Ridge",
+   "sector": "Bigfoot T-Bar 2",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lynx",
+   "sector": "Bigfoot T-Bar 2",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trapper's Trail",
+   "sector": "Bigfoot T-Bar 2",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stumptown",
+   "sector": "Bigfoot T-Bar 2",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Whiskey Spring",
+   "sector": "Bigfoot T-Bar 2",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Big Easy Carpet Area",
+   "sector": "Big Easy Carpet",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "2 Easy Carpet Area",
+   "sector": "2 Easy Carpet",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Depot Terrain Park",
+   "sector": "Terrain Parks",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Minnow Park",
+   "sector": "Terrain Parks",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "2nd Street Park",
+   "sector": "Terrain Parks",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Central Avenue Park",
+   "sector": "Terrain Parks",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Goat Haunt SB Course",
+   "sector": "Terrain Parks",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Central Avenue",
+   "sector": "Terrain Parks",
+   "level": "blue",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

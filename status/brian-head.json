@@ -1,0 +1,499 @@
+{
+ "resort": "Brian Head Resort",
+ "operator": "Brian Head Resort",
+ "source": "https://www.brianhead.com/weather-conditions-webcams/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Wildflower",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Giant Steps Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blackfoot",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Navajo Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roulette",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pioneer",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Dunes",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alpen Glow",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "Ute",
+   "sector": "Wildflower",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Moon Boggle",
+   "sector": "Wildflower",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Marmot",
+   "sector": "Wildflower",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shivwits",
+   "sector": "Wildflower",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sugar Loaf",
+   "sector": "Wildflower",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sun Dog",
+   "sector": "Wildflower",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kodachrome",
+   "sector": "Wildflower",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dineh",
+   "sector": "Wildflower",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Navajo Connector",
+   "sector": "Wildflower",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Apache Pitch",
+   "sector": "Wildflower",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paiute",
+   "sector": "Wildflower",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hunter’s Run",
+   "sector": "Giant Steps Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunburst",
+   "sector": "Giant Steps Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Giant Steps",
+   "sector": "Giant Steps Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Giant Steps Second Step",
+   "sector": "Giant Steps Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Giant Steps Third Steps",
+   "sector": "Giant Steps Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Engens",
+   "sector": "Giant Steps Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Engens",
+   "sector": "Giant Steps Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bear Paw",
+   "sector": "Giant Steps Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bear Paw Pitch",
+   "sector": "Giant Steps Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Even Money",
+   "sector": "Giant Steps Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Race Course",
+   "sector": "Giant Steps Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shotgun",
+   "sector": "Giant Steps Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Arbs",
+   "sector": "Giant Steps Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Georg’s Rock Run",
+   "sector": "Giant Steps Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Pillows",
+   "sector": "Giant Steps Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Pillows",
+   "sector": "Giant Steps Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "No Way Out",
+   "sector": "Giant Steps Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Desbah",
+   "sector": "Blackfoot",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ninja",
+   "sector": "Blackfoot",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Yaz",
+   "sector": "Blackfoot",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Heavenly Daze",
+   "sector": "Blackfoot",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Overtime/Giant Steps Terrain Park",
+   "sector": "Blackfoot",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alpen Way",
+   "sector": "Blackfoot",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Navajo",
+   "sector": "Navajo Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Maryland Parkway",
+   "sector": "Navajo Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Brave",
+   "sector": "Navajo Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fremont",
+   "sector": "Navajo Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Golden Gulch",
+   "sector": "Navajo Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Strip",
+   "sector": "Navajo Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paradise",
+   "sector": "Navajo Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pathfinder",
+   "sector": "Navajo Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gnarnia",
+   "sector": "Navajo Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Slingshot",
+   "sector": "Navajo Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Aught",
+   "sector": "Roulette",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Double Aught",
+   "sector": "Roulette",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ed’s Shortcut",
+   "sector": "Roulette",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Straight Up",
+   "sector": "Roulette",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dark Hallow",
+   "sector": "Roulette",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "First Tracks",
+   "sector": "Roulette",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hard Times",
+   "sector": "Roulette",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wild Ride",
+   "sector": "Roulette",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Devo’s Pitch",
+   "sector": "Roulette",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Land of Logs",
+   "sector": "Roulette",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "First Time",
+   "sector": "Pioneer",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "You’re Ready",
+   "sector": "Pioneer",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fun Run",
+   "sector": "Pioneer",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Daybreak",
+   "sector": "The Dunes",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Plunge",
+   "sector": "The Dunes",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Waves",
+   "sector": "The Dunes",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Tube",
+   "sector": "The Dunes",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Look Out",
+   "sector": "The Dunes",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Love It",
+   "sector": "The Dunes",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "All Day",
+   "sector": "The Dunes",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Last Chance",
+   "sector": "The Dunes",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lobo Valley",
+   "sector": "The Dunes",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bristlecone Bowl",
+   "sector": "The Dunes",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Double Yumps",
+   "sector": "The Dunes",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Yard Sale",
+   "sector": "The Dunes",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Outskirts",
+   "sector": "The Dunes",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chantrelle",
+   "sector": "Alpen Glow",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powder Run",
+   "sector": "Alpen Glow",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blackfoot Access",
+   "sector": "Alpen Glow",
+   "level": "green",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

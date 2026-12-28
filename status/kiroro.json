@@ -1,0 +1,307 @@
+{
+ "resort": "Kiroro Resort",
+ "operator": "Kiroro Resort",
+ "source": "https://www.kiroro.co.jp/dashboard/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Kiroro Gondola",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Asari No.2 Express",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Yoichi No.1 Express",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Yoichi No.2 Lift",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Center Express",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Nagamine No.1 Express",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Nagamine No.2 Express",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Family Lift",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Gateway Express",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  }
+ ],
+ "tz": "Asia/Tokyo",
+ "runs": [
+  {
+   "name": "朝里ダイナミック",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "エキスパートa",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "エキスパートb",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "朝里パノラマ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "朝里第１-Ａ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "朝里第１-Ｂ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "朝里第２-Ａ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "朝里第２-Ｂ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "朝里第２-Ｃ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "余市第１-Ａ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "余市第１-Ｂ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "余市第２-Ａ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "余市第２-Ｂ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "センターａ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "センターｂ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "センターｃ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "長峰第１",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "長峰第２-Ａ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "長峰第２-Ｂ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "長峰第２-Ｃ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "ファミリーコース",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "センターリンク",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "ゲートウェイコース",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "パウダーライド",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "ツリーラン① パウダーリッジ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "②Off Piste Area ディープパイン",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "ツリーラン② オレンジライト",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "④Off Piste Area ピーチズ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "⑤Off Piste Area リーピング ラビット",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "⑥Off Piste Area モンキーパーク",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "⑧Off Piste Area ナチュラルポンド",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "⑨Off Piste Area ベアーズレスト",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "⑩Off Piste Area ベアートラップ",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "ツリーラン④ フラッシュマン",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "⑫Off Piste Area キッズグラウンド",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "⑬Off Piste Area B+Cディスタンス",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "ツリーラン③ バーコード",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "1.スノーフィーチャー",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "2.スノーフィーチャー",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "3.スノーフィーチャー",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

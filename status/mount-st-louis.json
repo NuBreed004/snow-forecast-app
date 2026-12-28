@@ -1,0 +1,307 @@
+{
+ "resort": "Mount St. Louis Moonstone",
+ "operator": "Mount St. Louis Moonstone",
+ "source": "https://www.mountstlouis.com/status/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Kinder B",
+   "sector": "Mount St. Louis",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kinder A",
+   "sector": "Mount St. Louis",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Magic Carpet",
+   "sector": "Mount St. Louis",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gentle Ben",
+   "sector": "Mount St. Louis",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sundance",
+   "sector": "Mount St. Louis",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summit Express",
+   "sector": "Mount St. Louis",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Josl Huter Express",
+   "sector": "Mount St. Louis",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Butternut Carpet Lift",
+   "sector": "Moonstone",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Elfriede Huter Express",
+   "sector": "Moonstone",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Adventure 8",
+   "sector": "Moonstone",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Novice Carpet",
+   "sector": "Moonstone",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Promenade Express",
+   "sector": "Moonstone",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/Toronto",
+ "runs": [
+  {
+   "name": "Follow Me",
+   "sector": "Mount St. Louis",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Magic Slope",
+   "sector": "Mount St. Louis",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kinder Slope",
+   "sector": "Mount St. Louis",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gentle Ben",
+   "sector": "Mount St. Louis",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sundance",
+   "sector": "Mount St. Louis",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Saint",
+   "sector": "Mount St. Louis",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Arm",
+   "sector": "Mount St. Louis",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Thunderball",
+   "sector": "Mount St. Louis",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Timberline",
+   "sector": "Mount St. Louis",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Timberline",
+   "sector": "Mount St. Louis",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snowbowl",
+   "sector": "Mount St. Louis",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tiroler",
+   "sector": "Mount St. Louis",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "T-Bar Alley",
+   "sector": "Mount St. Louis",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "West Peak Run",
+   "sector": "Mount St. Louis",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Peak Run",
+   "sector": "Mount St. Louis",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stretcher",
+   "sector": "Mount St. Louis",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Yodler",
+   "sector": "Mount St. Louis",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "North Peak Run",
+   "sector": "Mount St. Louis",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Holiday",
+   "sector": "Mount St. Louis",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mount St. Louis Crossover",
+   "sector": "Moonstone",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Adventure Run",
+   "sector": "Moonstone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Louis Express",
+   "sector": "Moonstone",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Moonstone Crossover",
+   "sector": "Moonstone",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Turkey Chute",
+   "sector": "Moonstone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ridge Run",
+   "sector": "Moonstone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Venture Mogul",
+   "sector": "Moonstone",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Venture",
+   "sector": "Moonstone",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Easy Out",
+   "sector": "Moonstone",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Promenade",
+   "sector": "Moonstone",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Smart Alec",
+   "sector": "Moonstone",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Drifter",
+   "sector": "Moonstone",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big Lonely",
+   "sector": "Moonstone",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crescent",
+   "sector": "Moonstone",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Elfie's Way",
+   "sector": "Moonstone",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Easy Street",
+   "sector": "Moonstone",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Butternut slope",
+   "sector": "Moonstone",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Novice Slope",
+   "sector": "Moonstone",
+   "level": "green",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

@@ -1,0 +1,765 @@
+{
+ "resort": "Schweitzer Mountain Resort",
+ "operator": "Schweitzer",
+ "source": "https://www.schweitzer.com/mountain-info/mountain-report",
+ "updated": "2026-12-28T05:29:59-08:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "Basin Express",
+   "sector": "Schweitzer Bowl",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Creekside Express",
+   "sector": "Schweitzer Bowl",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Great Escape Quad",
+   "sector": "Schweitzer Bowl",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lakeview Triple",
+   "sector": "Schweitzer Bowl",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Musical Carpet",
+   "sector": "Schweitzer Bowl",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunnyside Double",
+   "sector": "Schweitzer Bowl",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cedar Park Express",
+   "sector": "Outback Bowl",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Colburn Triple",
+   "sector": "Outback Bowl",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Idyle Our T-Bar",
+   "sector": "Outback Bowl",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stella Express",
+   "sector": "Outback Bowl",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Los_Angeles",
+ "runs": [
+  {
+   "name": "Abracadabra",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "A Chute",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Basin Trail",
+   "sector": "Schweitzer Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bermuda",
+   "sector": "Schweitzer Bowl",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Bud's Chute (B)",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bunny Hills",
+   "sector": "Schweitzer Bowl",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Caboose",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cat Track to Village",
+   "sector": "Schweitzer Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "C Chute",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 4 Glades",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Charlie's",
+   "sector": "Schweitzer Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dogleg",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Down the Hatch",
+   "sector": "Schweitzer Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "E Chute",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Enchanted Forest",
+   "sector": "Schweitzer Bowl",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "F Chute",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "G Chute",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gypsy",
+   "sector": "Schweitzer Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Happy Trails",
+   "sector": "Schweitzer Bowl",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "H Chute",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Headwall",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Headwall Runout",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Heather's Run",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jack's Dream",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jimmy's Run (lower)",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jimmy's Run (upper)",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "JR Trees",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "K-MAC's (D)",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Loophole Loop",
+   "sector": "Schweitzer Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Loophole (lower)",
+   "sector": "Schweitzer Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Midway",
+   "sector": "Schweitzer Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pend Oreille (lower)",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pend Oreille (middle)",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pend Oreille (upper)",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Primetime",
+   "sector": "Schweitzer Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Quicksilver",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "R Chutes (1-3)",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ridge Run (lower)",
+   "sector": "Schweitzer Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ridge Run (upper)",
+   "sector": "Schweitzer Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sam's Alley (lower)",
+   "sector": "Schweitzer Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sam's Alley (upper)",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shenanigans",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skid Row",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "South Ridge",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Starfish",
+   "sector": "Schweitzer Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stiles (lower)",
+   "sector": "Schweitzer Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stiles (upper)",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stomping Grounds Terrain Park",
+   "sector": "Schweitzer Bowl",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Sundance",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Teakettle Trail",
+   "sector": "Schweitzer Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Face",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Great Divide",
+   "sector": "Schweitzer Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trial Run",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "White Lightning",
+   "sector": "Schweitzer Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Australia",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blue Grass",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Casper",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cathedral Aisle",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cedar Park",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Colburn School",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cut Off",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Debbie Sue",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Detention",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Downhill Run",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "G-3 (lower)",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "G-3 (upper)",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gitback",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Glade-iator",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hall Pass",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Have Fun (lower)",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Have Fun (upper)",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Home School",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kaniksu (lower)",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kaniksu (upper)",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kaniksu Woods",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kathy's Yard Sale",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Know Fun",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kohli's Big Timber",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lakeside Chutes",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lakeside Runout",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Blue Ridge Run",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Misfortune",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "No Joke",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "No Joke Runout",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "North Bowl Chutes",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "North Ridge",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Phineas' Forest",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Phineas' Runout",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pucci's Chute",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Recess",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Revenge",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Right On",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roller Ghoster",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "SARS Spur",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shoot the Moon",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Short Cut",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Siberia",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Siberia Runout",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Slapshot",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snow Ghost (lower)",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snow Ghost (upper)",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Spring Board",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stella's Run",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Study Hall",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Timber Cruiser",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Toomey's Runout",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Toomey's Trail",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Triple Bypass",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Siberia Road",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vagabond",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wayne's Woods",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "West Cathedral",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Whiplash",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Will's Runout",
+   "sector": "Outback Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zip Down",
+   "sector": "Outback Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

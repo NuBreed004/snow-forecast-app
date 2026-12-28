@@ -1,0 +1,805 @@
+{
+ "resort": "Sun Valley - Bald Mountain",
+ "operator": "Sun Valley",
+ "source": "https://www.sunvalley.com/the-mountain/mountain-report",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Broadway",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lookout",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mayday",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Frenchman's",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Roundhouse Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Christmas",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lookout Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "River Run",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kinderspielplatz",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Seattle Ridge",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Challenger",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Flying Squirrel",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "Bowl Lane",
+   "sector": "Bowls",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Broadway Face",
+   "sector": "Bowls",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easter Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gun Tower Lane",
+   "sector": "Bowls",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kaitlyn's Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lefty Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Easter Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lookout Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lookout Lane",
+   "sector": "Bowls",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mayday Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mid Christmas Bowl",
+   "sector": "Bowls",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mid Inhibition",
+   "sector": "Bowls",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sigi's Bowl",
+   "sector": "Bowls",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cold Springs Cut Off",
+   "sector": "Bowls",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Inhibition",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Christmas Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Three Bears",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Graduate",
+   "sector": "Frenchman's",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lilly Marlane",
+   "sector": "Frenchman's",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Can-Can",
+   "sector": "Frenchman's",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper French Dip",
+   "sector": "Frenchman's",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Janss Pass",
+   "sector": "Frenchman's",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Aujus",
+   "sector": "Frenchman's",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "French Connection",
+   "sector": "Frenchman's",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Can-Can",
+   "sector": "Frenchman's",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower French Dip",
+   "sector": "Frenchman's",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Janss Pass",
+   "sector": "Frenchman's",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Under Graduate",
+   "sector": "Frenchman's",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "42nd Street",
+   "sector": "River Run",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blue Grouse",
+   "sector": "River Run",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Christmas Bowl",
+   "sector": "River Run",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Christmas Lane",
+   "sector": "River Run",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Christmas Ridge",
+   "sector": "River Run",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cut Off",
+   "sector": "River Run",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Exhibition",
+   "sector": "River Run",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kinderspielplatz",
+   "sector": "River Run",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Canyon",
+   "sector": "River Run",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower College",
+   "sector": "River Run",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Holiday",
+   "sector": "River Run",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower River Run",
+   "sector": "River Run",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mid Holiday",
+   "sector": "River Run",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mid River Lane",
+   "sector": "River Run",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mid River Run",
+   "sector": "River Run",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Olympic",
+   "sector": "River Run",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Olympic Lane",
+   "sector": "River Run",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Olympic Ridge",
+   "sector": "River Run",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ridge",
+   "sector": "River Run",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rock Garden",
+   "sector": "River Run",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roundhouse Lane",
+   "sector": "River Run",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roundhouse Slope",
+   "sector": "River Run",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunny Side Bowl",
+   "sector": "River Run",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunset Strip",
+   "sector": "River Run",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tim's",
+   "sector": "River Run",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper College",
+   "sector": "River Run",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Holiday",
+   "sector": "River Run",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper River Run",
+   "sector": "River Run",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wolverton",
+   "sector": "River Run",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bear Den",
+   "sector": "River Run",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Olympic",
+   "sector": "River Run",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pioneer Bowl",
+   "sector": "River Run",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ridge S. Slopes",
+   "sector": "River Run",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sheep Camp",
+   "sector": "River Run",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sleeping Bear",
+   "sector": "River Run",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Canyon",
+   "sector": "River Run",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Broadway",
+   "sector": "Seattle Ridge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Byron's Park",
+   "sector": "Seattle Ridge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Christin's Silver",
+   "sector": "Seattle Ridge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fire Trail",
+   "sector": "Seattle Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gretchen's Gold",
+   "sector": "Seattle Ridge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hour Glass",
+   "sector": "Seattle Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Leigh Lane",
+   "sector": "Seattle Ridge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Broadway",
+   "sector": "Seattle Ridge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Muffy's Medals",
+   "sector": "Seattle Ridge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "29 Turns",
+   "sector": "Sunrise",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Numbers",
+   "sector": "Sunrise",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cold Springs Chutes",
+   "sector": "Sunrise",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sunrise Bowl",
+   "sector": "Sunrise",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Glades",
+   "sector": "Sunrise",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Broadway Family Cross Course",
+   "sector": "Terrain Park",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "College Hike Park",
+   "sector": "Terrain Park",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Saddle Up Park",
+   "sector": "Terrain Park",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Showtime Park",
+   "sector": "Terrain Park",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Arnold's Run",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "I-80",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "International",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kenny's",
+   "sector": "Warm Springs",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Flying Squirrel",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Limelight",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Picabo's Street",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Warm Springs",
+   "sector": "Warm Springs",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Maiden Lane",
+   "sector": "Warm Springs",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mid Limelight",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mid Picabo's Street",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mid Warm Springs",
+   "sector": "Warm Springs",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pete's Lane",
+   "sector": "Warm Springs",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Flying Squirrel",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Limelight",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Picabo's Street",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Warm Springs",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Warm Springs Face",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Brick's Island",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Little Scorpion",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Cozy",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Greyhawk",
+   "sector": "Warm Springs",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Hemingway",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Machine RD",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mid Cozy",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mid Greyhawk",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mid Hemingway",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Race Arena",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Cozy",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Greyhawk",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Hemingway",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mineshaft",
+   "sector": "Terrain Park",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunny's Adventure Park",
+   "sector": "Terrain Park",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Motherlode",
+   "sector": "Terrain Park",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Name Dropper",
+   "sector": "Terrain Park",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sluice Box",
+   "sector": "Terrain Park",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Train Yard",
+   "sector": "Terrain Park",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Trestles",
+   "sector": "Terrain Park",
+   "level": null,
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}
