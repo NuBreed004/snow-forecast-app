@@ -102,6 +102,18 @@
    "kind": "Lift"
   },
   {
+   "name": "21 Grafenbergbahn 1",
+   "sector": "Wagrain",
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
+   "name": "22 Grafenbergbahn 2",
+   "sector": "Wagrain",
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
    "name": "20 G-LINK Wagrain (130 Personen)",
    "sector": "Wagrain",
    "status": "OPEN",
@@ -181,18 +193,6 @@
   },
   {
    "name": "Übungslift Flying Mozart",
-   "sector": "Wagrain",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
-   "name": "21 Grafenbergbahn 1",
-   "sector": "Wagrain",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
-   "name": "22 Grafenbergbahn 2",
    "sector": "Wagrain",
    "status": "OPEN",
    "kind": "Lift"
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-28T07:47:18+00:00"
+ "checked": "2026-12-28T08:07:19+00:00"
 }

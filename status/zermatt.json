@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-28T08:45:00+01:00",
+ "updated": "2026-12-28T09:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -15,6 +15,12 @@
    "name": "Furi - Riffelberg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Matterhorn Glacier Ride I",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Cable car",
    "status": "OPEN"
   },
   {
@@ -33,12 +39,6 @@
    "name": "Furgg - Trockener Steg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Matterhorn Glacier Ride I",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Cable car",
    "status": "UNKNOWN"
   },
   {
@@ -174,6 +174,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Cretaz",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Plan Maison",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -204,12 +210,6 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "Cretaz",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Pancheron",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -224,6 +224,12 @@
  ],
  "tz": "Europe/Zurich",
  "runs": [
+  {
+   "name": "50 Blatten",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "OPEN"
+  },
   {
    "name": "62 Furgg - Furi",
    "sector": "Glacier Paradise – Schwarzsee",
@@ -351,10 +357,10 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "50 Blatten",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "CLOSED"
+   "name": "6a Adlerpiste",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "OPEN"
   },
   {
    "name": "1 Untere National",
@@ -384,6 +390,18 @@
    "name": "5 Eisfluh",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Easy run",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Easy run",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -427,24 +445,6 @@
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "UNKNOWN"
-  },
-  {
-   "name": "6a Adlerpiste",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "6 Easy run",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "6 Easy run",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "CLOSED"
   },
   {
    "name": "25 Berter",
@@ -567,6 +567,12 @@
    "status": "OPEN"
   },
   {
+   "name": "14 Baby Cretaz",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "6a Testa-Bontadini",
    "sector": "Breuil-Cervinia",
    "level": "red",
@@ -669,12 +675,6 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "14 Baby Cretaz",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "16 Cieloalto - Cervinia",
    "sector": "Breuil-Cervinia",
    "level": "red",
@@ -747,9 +747,39 @@
    "status": "OPEN"
   },
   {
+   "name": "2 Campetto",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "4 Motta",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Rientro 1",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "8b Salette",
    "sector": "Valtournenche",
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "9 Baracon",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "14 Tunnel",
+   "sector": "Valtournenche",
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -771,33 +801,9 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "2 Campetto",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "4 Motta",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "5 S. Canestrini",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "7 Rientro 1",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "9 Baracon",
-   "sector": "Valtournenche",
-   "level": "blue",
    "status": "UNKNOWN"
   },
   {
@@ -819,12 +825,6 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "14 Tunnel",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "15 E. Noussan",
    "sector": "Valtournenche",
    "level": "red",
@@ -837,5 +837,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-28T07:47:18+00:00"
+ "checked": "2026-12-28T08:07:19+00:00"
 }
