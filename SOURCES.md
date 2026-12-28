@@ -20,6 +20,7 @@ Last reviewed 20 Dec 2026. When a source is added, removed or changes its terms,
 | Lowest and highest lift station height for searched places | Open-Meteo Elevation (Copernicus DEM) | `https://api.open-meteo.com/v1/elevation` | Same as above |
 | Ski lifts near a searched place, to find its lift range | OpenStreetMap via the Overpass API (three mirrors in turn) | `https://overpass-api.de/api/interpreter` and mirrors | OSM data ODbL; fair-use limits of each Overpass server |
 | Preset resorts' elevations | Entered by hand in `RESORTS` in `index.html` | – | – |
+| The 742 resorts marked `x:1` in `RESORTS` (name, position, lowest and highest lift station, website) | [OpenSkiMap](https://openskimap.org/) ski areas, built from OpenStreetMap and Skimap.org | `https://tiles.openskimap.org/geojson/ski_areas.geojson`, downloaded once on 28 Dec 2026 | OSM data ODbL: © OpenStreetMap contributors, credited in the app |
 
 ## 2. Maps (read live by the browser)
 
@@ -126,7 +127,7 @@ The avalanche.report files are fetched for today and tomorrow, and the bulletin 
 
 Cameras play in their operators' own embeddable players, taken from each resort's official webcam page; nothing is copied or re-hosted. The full list, one link per camera, is `CAMS` in `index.html`.
 
-113 of 117 resorts have cameras in the app (470 cameras).
+113 of the 117 hand-entered resorts have cameras in the app (470 cameras). The 742 resorts from OpenSkiMap have none yet; their Webcams view says so and offers a web search.
 
 | Player | Cameras | With a tile picture |
 |---|---|---|
