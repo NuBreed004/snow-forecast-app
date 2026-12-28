@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2026-12-28T16:23:00+01:00",
+ "updated": "2026-12-28T16:48:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -26,7 +26,7 @@
   {
    "name": "Bouleaux",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -38,7 +38,7 @@
   {
    "name": "Garlitz",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -56,7 +56,7 @@
   {
    "name": "Soum",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -161,19 +161,19 @@
   {
    "name": "Bassia",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
    "name": "Bouleaux",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Cabane",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -191,19 +191,19 @@
   {
    "name": "Corniche 1",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Corniche 2",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Couloir",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -227,13 +227,13 @@
   {
    "name": "Escalette",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "François Vignole",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -257,19 +257,19 @@
   {
    "name": "Soum",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Tétras",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Violette",
    "sector": "Pla d'Adet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-28T15:47:20+00:00"
+ "checked": "2026-12-28T16:07:36+00:00"
 }

@@ -507,12 +507,6 @@
    "level": "blue"
   },
   {
-   "name": "1 Hermann Maier Weltcupstrecke (Abfahrt Starjet 1)",
-   "sector": "Flachau",
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
    "name": "3 Abfahrt Starjet 3",
    "sector": "Flachau",
    "status": "OPEN",
@@ -559,6 +553,12 @@
    "sector": "Flachau",
    "status": "CLOSED",
    "level": "blue"
+  },
+  {
+   "name": "1 Hermann Maier Weltcupstrecke (Abfahrt Starjet 1)",
+   "sector": "Flachau",
+   "status": "CLOSED",
+   "level": "red"
   },
   {
    "name": "7 Abfahrt Spacejet 3 (rechts)",
@@ -1341,5 +1341,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-28T15:27:18+00:00"
+ "checked": "2026-12-28T16:07:36+00:00"
 }
