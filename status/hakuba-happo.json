@@ -57,19 +57,19 @@
    "name": "Kokusai 3",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Kokusai 1",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Panorama",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Shirakaba 2",
@@ -87,7 +87,7 @@
    "name": "Adam Gondola",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Nakiyama 3",
@@ -133,5 +133,5 @@
   }
  ],
  "tz": "Asia/Tokyo",
- "checked": "2026-12-28T07:07:21+00:00"
+ "checked": "2026-12-28T22:07:19+00:00"
 }
