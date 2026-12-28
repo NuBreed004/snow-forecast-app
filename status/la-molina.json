@@ -8,6 +8,18 @@
  },
  "lifts": [
   {
+   "name": "TSC Torrent Negre",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSC El Llac",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
    "name": "TS Roc Blanc",
    "sector": "La Molina",
    "status": "CLOSED",
@@ -32,16 +44,10 @@
    "kind": "Chairlift"
   },
   {
-   "name": "TSC Torrent Negre",
+   "name": "CT Johan Cruyff",
    "sector": "La Molina",
    "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "TSC El Llac",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Chairlift"
+   "kind": "Magic carpet"
   },
   {
    "name": "CT Debutants",
@@ -57,12 +63,6 @@
   },
   {
    "name": "CT Pista Llarga - Jardí de Neu",
-   "sector": "La Molina",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
-   "name": "CT Johan Cruyff",
    "sector": "La Molina",
    "status": "OPEN",
    "kind": "Magic carpet"
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-28T12:18:57+00:00"
+ "checked": "2026-12-28T12:28:50+00:00"
 }

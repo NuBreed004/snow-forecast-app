@@ -372,6 +372,12 @@
    "kind": "Lift"
   },
   {
+   "name": "Gamskogelbahn II",
+   "sector": "Zauchensee",
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
    "name": "Highliner I",
    "sector": "Zauchensee",
    "status": "OPEN",
@@ -385,12 +391,6 @@
   },
   {
    "name": "Gamskogelbahn I",
-   "sector": "Zauchensee",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
-   "name": "Gamskogelbahn II",
    "sector": "Zauchensee",
    "status": "OPEN",
    "kind": "Lift"
@@ -1341,5 +1341,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-28T12:18:57+00:00"
+ "checked": "2026-12-28T12:28:50+00:00"
 }
