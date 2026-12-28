@@ -1,0 +1,379 @@
+{
+ "resort": "Sulden",
+ "operator": "Ortler Skiarena (Vinschgau tourist board)",
+ "source": "https://www.vinschgau.net/de/ortlergebiet/aktivurlaub/ski-wintersport/schneehoehen-lifte.html",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Cevedale",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Des Alpes",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Förderband",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Kabinenbahn Kanzel",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Kleinboden",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Madritsch",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Rosimbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Schölmental",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Schöntauf I",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Schöntauf II",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Seilbahn Sekt. I",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Seilbahn Sekt. II",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Seilbahnen Sulden",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Sessellift Langenstein",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Sessellift Trafoi",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Sonnenlift",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Rome",
+ "runs": [
+  {
+   "name": "1 Madritsch",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "1 Thöni Piste",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "10 Langenstein",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "12 Kanzel",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "12a Steilhang",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "12b Verbindungspiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "13 Zayabfahrt",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "14 Des Alpes 1",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "14a Des Alpes 2",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "15 Ortler",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "16 Rosim",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "1a Madritsch",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "1b Talabfahrt",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "1c Kanonenrohr",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "2 Madritsch",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "2 Talabfahrt",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "3 Schöntaufspitze",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "3 Talabfahrt bis Mitte",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "4 Schöntaufspitze",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "4 Steilhang",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "5 Panada-Abfahrt",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "6 Schölmental",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "7 Gran Zebru 1",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "8 Gran Zebru 2",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "8 Schönblickpiste",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "9 Panorama",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "9 Weltcup Piste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Skilzentrum Pfasch",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Langlaufen auf der Höhenloipe Sulden",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Cevedale",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Des Alpes",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Förderband",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Kabinenbahn Kanzel",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Kleinboden",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Madritsch",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Rosimbahn",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Schölmental",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Schöntauf I",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Schöntauf II",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "Seilbahn Sekt. I",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Seilbahn Sekt. II",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Seilbahnen Sulden",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Sessellift Langenstein",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Sessellift Trafoi",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Sonnenlift",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

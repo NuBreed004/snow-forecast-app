@@ -1,0 +1,379 @@
+{
+ "resort": "Stubaier Gletscher",
+ "operator": "Stubaier Gletscherbahn",
+ "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "3S Eisgrat I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "3S Eisgrat II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gamsgarten I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gamsgarten II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schaufeljoch",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rotadl",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eisjoch",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fernau",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Murmele",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Daunjoch",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pfaffengrat",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wildspitz",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fernau SL",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gaiskarferner",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Windachferner",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Daunferner I",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Daunferner II",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Daunscharte",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kitzlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zoo-Shuttle",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Übungslift Gamsgarten",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zauberteppich 1",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zauberteppich 2, 3, 4",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zauberteppich Eisgrat",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schneekarussell",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Vienna",
+ "runs": [
+  {
+   "name": "1 Seeblick",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "2 Steilhang",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 Seeschuss",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "4 Schaufelschuss",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "5 Eisjoch",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Skiweg Eisgrat",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Daunferner",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "8 Daunenhang",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "9 Kogelferner",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "10 Windachferner Nord",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Windachferner Süd",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "12 Gaiskarferner",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "13 Sonnenhang",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "14 Fernauferner",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "15 Fernauschuss",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "16 Pfaffenschneid",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "17 Zufahrt Fernau",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "18 Bödele Schuss",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "19 Obere Silberschneid",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "20 Untere Silberschneid",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "21 Falwesuna",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "22 Gamsgarten",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "23 Big Family Schuss",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "24 Skiweg Murmele",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "25 Süd-Ost Tangente",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "26 Daunfernerschuss",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "27 Daunhill",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "28 Skiweg Mutterberg",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "29 Rotadl",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fernau",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wilde Grube",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Schartenschuss",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Steile Zunge",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bildstöckljoch",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kanonenrohr",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fernau Mauer",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

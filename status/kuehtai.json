@@ -1,0 +1,289 @@
+{
+ "resort": "Kühtai",
+ "operator": "Kühtai Bergbahnen",
+ "source": "https://www.kuehtai.info/winter/skigebiet/bahnen-lifte/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "StartBahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "DreiSeenBahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "HochAlterBahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "HoheMutBahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "WiesBergBahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "GaisKogelBahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "KaiserBahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Alpenrosenlift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Schwarzmooslift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Sonnenlift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "KühTeppich",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Wunderteppich",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  }
+ ],
+ "tz": "Europe/Vienna",
+ "runs": [
+  {
+   "name": "1 HochAlter",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "2 HochAlter",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "3 HochAlter",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "4 Gaiskogel",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "4a Gaiskogel",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "5 Gaiskogel",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "6 Gaiskogel",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "7 Wiesberg",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "8 Wiesberg",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "9 Gaiskogel",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "10 DreiSeen",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "10 Wiesberg",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "11 Alpenrosen",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "12 Alpenrosen",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "13 HoheMut-Alpenrosen",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "14 HoheMut",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "15 KaiserBahn.",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "16 KaiserBahn",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "17 Schwarzmoos",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "18 Schwarzmoos",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "1 Gaiskogel",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "2 Hohe Mut",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "KPark",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "KühTeppich-Übungshang",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Nachtskilauf",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Skiweg Loisl´s Schirm",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sonnenlift-Skiweg",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sonnenlift-Übungshang",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "StartBahn-Skiweg",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "StartBahn-Übungshang Ost",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "StartBahn-Übungshang West",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Verbindung",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "WiesBerg-FreeStyle",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Wunderteppich-Übungshang",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

@@ -1,0 +1,283 @@
+{
+ "resort": "Norefjell",
+ "operator": "Norefjell Skisenter",
+ "source": "https://www.norefjell.com/skibakker",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Norefjellheisen (A)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vinkelheisen (B)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Turistheisen (C)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tilbringerheisen (D)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fjellheisen (E)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tosetern (F)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fjellekspressen (G)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ravnåsheisen (H)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Storebelte (I1)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lillebelte (I2)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bøseterheisen (J)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Olaheisen (K)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nedre Bøseterheis (L)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hotellheisen (M)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Myggen (N)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Oslo",
+ "runs": [
+  {
+   "name": "1. Gamleveien",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "2. Kryllingen",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "3. Kryllingen nedre",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "4. Norefjellparken",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "5. Nore øvre",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "6. Nore midtre",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "7. Nore nedre",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "8. OL øvre",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "9. OL nedre",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "10. Trekanten",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "11. Vinkelheisløypa",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "12. Ola",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "13. Barneområde Skistua",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "14. Bråtavolden",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "15. Toseterløypa",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "16. Traversen",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "17. Fjellheisløypa",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "18. Gamle tosetern",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "19. Panoramabakken",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "20. Skivei 20",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "21. Skivei 21",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "22. Utsikten",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "23. Ravnås",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "24. Ravnåseggen",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "25. Skivei 25",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "26. Bøseterveien",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "27. Østre Bøseter",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "28. Bøseterbakken",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "29. Nedre Bøseter",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "30. Hotellbakken",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

@@ -1,0 +1,445 @@
+{
+ "resort": "Flumserberg",
+ "operator": "Bergbahnen Flumserberg",
+ "source": "https://www.flumserberg.ch/de/informationen/Geoeffnete-Anlagen/Winter",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "SeeJet Sektion 1 (Unterterzen - Oberterzen)",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "SeeJet Sektion 2 (Oberterzen - Tannenboden)",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "BergJet (Tannenboden - Maschgenkamm)",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chrüz",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stelli",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Arve",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Seeben",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Leist",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panüöl",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Plattis",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prodalp-Express",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prodkamm",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Twärchamm",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tannenboden",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schwammkopf",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Madils",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mittenwald",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Europe/Zurich",
+ "runs": [
+  {
+   "name": "Spigapiste (3.7 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Talabfahrt Tannenheim - Cafrida (2.7 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prodalp-Schnabel (0.6 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prodkamm-Prodalppiste (2.8 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Verbindung",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Talabfahrt Tannenheim - Rennpiste (2.7 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tannenheimhangpiste (0.5 km)",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Verbindungspiste Mittenwald (0.5 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Edypiste (1.8 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Twärchamm Verbindungspiste (0.5 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Verbindung Chrüzböden",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "C-Piste (1.1 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Twärchammgratpiste (0.9 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Twärchammpiste (2.3 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Verbindungspiste Twärchamm - Stelli (0.5 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bösplangpiste (0.2 km)",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Untere Nordabfahrtpiste (1.2 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chuewegpiste (1.0 km)",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mittenwaldpisten (1.5 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Haldenpiste (1.0 km)",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sennenstubepiste (1.2 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tannenbodenpiste (1.2 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schwammkopfpisten (2.0 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Madilspiste (0.7 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Arvepiste (2.2 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Obersässpiste (2.3 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Talabfahrt Tannenboden - Chrüzpiste (2.5 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kanonenleitung",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Arvetal (0.2 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Arvetal",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grueb-Seebenpiste (3.1 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Umfahrung Grueb",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Seebenpiste (1.2 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rennpiste Seeben (0.6 km)",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stellipiste (0.9 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Geissrückenpiste (0.9 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Luggäpiste (1.5 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Galgnipiste",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stellitälipiste (2.4 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Waldpiste-Chrüz (1.4 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chalchofenpiste",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Panüölpiste (1.3 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cuncelspiste (1.2 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fuchsnipiste (0.6 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Plattispiste (0.4 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sächserpiste (2.0 km)",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sächserpiste - Grueb (0.8 km)",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vorderleistpiste (1.7 km)",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Breitmantelpiste (2.1 km)",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zigerfurgglenpiste (1.6 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Verbindungspiste Zigerfurgglen-Panüöl (0.9 km)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Talabfahrt Oberterzen - Terzaabfahrt",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "HäxäWäldli",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "Übungsland Prodalp (0.3 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Übungsland Tannenboden (0.6 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

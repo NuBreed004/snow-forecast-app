@@ -1,0 +1,217 @@
+{
+ "resort": "Pec pod Sněžkou",
+ "operator": "SkiResort ČERNÁ HORA – PEC",
+ "source": "https://www.skiresort.cz/skiarealy/pec-pod-snezkou/pec-lanovky-a-vleky",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "B1 Javor 1",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B2 Javor 2",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B3 Hnědý vrch",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B4 Smrk",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B5 Zahrádky Express",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B6 Zahrádky 2",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B7 Klondike",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B8 U lesa",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B9 Mulda",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B10 Eso",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B11 Přibližovák - pojízdný pás",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "B12 Javor - pojízdný pás",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "B13 Javořák",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B15 Slovan",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Europe/Prague",
+ "runs": [
+  {
+   "name": "1b Javor 1",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "2b Javor 2",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3b Javor 3",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "4b Javor - Funpark",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5b Lyžařská",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "6b Smrk",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "7b Hnědý vrch",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "8b Hnědý vrch",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "9b U potoka",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "10b Zahrádky",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "11b Plynovod",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "12b Klondike 1",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "13b Klondike 2",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "14b U lesa",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "15b Mulda",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "16b Eso",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "17b Funline",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "18b Javořák",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "20b Slovan",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "21b Zahrádky - Ski Cross",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

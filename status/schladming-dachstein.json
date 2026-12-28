@@ -1,0 +1,413 @@
+{
+ "resort": "Schladming Dachstein",
+ "operator": "Ski amadé",
+ "source": "https://www.skiamade.com/en/ski-areas/schladming-dachstein/planai/facilities",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Planaibahn I",
+   "sector": "Planai",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Planaibahn II",
+   "sector": "Planai",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lärchkogelbahn",
+   "sector": "Planai",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hopsi Express",
+   "sector": "Planai",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Planai West",
+   "sector": "Planai",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fahr Long",
+   "sector": "Planai",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fastenberg 6er",
+   "sector": "Planai",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Märchenwiesebahn",
+   "sector": "Planai",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Weitmooslift",
+   "sector": "Planai",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Weitmoos-Tellerlift",
+   "sector": "Planai",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Burgstallalmbahn",
+   "sector": "Planai",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "",
+   "sector": "Planai",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mitterhausalm I",
+   "sector": "Planai",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fritz-Blitz",
+   "sector": "Planai",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gipfelbahn Hochwurzen",
+   "sector": "Hochwurzen",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rohrmoos I",
+   "sector": "Hochwurzen",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rohrmoos II",
+   "sector": "Hochwurzen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hochwurzen I",
+   "sector": "Hochwurzen",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hochwurzen II",
+   "sector": "Hochwurzen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Obertalbahn",
+   "sector": "Hochwurzen",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hopsilift",
+   "sector": "Hochwurzen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schütterlift",
+   "sector": "Hochwurzen",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "8-Seater-Gondola Hauser Kaibling",
+   "sector": "Hauser Kaibling",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tauern-Seilbahn",
+   "sector": "Hauser Kaibling",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kaiblinggrat",
+   "sector": "Hauser Kaibling",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kaibling 6er",
+   "sector": "Hauser Kaibling",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gipfelbahn",
+   "sector": "Hauser Kaibling",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alm 6er",
+   "sector": "Hauser Kaibling",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Senderbahn Hauser Kaibling",
+   "sector": "Hauser Kaibling",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Höfi-Express I",
+   "sector": "Hauser Kaibling",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Höfi-Express II",
+   "sector": "Hauser Kaibling",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wollis button lift",
+   "sector": "Hauser Kaibling",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blöckis magic carpet",
+   "sector": "Hauser Kaibling",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Weidas magic carpet",
+   "sector": "Hauser Kaibling",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lockis magic carpet",
+   "sector": "Hauser Kaibling",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Übungslift",
+   "sector": "Hauser Kaibling",
+   "kind": "Rope tow",
+   "status": "OPEN"
+  },
+  {
+   "name": "Preunegg Jet, 8er Gondelbahn",
+   "sector": "Reiteralm",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silver Jet, 8er Seilbahn (Reiteralm)",
+   "sector": "Reiteralm",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gasselhöhebahn II, 6er SB mit Bubbles (Reiteralm)",
+   "sector": "Reiteralm",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schoberbahn",
+   "sector": "Reiteralm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sepp'n Jet, 4er SB mit Bubbles (Reiteralm)",
+   "sector": "Reiteralm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hasecklift I",
+   "sector": "Reiteralm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hasecklift II",
+   "sector": "Reiteralm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Übungswiese",
+   "sector": "Reiteralm",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "DSL Reiteralm I (Reiteralm)",
+   "sector": "Reiteralm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Muldenlift I",
+   "sector": "Reiteralm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Muldenlift II",
+   "sector": "Reiteralm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Übungslift Reiteralm",
+   "sector": "Reiteralm",
+   "kind": "Rope tow",
+   "status": "OPEN"
+  },
+  {
+   "name": "Verbindungslift",
+   "sector": "Reiteralm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fageralmbahn (Fageralm)",
+   "sector": "Fageralm",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vorderfager I",
+   "sector": "Fageralm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vorderfager II",
+   "sector": "Fageralm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mitterfager",
+   "sector": "Fageralm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hinterfager",
+   "sector": "Fageralm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gondel EUB Galsterbergalm",
+   "sector": "Galsterberg",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gipfelbahn Vorderkar",
+   "sector": "Galsterberg",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Galsterbergalmlift",
+   "sector": "Galsterberg",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tellerlift",
+   "sector": "Galsterberg",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "10er Gondelbahn Rittisberg",
+   "sector": "Ramsau",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rittislift",
+   "sector": "Ramsau",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zauberlift",
+   "sector": "Ramsau",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kalilift",
+   "sector": "Ramsau",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bergkristall-Lift",
+   "sector": "Ramsau",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Drachenlift 1",
+   "sector": "Ramsau",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Drachenlift 2",
+   "sector": "Ramsau",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schneemandl-Lift",
+   "sector": "Ramsau",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dachstein Glacier cable car",
+   "sector": "Dachstein Gletscher",
+   "kind": "Cable car",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Vienna",
+ "checked": "2026-12-28T20:07:19+00:00"
+}

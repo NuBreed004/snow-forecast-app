@@ -1,0 +1,529 @@
+{
+ "resort": "Hafjell",
+ "operator": "Hafjell (Alpinco)",
+ "source": "https://www.alpinco.com/no/hafjell/snorapport",
+ "updated": "2026-12-28T08:31:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "A. Knerten",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B. Familieheisen",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C. Hafjellheis 1",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D. Kjusheisen",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "E. Hafjellheis 2",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F. Skogheisen",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "G. Fjellheisen",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H. Vidsynexpressen",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "I. Gaiaheisen",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "K. Lunnstadheisen",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L. Gondolen",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "M. Moseterheisen",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "N. Backyardheisen",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "O. Hafjell 360",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "P. Crossheisen",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "X. Båndheis Frontyard A (Favn)",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Z. Båndheis Frontyard B (Cross)",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Y. Båndheis Skiskole",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Oslo",
+ "runs": [
+  {
+   "name": "1. Nyseterløypa",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "2. Fjelløypa",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "3. Seterløypa",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "4. Buåsløypa",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5a. Døldatraversen",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "5b. Døldatraversen",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "6. Frontyard",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "8. Gaialøypa",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "9. KIDS Gaia",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "10. Lunnstaden",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "11. Familiebakken",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "12. Knerten",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "13a.Minicross",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "14. Isas Hytteløype",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "19. Snowklypa",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "70. Skivei",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "72. Skivei",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "73. Skivei",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "81. Skivei",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "82. Skivei",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "83. Skivei",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "84. Skivei",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "90. Skivei",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "91. Skivei",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "92. Skivei",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "94. Skivei",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "95. Skivei",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "96. Skivei",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7. Backyard",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "13b. Minicross",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "20. Snarvegen",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "22. Bøygen",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "23a. Lett nedfart",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "23b. Lett nedfart",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "23c. Lett nedfart",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "24a. Kringelåsløypa",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "24b. Kringelåsløypa",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "24c. Kringelåsløypa",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "25. Skicross",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "26. AUDI Ski Run",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "41a. Hafjelløypa (Fra Topp Hafjellheis 2)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "41b. Hafjelløypa (Fra løype 8 til marsteinschussen)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "71. Skivei",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "74. Skivei",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "75. Skivei",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "76. Skivei",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "77. Skivei",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "80. Skivei",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "93. Skivei",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "41c. Hafjelløypa (Marsteinsjhussen til Midtstasjonen)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "41d. Hafjelløypa (Fra Vidsynexpress)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "41e. Hafjelløypa (Fra Råbøl gård)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "41g. Hafjelløypa (Fra Hafjellheis 1 topp)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "41h. Hafjelløypa",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "41i. Hafjelløypa (Hafjellhoppene)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "42a. Bukkespranget",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "42b. Bukkespranget",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "43. Svegårdsløypa",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "44. Kjusløypa",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "45a. Lystraversen",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "45b. Lystraversen",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "46. Treningsløypa",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "47a. Opheimsløypa",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "48. Hafjell Main Park",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "41f. Hafjelløypa (Råbølhenget)",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "47b. Opheimsløypa",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "60a. Olympialøypa øvre del",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "60b. Olympialøypa nedre del",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

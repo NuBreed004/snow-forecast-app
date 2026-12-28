@@ -1,0 +1,235 @@
+{
+ "resort": "Skigebiet Steinplatte Winklmoosalm",
+ "operator": "Bergbahnen Steinplatte",
+ "source": "https://www.steinplatte.tirol/de/liftstatus.html",
+ "updated": "2026-12-28T20:30:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "15-EUB Gondelbahn Steinplatte (Waidring)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "6-SB Kammerkör",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "8-SB Steinplatte",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "6-SB Plattenkogel",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "6-SB Bäreck",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "8-SB Kapellen",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "4-SB Mösern",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "4-SL Schwarzlofer",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "4-SB Roßalm (Reit im Winkl)",
+   "sector": "Skigebiet Winklmoosalm",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schlepplift Roßalm (Reit im Winkl)",
+   "sector": "Skigebiet Winklmoosalm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schlepplift-Kurven-Lift (Reit im Winkl)",
+   "sector": "Skigebiet Winklmoosalm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "6-SB Scheibelberg (Reit im Winkl)",
+   "sector": "Skigebiet Winklmoosalm",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "8-EUB Winklmoosalmbahn (Reit im Winkl)",
+   "sector": "Skigebiet Winklmoosalm",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dorflift Waidring",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Europe/Vienna",
+ "runs": [
+  {
+   "name": "Parkplatz (Nr. 1)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stallenabfahrt (Nr. 2)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kammerkör (Nr. 3)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kammerkör (Nr. 4)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kammerkör (Nr. 5)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lärchenabfahrt (Nr. 6)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Südhang (Nr. 7)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nordhang (Nr. 8)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Steinberg (Nr. 9)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Steinberg Abfahrt (Nr. 9A)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grünboden (Nr. 10)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alte Rennstrecke (Nr. 11)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Möseralm (Nr. 12)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rennstrecke (Nr. 13)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schwarzlofer (Nr. 14)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jägerhäusl (Nr. 15)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hausergraben (Nr. 16)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roßalm (Nr. 17)",
+   "sector": "Skigebiet Winklmoosalm",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skiweg Schwarzlofer (Nr. 18)",
+   "sector": "Skigebiet Winklmoosalm",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Scheibelberg (Nr. 19)",
+   "sector": "Skigebiet Winklmoosalm",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kurvenlift (Nr. 20)",
+   "sector": "Skigebiet Winklmoosalm",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skiroute Nordhang (Nr. 8)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skiroute Seegatterl (Nr. 21)",
+   "sector": "Skigebiet Winklmoosalm",
+   "level": "route",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

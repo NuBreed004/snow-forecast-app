@@ -1,0 +1,553 @@
+{
+ "resort": "Folgaria",
+ "operator": "Skiarea Folgaria-Fiorentini (Alpe Cimbra)",
+ "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/impianti-ski-area-folgaria-fiorentini/120-0.html",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Fondo Grande - Dosso Martinella",
+   "sector": "Fondo Grande - Francolini",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Fondo Grande - Sommo Alto",
+   "sector": "Fondo Grande - Francolini",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Campo Scuola Fondo Grande",
+   "sector": "Fondo Grande - Francolini",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Baby Fondo Grande",
+   "sector": "Fondo Grande - Francolini",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Collegamento Ortesino - Moreta",
+   "sector": "Ortesino - Costa",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Malga Ortesino - Sommo Alto",
+   "sector": "Ortesino - Costa",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Costa - Dosso della Madonna",
+   "sector": "Ortesino - Costa",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Baby Costa",
+   "sector": "Ortesino - Costa",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Costa - Moreta",
+   "sector": "Ortesino - Costa",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Fiorentini",
+   "sector": "Fiorentini - Costa d'Agra",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Coston - Monte Coston",
+   "sector": "Fiorentini - Costa d'Agra",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Tre Sassi - Monte Coston",
+   "sector": "Fiorentini - Costa d'Agra",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Val delle Lanze - Costa d'Agra",
+   "sector": "Fiorentini - Costa d'Agra",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Malga Piovernetta - Monte Pioverna",
+   "sector": "Alpe di Folgaria",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Malga Piovernetta - Termental",
+   "sector": "Alpe di Folgaria",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Baby Passo Coe",
+   "sector": "Fiorentini - Costa d'Agra",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Passo Coe - Plaut",
+   "sector": "Alpe di Folgaria",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Fondo Piccolo - Plaut",
+   "sector": "Alpe di Folgaria",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Baby Fondo Piccolo",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Fondo Piccolo - Cengio Rosso",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Fondo Piccolo - Cargaore",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Fondo Piccolo - Trugalait",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Fondo Piccolo - Cima Spill",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Baby Serrada",
+   "sector": "Serrada",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Serrada - Dosso Martinella",
+   "sector": "Serrada",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Francolini - Sommo Alto",
+   "sector": "Fondo Grande - Francolini",
+   "status": "OPEN",
+   "kind": "Gondola"
+  }
+ ],
+ "tz": "Europe/Rome",
+ "runs": [
+  {
+   "name": "Maso Spilzi",
+   "sector": "Ortesino - Costa",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Mora-Costa",
+   "sector": "Ortesino - Costa",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Mora-Ortesino",
+   "sector": "Ortesino - Costa",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Dosso della Madonna I",
+   "sector": "Ortesino - Costa",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Campo Scuola Costa",
+   "sector": "Ortesino - Costa",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Dosso della Madonna II",
+   "sector": "Ortesino - Costa",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Ortesino",
+   "sector": "Ortesino - Costa",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Stella d'Italia",
+   "sector": "Ortesino - Costa",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Stella d'Italia facile",
+   "sector": "Ortesino - Costa",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Sommo Alto - Ortesino",
+   "sector": "Ortesino - Costa",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Francolini",
+   "sector": "Fondo Grande - Francolini",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Baby Fondo Grande",
+   "sector": "Fondo Grande - Francolini",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Primi Passi Fondo Grande",
+   "sector": "Fondo Grande - Francolini",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Salizzona",
+   "sector": "Fondo Grande - Francolini",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Panoramica",
+   "sector": "Fondo Grande - Francolini",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Sommo Alto - Fondo Piccolo",
+   "sector": "Fondo Grande - Francolini",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Martinella Nord",
+   "sector": "Fondo Grande - Francolini",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Agonistica",
+   "sector": "Fondo Grande - Francolini",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Martinella Nord facile",
+   "sector": "Fondo Grande - Francolini",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Coston - Fiorentini",
+   "sector": "Fiorentini - Costa d'Agra",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Fiorentini",
+   "sector": "Fiorentini - Costa d'Agra",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Larici",
+   "sector": "Fiorentini - Costa d'Agra",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Primi Passi Coston",
+   "sector": "Fiorentini - Costa d'Agra",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Coston",
+   "sector": "Fiorentini - Costa d'Agra",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Variante Tre Sassi",
+   "sector": "Fiorentini - Costa d'Agra",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Tre Sassi",
+   "sector": "Fiorentini - Costa d'Agra",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Costa d'Agra - Piovernetta",
+   "sector": "Fiorentini - Costa d'Agra",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Val delle Lanze facile",
+   "sector": "Fiorentini - Costa d'Agra",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Val delle Lanze",
+   "sector": "Fiorentini - Costa d'Agra",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Skiweg Costa d'Agra",
+   "sector": "Fiorentini - Costa d'Agra",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Pioverna",
+   "sector": "Alpe di Folgaria",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Termental Coe",
+   "sector": "Alpe di Folgaria",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Skiweg Coe - Piovernetta",
+   "sector": "Alpe di Folgaria",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Termental",
+   "sector": "Alpe di Folgaria",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Leite",
+   "sector": "Alpe di Folgaria",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Plaut - Bus de la Nef",
+   "sector": "Alpe di Folgaria",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Plaut",
+   "sector": "Alpe di Folgaria",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Variante Rainer",
+   "sector": "Alpe di Folgaria",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Rainer",
+   "sector": "Alpe di Folgaria",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Primi Passi Fondo Piccolo",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Passo Coe",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Cengio Rosso facile",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Mazinga Snowpark",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Cengio Rosso",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Cargaore facile",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Cargaore Variante",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Cargaore",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Trugalait Cengio",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Trugalait facile",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Trugalait",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Cima Spill - Fondo Grande",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Cima Spill - Fondo Piccolo",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Fondo Piccolo 4 Facile",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Fondo Piccolo 4",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Fondo Piccolo - Fondo Grande",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Martinella - Fondo Piccolo",
+   "sector": "Fondo Grande - Francolini",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Slalom Toll",
+   "sector": "Serrada",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Campo Scuola Martinella",
+   "sector": "Serrada",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Campo Scuola Serrada",
+   "sector": "Serrada",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Serrada",
+   "sector": "Serrada",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Pragrant",
+   "sector": "Serrada",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Campo Scuola Coe",
+   "sector": "Alpe di Folgaria",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Boarder Cross Coe",
+   "sector": "Alpe di Folgaria",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Baby Fondo Piccolo",
+   "sector": "Fondo Piccolo",
+   "status": "OPEN",
+   "level": "blue"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

@@ -1,0 +1,355 @@
+{
+ "resort": "Tandådalen",
+ "operator": "SkiStar",
+ "source": "https://www.skistar.com/en/ski-destinations/salen/winter-in-salen/weather-slopes/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "T4 Pulsen Express",
+   "sector": "Tandådalen",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T11 Tandådalen Express",
+   "sector": "Tandådalen",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T3 Östliften 1",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T3 Östliften 2",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T5 Kvilliften",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "T6 Norrliften 1",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T6 Norrliften 2",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T10 Parliften 1",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T10 Parliften 2",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T14 Solliften",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T1 Barnliften östra",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T2 Transportliften östra",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T7 Kalvenliften",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "T8 Skidskoleliften 1",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T9 Skidskoleliften 2",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T12 Teknikliften 1",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T12 Teknikliften 2",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T13 Barnliften",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T15 Topplänken",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T16 Tunnelliften",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "HOLD"
+  },
+  {
+   "name": "T17 Förbindelseliften",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T18 Kotten",
+   "sector": "Tandådalen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "TR1 Rullband Östra Tandådalen",
+   "sector": "Tandådalen",
+   "kind": "Magic carpet",
+   "status": "HOLD"
+  },
+  {
+   "name": "TR2 Rullband Skidskoleliften",
+   "sector": "Tandådalen",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "TR3 Rullband Tandådalstorget",
+   "sector": "Tandådalen",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "TR4 Rullband Tandådalen Express",
+   "sector": "Tandådalen",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Stockholm",
+ "runs": [
+  {
+   "name": "Valles skidland Östra Tandådalstorget",
+   "sector": "Tandådalen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Valles Skidland Tandådalstorget",
+   "sector": "Tandådalen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pulsen",
+   "sector": "Tandådalen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Barnbacken",
+   "sector": "Tandådalen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Familjebacken",
+   "sector": "Tandådalen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Barnens Fjäll",
+   "sector": "Tandådalen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Barnområdet",
+   "sector": "Tandådalen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gusjöbacken",
+   "sector": "Tandådalen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Killybacken",
+   "sector": "Tandådalen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Femåbacken",
+   "sector": "Tandådalen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snösvängen",
+   "sector": "Tandådalen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kröken/Fun Ride",
+   "sector": "Tandådalen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skogsbacken",
+   "sector": "Tandådalen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Solbacken",
+   "sector": "Tandådalen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Albacken",
+   "sector": "Tandådalen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Myrbacken",
+   "sector": "Tandådalen",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Flatfjällsbacken",
+   "sector": "Tandådalen",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Åsbacken",
+   "sector": "Tandådalen",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kalvåsbacken",
+   "sector": "Tandådalen",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blixten",
+   "sector": "Tandådalen",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Svansen",
+   "sector": "Tandådalen",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Puckeln",
+   "sector": "Tandådalen",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Specialen",
+   "sector": "Tandådalen",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stora Backen",
+   "sector": "Tandådalen",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hanget",
+   "sector": "Tandådalen",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stjärnfallet",
+   "sector": "Tandådalen",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kometen",
+   "sector": "Tandådalen",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Valleslingan",
+   "sector": "Tandådalen",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tandådalen Big Air Arena",
+   "sector": "Tandådalen",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "SkiStar Snow Park Red",
+   "sector": "Tandådalen",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "SkiStar Snow Park Blue",
+   "sector": "Tandådalen",
+   "level": "blue",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

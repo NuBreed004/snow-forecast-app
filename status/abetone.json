@@ -1,0 +1,277 @@
+{
+ "resort": "Area Sciistica Abetone",
+ "operator": "Consorzio Abetone Multipass",
+ "source": "https://www.multipassabetone.it/stato-impianti",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Seggiovia biposto Abetone - Selletta",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Seggiovia campo scuola Abetone",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Seggiovia triposto Campo Tennis",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Tapis Roulant Ovovia",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Telecabina 8 posti Casa cantoniera - M.Gomito",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Seggiovia quadriposto Cà del Cucco - Pulicchio",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Seggiovia Quadriposto Val di Luce - M.Gomito",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Seggiovia Triposto Passo d'Annibale",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Seggiovia Quadriposto Passo della Sprella",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Sciovia Jolly",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Sciovia Abetina",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Seggiovia quadriposto Regine - Selletta",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Tapis Roulant Campo scuola Abetone",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Seggiovia biposto Villa Imperatori - Selletta",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Sciovia Monte Gomito",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Sciovia Zeno 3",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Seggiovia Quadriposto Tre potenze",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  }
+ ],
+ "tz": "Europe/Rome",
+ "runs": [
+  {
+   "name": "Selletta",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Giulio Ferrari",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Campo scuola Abetone",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Campo scuola Ovovia",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Zeno 3",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Stadio da Slalom",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Raccordo Pulicchio / Zeno3",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Seghi (Zona Pulicchio)",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Raccordo Zeno3 / Pulicchio",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Passo d'Annibale",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Celina Seghi",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Abetina",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Jolly",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sprella",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Chierroni",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Riva",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Stucchi",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pista del Lago",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Monte Gomito 1",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Monte Gomito 2",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Zeno 1",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Zeno 2",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Variante Zeno 3 / Zeno 2",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Coppi 1",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Coppi 2",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Farinati",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Tre Potenze",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

@@ -1,0 +1,859 @@
+{
+ "resort": "Åre",
+ "operator": "SkiStar",
+ "source": "https://www.skistar.com/en/ski-destinations/are/winter-in-are/weather-and-slopes/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "&#xC5;22 VM8:an",
+   "sector": "Åre By",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "&#xC5;30 Stjärnliften",
+   "sector": "Åre By",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "&#xC5;31 VM6:an",
+   "sector": "Åre By",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "&#xC5;32 Hummelliften",
+   "sector": "Åre By",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "&#xC5;34 Fjällgårdsexpressen",
+   "sector": "Åre By",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "&#xC5;14 Ullådalsliften 1",
+   "sector": "Åre By",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "&#xC5;14 Ullådalsliften 2",
+   "sector": "Åre By",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "&#xC5;19 Rödkulleliften 1",
+   "sector": "Åre By",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "&#xC5;19 Rödkulleliften 2",
+   "sector": "Åre By",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "&#xC5;21 Bräckeliften",
+   "sector": "Åre By",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "&#xC5;35 Tottliften",
+   "sector": "Åre By",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "&#xC5;16 Rödhakeliften",
+   "sector": "Åre By",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "&#xC5;17 Ripanliften 1",
+   "sector": "Åre By",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "&#xC5;17 Ripanliften 2",
+   "sector": "Åre By",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "&#xC5;33 Bergbanan",
+   "sector": "Åre By",
+   "kind": "Train",
+   "status": "OPEN"
+  },
+  {
+   "name": "&#xC5;R1 Rullband - Rödkullen",
+   "sector": "Åre By",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "&#xC5;29 Kabinbanan",
+   "sector": "Högzon",
+   "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "H23 Gondolen",
+   "sector": "Högzon",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "H24 Stendalsliften",
+   "sector": "Högzon",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "H25 Nedre Tväråvalvsliften 2",
+   "sector": "Högzon",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "H25 Nedre Tväråvalvsliften 1",
+   "sector": "Högzon",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "H27 Övre Tväråvalvsliften",
+   "sector": "Högzon",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "H28 Tusenmetersliften",
+   "sector": "Högzon",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "B37 Sadelexpressen",
+   "sector": "Björnen",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B36 Högåsliften",
+   "sector": "Björnen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B38 Hermelinenliften",
+   "sector": "Björnen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B40 Björnenliften",
+   "sector": "Björnen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B44 Järvenliften",
+   "sector": "Björnen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B47 Vikliften",
+   "sector": "Björnen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B48 Getvalsliften",
+   "sector": "Björnen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B41 Lokattliften",
+   "sector": "Björnen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B42 Vargenliften",
+   "sector": "Björnen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B43 Mårdenliften",
+   "sector": "Björnen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B45 Nalleliften",
+   "sector": "Björnen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B46 Copperhill liften",
+   "sector": "Björnen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "BR1 Vesslan Rullband - Björnen",
+   "sector": "Björnen",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "D3 Duveds Linbana",
+   "sector": "Duved",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D9 Tegeliften",
+   "sector": "Duved",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D2 Hamreliften",
+   "sector": "Duved",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D5 Leråliften",
+   "sector": "Duved",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D6 Englandsliften",
+   "sector": "Duved",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D7 Gunnilliften",
+   "sector": "Duved",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D10 Fjällvallsliften",
+   "sector": "Duved",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "D1 Byliften",
+   "sector": "Duved",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D4 Torpliften",
+   "sector": "Duved",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D8 Mini Tege",
+   "sector": "Duved",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "DR1 Rullband - Duved",
+   "sector": "Duved",
+   "kind": "Magic carpet",
+   "status": "HOLD"
+  },
+  {
+   "name": "DR2 Rullband - Tegefjäll",
+   "sector": "Duved",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Stockholm",
+ "runs": [
+  {
+   "name": "Ullåmon",
+   "sector": "Åre By",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ripan",
+   "sector": "Åre By",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Valles äventyrsbana",
+   "sector": "Åre By",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rödhaken",
+   "sector": "Åre By",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ullåhöa",
+   "sector": "Åre By",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ullådraget",
+   "sector": "Åre By",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Långsvängen Lågzon",
+   "sector": "Åre By",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ripleden",
+   "sector": "Åre By",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Röde orm",
+   "sector": "Åre By",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Liten Röd",
+   "sector": "Åre By",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rödkulleleden",
+   "sector": "Åre By",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Worldcupleden",
+   "sector": "Åre By",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Åreleden lågzon",
+   "sector": "Åre By",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bräckeleden",
+   "sector": "Åre By",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "VM leden",
+   "sector": "Åre By",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tottbryggan",
+   "sector": "Åre By",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fjällblicken",
+   "sector": "Åre By",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rödingen",
+   "sector": "Åre By",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rödbäcken",
+   "sector": "Åre By",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rödbranten",
+   "sector": "Åre By",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lundsrappet",
+   "sector": "Åre By",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gästrappet",
+   "sector": "Åre By",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "VMStörtloppet",
+   "sector": "Åre By",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Worldcupbacken",
+   "sector": "Åre By",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Månbranten",
+   "sector": "Åre By",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stjärnbacken",
+   "sector": "Åre By",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snobbrännan",
+   "sector": "Åre By",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tvättbrädan",
+   "sector": "Åre By",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pelikansvängen",
+   "sector": "Åre By",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tottbacken",
+   "sector": "Åre By",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bibbos brant",
+   "sector": "Åre By",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Störtloppet Lågzon",
+   "sector": "Åre By",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Slalombacken",
+   "sector": "Åre By",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hummelbranten",
+   "sector": "Åre By",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "48,46,34 Valles Ski Adventure",
+   "sector": "Åre By",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Garden (belyst parkområde)",
+   "sector": "Åre By",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snow Park Grön linje",
+   "sector": "Åre By",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "SkiStar Snow Park Svart linje",
+   "sector": "Åre By",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "SkiStar Snow Park Röd linje",
+   "sector": "Åre By",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "SkiStar Snow Park Blå linje",
+   "sector": "Åre By",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "SkiStar Snow Park Blå linje Pepsi",
+   "sector": "Åre By",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stendalsleden",
+   "sector": "Högzon",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Åreleden Högzon",
+   "sector": "Högzon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Svartbergsleden",
+   "sector": "Högzon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tväråleden",
+   "sector": "Högzon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Solravinen",
+   "sector": "Högzon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Renleden",
+   "sector": "Högzon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kabinleden",
+   "sector": "Högzon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Långsvängen högzon",
+   "sector": "Högzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Röda Rappet",
+   "sector": "Högzon",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tusenmetersbacken",
+   "sector": "Högzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fjällbacken",
+   "sector": "Högzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tväråvalvsbacken",
+   "sector": "Högzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stendalsbacken",
+   "sector": "Högzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Långbacken",
+   "sector": "Högzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Störtloppet Högzon",
+   "sector": "Högzon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hermelinbacken",
+   "sector": "Björnen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vargenbacken",
+   "sector": "Björnen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lokattsbacken",
+   "sector": "Björnen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mårdbacken",
+   "sector": "Björnen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nallebacken",
+   "sector": "Björnen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Örnleden",
+   "sector": "Björnen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Örnbacken",
+   "sector": "Björnen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Björnenleden",
+   "sector": "Björnen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fröåsvängen",
+   "sector": "Björnen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sadelbacken",
+   "sector": "Björnen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sadelleden",
+   "sector": "Björnen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Björnbacken",
+   "sector": "Björnen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Järvbacken",
+   "sector": "Björnen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Järvsvängen",
+   "sector": "Björnen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Björnlandet",
+   "sector": "Björnen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Getvalsbacken",
+   "sector": "Björnen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Viksvängen",
+   "sector": "Björnen",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Högåsbacken",
+   "sector": "Björnen",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Byspåret",
+   "sector": "Duved",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Torpbacken",
+   "sector": "Duved",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dalbacken",
+   "sector": "Duved",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Minitege",
+   "sector": "Duved",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Englandsbacken",
+   "sector": "Duved",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gunnilbacken",
+   "sector": "Duved",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vildmarksstigen",
+   "sector": "Duved",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tegeleden",
+   "sector": "Duved",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fjällbacken",
+   "sector": "Duved",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bergesvängen",
+   "sector": "Duved",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lillåleden",
+   "sector": "Duved",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hamrebacken",
+   "sector": "Duved",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mullfjällsbacken",
+   "sector": "Duved",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Träningsbacken",
+   "sector": "Duved",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Leråbacken",
+   "sector": "Duved",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tegebacken",
+   "sector": "Duved",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tegesvängen",
+   "sector": "Duved",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Träningsbacken Puckeln",
+   "sector": "Duved",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skistar Snow Park",
+   "sector": "Duved",
+   "level": "blue",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

@@ -1,0 +1,271 @@
+{
+ "resort": "Brandnertal – Brand/Bürserberg",
+ "operator": "Brandnertal",
+ "source": "https://www.vorarlberg-alpenregion.at/brandnertal/de/services/winterbericht",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Faregglift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Loischkopfbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Einhornbahn I",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Förderband Palüd",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Schedlerhoflift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Melkbodenlift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Tannlegerlift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Niggenkopfbahn II",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Glattjochbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Gulmabahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Palüdbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Panoramabahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Dorfbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  }
+ ],
+ "tz": "Europe/Vienna",
+ "runs": [
+  {
+   "name": "28 Faregglift Berg - Faregglift Tal",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "27 Loischkopfbahn Berg - Piste 23a",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "26 Loischkopfbahn Berg - Loischkopfbahn Mitte",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "25 Faregglift Berg - Dorfbahn Berg",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "23 Loischbahn Berg - Loischbahn Tal",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "23b Loischkopfbahn Berg - Piste 23",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "23a Loischkopfbahn Berg - Piste 23",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "22 Loischkopfbahn Mitte - Loischkopfbahn Tal",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "21a Loischkopfbahn Berg - Loischkopfbahn Tal",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "20 Loischkopfbahn Tal - Einhornbahn I Tal",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "19 Loischkopfbahn Berg - Loischkopfbahn Tal",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "18 Loischkopfbahn Berg - Loischkopfbahn Mitte",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "17 Skiroute Tschengla",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "16 Skiroute Kanonenrohr",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "15b Skiroute Palüdalpe",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "15a Skiroute Palüdalpe",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "14 Skiroute Palüdbahn - Maisäß",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "13 Schedlerhoflift Berg - Schedlerhoflift Tal",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "11a Skiroute Alte Talabfahrt Palüd",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "11 Palüdbahn Berg - Palüdbahn Tal",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "10 Melkbodenlift Berg - Melkbodenlift Tal",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "9 Glattjochbahn Berg - Lorenzital - Tannlegerlift Tal",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "8 Glattjochbahn Berg - Niggenkopfbahn II Berg",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "7 Glattjochbahn Berg - Glattjochbahn Tal",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "6 a/b Glattjochbahn Berg - Glattjochbahn Tal",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "5 Gulmabahn Berg - Glattjochbahn Tal",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "4 Eggen - Dorfbahn Tal",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "3 Tannlegerlift Berg - Tannlegerlift Tal",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "2 Gulmabahn Berg - Eggen",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "1 Niggenkopfbahn II - Tannleger - Eggen",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

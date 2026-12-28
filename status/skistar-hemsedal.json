@@ -1,0 +1,427 @@
+{
+ "resort": "Hemsedal skisenter",
+ "operator": "SkiStar",
+ "source": "https://www.skistar.com/en/ski-destinations/hemsedal/winter-in-hemsedal/weather-and-slopes/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "E Hollvin Express",
+   "sector": "Hemsedal",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F Lodge Express",
+   "sector": "Hemsedal",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "G Roniheisen",
+   "sector": "Hemsedal",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "I Tindenheisen",
+   "sector": "Hemsedal",
+   "kind": "Chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "J Skarsnuten",
+   "sector": "Hemsedal",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L Hamarheisen",
+   "sector": "Hemsedal",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "N Totten 2",
+   "sector": "Hemsedal",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "A1 Valle 1",
+   "sector": "Hemsedal",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "A2 Valle 2",
+   "sector": "Hemsedal",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B1 Fjellreven",
+   "sector": "Hemsedal",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B2 Fjellugla",
+   "sector": "Hemsedal",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "K Olaheisen",
+   "sector": "Hemsedal",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "M1 Fjellheisen 1",
+   "sector": "Hemsedal",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "M2 Fjellheisen 2",
+   "sector": "Hemsedal",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "O Ulven",
+   "sector": "Hemsedal",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "P Elgen",
+   "sector": "Hemsedal",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "R Totteskogheisen",
+   "sector": "Hemsedal",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C Jerven",
+   "sector": "Hemsedal",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "H Gaupa",
+   "sector": "Hemsedal",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Q Lille-Olav",
+   "sector": "Hemsedal",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "S Fjellnest 1",
+   "sector": "Hemsedal",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "T Fjellnest 2",
+   "sector": "Hemsedal",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Oslo",
+ "runs": [
+  {
+   "name": "Trolløypa",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Valleløypa 1",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panoramaløypa",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Turistløypa",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Veslestølløypa",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fjellsvingen",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fjelløypa",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Solløypa",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fjellvegen",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Transporten",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Valleløypa 2",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hagaløypa",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Holdeløypa",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Omveien",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bekkeløypa",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tjernløypa",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hjemveien",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rådyrstien",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Totteskogen Inn",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Valles Snarvei",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fyriløypa",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hemsedalløypa",
+   "sector": "Hemsedal",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Midtløypa",
+   "sector": "Hemsedal",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Veslebreidalen",
+   "sector": "Hemsedal",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lialøypa",
+   "sector": "Hemsedal",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dortheløypa",
+   "sector": "Hemsedal",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hallinghovdløypa",
+   "sector": "Hemsedal",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Superbreidalen",
+   "sector": "Hemsedal",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Alpinstien",
+   "sector": "Hemsedal",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sentrumsløypa",
+   "sector": "Hemsedal",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sentrumsvingen",
+   "sector": "Hemsedal",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kamelpukkelen",
+   "sector": "Hemsedal",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roniløypa",
+   "sector": "Hemsedal",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Røggeløypa",
+   "sector": "Hemsedal",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skarløypa",
+   "sector": "Hemsedal",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tindenløypa",
+   "sector": "Hemsedal",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "SkiStar Snow Park Red",
+   "sector": "Hemsedal",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bergaløypa",
+   "sector": "Hemsedal",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hamarløypa",
+   "sector": "Hemsedal",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Utsikten",
+   "sector": "Hemsedal",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hjallerløypa",
+   "sector": "Hemsedal",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tottenløypa",
+   "sector": "Hemsedal",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Såhaugløypa",
+   "sector": "Hemsedal",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kuleløypa",
+   "sector": "Hemsedal",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "SkiStar Fun Ride",
+   "sector": "Hemsedal",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "SkiStar Snow Park Blue",
+   "sector": "Hemsedal",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ski Cross Arena",
+   "sector": "Hemsedal",
+   "level": "blue",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

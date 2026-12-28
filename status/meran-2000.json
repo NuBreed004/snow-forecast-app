@@ -1,0 +1,127 @@
+{
+ "resort": "Meran 2000",
+ "operator": "Meran 2000",
+ "source": "https://www.meran2000.com/en/info/live-info/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Merano 2000 Ropeway",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gondola Falzeben",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chairlift Wallpach",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cableway Naifjoch",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chairlift St. Oswald",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chairlift Mittager",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chairlift Kesselberg",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Magic carpets at the mountain station",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Rome",
+ "runs": [
+  {
+   "name": "Falzeben I",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Falzeben IA",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Falzeben IB",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Falzeben II - Black slope",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wallpach",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wallpach - Training & Race",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Oswald I",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Oswald II",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kesselberg I",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kesselberg II",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mittager",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

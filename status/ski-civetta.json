@@ -1,0 +1,427 @@
+{
+ "resort": "Ski Civetta",
+ "operator": "Ski Civetta",
+ "source": "https://skicivetta.com/it/live/impianti-e-piste",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Pecol/Pian del Crep",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Delle Coste",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Cristelin",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Valgranda-Col de la Grava",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Campetto",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Casot di Pecol",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Casot di Pecol-Col de la Grava",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Pioda",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Palafavera",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Pelmetto",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Pescul - Fertazza",
+   "sector": "Selva di Cadore - Fertazza",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Fertazza",
+   "sector": "Selva di Cadore - Fertazza",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Lastie",
+   "sector": "Selva di Cadore - Fertazza",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Rio Canedo",
+   "sector": "Selva di Cadore - Fertazza",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Santa Fosca",
+   "sector": "Selva di Cadore - Fertazza",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Alleghe/Piani di Pezzè",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Piani di Pezzè/Col dei Baldi",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Baby - Piani di Pezzè",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Pelmo",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Col Fioret",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Belamont",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Campo Scuola Mariaz",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Rome",
+ "runs": [
+  {
+   "name": "Raccordo Casot",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Campo scuola Campetto",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Cornia",
+   "sector": "Val di Zoldo",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lendina",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Della Grava",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Cristellin 1",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Cristellin 2 · Sci notturno",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Grava 2",
+   "sector": "Val di Zoldo",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Casot di Pecol",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Raccordo Lendina-Casot di Pecol",
+   "sector": "Val di Zoldo",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Valgranda",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Crep di Pecol",
+   "sector": "Val di Zoldo",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Delle Coste",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Duell",
+   "sector": "Val di Zoldo",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "2000",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Laghetto",
+   "sector": "Val di Zoldo",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Foppe · Sci notturno",
+   "sector": "Val di Zoldo",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Salere",
+   "sector": "Selva di Cadore - Fertazza",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Fertazza",
+   "sector": "Selva di Cadore - Fertazza",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Bait",
+   "sector": "Selva di Cadore - Fertazza",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Le Ciaune",
+   "sector": "Selva di Cadore - Fertazza",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Forcella Pecol 2",
+   "sector": "Selva di Cadore - Fertazza",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Forcella Pecol",
+   "sector": "Selva di Cadore - Fertazza",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Campo Scuola S. Fosca",
+   "sector": "Selva di Cadore - Fertazza",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sotto Col Fioret",
+   "sector": "Selva di Cadore - Fertazza",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Fontana Fredda",
+   "sector": "Selva di Cadore - Fertazza",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Cima Fertazza Sinistra",
+   "sector": "Selva di Cadore - Fertazza",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Campo Scuola Mariaz",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Baby",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Coll. Baby-Cabinovia",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Pian dei Sec",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Baldi",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Belamont 1",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Coll. Fernazza-Belamont 1",
+   "sector": "Alleghe",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Fernazza",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Coll. Fernazza-Fertazza",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Azzurra",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Pelmo",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Roa Bianca-Forcella Alleghe",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Belamont 2",
+   "sector": "Alleghe",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Rientro",
+   "sector": "Alleghe",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Variante S Rientro",
+   "sector": "Alleghe",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Lavadoi",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Ru de Porta",
+   "sector": "Alleghe",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Coldai",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Civetta",
+   "sector": "Alleghe",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Nera",
+   "sector": "Alleghe",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

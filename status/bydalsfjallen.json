@@ -1,0 +1,439 @@
+{
+ "resort": "Bydalsfjällen",
+ "operator": "Bydalsfjällen",
+ "source": "https://www.bydalsfjallen.se/liftar-pister-vader/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Dromliften (Belyst)",
+   "sector": "Lågzon",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Drom-Jonteliften",
+   "sector": "Lågzon",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Transporten",
+   "sector": "Lågzon",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hovdeliften",
+   "sector": "Lågzon",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fäboliften",
+   "sector": "Lågzon",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trädgränsliften 1",
+   "sector": "Lågzon",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trädgränsliften 2",
+   "sector": "Lågzon",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Barnliften Bydalen",
+   "sector": "Lågzon",
+   "kind": "Rope tow",
+   "status": "OPEN"
+  },
+  {
+   "name": "Toppliften",
+   "sector": "Högzon",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Paradliften",
+   "sector": "Högzon",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Långravinliften",
+   "sector": "Högzon",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Högfjällsliften",
+   "sector": "Högzon",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lill-Arnes",
+   "sector": "Högzon",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gräftåliften (Belyst)",
+   "sector": "Gräftåvallen",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Östfjällsliften",
+   "sector": "Gräftåvallen",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pluppliften",
+   "sector": "Gräftåvallen",
+   "kind": "Lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Europe/Stockholm",
+ "runs": [
+  {
+   "name": "Barnbacken Drommen",
+   "sector": "Lågzon",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Barnbacken Bydalen",
+   "sector": "Lågzon",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Barnbacken Lill-Arne",
+   "sector": "Lågzon",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fjällhalsleden Nedre",
+   "sector": "Lågzon",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bydalsleden",
+   "sector": "Lågzon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fäboleden",
+   "sector": "Lågzon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hovdeleden",
+   "sector": "Lågzon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tallbacken",
+   "sector": "Lågzon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nya Backen",
+   "sector": "Lågzon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Västra leden",
+   "sector": "Lågzon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Östra leden",
+   "sector": "Lågzon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hovdesvängen",
+   "sector": "Lågzon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paradvägen",
+   "sector": "Lågzon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fäbodstigen",
+   "sector": "Lågzon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tallvägen",
+   "sector": "Lågzon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Transporten (Ån)",
+   "sector": "Lågzon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fäbobacken",
+   "sector": "Lågzon",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Drombacken",
+   "sector": "Lågzon",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dromhanget",
+   "sector": "Lågzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skogssvängen",
+   "sector": "Lågzon",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hovdebacken",
+   "sector": "Lågzon",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Busvängen",
+   "sector": "Lågzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Paralellbacken",
+   "sector": "Lågzon",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kanonröret",
+   "sector": "Lågzon",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hovde specialen",
+   "sector": "Lågzon",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stenskravlet",
+   "sector": "Lågzon",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lilla Fäbo",
+   "sector": "Lågzon",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vargrännan",
+   "sector": "Lågzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stora Backen",
+   "sector": "Lågzon",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bydalen Snowpark",
+   "sector": "Övrigt",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skicrossbana",
+   "sector": "Övrigt",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Fjällhalsleden Övre",
+   "sector": "Högzon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sneseglaren",
+   "sector": "Högzon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Långsvängen",
+   "sector": "Högzon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stora Pisten",
+   "sector": "Högzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Milleniumbacken",
+   "sector": "Högzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pianosvängen",
+   "sector": "Högzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Långravin",
+   "sector": "Högzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ostkroken",
+   "sector": "Högzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Toppspecialen",
+   "sector": "Högzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ripsvängen",
+   "sector": "Högzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Övre Hovdesvängen",
+   "sector": "Högzon",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Topphanget",
+   "sector": "Högzon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kroken",
+   "sector": "Högzon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Y:et",
+   "sector": "Högzon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Edmundpisten",
+   "sector": "Högzon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skräckbacken",
+   "sector": "Högzon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Toppbranten",
+   "sector": "Högzon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Barnbacken",
+   "sector": "Gräftåvallen",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ravinen",
+   "sector": "Gräftåvallen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skogen",
+   "sector": "Gräftåvallen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Transporten",
+   "sector": "Gräftåvallen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Familjen",
+   "sector": "Gräftåvallen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hanget",
+   "sector": "Gräftåvallen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lätten",
+   "sector": "Gräftåvallen",
+   "level": "red",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

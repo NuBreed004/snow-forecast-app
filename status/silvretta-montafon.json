@@ -1,0 +1,799 @@
+{
+ "resort": "Silvretta Montafon",
+ "operator": "Silvretta Montafon",
+ "source": "https://www.silvretta-montafon.at/de/info-service/lift-info",
+ "updated": "2026-12-28T21:05:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Zamang Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Seebliga Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Panorama Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Hochjoch Bahn I",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Hochjoch Bahn II",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Kropfen Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Sennigrat Bahn I",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Sennigrat Bahn II",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Förderband Kapell",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Jägerlift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Kapell Lift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Kapell Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Valisera Bahn I",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Valisera Bahn II",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Grasjoch Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Hochalpila Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Madrisella Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Sonnen Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Förderband Valisera",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Silvretta Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Garfrescha Bahn I",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Freda Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Platina Lift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Jöchle Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Heimspitz Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Schwarzköpfle Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Rinderhütten Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Vermiel Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Grandau Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Versettla Bahn I",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Versettla Bahn II",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Nova Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Spatla Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Vallüla Lift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Burg Lift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Lifinar Lift",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Vienna",
+ "runs": [
+  {
+   "name": "1a",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "1b",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "1c",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "1d - Talabfahrt Schruns",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "R1e - Skiweg Silbertal",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "2a",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "2b",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "3 Black Scorpion",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "4",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "5 Black Scorpion",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "6",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "8",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "9",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "10",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "11",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "12",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "13",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "14",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "19",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "ÜL Kapell",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "R1",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "R2",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "R3",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "R4",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "R5",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "R11",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "R13",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "R19",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "Snowpark",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "20a",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "20a",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "20b",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "20c",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "20d - Talabfahrt",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "20d - Talabfahrt",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "20e - Talabfahrt Valisera",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "20f - Talabfahrt Garfrescha",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "21",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "21",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "23",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "24",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "25",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "26",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "27",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "28",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "29",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "30",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "30",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "31",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "33",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "34",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "35",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "36",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "40",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "40",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "41",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "42",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "42 unterer Abschnitt",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "43",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "44 Black Scorpion",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "45",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "46",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "46",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "50",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "51",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "53",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "54 Black Scorpion",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "55",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "60a",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "60b",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "60b",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "60c - Talabfahrt Gaschurn",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "61",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "62",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "63",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "64",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "65 Black Scorpion",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "70",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "71",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "ÜL Vallüla",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "R20",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "R21",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "R22",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "R23",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "R25",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "R27",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "R44",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "R45",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "R46",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "R53",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "R55",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "R60a",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "R60b",
+   "sector": null,
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "R60c",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "R66",
+   "sector": null,
+   "status": "CLOSED",
+   "level": null
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

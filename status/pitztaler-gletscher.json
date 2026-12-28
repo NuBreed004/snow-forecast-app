@@ -1,0 +1,83 @@
+{
+ "resort": "Pitztaler Gletscher",
+ "operator": "Pitztaler Gletscherbahn",
+ "source": "https://www.pitztaler-gletscher.at/statusbericht",
+ "updated": "2026-12-28T15:22:00+01:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Gletscherexpress",
+   "sector": "GLE",
+   "status": "OPEN",
+   "kind": "Train"
+  },
+  {
+   "name": "Wildspitzbahn",
+   "sector": "GLE",
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Gletscherseebahn",
+   "sector": "GLE",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Mittelbergbahn",
+   "sector": "GLE",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Schlepplift Brunnenkogel",
+   "sector": "GLE",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Mittagskogel",
+   "sector": "GLE",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Rifflseebahn",
+   "sector": "Riff",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Sunna Alm Bahn",
+   "sector": "Riff",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Grubenkopf",
+   "sector": "Riff",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Muttenkopf",
+   "sector": "Riff",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Hirschtal",
+   "sector": "Riff",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Dorflift Mandarfen",
+   "sector": "Riff",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Vienna",
+ "checked": "2026-12-28T20:07:19+00:00"
+}

@@ -1,0 +1,145 @@
+{
+ "resort": "Skigebiet Spitzingsee - Tegernsee",
+ "operator": "Alpenbahnen Spitzingsee (Alpen Plus)",
+ "source": "https://www.alpenbahnen-spitzingsee.de/de/liftstatus.html",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "A Stümpfling-4er-Sesselbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B Sutten-4er-Sesselbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Roßkopf-2er-Sesselbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "D Kurvenlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "E Osthanglift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F Nordhanglift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "G Dreitannenlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H Valepperalmlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "I Lyralift",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "J Bayernhanglift",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "K Nordhang Zubringerlift",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Taubenstein-Kabinenbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Europe/Berlin",
+ "runs": [
+  {
+   "name": "1 Stümpfling-Talabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "2 Sutten-Talabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3 Roßkopfabfahrt",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3a Grünsee-Abfahrt",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "4 Kurvenlift-Talabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "5 Osthang",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Nordhang",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Funslope",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "8 Dreitannenhang",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "9 Valepperalm-Übungshang",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

@@ -1,0 +1,337 @@
+{
+ "resort": "Kungsberget",
+ "operator": "Kungsberget",
+ "source": "https://www.kungsberget.se/skidakning-i-kungsberget/backar-och-vader/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "A1. Sydlift 1",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "A2. Sydlift 2",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "B. Trestolen",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C. Kungs8:an",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D. Skidskoleliften",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "E. Lillknappen",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "F1. Västliften ankare",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F2. Västliften knapp",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "G. Lilla Björn",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H. Busliften",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "I. Prinsknappen",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "J. Stora björn",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "K. Björnbusens åkband",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "L. Busbandet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "M. Kungslodge åkband",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Stockholm",
+ "runs": [
+  {
+   "name": "Skidskolebacken",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gammelflacken",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Busan",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Björnbuseland",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rundturen",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vesslan",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nintendo Land",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Busbacken",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prinsbacken",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Familjebacken",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Restaurangbacken",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Korridoren",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Solstinget",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stefans backe",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fikasvängen",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Solsvängen",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Johans backe",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mittbacken",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sara Hector-backen",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kungens kurva",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Träningsområde",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Noréns",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gammelbacken",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kopparbacken",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skidväg 1",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skidväg 2",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skidväg 3",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snowracer Land",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Snow Park",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stefans Backe Snowpark",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Selftimer",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Kopparbacken puckelpist",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Restaurangbackens Björnbusebana",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Björnbuseland Karusellen",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "3-Stolen Karusell",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Prinsbacken Terrängvågor",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Björnbuseparken",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Restaurangbacken Big Airbag",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Restaurangbacken Minipark",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

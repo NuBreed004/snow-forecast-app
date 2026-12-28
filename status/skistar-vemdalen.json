@@ -1,0 +1,685 @@
+{
+ "resort": "Vemdalen",
+ "operator": "SkiStar",
+ "source": "https://www.skistar.com/en/ski-destinations/vemdalen/winter-in-vemdalen/weather-and-slopes/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "D Skalet Express",
+   "sector": "Vemdalsskalet",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "G Hovde Express",
+   "sector": "Vemdalsskalet",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H Väst Express",
+   "sector": "Vemdalsskalet",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "J Pass Express",
+   "sector": "Vemdalsskalet",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F Mellanliften",
+   "sector": "Vemdalsskalet",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "I Västliften",
+   "sector": "Vemdalsskalet",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "K Granliften",
+   "sector": "Vemdalsskalet",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "M Sydliften",
+   "sector": "Vemdalsskalet",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B Mini",
+   "sector": "Vemdalsskalet",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C Barnliften",
+   "sector": "Vemdalsskalet",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "E Toppliften",
+   "sector": "Vemdalsskalet",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "A Rullband Barnområdet 1",
+   "sector": "Vemdalsskalet",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "L Rullband Barnområdet 2",
+   "sector": "Vemdalsskalet",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "K Grizzly Express",
+   "sector": "Björnrike",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B Gråhogna",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C Hotelliften",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D Mittliften",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "E Björnliften",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "I Björnvallsliften",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "A Solliften",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F Snigeln",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "G Nalleliften",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "H Bamseliften",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "J Panda",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "O Torgliften",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L Rullband Grizzlyhusen",
+   "sector": "Björnrike",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "M Rullband Björnvallen",
+   "sector": "Björnrike",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "N Rullband Björnrike torg",
+   "sector": "Björnrike",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "G Klövsjö Express",
+   "sector": "Klövsjö/Storhogna",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "E Mellanliften",
+   "sector": "Klövsjö/Storhogna",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F Tornliften",
+   "sector": "Klövsjö/Storhogna",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "J Fjälliften",
+   "sector": "Klövsjö/Storhogna",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "A Katrina",
+   "sector": "Klövsjö/Storhogna",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B Barnliften",
+   "sector": "Klövsjö/Storhogna",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C SkiStarliften",
+   "sector": "Klövsjö/Storhogna",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D Dalliften",
+   "sector": "Klövsjö/Storhogna",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H Solliften",
+   "sector": "Klövsjö/Storhogna",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "I Tunneliften",
+   "sector": "Klövsjö/Storhogna",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "K Storhognaliften",
+   "sector": "Klövsjö/Storhogna",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L Lillhognaliften",
+   "sector": "Klövsjö/Storhogna",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "M Kalles lift",
+   "sector": "Klövsjö/Storhogna",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "N Rastdalen",
+   "sector": "Klövsjö/Storhogna",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "O Rullband Storhogna Kalles",
+   "sector": "Klövsjö/Storhogna",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "P Rullband Klövsjö",
+   "sector": "Klövsjö/Storhogna",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Stockholm",
+ "runs": [
+  {
+   "name": "Barnbackarna",
+   "sector": "Vemdalsskalet",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nedre blåbär",
+   "sector": "Vemdalsskalet",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tunneln",
+   "sector": "Vemdalsskalet",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lätta Blåbär",
+   "sector": "Vemdalsskalet",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Övre Blåbär",
+   "sector": "Vemdalsskalet",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Slingan",
+   "sector": "Vemdalsskalet",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pers",
+   "sector": "Vemdalsskalet",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Smygaren",
+   "sector": "Vemdalsskalet",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hildings",
+   "sector": "Vemdalsskalet",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Solgläntan",
+   "sector": "Vemdalsskalet",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Klockars",
+   "sector": "Vemdalsskalet",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sörbacken",
+   "sector": "Vemdalsskalet",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Turisten",
+   "sector": "Vemdalsskalet",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Svåra Turisten",
+   "sector": "Vemdalsskalet",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Väst",
+   "sector": "Vemdalsskalet",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nääs",
+   "sector": "Vemdalsskalet",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Passet",
+   "sector": "Vemdalsskalet",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Träningsbacken",
+   "sector": "Vemdalsskalet",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Toppbranten",
+   "sector": "Vemdalsskalet",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hovde",
+   "sector": "Vemdalsskalet",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stugbranten",
+   "sector": "Vemdalsskalet",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nääsbranten",
+   "sector": "Vemdalsskalet",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gamla Puckeln",
+   "sector": "Vemdalsskalet",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skals",
+   "sector": "Vemdalsskalet",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Minipark Tunneln",
+   "sector": "Vemdalsskalet",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Familjeparken",
+   "sector": "Vemdalsskalet",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snigelområdet Björnvallen",
+   "sector": "Björnrike",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Solsvängen",
+   "sector": "Björnrike",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Långsvängen",
+   "sector": "Björnrike",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bamseland",
+   "sector": "Björnrike",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nallesvängen",
+   "sector": "Björnrike",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hotellsvängen",
+   "sector": "Björnrike",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mittbacken",
+   "sector": "Björnrike",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Björnstigen",
+   "sector": "Björnrike",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nedre störtloppet",
+   "sector": "Björnrike",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lillbacken",
+   "sector": "Björnrike",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dalbacken",
+   "sector": "Björnrike",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Övre störtloppet",
+   "sector": "Björnrike",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kodiak",
+   "sector": "Björnrike",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Storslalom",
+   "sector": "Björnrike",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snobben",
+   "sector": "Björnrike",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Riket",
+   "sector": "Björnrike",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Valles skogsbana",
+   "sector": "Björnrike",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "SkiStar Snowpark Gråhogna",
+   "sector": "Björnrike",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skicross",
+   "sector": "Björnrike",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "SkiStar Snowpark Nallesvängen",
+   "sector": "Björnrike",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Barnbacken",
+   "sector": "Klövsjö/Storhogna",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lillbacken",
+   "sector": "Klövsjö/Storhogna",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tornvänstern",
+   "sector": "Klövsjö/Storhogna",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Flaket",
+   "sector": "Klövsjö/Storhogna",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sol",
+   "sector": "Klövsjö/Storhogna",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tunneln",
+   "sector": "Klövsjö/Storhogna",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Söderbacken",
+   "sector": "Klövsjö/Storhogna",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kalles backe",
+   "sector": "Klövsjö/Storhogna",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rastdalen",
+   "sector": "Klövsjö/Storhogna",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Katrina",
+   "sector": "Klövsjö/Storhogna",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "SkiStarbacken",
+   "sector": "Klövsjö/Storhogna",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nyingen",
+   "sector": "Klövsjö/Storhogna",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lätta slingan",
+   "sector": "Klövsjö/Storhogna",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fjällbacken",
+   "sector": "Klövsjö/Storhogna",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Storhogna",
+   "sector": "Klövsjö/Storhogna",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ravinen",
+   "sector": "Klövsjö/Storhogna",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ripbranten",
+   "sector": "Klövsjö/Storhogna",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Svartåshanget",
+   "sector": "Klövsjö/Storhogna",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Storslalombacken",
+   "sector": "Klövsjö/Storhogna",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Supersvängen",
+   "sector": "Klövsjö/Storhogna",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Valles Skogsbrant",
+   "sector": "Klövsjö/Storhogna",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Parken",
+   "sector": "Klövsjö/Storhogna",
+   "level": "blue",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

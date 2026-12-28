@@ -1,0 +1,463 @@
+{
+ "resort": "Ponte di Legno - Passo Tonale",
+ "operator": "Pontedilegno-Tonale (Adamello Ski)",
+ "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/impianti/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Roccolo Ventura",
+   "sector": "Temù",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "La Croce",
+   "sector": "Temù",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Santa Giulia",
+   "sector": "Temù",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Doss delle Pertiche",
+   "sector": "Temù",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Casola",
+   "sector": "Ponte di Legno",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Valbione",
+   "sector": "Ponte di Legno",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Corno d'Aola-Angelo",
+   "sector": "Ponte di Legno",
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Campo Scuola Cida",
+   "sector": "Ponte di Legno",
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Sozzine",
+   "sector": "Ponte di Legno",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Ponte di Legno - Stazione intermedia (Colonia Vigili)",
+   "sector": "Ponte di Legno",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Stazione intermedia (Colonia Vigili) - Tonale",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Nigritella",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Bleis",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Tre Larici",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Serodine",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Cadì Sit",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Scoiattolo",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Presanella",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Vittoria",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Tubbo",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Alpe Alta",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Valena",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Valbiolo",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Tonale occidentale",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Contrabbandieri",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Paradiso",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Discovery",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Atlantis",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Presena",
+   "sector": "Ghiacciaio Presena",
+   "status": "OPEN",
+   "kind": "Gondola"
+  }
+ ],
+ "tz": "Europe/Rome",
+ "runs": [
+  {
+   "name": "Temù",
+   "sector": "Temù",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "La Croce",
+   "sector": "Temù",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Roccolo Ventura I",
+   "sector": "Temù",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Roccolo Ventura II",
+   "sector": "Temù",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Roccolo Sartori",
+   "sector": "Temù",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Santa Giulia",
+   "sector": "Temù",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Doss delle Pertiche",
+   "sector": "Temù",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Casola Skiweg",
+   "sector": "Temù",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Casola I",
+   "sector": "Ponte di Legno",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Casola II",
+   "sector": "Ponte di Legno",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Valbione I",
+   "sector": "Ponte di Legno",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Valbione II",
+   "sector": "Ponte di Legno",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Variante Corno d'Aola",
+   "sector": "Ponte di Legno",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Corno d'Aola",
+   "sector": "Ponte di Legno",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Angelo",
+   "sector": "Ponte di Legno",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Campo Scuola Cida",
+   "sector": "Ponte di Legno",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Pegrà",
+   "sector": "Ponte di Legno",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Tonalina",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Alpino",
+   "sector": "Passo Tonale",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Giuliana",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Bleis",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Tre Larici",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Serodine I",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Serodine II",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Serodine Gara",
+   "sector": "Passo Tonale",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Cadì Sit",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Scoiattolo",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Presanella",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Presanella I",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Vittoria",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Vittoria I",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Cinque Dossi",
+   "sector": "Passo Tonale",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Alpe Alta",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Cadì Carosello",
+   "sector": "Passo Tonale",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Cadì Carosello I",
+   "sector": "Passo Tonale",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Valena",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Valena I",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Valbiolo",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "San Bartolomeo",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Tonale Occidentale",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Contrabbandieri",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Paradiso",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Variante Paradiso",
+   "sector": "Passo Tonale",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Presena Paradiso",
+   "sector": "Ghiacciaio Presena",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Variante Presena Paradiso",
+   "sector": "Ghiacciaio Presena",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Ghiacciaio Presena",
+   "sector": "Ghiacciaio Presena",
+   "status": "OPEN",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

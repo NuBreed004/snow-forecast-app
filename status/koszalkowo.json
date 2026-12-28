@@ -1,0 +1,41 @@
+{
+ "resort": "Koszałkowo",
+ "operator": "CAW Koszałkowo-Wieżyca",
+ "source": "https://www.wiezyca.pl/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Orczyk A",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Orczyk B",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Orczyk C",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Orczyk F",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Taśmowy H",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Warsaw",
+ "checked": "2026-12-28T20:07:19+00:00"
+}

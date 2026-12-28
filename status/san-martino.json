@@ -1,0 +1,415 @@
+{
+ "resort": "San Martino di Castrozza - Passo Rolle",
+ "operator": "San Martino di Castrozza (tourist board)",
+ "source": "https://www.sanmartino.com/it/piste-impianti-live-info/impianti-aperti",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Tognola",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Scandola",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rododendro",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cigolera",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Baby Tognola",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tappeto primi passi Baby Tognola",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Colbricon Express",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Punta Ces",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Coston andata",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Coston ritorno",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Valcigolera",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cima Tognola",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rolle",
+   "sector": "Passo Rolle",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paradiso",
+   "sector": "Passo Rolle",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cimon",
+   "sector": "Passo Rolle",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ferrari",
+   "sector": "Passo Rolle",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "SKIBUS San Martino-Passo Rolle",
+   "sector": "Passo Rolle",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Castellazzo",
+   "sector": "Passo Rolle",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tappeto trasferimento segg. Castellazzo",
+   "sector": "Passo Rolle",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Prà delle Nasse 1",
+   "sector": "San Martino di Castrozza - Pra delle Nasse",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prà delle Nasse 2",
+   "sector": "San Martino di Castrozza - Pra delle Nasse",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nasse Park",
+   "sector": "San Martino di Castrozza - Pra delle Nasse",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tappeto primi passi Prà delle Nasse",
+   "sector": "San Martino di Castrozza - Pra delle Nasse",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Colverde",
+   "sector": "San Martino di Castrozza - Colverde Rosetta",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rosetta",
+   "sector": "San Martino di Castrozza - Colverde Rosetta",
+   "kind": "Cable car",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Rome",
+ "runs": [
+  {
+   "name": "Bellaria",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Coston",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Colbricon",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sole",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ski Weg Coston",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cristiania",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Valbonetta",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Malga Ces",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tognola 1",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Variante 1 - 3",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tognola 3",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rododendro",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Conca",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Scandola",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cima Tognola",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cigolera",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Baby Tognola",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fantasia2000",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Variante Rekord-Coston",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rekord",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tognola 1",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fantabosco",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Larici",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dolomia Fun Slope",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Col Verde 2",
+   "sector": "San Martino di Castrozza - Colverde Rosetta",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Col Verde 1",
+   "sector": "San Martino di Castrozza - Colverde Rosetta",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prà Nasse 1",
+   "sector": "San Martino di Castrozza - Pra delle Nasse",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Prà Nasse 2",
+   "sector": "San Martino di Castrozza - Pra delle Nasse",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rolle I",
+   "sector": "Passo Rolle",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rolle II",
+   "sector": "Passo Rolle",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ferrari",
+   "sector": "Passo Rolle",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ferrari II",
+   "sector": "Passo Rolle",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fiamme Gialle",
+   "sector": "Passo Rolle",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Campo Scuola Cimon",
+   "sector": "Passo Rolle",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "collegamento Cimon-Ferrari",
+   "sector": "Passo Rolle",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Raccordo Ferrari",
+   "sector": "Passo Rolle",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Castellazzo 3",
+   "sector": "Passo Rolle",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Castellazzo 2",
+   "sector": "Passo Rolle",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Castellazzo 1",
+   "sector": "Passo Rolle",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Paradiso I",
+   "sector": "Passo Rolle",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Paradiso II",
+   "sector": "Passo Rolle",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Segantini",
+   "sector": "Passo Rolle",
+   "level": "blue",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

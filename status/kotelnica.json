@@ -1,0 +1,313 @@
+{
+ "resort": "Ośrodek Narciarski Kotelnica Białczańska",
+ "operator": "Kotelnica Białczańska",
+ "source": "https://bialkatatrzanska.pl/json/ski-conditions.json",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "T-bar lift 10",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "T-bar lift 9",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Conveyor lift 11",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Chairlift VII - Kaniówka",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "T-bar lift 8",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "T-bar lift 13 - Horników Wierch",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Conveyor lift 14",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "T-bar lift 12",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Chairlift IX - Remiaszów",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Chairlift VIII - Jankulakowski",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Chairlift VI - Pasieka Express",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Chairlift III - Kotelnica III",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "T-bar lift 3 - Snowpark",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Chairlift IV - Kotelnica Express",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Chairlift I - Kotelnica I",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Chairlift II - Kotelnica II",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "T-bar lift 2",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "T-bar lift 1",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Chairlift V - Bania",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "T-bar lift 4",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Conveyor lift 5",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Conveyor lift 6",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Magic carpet"
+  }
+ ],
+ "tz": "Europe/Warsaw",
+ "runs": [
+  {
+   "name": "Run K5",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run K4",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run K3",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Run K2",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Run K1",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run K6",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Run 10",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run 9",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run 8a",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Run 8",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run 7",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run 6a",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run 6",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run 5",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Run 4a",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run 4",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run 4b",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run 3",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run 2a",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run 2b",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run 2c",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Run FIS-2",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Run FIS-1",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Run B1",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run B2",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run B3",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Run B4",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Run 10a",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

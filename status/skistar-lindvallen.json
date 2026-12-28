@@ -1,0 +1,529 @@
+{
+ "resort": "Lindvallen",
+ "operator": "SkiStar",
+ "source": "https://www.skistar.com/en/ski-destinations/salen/winter-in-salen/weather-slopes/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "L1 Söderåsen Express",
+   "sector": "Lindvallen",
+   "kind": "Detachable chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "L3 Experium Express",
+   "sector": "Lindvallen",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L22 Gustav Express",
+   "sector": "Lindvallen",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L6 Vråken 1",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L6 Vråken 2",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L7 Örnen 1",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L7 Örnen 2",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L19 Orren 1",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L19 Orren 2",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L20 Tjädern 1",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L20 Tjädern 2",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L24 Falken",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L27 Fasanen 1",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L27 Fasanen 2",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L29 Uven",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L2 Sydpolen",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L4 Måsen",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L5 Sparven",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L8 Tranan",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L9 Svalan",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L10 Ugglan 1",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L10 Ugglan 2",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L11 Kråkan",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L12 Duvan 1",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L12 Duvan 2",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L13 Gladan",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L14 Höken",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L15 Ripan 1",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L15 Ripan 2",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L16 Korpen",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L17 Nordpolen",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L18 Lärkan",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L21 Trasten",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L23 Kajan",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L25 Haren",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L26 Kaninen",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L28 Pingvinen",
+   "sector": "Lindvallen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "LR1 Rullband Söderåstorget",
+   "sector": "Lindvallen",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "LR2 Rullband Valleberget 1",
+   "sector": "Lindvallen",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "LR3 Rullband Valleberget 2",
+   "sector": "Lindvallen",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "LR4 Rullband Valleberget 3",
+   "sector": "Lindvallen",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "LR6 Rullband Korpen",
+   "sector": "Lindvallen",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "LR7 Rullband Sälfjällstorget",
+   "sector": "Lindvallen",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Stockholm",
+ "runs": [
+  {
+   "name": "Frida",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ola",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kajsa",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Anna",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Moa",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hugo",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Elin",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Åke",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lena",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ida",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pelle",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lina",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vallebacken",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snögubbedalen",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lelle",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jenny",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Per",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Märta",
+   "sector": "Lindvallen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jullan",
+   "sector": "Lindvallen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lasse",
+   "sector": "Lindvallen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nisse",
+   "sector": "Lindvallen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gustav",
+   "sector": "Lindvallen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Oskar",
+   "sector": "Lindvallen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tomas",
+   "sector": "Lindvallen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Daniel",
+   "sector": "Lindvallen",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eva",
+   "sector": "Lindvallen",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ville",
+   "sector": "Lindvallen",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Olle",
+   "sector": "Lindvallen",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lotta",
+   "sector": "Lindvallen",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lisa",
+   "sector": "Lindvallen",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Karin",
+   "sector": "Lindvallen",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hasse",
+   "sector": "Lindvallen",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Uffe",
+   "sector": "Lindvallen",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sigge",
+   "sector": "Lindvallen",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jonas",
+   "sector": "Lindvallen",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Emma",
+   "sector": "Lindvallen",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Adam",
+   "sector": "Lindvallen",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pernilla",
+   "sector": "Lindvallen",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stina",
+   "sector": "Lindvallen",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Valletorget",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "SkiStar Snow Park Green",
+   "sector": "Lindvallen",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "SkiStar Snow Park Blue",
+   "sector": "Lindvallen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pepsi Fun Ride (Grön)",
+   "sector": "Lindvallen",
+   "level": "blue",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

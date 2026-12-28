@@ -1,0 +1,403 @@
+{
+ "resort": "Idre Fjäll",
+ "operator": "Idre Fjäll",
+ "source": "https://www.idrefjall.se/om-oss/information/vader/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "A - Nord 6:an",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L - Talliften",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B - Nordknappen",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C - Askeliften",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D - Ugglans rullband",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "E - Björnens rullband",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "F - Parkliften 1",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "G - Parkliften 2",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H - Väst 6:an",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "I - Tunnelliften",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "J - Västtransporten",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "K - Familjeliften",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "M - Sydgondolen",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "N - Rävens rullband",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "O - Knatteknappen",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "P - Sydknappen",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Q - Biejjeliften",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "R - Dalsliften",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "S - Ostknappen",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T - Ost 6:an",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "U - Ost 4:an",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "V - Chockentransporten",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "X - Toppliften",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nordtransporten",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Stockholm",
+ "runs": [
+  {
+   "name": "1 - Västbacken",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "2 - Familjeparken",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 - Askes skidområde",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "4 - Ostpassagen (natursnöbacke)",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5 - Toppbacken",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 - Tunnelbacken",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7 - Snowpark röd",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "8 - Snowpark grön/blå",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "9 - Askestigen",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "10 - Stugbybacken",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 - Dalsbranten",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "12 - Skicenter Syd",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "13 - Dalarnas längsta",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "14 - Dalen 1 (natursnöbacke)",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "15 - Dalen 2 (natursnöbacke)",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "16 - Ostbacken",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "17 - Ostkroken",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "18 - Lämmeln (natursnöbacke)",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "19 - Solbacken",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "20 - Rödingen",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "21 - Snobbrännan",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "22 - Djärven",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "23 - Tävlingsbacken",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "24 - Chocken (extrem nedfart)",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "25 - Svarten 1",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "26 - Svarten 2",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "27 - Specialen",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "28 - Carvingsvängen",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "29 - Mellanbacken",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "30 - Palmbacken",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "31 - Turisten 1",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "32 - Turisten 2",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "33 - Gröngölingen 1 (natursnöbacke)",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "34 - Gröngölingen 2 (natursnöbacke)",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "35 - Blåbärsslingan",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "36 - Fäbodsvängen",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "37 - Ravinen (skicross)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "38 - Tallbacken",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "39 - Glidaren (natursnöbacke)",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "40 - Gondolsvängen",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "41 - Pernillabacken",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

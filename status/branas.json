@@ -1,0 +1,559 @@
+{
+ "resort": "Branäs",
+ "operator": "Branäs",
+ "source": "https://www.branas.se/skidakning-i-branas/backar-och-vader/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "A. Parkliften",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B. Motvinden",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C. Medvinden",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D. Solliften",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "HOLD"
+  },
+  {
+   "name": "E1. Loliften 1",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "E2. Loliften 2",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F. Björnbusen",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "G1. Björnbusan 1",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "G2. Björnbusan 2",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H1. Björnliften 1",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "HOLD"
+  },
+  {
+   "name": "H2. Björnliften 2",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "I. Lilla Björn",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "J. Stora Knappen",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "K. Sjöexpressen",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L. Västersjöliften",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "M. Istappen",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "N. Snöflingan",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "O. Pingvinen",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "P. Gondolen",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Q. Kotten",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "R. Amundsliften",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "S. Toppexpressen",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T. Snöelvan",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "U. Strömmen",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "V. Nötknappen 1",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "W. Nötknappen 2",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "X1. Korpliften",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "X2. Bäverbandet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "HOLD"
+  },
+  {
+   "name": "X3. Solbandet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "X4. Lobandet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "X5. Rävbandet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "X6. Replift 1",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "X7. Replift 2",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Europe/Stockholm",
+ "runs": [
+  {
+   "name": "Mattesstigen",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sydpolen 1",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sydpolen 2",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sydpolen 3",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Korpstigen",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nötbacken",
+   "sector": null,
+   "level": "green",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Genvägen",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lobacken",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nordpolen 2",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nordpolen 3",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nintendo Land",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lilla Lo",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Solbacken",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lilla Amundsbacken",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Säterbacken",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ekorrbacken",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Torpbacken",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stormen",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kortsvängen",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sidvinden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mattesgapet",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Granen",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sydsvängen",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Säterdalen",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Björnbacken",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nordsjöbacken",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ovansjöbacken",
+   "sector": null,
+   "level": "blue",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Västersjöbacken",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Långsvängen",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mattesbacken",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kroken",
+   "sector": null,
+   "level": "blue",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Stora Amundsbacken",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Storbacken",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vargbacken",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gerremobranten",
+   "sector": null,
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Skidväg Vargen",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skidväg Björnen",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skidväg Hjorten",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skidväg Räven",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skidväg Aspen",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pepsi Snowpark",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Minipark Västersjö",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "SIA Glass Funslope",
+   "sector": null,
+   "level": null,
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Helly Hansen Selftimer",
+   "sector": null,
+   "level": null,
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Branäs Snowracerland berg",
+   "sector": null,
+   "level": null,
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Elan Skicross",
+   "sector": null,
+   "level": null,
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Kvdbil Vrålåket AirBag",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Speedski",
+   "sector": null,
+   "level": null,
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Björnbusebana Lobacken",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Björnbusebana nedre Storbacken",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Branäs Snowracerland Dal",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Puckelpist",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Logläntan Karusell",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Gondoltorget Karusell",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Nintendoland",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Björnbuseland Berget",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Lekrum",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Björnbuseland Dalen",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

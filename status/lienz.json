@@ -1,0 +1,65 @@
+{
+ "resort": "Lienzer Bergbahnen",
+ "operator": "Lienzer Bergbahnen",
+ "source": "https://www.lienzer-bergbahnen.at/liftstatus-betriebszeiten/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Z1 Zettersfeldbahn",
+   "sector": "Zettersfeld",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Z2 4-er-Sesselbahn Steinermandl",
+   "sector": "Zettersfeld",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Z3 Übungslift Bidner",
+   "sector": "Zettersfeld",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Z4 Schoberköpfl Schlepplift",
+   "sector": "Zettersfeld",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Z6 4-er-Sesselbahn Wartschenbrunn",
+   "sector": "Zettersfeld",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Z7 6-er-Sesselbahn Faschingalm",
+   "sector": "Zettersfeld",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "H1 Schloßbergbahn",
+   "sector": "Hochstein",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Gondola"
+  },
+  {
+   "name": "H2 Doppelsesselbahn Hochstein II",
+   "sector": "Hochstein",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "OR Sommerrodelbahn Osttirodler",
+   "sector": "Hochstein",
+   "status": "OUT_OF_PERIOD",
+   "kind": "Gondola"
+  }
+ ],
+ "tz": "Europe/Vienna",
+ "checked": "2026-12-28T20:07:19+00:00"
+}

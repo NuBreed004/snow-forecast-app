@@ -1,0 +1,511 @@
+{
+ "resort": "Levin hiihtokeskus",
+ "operator": "Levi Ski Resort (Panoraama)",
+ "source": "https://www.levi.fi/laskettelu-ja-hiihto/rinteet-ja-hissit/rinnekartta/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "E Express gondoli",
+   "sector": "Eturinne",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "N North tuolihissi",
+   "sector": "Eturinne",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "GE Glacier Express",
+   "sector": "Eturinne",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "4 Rakka",
+   "sector": "Eturinne",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5 Jäkälälaki",
+   "sector": "Koillisrinne",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6 Levi Six",
+   "sector": "Koillisrinne",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "= Taalon sompa",
+   "sector": "Koillisrinne",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7 Utsuvaara",
+   "sector": "Kaakkoisrinne",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "= Utsun sompahissi",
+   "sector": "Kaakkoisrinne",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7B Sammu",
+   "sector": "Kaakkoisrinne",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "8 Etelä",
+   "sector": "Etel&auml;rinne",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "= Etelän sompahissi",
+   "sector": "Etel&auml;rinne",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "= Leevilandia – Family Park mattohissi 2",
+   "sector": "Etel&auml;rinne",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "9 Aurinko",
+   "sector": "Etel&auml;rinne",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "10 Tieva",
+   "sector": "L&auml;nsirinne",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "W Levi West",
+   "sector": "L&auml;nsirinne",
+   "kind": "Lift",
+   "status": "HOLD"
+  },
+  {
+   "name": "G Gondoli 2000",
+   "sector": "L&auml;nsirinne",
+   "kind": "Gondola",
+   "status": "HOLD"
+  },
+  {
+   "name": "12 Lammaskuru",
+   "sector": "L&auml;nsirinne",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "13 Vesirikka-autto",
+   "sector": "L&auml;nsirinne",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "14 Tunneli",
+   "sector": "L&auml;nsirinne",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "= Eturinteiden sompa",
+   "sector": "Eturinne",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "= Leevilandia – Family Park sompahissi 2",
+   "sector": "Etel&auml;rinne",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "= Leevilandia – Family Park sompahissi 1",
+   "sector": "Etel&auml;rinne",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "S South tuolihissi",
+   "sector": "Etel&auml;rinne",
+   "kind": "Chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "= Mattohissi",
+   "sector": "Eturinne",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "= Leevilandia – Family Park mattohissi 1",
+   "sector": "Etel&auml;rinne",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "= Gondolin mattohissi",
+   "sector": "L&auml;nsirinne",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "SE Sunny Express",
+   "sector": "Etel&auml;rinne",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "SE Sunny Express",
+   "sector": "Etel&auml;rinne",
+   "kind": "Lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Helsinki",
+ "runs": [
+  {
+   "name": "E.1",
+   "sector": "Eturinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "N.1",
+   "sector": "Eturinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "ICE.1",
+   "sector": "Eturinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "ICE.2",
+   "sector": "Eturinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "5.1",
+   "sector": "Koillisrinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "5.3 non-groomed",
+   "sector": "Koillisrinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "5.4",
+   "sector": "Koillisrinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "6.1",
+   "sector": "Koillisrinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "6.2",
+   "sector": "Koillisrinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "6.3",
+   "sector": "Koillisrinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "6.4",
+   "sector": "Koillisrinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "7.1",
+   "sector": "Kaakkoisrinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "7.2",
+   "sector": "Kaakkoisrinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "7.3",
+   "sector": "Kaakkoisrinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "7.4",
+   "sector": "Kaakkoisrinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "7.5",
+   "sector": "Kaakkoisrinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "7B.1",
+   "sector": "Kaakkoisrinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "7B.2",
+   "sector": "Kaakkoisrinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "8.1",
+   "sector": "Etel&auml;rinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "8.3",
+   "sector": "Etel&auml;rinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "8.4",
+   "sector": "Etel&auml;rinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "8.5",
+   "sector": "Etel&auml;rinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "9.1 Junior Park",
+   "sector": "Etel&auml;rinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "9.2 South Park",
+   "sector": "Etel&auml;rinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "W.2",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Leevilandia – Family Park",
+   "sector": "Etel&auml;rinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "W.1",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Siirtymäreitti 1-5 / Connection route 1-5",
+   "sector": "Eturinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "W.3",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Siirtymäreitti 8-10 / Connection route 8-10",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "G.1",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "G.2",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "G.3",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "12.1",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "12.2",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "12.3",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "13.1",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "13.2",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "13.4",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "14.1",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "14.2",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "14.3",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "7B.4",
+   "sector": "Kaakkoisrinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "4.1",
+   "sector": "Eturinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Early Season Park",
+   "sector": "Eturinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Alpine Training Park",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "13.3",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "7B.3",
+   "sector": "Kaakkoisrinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mini Park",
+   "sector": "Etel&auml;rinne",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Skinnausreitti",
+   "sector": "Koillisrinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skinnausreitti",
+   "sector": "Etel&auml;rinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skinnausreitti",
+   "sector": "L&auml;nsirinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skinnausreitti",
+   "sector": "Eturinne",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skinnausreitti",
+   "sector": "Koillisrinne",
+   "level": null,
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

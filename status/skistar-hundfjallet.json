@@ -1,0 +1,301 @@
+{
+ "resort": "Hundfjället",
+ "operator": "SkiStar",
+ "source": "https://www.skistar.com/en/ski-destinations/salen/winter-in-salen/weather-slopes/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "H1 Väggenbanan",
+   "sector": "Hundfjället",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H2 East Express",
+   "sector": "Hundfjället",
+   "kind": "Detachable chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "H5 West Express",
+   "sector": "Hundfjället",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H6 Grytanliften",
+   "sector": "Hundfjället",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "H7 Ravinliften 1",
+   "sector": "Hundfjället",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H7 Ravinliften 2",
+   "sector": "Hundfjället",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H8 Toppliften",
+   "sector": "Hundfjället",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "H10 Lången 1",
+   "sector": "Hundfjället",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H10 Lången 2",
+   "sector": "Hundfjället",
+   "kind": "Drag lift",
+   "status": "HOLD"
+  },
+  {
+   "name": "H13 Lavenliften",
+   "sector": "Hundfjället",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H3 Vinkelliften",
+   "sector": "Hundfjället",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H4 Barnliften",
+   "sector": "Hundfjället",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H9 Bredas lift",
+   "sector": "Hundfjället",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H9 Stockenliften",
+   "sector": "Hundfjället",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "H11 Trolliften",
+   "sector": "Hundfjället",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H12 Lines lift",
+   "sector": "Hundfjället",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H14 Förbindelseliften",
+   "sector": "Hundfjället",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H15 Kvarten 1",
+   "sector": "Hundfjället",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H15 Kvarten 2",
+   "sector": "Hundfjället",
+   "kind": "Drag lift",
+   "status": "HOLD"
+  },
+  {
+   "name": "HR1 Rullband Hundfjällstorget",
+   "sector": "Hundfjället",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "HR2 Rullband Trollbäckstorget",
+   "sector": "Hundfjället",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Stockholm",
+ "runs": [
+  {
+   "name": "Lätta Nedfarten",
+   "sector": "Hundfjället",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Barnbacken",
+   "sector": "Hundfjället",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skidskolebacken",
+   "sector": "Hundfjället",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Trollskogen",
+   "sector": "Hundfjället",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Myrstigen",
+   "sector": "Hundfjället",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vita Ringen",
+   "sector": "Hundfjället",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Familjebacken",
+   "sector": "Hundfjället",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ljungbacken",
+   "sector": "Hundfjället",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ravinbacke 2",
+   "sector": "Hundfjället",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ravinbacke 1",
+   "sector": "Hundfjället",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Granbacken",
+   "sector": "Hundfjället",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Källbacken",
+   "sector": "Hundfjället",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sixtenbacken",
+   "sector": "Hundfjället",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Långbacken 1",
+   "sector": "Hundfjället",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Långbacken 2",
+   "sector": "Hundfjället",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Långbacken 3",
+   "sector": "Hundfjället",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Långbacken 4",
+   "sector": "Hundfjället",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fjällfen",
+   "sector": "Hundfjället",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Näsbacken",
+   "sector": "Hundfjället",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Väggen",
+   "sector": "Hundfjället",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Worldcupbacken",
+   "sector": "Hundfjället",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Branten",
+   "sector": "Hundfjället",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Göstabacken",
+   "sector": "Hundfjället",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Genvägen",
+   "sector": "Hundfjället",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Trollsvansen",
+   "sector": "Hundfjället",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Lavenvägen",
+   "sector": "Hundfjället",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Fun Ride",
+   "sector": "Hundfjället",
+   "level": "green",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

@@ -1,0 +1,841 @@
+{
+ "resort": "Zillertal Arena",
+ "operator": "Zillertal Arena",
+ "source": "https://www.zillertalarena.com/winter/skigebiet/lifte-pisten/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Rosenalmbahn 1",
+   "sector": "Zell am Ziller",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rosenalmbahn 2",
+   "sector": "Zell am Ziller",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Karspitz X-Press",
+   "sector": "Zell am Ziller",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hanser X-Press",
+   "sector": "Zell am Ziller",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wilde Krimml",
+   "sector": "Zell am Ziller",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Karspitzbahn 1",
+   "sector": "Zell am Ziller",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Karspitzbahn 2",
+   "sector": "Zell am Ziller",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kreuzjoch X-Press",
+   "sector": "Zell am Ziller",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kapauns",
+   "sector": "Zell am Ziller",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Plattenanger I",
+   "sector": "Zell am Ziller",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Plattenanger II",
+   "sector": "Zell am Ziller",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kreuzwiesn X-Press",
+   "sector": "Zell am Ziller",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zauberteppiche",
+   "sector": "Zell am Ziller",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dorfbahn Gerlos 1",
+   "sector": "Gerlos",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dorfbahn Gerlos 2",
+   "sector": "Gerlos",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Isskogelbahn",
+   "sector": "Gerlos",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ebenfeld X-Press",
+   "sector": "Gerlos",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stuanmandl",
+   "sector": "Gerlos",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Teufeltal",
+   "sector": "Gerlos",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Krummbach X-Press",
+   "sector": "Gerlos",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Moseltret-X-Press",
+   "sector": "Gerlos",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fußalm X-Press",
+   "sector": "Gerlos",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Falschbachbahn",
+   "sector": "Gerlos",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vorkogellift",
+   "sector": "Gerlos",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kinderland",
+   "sector": "Gerlos",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Almhoflift",
+   "sector": "Gerlos",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sonnwendkopfbahn",
+   "sector": "Königsleiten",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dorfbahn Königsleiten 1",
+   "sector": "Königsleiten",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dorfbahn Königsleiten 2",
+   "sector": "Königsleiten",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mitterlegerbahn",
+   "sector": "Königsleiten",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gipfelbahn",
+   "sector": "Königsleiten",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mühlachalm",
+   "sector": "Königsleiten",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Larmachbahn",
+   "sector": "Königsleiten",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Märchenwaldlift",
+   "sector": "Königsleiten",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eberharterlift",
+   "sector": "Königsleiten",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Märchenwald Babylift",
+   "sector": "Königsleiten",
+   "kind": "Rope tow",
+   "status": "OPEN"
+  },
+  {
+   "name": "Handlalmlift",
+   "sector": "Hochkrimml",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Taxer-Tellerlift",
+   "sector": "Hochkrimml",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Filzstein Tellerlift",
+   "sector": "Hochkrimml",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Filzsteinbahn \"Speedy\"",
+   "sector": "Hochkrimml",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Förderband Duxeralm",
+   "sector": "Hochkrimml",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Duxer-Tellerlift",
+   "sector": "Hochkrimml",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Duxer X-Press",
+   "sector": "Hochkrimml",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Duxer 6er-Bubble",
+   "sector": "Hochkrimml",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Plattenkogellift",
+   "sector": "Hochkrimml",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Plattenkogel X-Press I",
+   "sector": "Hochkrimml",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Plattenkogel X-Press II",
+   "sector": "Hochkrimml",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gerlossteinbahn",
+   "sector": "Gerlosstein",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Babylift Gerlosstein",
+   "sector": "Gerlosstein",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Larchkopflift",
+   "sector": "Gerlosstein",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Arbiskogel",
+   "sector": "Gerlosstein",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sonnalm",
+   "sector": "Gerlosstein",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Vienna",
+ "runs": [
+  {
+   "name": "10 Zell am Ziller - Talabfahrt",
+   "sector": "Zell am Ziller",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "11 Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "12 Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "13 Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "14 Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "14a Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "15 Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "16 Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "17 Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "18 Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "18 Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "19 Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "19a Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "19b Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "19c Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "19d Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "20 Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "20a Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "21 Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "22 Zell am Ziller",
+   "sector": "Zell am Ziller",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skiweg / Funty Piste",
+   "sector": "Zell am Ziller",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skiroute Kreuzwiese",
+   "sector": "Zell am Ziller",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Umfahrung Karspitzbahn",
+   "sector": "Zell am Ziller",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "31 Gerlos",
+   "sector": "Gerlos",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "31a Gerlos",
+   "sector": "Gerlos",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "31b Gerlos",
+   "sector": "Gerlos",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "32 Gerlos",
+   "sector": "Gerlos",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "33 Gerlos",
+   "sector": "Gerlos",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "33a Gerlos",
+   "sector": "Gerlos",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "34 Gerlos",
+   "sector": "Gerlos",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "35 Gerlos",
+   "sector": "Gerlos",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "36 Gerlos",
+   "sector": "Gerlos",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "36a Gerlos",
+   "sector": "Gerlos",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "37 Gerlos",
+   "sector": "Gerlos",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "38 Gerlos",
+   "sector": "Gerlos",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "38a Gerlos",
+   "sector": "Gerlos",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "39 Gerlos",
+   "sector": "Gerlos",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "40 Gerlos",
+   "sector": "Gerlos",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "40a Gerlos",
+   "sector": "Gerlos",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "40b Gerlos",
+   "sector": "Gerlos",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "41 Gerlos",
+   "sector": "Gerlos",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "42 Gerlos",
+   "sector": "Gerlos",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gerlos Übungswiese (Haberl)",
+   "sector": "Gerlos",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gerlos Kinderland (Arena Center)",
+   "sector": "Gerlos",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skiroute Isskogel Talstation",
+   "sector": "Gerlos",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "51 Königsleiten - Abfahrt Dorfbahn",
+   "sector": "Königsleiten",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "51 Königsleiten - Abfahrt Dorfbahn",
+   "sector": "Königsleiten",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "51a Königsleiten Abfahrt Dorfbahn",
+   "sector": "Königsleiten",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "52 Königsleiten Larmach",
+   "sector": "Königsleiten",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "52 Königsleiten Larmach",
+   "sector": "Königsleiten",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "52a Königsleiten Larmach",
+   "sector": "Königsleiten",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "52b Königsleiten Larmach",
+   "sector": "Königsleiten",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "52c Königsleiten Larmach",
+   "sector": "Königsleiten",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "53 Königsleiten - Abfahrt Gipfelbahn",
+   "sector": "Königsleiten",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "53 Königsleiten Hochalmkar",
+   "sector": "Königsleiten",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "53a Königsleiten - Abfahrt Gipfelbahn",
+   "sector": "Königsleiten",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "53a Königsleiten Hochalmkar",
+   "sector": "Königsleiten",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "54 Königsleiten Mitterleger",
+   "sector": "Königsleiten",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "54 Königsleiten Mitterleger",
+   "sector": "Königsleiten",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "55 Königsleiten - Abfahrt Sonnwendkopf",
+   "sector": "Königsleiten",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "55 Königsleiten - Abfahrt Sonnwendkopf",
+   "sector": "Königsleiten",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "55a Königsleiten - Abfahrt Sonnwendkopf",
+   "sector": "Königsleiten",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "55b Königsleiten - Abfahrt Sonnwendkopf",
+   "sector": "Königsleiten",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "60 Königsleiten Müllach",
+   "sector": "Königsleiten",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "70 Hochkrimml X-Press I",
+   "sector": "Hochkrimml",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "71 Hochkrimml X-Press II - Die Panorama",
+   "sector": "Hochkrimml",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "72 Hochkrimml X-Press II Abfahrt",
+   "sector": "Hochkrimml",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "73 Hochkrimml Platten Schlepper",
+   "sector": "Hochkrimml",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "74 Hochkrimml Platten Schlepper",
+   "sector": "Hochkrimml",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "75 Hochkrimml 6-er Bubble Waldabfahrt",
+   "sector": "Hochkrimml",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "76 Hochkrimml 6-Bubble",
+   "sector": "Hochkrimml",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "77 Hochkrimml Duxer 6-er Bubble",
+   "sector": "Hochkrimml",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "78 Hochkrimml 6-Bubble",
+   "sector": "Hochkrimml",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "79 Hochkrimml Duxer Waldabfahrt",
+   "sector": "Hochkrimml",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "80 Hochkrimml Duxer 4er",
+   "sector": "Hochkrimml",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "81 Hochkrimml Duxer 4er",
+   "sector": "Hochkrimml",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "82 Hochkrimml Filzstein Speedy Waldabfahrt",
+   "sector": "Hochkrimml",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "83 Hochkrimml Speedy Abfahrt",
+   "sector": "Hochkrimml",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "84 Hochkrimml Filzstein Tellerlifte Übungspiste",
+   "sector": "Hochkrimml",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "85 Hochkrimml Handlalm",
+   "sector": "Hochkrimml",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "86 Hochkrimml Handlalm",
+   "sector": "Hochkrimml",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "1 Gerlosstein",
+   "sector": "Gerlosstein",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "1a Gerlosstein",
+   "sector": "Gerlosstein",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "2 Gerlosstein",
+   "sector": "Gerlosstein",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 Gerlosstein",
+   "sector": "Gerlosstein",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "4 Gerlosstein",
+   "sector": "Gerlosstein",
+   "level": "blue",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

@@ -1,0 +1,379 @@
+{
+ "resort": "Paganella",
+ "operator": "Paganella 2001 (paganella.net)",
+ "source": "https://www.paganella.net/en/live/lifts-opening-times",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Andalo - Doss Pelà",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Albi de Mez - Cima Paganella",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Dosson - Selletta",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Laghet - Doss (Ski School Area Laghet)",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Laghet - Prati di Gaggia",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Teresat (Ski School Area Eskimo)",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Prati di Gaggia - Paganella2",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "S.Antonio",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Salare Conca",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Santel - Meriz",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Meriz (Ski School Area Rolly Marchi)",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "La Selletta - Cima Paganella",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Meriz - La Selletta",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Rindole - Doss de Lava (Ski School Area Rindole)",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Tapis R. Primi Passi Snow Kids",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapis R. Rolly Marchi",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapis R. Primi Passi Rindole",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapis R. Dosson",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Tapis R. Primi Passi Pingu",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Baby Express",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Ski school area Molveno (tapis roulant)",
+   "sector": "Molveno",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Pradel - Palon di Tovre Chairlift",
+   "sector": "Molveno",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Molveno - Pradel gondola",
+   "sector": "Molveno",
+   "status": "OPEN",
+   "kind": "Gondola"
+  }
+ ],
+ "tz": "Europe/Rome",
+ "runs": [
+  {
+   "name": "La Rocca",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Skiweg La Rocca",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Meriz",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Dosso Larici",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Skiweg Dosso Larici",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Panoramica",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Tre-tre (Selletta)",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Malga Zambana (Traliccio)",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Olimpionica 3",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Olimpionica 2",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Olimpionica 1",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "San Antonio 2",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Cacciatori 1",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Cacciatori 2",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Jana Granda",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Gallo Cedrone Connection",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Skiweg Conca d'Argento",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Conca d'Argento Connection",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "San Antonio 1",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Paganella 2",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Campo Scuola Teresat",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Gaggia",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Campo scuola Rindole",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rindole Variante",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Campo scuola Laghet",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Nuvola Rossa",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Skiweg Nuvola Rossa",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Salare",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Skiweg lo scoiattolo",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Orsetto Bianco",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Lupetto",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Cerbiatto slope (Molveno)",
+   "sector": "Molveno",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Pradel slope (Molveno)",
+   "sector": "Molveno",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Teresat (Ski School Area Eskimo)",
+   "sector": "Ski school areas Andalo / Fai",
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Laghet - Doss (Ski School Area Laghet)",
+   "sector": "Ski school areas Andalo / Fai",
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Rindole - Doss de Lava (Ski School Area Rindole)",
+   "sector": "Ski school areas Andalo / Fai",
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Meriz (Ski School Area Rolly Marchi)",
+   "sector": "Ski school areas Andalo / Fai",
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Ski school area Molveno (tapis roulant)",
+   "sector": "Ski school areas Molveno",
+   "status": "OPEN",
+   "level": null
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

@@ -1,0 +1,409 @@
+{
+ "resort": "Obersaxen",
+ "operator": "Bergbahnen Obersaxen Mundaun",
+ "source": "https://www.obersaxen-mundaun.ch/de/betriebszeiten-berichte/wintersportbericht",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Meierhof - Kartitscha",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wali - Stein",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wali - Piz Sezner",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Untermatt - Stein",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Misanenga - Untermatt",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chummenbühl",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kartitscha",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skiförderband Chummenbühl",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Valata - Cuolm Sura",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cuolm Sura - Piz Mundaun",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Plitschès",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Valata",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cuolm Sura",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skiförderband Cuolm Sura",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Vella - Triel",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Triel - Hitzeggen",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ponylift Vella",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "UNKNOWN"
+  }
+ ],
+ "tz": "Europe/Zurich",
+ "runs": [
+  {
+   "name": "Stein - Kartitscha (2.5 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kartitscha - Untermatt (2.0 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Untermatt - Miraniga - Meierhof (3.0 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Carlo Janka Piste (2.5 km)",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stein - Untermatt (2.5 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Untermatt - Misanenga (2.0 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stein - Schweinestall (0.5 km)",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stein-Verbindung Stein-Kartitscha",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stein - Untermatt (3.0 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hitzeggen - Untermatt (3.5 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Untermatt - Miraniga (2.0 km)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Miraniga - Chummenbühl (0.5 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chummenbühl (0.5 km)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chummenbühl Berg - Meierhof (1.0 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kartitscha - Waldweg (3.5 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stein - Wali (2.0 km)",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stein - Mittler Hütte (2.5 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wali - Miraniga (Waldweg) (2.0 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piz Sezner - Wali (1.0 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piz Sezner - Wali (4.0 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piz Sezner - Marchbial (2.0 km)",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piz Sezner - Wali (2.0 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piz Sezner - Mirerberg - Wali (0.5 km)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piz Sezner - Lombris - Wali (7.0 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piz Mundaun - Cuolm Sura (4.5 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cuolm Sura - Valata (4.0 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piz Mundaun - Cuolm Sura (1.5 km)",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piz Mundaun - Untermatt (2.0 km)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tegia Dado - Kreuzung Vogeltobel (3.0 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kreuzung Vogeltobel - Valata",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Verbindung Schweinestall - Cuolm Sura (2.0 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cuolm Sura - Vogeltobel - Misanenga (2.0 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sut Alp - Cuolm Sura (1.0 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Plitschès - Cuolm Sura (0.5 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Surcuolm - Valata (0.5 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Schwarze Valata (0.5 km)",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Waldegg - Flond",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hitzeggen - Triel (3.5 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Triel - Vella (2.5 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stein - Triel (1.5 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stein Übergang Triel (1.0 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lavadinas - Triel (3.0 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hitzeggen - Cuolm Sura (2.5 km)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Triel - Treis Aclas - Vella (3.0 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skischulpiste (1.0 km)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piz Sezner – Crusch (15.0 km)",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Piz Sezner - Vignogn (5.0 km)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piz Sezner - Lumbrein (5.0 km)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Triel - Morissen",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

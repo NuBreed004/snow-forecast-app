@@ -1,0 +1,187 @@
+{
+ "resort": "Skimore Oslo",
+ "operator": "Skimore Oslo",
+ "source": "https://www.skimore.no/oslo/status",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "A Tryvann Ekspress",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B Kleiva",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "C Hyttli Tryvann",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C Hyttli Wyller",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D Wyller ekspress",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "E Big Air Arena",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "G Tårn 1",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H Tårn 2",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Oslo",
+ "runs": [
+  {
+   "name": "01 Tårnbakken",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "02 Tryvannskleiva",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "03 Vestkleiva",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "04 Hyttlibakken",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "04 Rødparken",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "05 Murstadbakken",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "06 Heiskneika",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "07 Eriksensvingen",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "08 Blåparken",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "09 Skiveien",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "10 Halfpipe",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "11 Wyllerlinken",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "12 Wyllerløypa",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "13 Heimdal",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14 Tyr",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "15 Ull",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "16 Big Air Arena",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "17 Elgløypa",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "18 Revekneika",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "19 Ekornbakken",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "20 Knøttesletta",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

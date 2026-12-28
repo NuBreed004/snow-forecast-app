@@ -1,0 +1,247 @@
+{
+ "resort": "Pyhätunturi - Luosto",
+ "operator": "Pyhä (Panoraama)",
+ "source": "https://www.pyha.fi/fi/hiihtokeskus/rinteet",
+ "updated": "2026-12-28T10:49:00+02:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "A PyhäExpress",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "B 3-hengen tuolihissi",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C Välihissi",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D Perhehissi ankkuri",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "E Pohjoisrinteen ankkuri",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F Polar hissi",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "G Huttumaan Taikamatto",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "H PohjoisExpress",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "I Huttuhissi",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Europe/Helsinki",
+ "runs": [
+  {
+   "name": "1 Kultakeron rinteet",
+   "sector": "0",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "2 Huttu-ukko",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3 Piste Palander",
+   "sector": "90",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "4 Polar-Rinne",
+   "sector": "25",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5 Sininen Rinne",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "5b Liittymärinne",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5c Liittymärinne",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6 Pohjoisrinne Sinipunainen",
+   "sector": "6",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6b Liittymärinne",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Pohjoisrinne Sininen",
+   "sector": "40",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "8 Huttuseikkailu",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "9 Metsäseikkailu",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "11 Pikku-Ukko",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "12 Mini Park",
+   "sector": "5",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "13 Perherinne",
+   "sector": "60",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "14 Skiway",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "15 Polar Madness",
+   "sector": "10",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "16 Huttumaan alkeisrinne",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Huttu-Ukon taidereitti",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "# Huttutupa. Tauko- ja grillauspaikka Pyhätunturin hiihtokeskuksen asiakkaille.",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "# Maisematupa",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "# Ski-Inn majoitukset: PyhäLinna, Pyhäsuites, Hotelli Pyhätunturi & Hotelli Kultakero",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "# Kuvauspaikka",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "# Hotelli Kultakero",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "# Hissilippuautomaatti, auki 24/7",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "# Kävelyreitti",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "# Skinnausreitti 1 huipulle rinteiden ollessa auki",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "# Skinnausreitti 2 huipulle rinteiden ollessa auki",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "# Vapaalaskutupa",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "# Pyhä Flow -alamäkireitti",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

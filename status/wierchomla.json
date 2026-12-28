@@ -1,0 +1,67 @@
+{
+ "resort": "Dwie Doliny Muszyna-Wierchomla",
+ "operator": "Stacja Narciarska Wierchomla",
+ "source": "https://www.wierchomla.com.pl/stacja-narciarska-zima/wyciagi-i-trasy",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Wierchomla 1",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Toczek",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Polanki",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Stonoga",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  }
+ ],
+ "tz": "Europe/Warsaw",
+ "runs": [
+  {
+   "name": "Tor Playcross",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wierchomla 1",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Toczek",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Polanki",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stonoga",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

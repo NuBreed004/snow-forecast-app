@@ -1,0 +1,595 @@
+{
+ "resort": "Skiresort Černá Hora-Pec",
+ "operator": "SkiResort ČERNÁ HORA – PEC",
+ "source": "https://www.skiresort.cz/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "A1 Černohorský Express",
+   "sector": "Černá hora",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "A2 Protěž",
+   "sector": "Černá hora",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "A3 Anděl",
+   "sector": "Černá hora",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "A4 Hofmanky Express",
+   "sector": "Černá hora",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "A5 Sport 1",
+   "sector": "Černá hora",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "A6 Sport 2",
+   "sector": "Černá hora",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "A7 Formánek 1",
+   "sector": "Černá hora",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "A8 Formánek 2 - pojízdný pás",
+   "sector": "Černá hora",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "A9 Formánek 3",
+   "sector": "Černá hora",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "A10 Idyla",
+   "sector": "Černá hora",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "A11 Košťálka 1",
+   "sector": "Černá hora",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "A12 Košťálka 2",
+   "sector": "Černá hora",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "A13 Panorama - pojízdný pás",
+   "sector": "Černá hora",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "B1 Javor 1",
+   "sector": "Pec pod Sněžkou",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B2 Javor 2",
+   "sector": "Pec pod Sněžkou",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B3 Hnědý vrch",
+   "sector": "Pec pod Sněžkou",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B4 Smrk",
+   "sector": "Pec pod Sněžkou",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B5 Zahrádky Express",
+   "sector": "Pec pod Sněžkou",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B6 Zahrádky 2",
+   "sector": "Pec pod Sněžkou",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B7 Klondike",
+   "sector": "Pec pod Sněžkou",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B8 U lesa",
+   "sector": "Pec pod Sněžkou",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B9 Mulda",
+   "sector": "Pec pod Sněžkou",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B10 Eso",
+   "sector": "Pec pod Sněžkou",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B11 Přibližovák - pojízdný pás",
+   "sector": "Pec pod Sněžkou",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "B12 Javor - pojízdný pás",
+   "sector": "Pec pod Sněžkou",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "B13 Javořák",
+   "sector": "Pec pod Sněžkou",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B15 Slovan",
+   "sector": "Pec pod Sněžkou",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "C1 Family Express",
+   "sector": "Černý Důl",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C2 Saxner",
+   "sector": "Černý Důl",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "C3 Skalka",
+   "sector": "Černý Důl",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "C4 Bönischovy Boudy",
+   "sector": "Černý Důl",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "C5 LIVE park -Veronika",
+   "sector": "Černý Důl",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C6 LIVE park - pojízdný pás 1",
+   "sector": "Černý Důl",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "C7 LIVE park - pojízdný pás 2",
+   "sector": "Černý Důl",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "D1 Portášky",
+   "sector": "Velká Úpa",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D2 Hofer",
+   "sector": "Velká Úpa",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "D3 Modřín",
+   "sector": "Velká Úpa",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D4 Sagasserovy boudy",
+   "sector": "Velká Úpa",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "E1 Duncan",
+   "sector": "Svoboda nad Úpou",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "E2 U lesa 1",
+   "sector": "Svoboda nad Úpou",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "E3 U lesa 2",
+   "sector": "Svoboda nad Úpou",
+   "kind": "Lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Europe/Prague",
+ "runs": [
+  {
+   "name": "1a1 Ford Černohorská",
+   "sector": "Černá hora",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "1a2 Ford Černohorská",
+   "sector": "Černá hora",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "2a Protěž",
+   "sector": "Černá hora",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3a Anděl",
+   "sector": "Černá hora",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "4a Pod kabinou",
+   "sector": "Černá hora",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "5a Hofmanky",
+   "sector": "Černá hora",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "6a Zalomená",
+   "sector": "Černá hora",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "7a Sport 1",
+   "sector": "Černá hora",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "8a Sport 2",
+   "sector": "Černá hora",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "9a Sport 3",
+   "sector": "Černá hora",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "10a Formánek 1+2",
+   "sector": "Černá hora",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "11a Formánek 3",
+   "sector": "Černá hora",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "12a Idyla",
+   "sector": "Černá hora",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "13a Košťálka",
+   "sector": "Černá hora",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14a Spojka",
+   "sector": "Černá hora",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "15a Přejezdová",
+   "sector": "Černá hora",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "16a Freeride",
+   "sector": "Černá hora",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "17a SkiTour",
+   "sector": "Černá hora",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "1b Javor 1",
+   "sector": "Pec pod Sněžkou",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "2b Javor 2",
+   "sector": "Pec pod Sněžkou",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3b Javor 3",
+   "sector": "Pec pod Sněžkou",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "4b Javor - Funpark",
+   "sector": "Pec pod Sněžkou",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5b Lyžařská",
+   "sector": "Pec pod Sněžkou",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "6b Smrk",
+   "sector": "Pec pod Sněžkou",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "7b Hnědý vrch",
+   "sector": "Pec pod Sněžkou",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "8b Hnědý vrch",
+   "sector": "Pec pod Sněžkou",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "9b U potoka",
+   "sector": "Pec pod Sněžkou",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "10b Zahrádky",
+   "sector": "Pec pod Sněžkou",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "11b Plynovod",
+   "sector": "Pec pod Sněžkou",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "12b Klondike 1",
+   "sector": "Pec pod Sněžkou",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "13b Klondike 2",
+   "sector": "Pec pod Sněžkou",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "14b U lesa",
+   "sector": "Pec pod Sněžkou",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "15b Mulda",
+   "sector": "Pec pod Sněžkou",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "16b Eso",
+   "sector": "Pec pod Sněžkou",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "17b Funline",
+   "sector": "Pec pod Sněžkou",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "18b Javořák",
+   "sector": "Pec pod Sněžkou",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "20b Slovan",
+   "sector": "Pec pod Sněžkou",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "21b Zahrádky - Ski Cross",
+   "sector": "Pec pod Sněžkou",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "1c Ford Špičák",
+   "sector": "Černý Důl",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "2c Špičák 2",
+   "sector": "Černý Důl",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3c U lomu 1",
+   "sector": "Černý Důl",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "4c U lomu 2",
+   "sector": "Černý Důl",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5c Bönischovy Boudy",
+   "sector": "Černý Důl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6c Holandská",
+   "sector": "Černý Důl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7c Veronika",
+   "sector": "Černý Důl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "8c LIVE park",
+   "sector": "Černý Důl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "9c Vyhlídková",
+   "sector": "Černý Důl",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "10c Spojka",
+   "sector": "Černý Důl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "11c Propojovací cesta",
+   "sector": "Černý Důl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "12c Funline",
+   "sector": "Černý Důl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "1d Portášky",
+   "sector": "Velká Úpa",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "2d Modřín",
+   "sector": "Velká Úpa",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "3d Sagasserovy boudy",
+   "sector": "Velká Úpa",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "1e Duncan 1",
+   "sector": "Svoboda nad Úpou",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "2e Duncan 2",
+   "sector": "Svoboda nad Úpou",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3e U lesa",
+   "sector": "Svoboda nad Úpou",
+   "level": "blue",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

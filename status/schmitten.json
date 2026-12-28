@@ -1,0 +1,487 @@
+{
+ "resort": "Schmittenhöhe Zell am See",
+ "operator": "Schmittenhöhebahn AG",
+ "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "7 Schmittenhöhebahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "15 trassXpress",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "8 Sonnenalmbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "1 areitXpress",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "4 cityXpress",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "29 zellamseeXpress Sektion I",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "2 Areitbahn II",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "3 Areitbahn III",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "9 Sonnkogelbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "5 Hirschkogel-Express",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "6 Breiteckbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "10 Sonnengratbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "11 Hochzellerbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "12 Kettingbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "13 Glocknerbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "16 Hahnkopflift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "17 Kapellenbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "19 Fallegglift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "20 Osthanglift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "21 Schmiedhoflift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "22 Hochmaisbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "23 Bambilift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "24 Schmidolins Zauberteppich",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "25 Enzianlift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "27 Schmidolins Drachentunnel",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "26 Ebenbergbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "28 zellamseeXpress Sektion II",
+   "sector": null,
+   "status": "UNKNOWN",
+   "kind": "Gondola"
+  }
+ ],
+ "tz": "Europe/Vienna",
+ "runs": [
+  {
+   "name": "17 Osthangpiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "X1 Breiteck Route",
+   "sector": null,
+   "status": "OPEN",
+   "level": "route"
+  },
+  {
+   "name": "X7 Eiskanal Route",
+   "sector": null,
+   "status": "OPEN",
+   "level": "route"
+  },
+  {
+   "name": "1 Breiteckpiste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "1 Breiteckpiste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "red"
+  },
+  {
+   "name": "2 Hirschkogelpiste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "2 Hirschkogelpiste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "red"
+  },
+  {
+   "name": "3 Glocknerwiese",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "3a Skiweg Glocknerwiese",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "4 Schüttabfahrt",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "red"
+  },
+  {
+   "name": "4a Skiweg Schüttabfahrt",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "red"
+  },
+  {
+   "name": "4b Skiweg Schüttabfahrt",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "red"
+  },
+  {
+   "name": "4c Skiweg Schüttabfahrt",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "red"
+  },
+  {
+   "name": "5 Nordabfahrt",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "5a Skiweg Nord",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "5b Skiweg Nord",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "5 Nordabfahrt",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "black"
+  },
+  {
+   "name": "6 Rennstrecke",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "red"
+  },
+  {
+   "name": "6 Slalomhang",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "black"
+  },
+  {
+   "name": "7 Zeller Skiweg",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "8 Kapellenpiste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "8 Kapellenpiste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "red"
+  },
+  {
+   "name": "Hahnkopf-Piste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "9 Kettingpiste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "9a Skiweg Kapellen",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "9b Skiweg Ketting",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "9 Kettingpiste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "black"
+  },
+  {
+   "name": "10 Hochzellerpiste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "11 Skiweg Sonnengrat",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "red"
+  },
+  {
+   "name": "12 Sonnengratpiste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "red"
+  },
+  {
+   "name": "13 Standard Abfahrt",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "black"
+  },
+  {
+   "name": "14 Trass Abfahrt",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "black"
+  },
+  {
+   "name": "15 Sonnkogelpiste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "red"
+  },
+  {
+   "name": "15 Sonnkogelpiste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "black"
+  },
+  {
+   "name": "16 Alte Hochmaispiste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "red"
+  },
+  {
+   "name": "18 Schmiedhofpiste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "red"
+  },
+  {
+   "name": "19 Neue Hochmaispiste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "red"
+  },
+  {
+   "name": "20 Südabfahrt",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "red"
+  },
+  {
+   "name": "21 Tannwaldabfahrt",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "red"
+  },
+  {
+   "name": "X2 Ketting Route",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "route"
+  },
+  {
+   "name": "X3 Sonnengrat Route",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "route"
+  },
+  {
+   "name": "X4 Viehhofen-Abfahrt",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "route"
+  },
+  {
+   "name": "X5 Sonnkogel Route",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "route"
+  },
+  {
+   "name": "X6 Rodeo - Buckelpiste",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "route"
+  },
+  {
+   "name": "X8 Kanonenrohr Route",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "route"
+  },
+  {
+   "name": "Piste Fallegglift",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "Piste Enzianlift",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "Piste Drachentunnel",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "Piste Zauberteppich",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "Piste Bambilift",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "blue"
+  },
+  {
+   "name": "Verbindung Pinzgauer Hütte",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "route"
+  },
+  {
+   "name": "Ronachkopf - Skitouren & Schneeschuhwandern",
+   "sector": null,
+   "status": "UNKNOWN",
+   "level": "route"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

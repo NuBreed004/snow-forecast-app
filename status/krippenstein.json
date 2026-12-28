@@ -1,0 +1,85 @@
+{
+ "resort": "Freesports Arena Dachstein Krippenstein",
+ "operator": "Dachstein Tourismus AG",
+ "source": "https://www.dachstein-salzkammergut.com/de/winter/lift-pistenstatus",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "A1 Dachstein Krippenstein Seilbahn Teilstrecke I",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "A2 Dachstein Krippenstein Seilbahn Teilstrecke II",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "A3 Dachstein Krippenstein Seilbahn Teilstrecke III",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "C 4er-Sessellift Krippenstein",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "D Übungslift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "E Gjaidstationslift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F Gjaidalmlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "G Krippi-Park",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Vienna",
+ "runs": [
+  {
+   "name": "1a Skiabfahrt - Krippenstein - Gjadalm 2km",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "1b Skiabfahrt - Gjadalm - Krippenbrunn 2km",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "1c Skiabfahrt - Krippenbrunn - Talstation Obertraun 5km",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "1d Abfahrt 4er-Sessellift 1km",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

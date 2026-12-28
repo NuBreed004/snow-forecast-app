@@ -1,0 +1,283 @@
+{
+ "resort": "Belvedere - Col Rodella - Passo Pordoi",
+ "operator": "Val di Fassa Lift",
+ "source": "https://www.valdifassalift.it/it/inverno/gli-impianti-sciistici-di-risalita",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Canazei-Pecol",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Pecol-Col dei Rossi",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Passo Pordoi-Sass Pordoi",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Toè",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Pian Frataces-Gherdecia",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Kristiania-Col dei Rossi",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Sass Becè",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Belvedere",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Gonzaga",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Alba-Col dei Rossi",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Lezuo (Lezuo - Belvedere)",
+   "sector": "Passo Pordoi - Sass Pordoi",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Maria (Saletei-Pordoi)",
+   "sector": "Passo Pordoi - Sass Pordoi",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Fodom (Vauz-Pordoi)",
+   "sector": "Passo Pordoi - Sass Pordoi",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Campitello-Col Rodella",
+   "sector": "Campitello - Col Rodella",
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Salei-Rodella",
+   "sector": "Campitello - Col Rodella",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Rodella-Des Alpes",
+   "sector": "Campitello - Col Rodella",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Norei-Cinque dita",
+   "sector": "Campitello - Col Rodella",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Ciavazes-Grohmann",
+   "sector": "Campitello - Col Rodella",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Pradel-Salei",
+   "sector": "Campitello - Col Rodella",
+   "status": "OPEN",
+   "kind": "Gondola"
+  }
+ ],
+ "tz": "Europe/Rome",
+ "runs": [
+  {
+   "name": "Sass Becè",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Variante Marmotte",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Vernel",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Variante il muro",
+   "sector": "Canazei - Belvedere",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Belvedere",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Gherdecia",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Variante Super red",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Col dei Rossi",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Variante gare",
+   "sector": "Canazei - Belvedere",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Pian Frataces",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Canazei",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Pordoi",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Gonzaga",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Diego",
+   "sector": "Canazei - Belvedere",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Belvedere 1",
+   "sector": "Passo Pordoi - Sass Pordoi",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Belvedere 2",
+   "sector": "Passo Pordoi - Sass Pordoi",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Maria",
+   "sector": "Passo Pordoi - Sass Pordoi",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Raccordo 1",
+   "sector": "Passo Pordoi - Sass Pordoi",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Raccordo 2",
+   "sector": "Passo Pordoi - Sass Pordoi",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Arabba",
+   "sector": "Passo Pordoi - Sass Pordoi",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "3-Tre",
+   "sector": "Campitello - Col Rodella",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "3-Tre-Mortic",
+   "sector": "Campitello - Col Rodella",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Rodella",
+   "sector": "Campitello - Col Rodella",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Cinque Dita",
+   "sector": "Campitello - Col Rodella",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Salei",
+   "sector": "Campitello - Col Rodella",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Grohmann",
+   "sector": "Campitello - Col Rodella",
+   "status": "OPEN",
+   "level": "red"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

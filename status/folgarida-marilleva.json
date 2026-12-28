@@ -1,0 +1,403 @@
+{
+ "resort": "Folgarida-Marilleva",
+ "operator": "Funivie Folgarida Marilleva (ski.it)",
+ "source": "https://www.ski.it/it/live/impianti-aperti",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Folgarida",
+   "sector": "Folgarida Marilleva",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Belvedere",
+   "sector": "Folgarida Marilleva",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Spolverino",
+   "sector": "Folgarida Marilleva",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Brenzi",
+   "sector": "Folgarida Marilleva",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vigo",
+   "sector": "Folgarida Marilleva",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Malghette",
+   "sector": "Folgarida Marilleva",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Orso Bruno",
+   "sector": "Folgarida Marilleva",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bamby",
+   "sector": "Folgarida Marilleva",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Malghet Aut 1",
+   "sector": "Folgarida Marilleva",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Malghet Aut 2",
+   "sector": "Folgarida Marilleva",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Marilleva 900",
+   "sector": "Folgarida Marilleva",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ometto",
+   "sector": "Folgarida Marilleva",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Albare'",
+   "sector": "Folgarida Marilleva",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Marilleva",
+   "sector": "Folgarida Marilleva",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panciana",
+   "sector": "Folgarida Marilleva",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sghirlat",
+   "sector": "Folgarida Marilleva",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mastellina",
+   "sector": "Folgarida Marilleva",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bassetta",
+   "sector": "Folgarida Marilleva",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Daolasa 1",
+   "sector": "Folgarida Marilleva",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Daolasa 2",
+   "sector": "Folgarida Marilleva",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Doss della Pesa",
+   "sector": "Folgarida Marilleva",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Biancaneve",
+   "sector": "Folgarida Marilleva",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Doss della Pesa",
+   "sector": "Folgarida Marilleva",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Rome",
+ "runs": [
+  {
+   "name": "Family Park Daolasa",
+   "sector": "Folgarida Marilleva",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Family Park Folgarida",
+   "sector": "Folgarida Marilleva",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Family Park Marilleva",
+   "sector": "Folgarida Marilleva",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Spolverino",
+   "sector": "Folgarida Marilleva",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Malghetto",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panoramica",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Brenzi",
+   "sector": "Folgarida Marilleva",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Delle Rocce",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Malghette",
+   "sector": "Folgarida Marilleva",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Orso Bruno",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Malghet Aut 1-2",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mastellina",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skiweg Malghet Aut",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sghirlat",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skiweg Panciana",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ometto 1",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ometto 2",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bamby",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Grizzly",
+   "sector": "Folgarida Marilleva",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panciana",
+   "sector": "Folgarida Marilleva",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "M.Vigo - Marilleva 1400",
+   "sector": "Folgarida Marilleva",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Azzurra",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Provetti",
+   "sector": "Folgarida Marilleva",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mastellissima",
+   "sector": "Folgarida Marilleva",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skiweg Malghetto",
+   "sector": "Folgarida Marilleva",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "M.Vigo - Mastellissima",
+   "sector": "Folgarida Marilleva",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Doss della Pesa",
+   "sector": "Folgarida Marilleva",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Orti",
+   "sector": "Folgarida Marilleva",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nera Marilleva",
+   "sector": "Folgarida Marilleva",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Campo Primi Passi",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skiweg Orti",
+   "sector": "Folgarida Marilleva",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Doss della Pesa - Orti - M1400",
+   "sector": "Folgarida Marilleva",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Belvedere",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Biancaneve",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skiweg Albare'",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fun Park Marilleva",
+   "sector": "Folgarida Marilleva",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Busa del Vigo",
+   "sector": "Folgarida Marilleva",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Doss della Pesa facile",
+   "sector": "Folgarida Marilleva",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nera Folgarida",
+   "sector": "Folgarida Marilleva",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skiweg Mastellissima",
+   "sector": "Folgarida Marilleva",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "M. Spolverino - Folgarida",
+   "sector": "Folgarida Marilleva",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snowpark Marilleva",
+   "sector": "Folgarida Marilleva",
+   "level": null,
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

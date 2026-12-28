@@ -1,0 +1,739 @@
+{
+ "resort": "Trysil",
+ "operator": "SkiStar",
+ "source": "https://www.skistar.com/en/ski-destinations/trysil/winter-in-trysil/weather-and-slopes/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "T7 Trysilgondolen",
+   "sector": "Turistsenteret",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "T1 Liekspressen",
+   "sector": "Turistsenteret",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T2 Fjellekspressen",
+   "sector": "Turistsenteret",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T11 Oddtrekket",
+   "sector": "Turistsenteret",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "T3 Hygglo",
+   "sector": "Turistsenteret",
+   "kind": "Drag lift",
+   "status": "HOLD"
+  },
+  {
+   "name": "T3 Hygglo 2",
+   "sector": "Turistsenteret",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "T4 Fryvil",
+   "sector": "Turistsenteret",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T5 Tussi",
+   "sector": "Turistsenteret",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T6 Eventyr",
+   "sector": "Turistsenteret",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T6 Eventyr 2",
+   "sector": "Turistsenteret",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "T10 Hesten",
+   "sector": "Turistsenteret",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "TR1 Rullebånd Eventyr",
+   "sector": "Turistsenteret",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "TR2 Rullebånd Skiskole",
+   "sector": "Turistsenteret",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "TR3 Tunnelbåndet Eventyr",
+   "sector": "Turistsenteret",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "S1 Skihytta Ekspress",
+   "sector": "Skihytta",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "S4 Tolver´n",
+   "sector": "Skihytta",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "S6 Oletrekket",
+   "sector": "Skihytta",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "S3 Valleheisen",
+   "sector": "Skihytta",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "S7 Håvitrekket",
+   "sector": "Skihytta",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "SR3 Rullebånd Skihytta Ekspress",
+   "sector": "Skihytta",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "SR4 Håvi 1",
+   "sector": "Skihytta",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "SR5 Håvi 2",
+   "sector": "Skihytta",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "F2 Toppekspressen",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F1 Brynbekken",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F7 Stormyra 2",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "F7 Stormyra",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F12 Familietrekket",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "F3 Kanken",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "F5 Skarven",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F6 Hytteheis",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F9 Stjerna",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "F10 Smotten",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F11 Isiz",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "F13 Myrsnipa",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "FR4 Rullebånd Skistar Lodge",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "FR5 Rullebånd Hytteheis 2",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "FR6 Rullebånd Skiskole",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "FR7 Rullebånd Barneområdet",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "H1 Høgekspressen",
+   "sector": "Høgegga",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H2 Høgegga",
+   "sector": "Høgegga",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Oslo",
+ "runs": [
+  {
+   "name": "14",
+   "sector": "Turistsenteret",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "19",
+   "sector": "Turistsenteret",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eventyr",
+   "sector": "Turistsenteret",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "24",
+   "sector": "Turistsenteret",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "34",
+   "sector": "Turistsenteret",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "39",
+   "sector": "Turistsenteret",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "56",
+   "sector": "Turistsenteret",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "60",
+   "sector": "Turistsenteret",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "65",
+   "sector": "Turistsenteret",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "13",
+   "sector": "Turistsenteret",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "25",
+   "sector": "Turistsenteret",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "26",
+   "sector": "Turistsenteret",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "35",
+   "sector": "Turistsenteret",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "61",
+   "sector": "Turistsenteret",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "62",
+   "sector": "Turistsenteret",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "64",
+   "sector": "Turistsenteret",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "78",
+   "sector": "Turistsenteret",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "15",
+   "sector": "Turistsenteret",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "23",
+   "sector": "Turistsenteret",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "77",
+   "sector": "Turistsenteret",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "22",
+   "sector": "Turistsenteret",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "28",
+   "sector": "Turistsenteret",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fun Ride",
+   "sector": "Turistsenteret",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snowpark black, red and blue",
+   "sector": "Turistsenteret",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "2",
+   "sector": "Skihytta",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "3",
+   "sector": "Skihytta",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "10",
+   "sector": "Skihytta",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "11",
+   "sector": "Skihytta",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "16",
+   "sector": "Skihytta",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "27",
+   "sector": "Skihytta",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "55",
+   "sector": "Skihytta",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6",
+   "sector": "Skihytta",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "8",
+   "sector": "Skihytta",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "9",
+   "sector": "Skihytta",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "18",
+   "sector": "Skihytta",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "4",
+   "sector": "Skihytta",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "5",
+   "sector": "Skihytta",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "12",
+   "sector": "Skihytta",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "1",
+   "sector": "Skihytta",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7",
+   "sector": "Skihytta",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "36",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "37",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "38",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "40",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "41",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "43",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "45",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "47",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "48",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "51",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "57",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "66",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "71",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "72",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "73",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "74",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "29",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "50",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "81",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "44",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "46",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "52",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "53",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "54",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "58",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "68",
+   "sector": "Høyfjellssenteret/Fageråsen",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "17",
+   "sector": "Høgegga",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "31",
+   "sector": "Høgegga",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "32",
+   "sector": "Høgegga",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "33",
+   "sector": "Høgegga",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "49",
+   "sector": "Høgegga",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "59",
+   "sector": "Høgegga",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vihammerskogen",
+   "sector": "Høgegga",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "30",
+   "sector": "Høgegga",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "63",
+   "sector": "Høgegga",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "69",
+   "sector": "Høgegga",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "70",
+   "sector": "Høgegga",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ekspert´n",
+   "sector": "Høgegga",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "76",
+   "sector": "Høgegga",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "80",
+   "sector": "Høgegga",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Offpiste",
+   "sector": "Høgegga",
+   "level": "black",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

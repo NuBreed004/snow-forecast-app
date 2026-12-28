@@ -1,0 +1,259 @@
+{
+ "resort": "Lermoos Grubigstein",
+ "operator": "Bergbahnen Langes",
+ "source": "https://www.bergbahnen-langes.at/winter/anlagen-pisten/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "L1 Grubigsteinbahn",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "L2 Grubig II",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "L3 Hochmoos-Express",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "L4 Grubigalmbahn",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "L5 Gamsjet",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "L6 Schihüttenbahn",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "L7 Plattensteig",
+   "sector": "Lermoos",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "L8 Familyjet",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "L9 Förderbänder Familyjet",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "B1 Marienbergbahn I",
+   "sector": "Biberwier",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "B2 Marienbergbahn II",
+   "sector": "Biberwier",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "B3 Schöner Hanglift",
+   "sector": "Biberwier",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "B4 Jochlift",
+   "sector": "Biberwier",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "B5 Almlift",
+   "sector": "Biberwier",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "B6 Biberland mit Förderband",
+   "sector": "Biberwier",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  }
+ ],
+ "tz": "Europe/Vienna",
+ "runs": [
+  {
+   "name": "1 Nordhangabfahrt - Buckelpiste Lermoos",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "2 Obere Sportabfahrt - Buckelpiste Lermoos",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "3 Plattensteig Lermoos",
+   "sector": "Lermoos",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "4 Panoramaabfahrt Lermoos",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "5 Standardabfahrt Lermoos",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "5a Standardtalabfahrt Lermoos",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "6 Almabfahrt Lermoos",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "7 Hochmoostalabfahrt Lermoos",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "8 Familienabfahrt Lermoos",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "8a Familienabfahrt Lermoos",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "8b Familientalabfahrt Lermoos",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "9 Waldabfahrt Lermoos",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "10 Hochmoostalabfahrt Lermoos",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "11 Abfahrten Familyjet",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "12 Wolfratshauser Hütte Lermoos",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "level": "route"
+  },
+  {
+   "name": "13 Brotzeitbodenroute",
+   "sector": "Lermoos",
+   "status": "OPEN",
+   "level": "route"
+  },
+  {
+   "name": "1 Talabfahrt Biberwier*",
+   "sector": "Biberwier",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "1a Talabfahrt",
+   "sector": "Biberwier",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "2 Standardabfahrt Biberwier*",
+   "sector": "Biberwier",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "3 Knäbleslochabfahrt Biberwier",
+   "sector": "Biberwier",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "4 Marienberg - Gratabfahrt Biberwier",
+   "sector": "Biberwier",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "5 Jochliftabfahrt Biberwier",
+   "sector": "Biberwier",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "6 Almliftabfahrt Biberwier",
+   "sector": "Biberwier",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "10 Almliftroute Biberwier",
+   "sector": "Biberwier",
+   "status": "OPEN",
+   "level": "route"
+  },
+  {
+   "name": "11 Kreuzbodenroute Biberwier",
+   "sector": "Biberwier",
+   "status": "CLOSED",
+   "level": "route"
+  },
+  {
+   "name": "Winternaturrodelbahn Lermoos",
+   "sector": "Infrastruktur",
+   "status": "CLOSED",
+   "level": null
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}

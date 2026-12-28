@@ -1,0 +1,223 @@
+{
+ "resort": "Björnrike",
+ "operator": "SkiStar",
+ "source": "https://www.skistar.com/en/ski-destinations/vemdalen/winter-in-vemdalen/weather-and-slopes/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "K Grizzly Express",
+   "sector": "Björnrike",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B Gråhogna",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C Hotelliften",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D Mittliften",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "E Björnliften",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "I Björnvallsliften",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "A Solliften",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F Snigeln",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "G Nalleliften",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "H Bamseliften",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "J Panda",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "O Torgliften",
+   "sector": "Björnrike",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L Rullband Grizzlyhusen",
+   "sector": "Björnrike",
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "M Rullband Björnvallen",
+   "sector": "Björnrike",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "N Rullband Björnrike torg",
+   "sector": "Björnrike",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "Europe/Stockholm",
+ "runs": [
+  {
+   "name": "Snigelområdet Björnvallen",
+   "sector": "Björnrike",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Solsvängen",
+   "sector": "Björnrike",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Långsvängen",
+   "sector": "Björnrike",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bamseland",
+   "sector": "Björnrike",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nallesvängen",
+   "sector": "Björnrike",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hotellsvängen",
+   "sector": "Björnrike",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mittbacken",
+   "sector": "Björnrike",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Björnstigen",
+   "sector": "Björnrike",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nedre störtloppet",
+   "sector": "Björnrike",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lillbacken",
+   "sector": "Björnrike",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dalbacken",
+   "sector": "Björnrike",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Övre störtloppet",
+   "sector": "Björnrike",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kodiak",
+   "sector": "Björnrike",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Storslalom",
+   "sector": "Björnrike",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snobben",
+   "sector": "Björnrike",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Riket",
+   "sector": "Björnrike",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Valles skogsbana",
+   "sector": "Björnrike",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "SkiStar Snowpark Gråhogna",
+   "sector": "Björnrike",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skicross",
+   "sector": "Björnrike",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "SkiStar Snowpark Nallesvängen",
+   "sector": "Björnrike",
+   "level": "green",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T20:07:19+00:00"
+}
