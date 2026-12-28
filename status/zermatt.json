@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-28T14:45:00+01:00",
+ "updated": "2026-12-28T15:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -174,12 +174,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Cretaz",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Pancheron",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -213,6 +207,12 @@
    "name": "Cime Bianche Laghi - Plateau Rosa",
    "sector": "Breuil-Cervinia",
    "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cretaz",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
    "status": "CLOSED"
   },
   {
@@ -837,5 +837,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T13:47:30+00:00"
+ "checked": "2026-12-28T14:07:20+00:00"
 }
