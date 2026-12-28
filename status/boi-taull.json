@@ -2,11 +2,17 @@
  "resort": "Boí Taüll",
  "operator": "FGC",
  "source": "https://pirineu365.cat/boitaull/en-directe/infoneu/",
- "updated": "2026-12-28T08:00:00+01:00",
+ "updated": "2026-12-28T08:18:00+01:00",
  "station": {
   "open": true
  },
  "lifts": [
+  {
+   "name": "Cinta Irgo",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
   {
    "name": "Cinta Neret",
    "sector": "Boí Taüll",
@@ -18,24 +24,6 @@
    "sector": "Boí Taüll",
    "status": "OPEN",
    "kind": "Magic carpet"
-  },
-  {
-   "name": "Cinta Irgo",
-   "sector": "Boí Taüll",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
-   "name": "Telecadira Resort Express",
-   "sector": "Boí Taüll",
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Telecadira Junior",
-   "sector": "Boí Taüll",
-   "status": "CLOSED",
-   "kind": "Chairlift"
   },
   {
    "name": "Telecadira Roies",
@@ -53,6 +41,18 @@
    "name": "Telecadira Mulleres",
    "sector": "Boí Taüll",
    "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira Resort Express",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira Junior",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -151,7 +151,7 @@
   {
    "name": "Carena",
    "sector": "Boí Taüll",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -329,5 +329,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-28T07:07:21+00:00"
+ "checked": "2026-12-28T07:27:20+00:00"
 }

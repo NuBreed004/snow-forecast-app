@@ -2,7 +2,7 @@
  "resort": "Cerler",
  "operator": "Aramón",
  "source": "https://www.aramon.com/cerler/partes/parteNieve",
- "updated": "2026-12-27T16:05:00+01:00",
+ "updated": "2026-12-28T08:13:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -26,7 +26,7 @@
   {
    "name": "Rincón del Cielo",
    "sector": "Sector Cerler",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
@@ -179,7 +179,7 @@
   {
    "name": "Camino Les Pllanes",
    "sector": "Sector Cerler",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -203,13 +203,13 @@
   {
    "name": "La Liebre",
    "sector": "Sector Cerler",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Labert",
    "sector": "Sector Cerler",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -227,7 +227,7 @@
   {
    "name": "Moixardóns",
    "sector": "Sector Cerler",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -311,7 +311,7 @@
   {
    "name": "Pinar",
    "sector": "Sector Cerler",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -323,7 +323,7 @@
   {
    "name": "Snowpark",
    "sector": "Sector Cerler",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -573,6 +573,5 @@
    "level": "black"
   }
  ],
- "plan_for": "2026-12-28",
- "checked": "2026-12-27T15:07:19+00:00"
+ "checked": "2026-12-28T07:27:20+00:00"
 }
