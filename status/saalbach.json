@@ -2,15 +2,9 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-28T12:31:00+01:00",
+ "updated": "2026-12-28T12:52:00+01:00",
  "station": null,
  "lifts": [
-  {
-   "name": "D1 Reiterkogel I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
   {
    "name": "I1 Schönleitenbahn I",
    "sector": null,
@@ -72,7 +66,7 @@
    "status": "OPEN"
   },
   {
-   "name": "L2 Asitzbahn II",
+   "name": "D1 Reiterkogel I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -109,6 +103,12 @@
   },
   {
    "name": "E2 Reckmoos Nord II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "L2 Asitzbahn II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -186,12 +186,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "G2 Bernkogel 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "C2 Spieleck 6er",
    "sector": null,
    "kind": "Chairlift",
@@ -199,6 +193,12 @@
   },
   {
    "name": "D2 Hasenauer 8er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "G2 Bernkogel 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -324,19 +324,25 @@
    "status": "OPEN"
   },
   {
-   "name": "I5 Übungslift Vorderglemm",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "F5 Obingleitnlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
   },
   {
+   "name": "I5 Übungslift Vorderglemm",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "F6 Zillstattlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "B6 Seekarlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -412,12 +418,6 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
-  },
-  {
-   "name": "B6 Seekarlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
   },
   {
    "name": "F7 Gatterllift",
@@ -921,6 +921,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Run 33",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run 34",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "Run 35",
    "sector": null,
    "level": "red",
@@ -1197,18 +1209,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Run 33",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Run 34",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "Run 3a",
    "sector": null,
    "level": "red",
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T11:27:18+00:00"
+ "checked": "2026-12-28T11:47:19+00:00"
 }
