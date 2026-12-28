@@ -6,15 +6,9 @@
  "station": null,
  "lifts": [
   {
-   "name": "長坂ゴンドラ",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Gondola"
-  },
-  {
    "name": "日影ゴンドラ",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -351,5 +345,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-28T19:27:20+00:00"
+ "checked": "2026-12-28T23:07:19+00:00"
 }
