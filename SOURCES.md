@@ -94,6 +94,18 @@ None of the sources keeps a history: each gives only the state now (N'PY also "S
   - Chamonix and La Rosière: their pages are hard to parse reliably.
   - Isola 2000, Valmorel, Sainte-Foy: the pages could not be read from the build sandbox.
 
+### Resorts added from OpenSkiMap
+
+The 742 resorts marked `x:1` in `RESORTS` were looked up one by one in December 2026, region by region. Their lift sources
+are in `tools/liftsrc/<region>.py` (austria, swiss-germany, italy, france-balkans, north-europe, us-west,
+us-east-canada-east, canada-west-southam-asia, japan-north, japan-south); each source's `url` is the official page it
+reads, and the file's comments say which platform it is. The same rules hold: official sources or the platform the
+resort embeds, robots.txt respected, no login, no key, no bot-check bypass. 386 resorts have live status; the others
+link their own lift page, with the reason in `NOLIVE`. Known gaps: Vail Resorts' sites (Akamai), Prince and Lotte
+resorts in Japan, Dolomiti Superski's central data and the Via Lattea (bot checks); Intermaps' winter pages and
+DigiSnow (robots.txt); MountainNews widgets that need the page's own token. A few written providers are switched off
+at the end of their file, with the reason (out of season, or a host that answers with a bot check now and then).
+
 ## 4. Avalanche bulletins (read by `tools/avalanche.py`, every 20 minutes)
 
 The job writes `status/avalanche.json`. Each resort's warning region was found once from the EAWS micro-region polygons (`https://regions.avalanches.org/micro-regions/latest/<provider>_micro-regions.geojson.json`), and the regions are fixed in `RESORTS` in the script.
@@ -127,7 +139,7 @@ The avalanche.report files are fetched for today and tomorrow, and the bulletin 
 
 Cameras play in their operators' own embeddable players, taken from each resort's official webcam page; nothing is copied or re-hosted. The full list, one link per camera, is `CAMS` in `index.html`.
 
-113 of the 117 hand-entered resorts have cameras in the app (470 cameras). The 742 resorts from OpenSkiMap have none yet; their Webcams view says so and offers a web search.
+113 of the 117 hand-entered resorts have cameras in the app (470 cameras). 426 of the 742 resorts from OpenSkiMap have cameras too (1,583 cameras), found in December 2026 on each resort's official webcam page by the same rules: the operator's own player or the resort's own still image, embeddable from another site, still images under about 600 KB. The table below counts the hand-entered resorts only; the rest are in `CAMS`.
 
 | Player | Cameras | With a tile picture |
 |---|---|---|
