@@ -1,0 +1,580 @@
+{
+ "resort": "Loon Mountain Resort",
+ "operator": "Loon Mountain Resort (Boyne Resorts)",
+ "source": "https://www.loonmtn.com/mountain-report",
+ "updated": "2026-12-28T16:47:58Z",
+ "station": {
+  "open": true,
+  "hours": null
+ },
+ "lifts": [
+  {
+   "name": "North Peak Express Quad",
+   "sector": "North Peak",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lincoln Express Quad",
+   "sector": "South Peak",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "River's Edge Double",
+   "sector": "South Peak",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Timbertown Quad",
+   "sector": "South Peak",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tote Road Connector",
+   "sector": "South Peak",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Children's Center Carpet",
+   "sector": "West Basin",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kancamagus 8",
+   "sector": "West Basin",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kissin' Cousin Double",
+   "sector": "West Basin",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sarsaparilla Carpet",
+   "sector": "West Basin",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Sass Carpet",
+   "sector": "West Basin",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Basin Double",
+   "sector": "Loon Peak",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "White Mountain Express Gondola",
+   "sector": "Loon Peak",
+   "kind": "Detachable chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Seven Brothers Express Quad",
+   "sector": "Loon Peak",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/New_York",
+ "runs": [
+  {
+   "name": "Bucksaw",
+   "sector": "North Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Haulback",
+   "sector": "North Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Flume",
+   "sector": "North Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Walking Boss Woods",
+   "sector": "North Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Walking Boss",
+   "sector": "North Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunset",
+   "sector": "North Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Flume",
+   "sector": "North Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Walking Boss Woods",
+   "sector": "North Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Walking Boss",
+   "sector": "North Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chipper",
+   "sector": "South Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Escape Route",
+   "sector": "South Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fox Run",
+   "sector": "South Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Homeowner Trails",
+   "sector": "South Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jack Pot",
+   "sector": "South Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sidewinder",
+   "sector": "South Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stillwater",
+   "sector": "South Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lincoln Woods",
+   "sector": "South Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blazer",
+   "sector": "South Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Boom Run",
+   "sector": "South Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Camp Out",
+   "sector": "South Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cruiser",
+   "sector": "South Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jobber",
+   "sector": "South Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Stinger",
+   "sector": "South Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Stinger",
+   "sector": "South Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wildwood",
+   "sector": "South Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Twitcher",
+   "sector": "South Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ripsaw",
+   "sector": "South Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Undercut",
+   "sector": "South Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Twitcher",
+   "sector": "South Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blue Ox",
+   "sector": "West Basin",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Coolidge Street",
+   "sector": "West Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Northstar",
+   "sector": "West Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Rumrunner",
+   "sector": "West Basin",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Speakeasy",
+   "sector": "West Basin",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rampasture",
+   "sector": "West Basin",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sarsaparilla",
+   "sector": "West Basin",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snubber",
+   "sector": "West Basin",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Northstar",
+   "sector": "West Basin",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Rumrunner",
+   "sector": "West Basin",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Angel Street",
+   "sector": "Loon Peak",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Basin Street",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bear Claw Extension",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bear Island Bypass",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bear Pause",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big Dipper",
+   "sector": "Loon Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Brookway Extension",
+   "sector": "Loon Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Brookway",
+   "sector": "Loon Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cant Dog",
+   "sector": "Loon Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crosscut",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dropline",
+   "sector": "Loon Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Exodus",
+   "sector": "Loon Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Flying Fox",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grand Junction",
+   "sector": "Loon Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hannah's Bypass",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Harder Way",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Little Sister",
+   "sector": "Loon Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Loon Mountain Park",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Bear Claw",
+   "sector": "Loon Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Picked Rock",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mike's Way",
+   "sector": "Loon Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Missing Link",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Off The Grid",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Picaroon",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rolling Bear",
+   "sector": "Loon Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Seven Brothers",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skidder",
+   "sector": "Loon Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Springboard",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summit Loop",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Link",
+   "sector": "Loon Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Triple Trouble",
+   "sector": "Loon Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Bear Claw",
+   "sector": "Loon Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Picked Rock",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Speakeasy",
+   "sector": "Loon Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Serendipity",
+   "sector": "Nordic",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Black Mountain",
+   "sector": "Nordic",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hancock",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Potash",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Whaleback",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Bypass",
+   "sector": "Nordic",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ted's Bypass",
+   "sector": "Nordic",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "VonRyan's Express",
+   "sector": "Nordic",
+   "level": "black",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

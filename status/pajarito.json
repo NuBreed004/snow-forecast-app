@@ -1,0 +1,487 @@
+{
+ "resort": "Pajarito Mountain",
+ "operator": "Pajarito Mountain",
+ "source": "https://www.pajarito.ski/weather-conditions-webcams/lifts-and-trails/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Spruce",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mother",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Beginner",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Aspen",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Townsight",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Magic Carpet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "East Mushroom",
+   "sector": "Spruce",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Daisy Mae",
+   "sector": "Spruce",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "L’ll Abner",
+   "sector": "Spruce",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dogpatch",
+   "sector": "Spruce",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sundance",
+   "sector": "Spruce",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lone Spruce",
+   "sector": "Spruce",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Bonanza",
+   "sector": "Spruce",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "East Road",
+   "sector": "Spruce",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Traverse",
+   "sector": "Spruce",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Little Mother",
+   "sector": "Mother",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Precious",
+   "sector": "Mother",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Breathless",
+   "sector": "Mother",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sidewinder",
+   "sector": "Mother",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nuther Mother",
+   "sector": "Mother",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wildcat",
+   "sector": "Mother",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Compromise",
+   "sector": "Mother",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Three Fingers",
+   "sector": "Mother",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bob’s Bowl",
+   "sector": "Mother",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Porcupine Park",
+   "sector": "Mother",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Oops",
+   "sector": "Mother",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big Mother",
+   "sector": "Mother",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Why Not",
+   "sector": "Mother",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pussycat",
+   "sector": "Mother",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "One More Time",
+   "sector": "Mother",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Because",
+   "sector": "Mother",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Milt’s Meadow",
+   "sector": "Mother",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "I Don’t Care",
+   "sector": "Mother",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Redemption",
+   "sector": "Mother",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gene’s Choice",
+   "sector": "Mother",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ma Bell",
+   "sector": "Mother",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rim Run",
+   "sector": "Mother",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Salamander Gully",
+   "sector": "Mother",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "West Road",
+   "sector": "Mother",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "West Beginner",
+   "sector": "Beginner",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Beginner",
+   "sector": "Beginner",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bread & Butter",
+   "sector": "Beginner",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Lumberyard",
+   "sector": "Beginner",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower East Mushroom",
+   "sector": "Beginner",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "East Road",
+   "sector": "Beginner",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Road",
+   "sector": "Beginner",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Mushroom",
+   "sector": "Aspen",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Aspen",
+   "sector": "Aspen",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lumberyard",
+   "sector": "Aspen",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mal’s Run",
+   "sector": "Aspen",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bruce’s Blvd West",
+   "sector": "Aspen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bruces Blvd East",
+   "sector": "Aspen",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Mushroom",
+   "sector": "Aspen",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lone Spruce",
+   "sector": "Aspen",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wildcat",
+   "sector": "Aspen",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Compromise",
+   "sector": "Aspen",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Three Fingers",
+   "sector": "Aspen",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bob’s Bowl",
+   "sector": "Aspen",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pussycat",
+   "sector": "Aspen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Big Mother",
+   "sector": "Aspen",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Daisy Mae",
+   "sector": "Aspen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lil’ Abner",
+   "sector": "Aspen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dogpatch",
+   "sector": "Aspen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sundance",
+   "sector": "Aspen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bonanza",
+   "sector": "Aspen",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Boomer",
+   "sector": "Aspen",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "East Road",
+   "sector": "Aspen",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Traverse",
+   "sector": "Aspen",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "East Confusion",
+   "sector": "Townsight",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mid Confusion",
+   "sector": "Townsight",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Confusion",
+   "sector": "Townsight",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Headache",
+   "sector": "Townsight",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hindsight",
+   "sector": "Townsight",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Townsight",
+   "sector": "Townsight",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Boomer",
+   "sector": "Townsight",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Bonanza",
+   "sector": "Townsight",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Evershine Ridge",
+   "sector": "Townsight",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Oxbow Road",
+   "sector": "Townsight",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Learning Zone",
+   "sector": "Magic Carpet",
+   "level": "green",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

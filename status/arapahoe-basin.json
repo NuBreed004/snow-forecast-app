@@ -1,0 +1,999 @@
+{
+ "resort": "Arapahoe Basin",
+ "operator": "Arapahoe Basin",
+ "source": "https://www.arapahoebasin.com/snow-report/",
+ "updated": "2026-12-23T09:06:26-07:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "Black Mountain Express Lift",
+   "sector": "Front Side Terrain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lenawee Express Lift",
+   "sector": "Front Side Terrain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pallavicini Lift",
+   "sector": "Pallavicini",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Molly Hogan Lift",
+   "sector": "Molly Hogan",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Molly's Magic Carpet",
+   "sector": "Molly Hogan",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pika Place Carpet",
+   "sector": "Molly Hogan",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Beavers",
+   "sector": "The Beavers",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zuma Lift",
+   "sector": "Montezuma Bowl",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lazy J Tow",
+   "sector": "Montezuma Bowl",
+   "kind": "Rope tow",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "Cabins Glades",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cornice Run",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dercum's Gulch",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dragon",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "East Gully",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Falcon",
+   "sector": "Front Side Terrain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gentry",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Half Moon Glades",
+   "sector": "Front Side Terrain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "High Noon",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Humbug",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jamie's Face",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "King Cornice",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Knolls",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lenawee Face",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lenawee Parks",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Chisholm Trail",
+   "sector": "Front Side Terrain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lynx Lane",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Moose Hollow",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mountain Goat Alley",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "North Fork",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Norway Face",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Norway Mountain Run",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Powerline",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ramrod",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sundance",
+   "sector": "Front Side Terrain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "TB Glades",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Chisholm Trail",
+   "sector": "Front Side Terrain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Weasel Way",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Gully",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Wall",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "West Wall Road",
+   "sector": "Front Side Terrain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wrangler",
+   "sector": "Front Side Terrain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "13 Cornices",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "1st Alley - David's Run",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "2nd Alley",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3rd Alley",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "4th Alley (West Alley)",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bear Trap",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Challenger",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "East Avenue",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Exhibition",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gauthier",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grizzly Road",
+   "sector": "Pallavicini",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "International",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "My Chute",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "No Name",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "North Chute",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "North Glade",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nose",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pali Face",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pali Main Street",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pali Wog",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Powder Keg",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Radical",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rock Garden",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Roller Coaster",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Scudder",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Slalom Slope",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "South Chute",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Standard",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Gulch",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Spine",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Timber Glades",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Turbo",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Turbo",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wildcat",
+   "sector": "Pallavicini",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Molly Hogan",
+   "sector": "Molly Hogan",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pika Place",
+   "sector": "Molly Hogan",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alex",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bailey Bros.",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Beaver Bowl",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bighorn",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Castor",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Davis",
+   "sector": "The Beavers",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Digger",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dreamcatcher",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Drummond",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "East Woods",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Face Shot Gully",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Faculty Club",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Glockenspiel Glade",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hauk",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jaeger",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jetta",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Loafer",
+   "sector": "The Beavers",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Marmot",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Peaceful Valley",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pioneer Willy",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Porcupine",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ptarmigan",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Last Waltz",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Thick & Thin",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tinker Toy",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Todd's Ridge",
+   "sector": "The Beavers",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bierstadt",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Black Bear",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Black Forest",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cooper",
+   "sector": "Montezuma Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crags",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Davo",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Davo's Glade",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Durrance",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Elephant's Trunk - Lower",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Elephant's Trunk - Upper",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Elk Meadows",
+   "sector": "Montezuma Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "End Zone",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eureka",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gentling",
+   "sector": "Montezuma Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gentlings-Fingers",
+   "sector": "Montezuma Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gentlings-Gully",
+   "sector": "Montezuma Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gentlings -Meadow",
+   "sector": "Montezuma Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gentling -Upper",
+   "sector": "Montezuma Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grays",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Groswold",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Independence",
+   "sector": "Montezuma Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jump",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lightning Traverse",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lightning Trees",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Log Roll",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Long Chute",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Max",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Middle Columbine",
+   "sector": "Montezuma Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Miner's Glade",
+   "sector": "Montezuma Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Montezuma's Revenge",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mountain Goat Traverse",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ned's Cache",
+   "sector": "Montezuma Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Northern Spy",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Placer Junction",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Schauffler",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Shining Light",
+   "sector": "Montezuma Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tieze's Claim",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Torreys",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Columbine",
+   "sector": "Montezuma Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Winning Card",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zuma Cornice",
+   "sector": "Montezuma Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bald Spot",
+   "sector": "Steep Gullies",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Christmas Trees",
+   "sector": "Steep Gullies",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grand Portage",
+   "sector": "Steep Gullies",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Janitors Only",
+   "sector": "Steep Gullies",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sg 1",
+   "sector": "Steep Gullies",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sg 2",
+   "sector": "Steep Gullies",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sg 3",
+   "sector": "Steep Gullies",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sg 4",
+   "sector": "Steep Gullies",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sg 5",
+   "sector": "Steep Gullies",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Steep Gullies Hike Back Trail",
+   "sector": "Steep Gullies",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Cellar",
+   "sector": "Steep Gullies",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Below the Traverse",
+   "sector": "East Wall",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Corner Chute",
+   "sector": "East Wall",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Land of the Giants",
+   "sector": "East Wall",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "North Pole",
+   "sector": "East Wall",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "North Y Chute",
+   "sector": "East Wall",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snorkel Nose",
+   "sector": "East Wall",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "South Y Chute",
+   "sector": "East Wall",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tree Chutes 1-8",
+   "sector": "East Wall",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Willy's Wide",
+   "sector": "East Wall",
+   "level": "black",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

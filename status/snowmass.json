@@ -1,0 +1,125 @@
+{
+ "resort": "Snowmass",
+ "operator": "Aspen Skiing Company",
+ "source": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Alpine Springs",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Big Burn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cirque T-Bar",
+   "sector": "Big Burn",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sheer Bliss",
+   "sector": "Big Burn",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Campground",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Coney Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Scooper Surface Lift",
+   "sector": "Coney Express",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sky Cab Gondola",
+   "sector": "Coney Express",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Treehouse Carpet",
+   "sector": "Coney Express",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Village Express",
+   "sector": "Coney Express",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Assay Hill",
+   "sector": "Elk Camp",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bear Bottom Carpet",
+   "sector": "Elk Camp",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Elk Camp Chairlift",
+   "sector": "Elk Camp",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Elk Camp Gondola",
+   "sector": "Elk Camp",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Meadows Carpet",
+   "sector": "Elk Camp",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Meadows Chairlift",
+   "sector": "Elk Camp",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "High Alpine",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sam's Knob",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Two Creeks",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Denver",
+ "checked": "2026-12-28T19:27:20+00:00"
+}

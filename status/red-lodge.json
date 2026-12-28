@@ -1,0 +1,481 @@
+{
+ "resort": "Red Lodge Mountain",
+ "operator": "Red Lodge Mountain",
+ "source": "https://www.redlodgemountain.com/mountain/snow-report/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Magic Carpet",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Triple Chair",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "The Stache Express",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "Willow Creek",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Grizzly Peak",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Cole Creek",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  },
+  {
+   "name": "Palisades",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "Learning Area",
+   "sector": "Magic Carpet",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Bobcat",
+   "sector": "Triple Chair",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Easy Street",
+   "sector": "Triple Chair",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Otto-Bahn",
+   "sector": "Triple Chair",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Show Off Alley",
+   "sector": "Triple Chair",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Tipi Trail",
+   "sector": "Triple Chair",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Turnpike",
+   "sector": "Triple Chair",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Cariboo",
+   "sector": "Triple Chair",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Chase's",
+   "sector": "Triple Chair",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Hancock",
+   "sector": "Triple Chair",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Continental",
+   "sector": "Triple Chair",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Royal's",
+   "sector": "Triple Chair",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "North 40",
+   "sector": "Triple Chair",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Bear Paw",
+   "sector": "Triple Chair",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Big Foot",
+   "sector": "Triple Chair",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Pine Ridge",
+   "sector": "Triple Chair",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Royal's",
+   "sector": "Triple Chair",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Ladies Aid",
+   "sector": "The Stache Express",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Lower Miami Beach",
+   "sector": "The Stache Express",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Miami Beach",
+   "sector": "The Stache Express",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Rabbit Trails",
+   "sector": "The Stache Express",
+   "status": "CLOSED",
+   "level": "green"
+  },
+  {
+   "name": "Big Fred's",
+   "sector": "The Stache Express",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Misfit Toys",
+   "sector": "The Stache Express",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Miami Beach Terrain Park",
+   "sector": "The Stache Express",
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Little Silver",
+   "sector": "Willow Creek",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Big Silver",
+   "sector": "Willow Creek",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Silver",
+   "sector": "Willow Creek",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Lower Limited",
+   "sector": "Willow Creek",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Chicken Trail",
+   "sector": "Grizzly Peak",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Barriers",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Lazy M",
+   "sector": "Grizzly Peak",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "1st Street",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "2nd Street",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "3rd Street",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Berry's",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Boomerang",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Face of M",
+   "sector": "Grizzly Peak",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Jones Park",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Little Forest",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Little Tree",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Lodge Trail",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Lynn's Run",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Thompson's",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Upper Continental",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Upper Limited",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Widowmaker",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Buckin' Chute",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Drainage",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "East Side Mine",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Ringer's Run",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "West Side Mine",
+   "sector": "Grizzly Peak",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Drifter",
+   "sector": "Cole Creek",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Latigo",
+   "sector": "Cole Creek",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Latigo Traverse",
+   "sector": "Cole Creek",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Sidesaddle",
+   "sector": "Cole Creek",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Hellroaring",
+   "sector": "Cole Creek",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Hellroaring Traverse",
+   "sector": "Cole Creek",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Big Bear Gulch",
+   "sector": "Cole Creek",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Black Powder",
+   "sector": "Cole Creek",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Coal Chute",
+   "sector": "Cole Creek",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Headwater's Chutes",
+   "sector": "Cole Creek",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Lower Buckin' Chute",
+   "sector": "Cole Creek",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Sluice Box",
+   "sector": "Cole Creek",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "True Grit",
+   "sector": "Cole Creek",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Columbine",
+   "sector": "Palisades",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Meeteetse Trail",
+   "sector": "Palisades",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Paradise",
+   "sector": "Palisades",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Flintlock",
+   "sector": "Palisades",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Lobo",
+   "sector": "Palisades",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Winchester",
+   "sector": "Palisades",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Palisades Park",
+   "sector": "Palisades",
+   "status": "CLOSED",
+   "level": "black"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

@@ -1,0 +1,697 @@
+{
+ "resort": "Saddleback Mountain",
+ "operator": "Saddleback Mountain",
+ "source": "https://www.saddlebackmaine.com/mountain-report/",
+ "updated": "2026-12-28T08:29:00.000-05:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Cupsuptic",
+   "sector": null,
+   "kind": "Surface lift",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Kennebago",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rangeley",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sandy",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "South Branch",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Molly Chunkamunk",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OUT_OF_PERIOD"
+  }
+ ],
+ "tz": "America/New_York",
+ "runs": [
+  {
+   "name": "Hornberg",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Lower Green Hornet",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Morning Glory",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Rock Pond Trail",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Morning Glory",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Hudson Highway",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jitterbug",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Hudson Highway",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Hudson Highway",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Primary Surface",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Secondary Surface",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Gnat",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Grey Ghost",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Montreal",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Squirrel's Tail",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wheeler Slope",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Candlestick Maker",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Dusty Miller",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Gee Whiz",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Happy Garrison Glade",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Hummer",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Little Inky Boy",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Lower Morning Glory",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Mrs. Duley",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Rooster's Regret",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Royal Tiger",
+   "sector": null,
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Smelt Streamer",
+   "sector": null,
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blue Devil",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grey Ghost",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Bea Wee Pass",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Doodlebug",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Green Weaver",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Jane Craig",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Parmachenee Belle",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Peachy's Peril",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Professor",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Royal Coachman",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Tight Line",
+   "sector": null,
+   "level": "blue",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Muddler",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Muddler X-Cut",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Parmachenee Belle",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Red Devil",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Silver Doctor",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "T-Bar Line",
+   "sector": null,
+   "level": "blue",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "The Pass",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Bea Wee Pass",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Doodlebug",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Green Hornet",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Parmachenee Belle",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "America",
+   "sector": null,
+   "level": "blue",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Green Weaver",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mickey Finn",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tri Color",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sneaky Pete",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Green Weaver",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Grey Ghost",
+   "sector": null,
+   "level": "blue",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Golden Smelt",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Golden Smelt",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Woolly Bugger",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Royal Coachman",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Golden Smelt",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Woolly Bugger",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Black Beauty",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Black Beauty Headwall",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Fire Fly",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Frostbite",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Frostbite Headwall",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Lower Black Beauty",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Lower Frostbite",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Nymph",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Supervisor",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Upper Family Secret",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Upper Tight Line",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Warden's Worry",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Colonel Bates",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Family Secret",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Lower Supervisor",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "NW Pass",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Tight Line",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Upper Jane Craig",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Upper Peachy's Peril",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Royal Coachman",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Thrombosis",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Casa Chute 1",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Casa Chute 2",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Casa Chute 3",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Casa Chute 4",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Casablanca",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dark Wizard",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Dark Wizard Headwall",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Dazzler",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Governor",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Muleskinner",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Supervisor Headwall",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Tight Line Headwall",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Upper Governor",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Upper Intimidator",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Upper Nightmare",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Warden's Worry Headwall",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Intimidator",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Lower Dark Wizard",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Lower Governor",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Lower Intimidator",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Lower Nightmare",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Nightmare Glades",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Thrombosis",
+   "sector": null,
+   "level": "black",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Wheeler Slope Terrain Park",
+   "sector": null,
+   "level": "blue",
+   "status": "OUT_OF_PERIOD"
+  },
+  {
+   "name": "Gee Whiz Terrain Park",
+   "sector": null,
+   "level": "green",
+   "status": "OUT_OF_PERIOD"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

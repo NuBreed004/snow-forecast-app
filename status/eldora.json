@@ -1,0 +1,625 @@
+{
+ "resort": "Eldora",
+ "operator": "Eldora",
+ "source": "https://www.eldora.com/the-mountain/current-conditions/snow-report-weather/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Caribou",
+   "sector": "Little Hawk",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Hawk",
+   "sector": "Little Hawk",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sundance",
+   "sector": "Little Hawk",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Corona",
+   "sector": "Corona",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alpenglow",
+   "sector": "Challenge Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunkid",
+   "sector": "Little Hawk",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Indian Peaks",
+   "sector": "Indian Peaks",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Race",
+   "sector": "Little Hawk",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "EZ",
+   "sector": "Little Hawk",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tenderfoot",
+   "sector": "Little Hawk",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "17th Avenue",
+   "sector": "Nordic",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "4 O'Clock",
+   "sector": "Challenge Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Alpenhorn",
+   "sector": "Corona",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ambush",
+   "sector": "Indian Peaks",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Annie B",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Antelope Creek",
+   "sector": "Nordic",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Beaver's Revenge",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bogwaun",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bonanza",
+   "sector": "Challenge Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Brian's Glades",
+   "sector": "Corona",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Buckeye Basin Loop",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bunnyfair",
+   "sector": "Little Hawk",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cannonball Run",
+   "sector": "Challenge Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Caribou Crossing",
+   "sector": "Little Hawk",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cascade",
+   "sector": "Corona",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Challenge",
+   "sector": "Challenge Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cheaters Corner",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chute",
+   "sector": "Little Hawk",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "City Lights",
+   "sector": "Indian Peaks",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Corona",
+   "sector": "Corona",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Corona Road",
+   "sector": "Corona",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Corona Traverse",
+   "sector": "Challenge Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crewcut",
+   "sector": "Challenge Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Deadman's Gulch",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dixie",
+   "sector": "Nordic",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dream & Scream",
+   "sector": "Challenge Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Easyway",
+   "sector": "Little Hawk",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "EZ Liftline",
+   "sector": "Little Hawk",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "For Pete's Sake",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Foxtail",
+   "sector": "Little Hawk",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fun Gully",
+   "sector": "Little Hawk",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fun Zone",
+   "sector": "Little Hawk",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gabor's",
+   "sector": "Little Hawk",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gandy Dancer",
+   "sector": "Nordic",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gully Glades",
+   "sector": "Corona",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hornblower",
+   "sector": "Challenge Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hot Dog Alley",
+   "sector": "Challenge Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "International",
+   "sector": "Challenge Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ja Sure",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jenny Creek Loop",
+   "sector": "Nordic",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jolly Jug",
+   "sector": "Challenge Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jolly Jug Glades",
+   "sector": "Challenge Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Klondike",
+   "sector": "Challenge Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "La Belle Dame",
+   "sector": "Challenge Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Liftline",
+   "sector": "Indian Peaks",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Little Hawk",
+   "sector": "Little Hawk",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Ambush",
+   "sector": "Indian Peaks",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Around the Horn",
+   "sector": "Corona",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Diamondback",
+   "sector": "Indian Peaks",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mary's Way",
+   "sector": "Challenge Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Meadows Loop",
+   "sector": "Nordic",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mill Iron",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Moose Glades",
+   "sector": "Corona",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Muleshoe",
+   "sector": "Corona",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Peterson's Return",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Phoebe Snow Loop",
+   "sector": "Nordic",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pipeline",
+   "sector": "Corona",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Placer Glades",
+   "sector": "Indian Peaks",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Porcupine Park Loop",
+   "sector": "Nordic",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Powderhorn",
+   "sector": "Challenge Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Powderhorn Glades",
+   "sector": "Challenge Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Psychopath",
+   "sector": "Challenge Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Red Tail",
+   "sector": "Corona",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Reel It In",
+   "sector": "Indian Peaks",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Roller Coaster",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ryder's",
+   "sector": "Little Hawk",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Salto Glades",
+   "sector": "Corona",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sawmill",
+   "sector": "Nordic",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sidewinder",
+   "sector": "Indian Peaks",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snowcat",
+   "sector": "Nordic",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stadium",
+   "sector": "Nordic",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Summer Road",
+   "sector": "Challenge Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sundance",
+   "sector": "Little Hawk",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sunkid",
+   "sector": "Little Hawk",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunset",
+   "sector": "Challenge Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tenderfoot",
+   "sector": "Little Hawk",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Trick Ditch",
+   "sector": "Little Hawk",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Twin Twisted Tree",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Uncle Bob's",
+   "sector": "Little Hawk",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Around the Horn",
+   "sector": "Indian Peaks",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Bunnyfair",
+   "sector": "Little Hawk",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Diamondback",
+   "sector": "Indian Peaks",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wayback",
+   "sector": "Corona",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "West Ridge",
+   "sector": "Corona",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Windmill",
+   "sector": "Challenge Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wolf Tongue",
+   "sector": "Corona",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Woodcutter",
+   "sector": "Nordic",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zarlengo Loop",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Backside Route",
+   "sector": "Uphill",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Daytime Frontside Route",
+   "sector": "Uphill",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pipeline Route",
+   "sector": "Uphill",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Early Frontside Route",
+   "sector": "Uphill",
+   "level": "blue",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

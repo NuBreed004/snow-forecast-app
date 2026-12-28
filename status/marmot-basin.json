@@ -1,0 +1,619 @@
+{
+ "resort": "Marmot Basin",
+ "operator": "Marmot Basin",
+ "source": "https://www.skimarmot.com/mountain/trail-map-lift-status/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Magic Carpet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "School House Triple",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eagle Express Quad",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Canadian Rockies Express Quad",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paradise Quad",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eagle Ridge Quad",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Knob Quad",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/Edmonton",
+ "runs": [
+  {
+   "name": "School House",
+   "sector": "Lower Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Home Run",
+   "sector": "Lower Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tranquilizer",
+   "sector": "Lower Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Handlon's Hollow",
+   "sector": "Lower Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Slow Poke",
+   "sector": "Lower Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Old Road",
+   "sector": "Lower Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bunny Hop",
+   "sector": "Lower Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sleepy Hollow",
+   "sector": "Lower Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Triple Access",
+   "sector": "Lower Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Power Line",
+   "sector": "Lower Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Roll Out",
+   "sector": "Lower Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eagle Flight",
+   "sector": "Lower Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Access",
+   "sector": "Lower Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Dell",
+   "sector": "Lower Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dromedary",
+   "sector": "Lower Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lift Line",
+   "sector": "Lower Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Spillway",
+   "sector": "Lower Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rock Gardens",
+   "sector": "Lower Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Slash",
+   "sector": "Lower Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Expressway",
+   "sector": "Lower Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Park",
+   "sector": "Lower Mountain",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Mini Rail Park",
+   "sector": "Lower Mountain",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Basin Run",
+   "sector": "Upper Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wallow Traverse",
+   "sector": "Upper Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "S-Turns",
+   "sector": "Upper Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Marmot Run",
+   "sector": "Upper Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paradise",
+   "sector": "Upper Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Punch Bowl",
+   "sector": "Upper Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gun Sight",
+   "sector": "Upper Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Show Off Cat Track",
+   "sector": "Upper Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wolverine Wallow",
+   "sector": "Upper Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Willi's Way",
+   "sector": "Upper Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Highway 16",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Showoff",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jenn's Run",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Exhibition",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kiefer's Dream",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Porteous Way",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Surfer's",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Milk Run",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Headwall",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cowleys Way",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Elevator Chutes",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Escalator",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Chicago",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Whyte Avenue",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "No Show",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Caribou Knoll",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Holy Guacamole",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tres Hombres",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "El Diablo",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "No Fear",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Canadian Courage",
+   "sector": "Upper Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Terrain Park",
+   "sector": "Upper Mountain",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Easy Street",
+   "sector": "Eagle Ridge Area",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fresh Tracks",
+   "sector": "Eagle Ridge Area",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Solace",
+   "sector": "Eagle Ridge Area",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hobbit's Hollow",
+   "sector": "Eagle Ridge Area",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chalet Express",
+   "sector": "Eagle Ridge Area",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "High Trail",
+   "sector": "Eagle Ridge Area",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Phone Home Gully",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunset Boulevard",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Eagle Flight",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Diamond Glades",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jasper Avenue",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grizzly Glades",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Thunder Bowl",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cornice",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Birthday Bowl",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sugar Bowl",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Drop Zone",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Class Is In",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Outback",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Easter Alley",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Poacher's",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Morning Glory",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Terminator",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Face Shot",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "South Glades",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Izzie's Everglades",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hour Glass",
+   "sector": "Eagle Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Knob Traverse",
+   "sector": "Knob Area",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "McCready's Choice",
+   "sector": "Knob Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Party Slope",
+   "sector": "Knob Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Knob Bowl",
+   "sector": "Knob Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Knob Hill",
+   "sector": "Knob Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dupres Bowl",
+   "sector": "Knob Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dupres Chutes",
+   "sector": "Knob Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wendy's Choice",
+   "sector": "Knob Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Charlie's Bowl",
+   "sector": "Knob Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "T-Bar Ridge",
+   "sector": "Knob Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Basin",
+   "sector": "Knob Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Suzie's",
+   "sector": "Knob Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Peak Run",
+   "sector": "Knob Area",
+   "level": "black",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

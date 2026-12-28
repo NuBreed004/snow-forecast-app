@@ -1,0 +1,1269 @@
+{
+ "resort": "Mammoth Mountain",
+ "operator": "Mammoth Mountain",
+ "source": "https://www.mammothmountain.com/on-the-mountain/mountain-report",
+ "updated": "2026-12-28T09:55:04-08:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "Broadway Express 1",
+   "sector": "Main Lodge",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stump Alley Express 2",
+   "sector": "Main Lodge",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Face Lift Express 3",
+   "sector": "Main Lodge",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Unbound Express 6",
+   "sector": "Main Lodge",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gold Rush Express 10",
+   "sector": "Main Lodge",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Discovery Express 11",
+   "sector": "Main Lodge",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 12",
+   "sector": "Main Lodge",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 13",
+   "sector": "Main Lodge",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 14",
+   "sector": "Main Lodge",
+   "kind": "Chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Chair 23",
+   "sector": "Main Lodge",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panorama Lower",
+   "sector": "Main Lodge",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panorama Upper",
+   "sector": "Main Lodge",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roller Coaster Express 4",
+   "sector": "Canyon Lodge",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "High 5 Express",
+   "sector": "Canyon Lodge",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 7",
+   "sector": "Canyon Lodge",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 8",
+   "sector": "Canyon Lodge",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Canyon Express 16",
+   "sector": "Canyon Lodge",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schoolyard Express 17",
+   "sector": "Canyon Lodge",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 20",
+   "sector": "Canyon Lodge",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chair 21",
+   "sector": "Canyon Lodge",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 22",
+   "sector": "Canyon Lodge",
+   "kind": "Chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Village Gondola",
+   "sector": "Canyon Lodge",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cloud Nine Express 9",
+   "sector": "Eagle Lodge",
+   "kind": "Detachable chairlift",
+   "status": "HOLD"
+  },
+  {
+   "name": "Eagle Express 15",
+   "sector": "Eagle Lodge",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 25",
+   "sector": "Eagle Lodge",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Los_Angeles",
+ "runs": [
+  {
+   "name": "Agee's Run",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Andy's Double Gold",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Apple Pie",
+   "sector": "Main Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Arriba (Lower)",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Arriba (Upper)",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Blue Ox",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bristlecone",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Broadway",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Center Bowl",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "China Bowl",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Christmas Bowl",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Climax",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Comeback Trail",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Comin' Thru",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cornice Bowl",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Coyote",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Critters",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Disco Playground",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Drop 18",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dropout Chutes",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dry Creek",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dry Creek (Lower)",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Dry Creek (Upper)",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Rider",
+   "sector": "Main Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Europa Cup",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Exhibition",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Forest Trail",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Glades",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gravy Chute",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gremlins Gulch",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hangman's Hollow",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Huevos Grande",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jill's Pipe",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Jill's Run",
+   "sector": "Main Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kiwi Flats",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Knee Deep",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Lodgepole",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lost in the Woods",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Main Park",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Main Pipe",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mambo (Lower)",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mambo (Upper)",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "MJB's",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Monument",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "New Critters",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Old 10 Breakover",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Old Comeback",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Oops",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Outpost Glades",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Over Easy",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paranoid Chutes",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paranoid Flats",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Patrolmen's",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Phantom's Escape",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Philippe's",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ponderosa",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ralphie's",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Reds Lake Run",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ricardo Bluffs",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rigley's Bowl",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Road Runner Lower (Bottom Half)",
+   "sector": "Main Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Road Runner Lower (Top Half)",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Road Runner (Middle)",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Road Runner (Upper)",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Rogers' Ridge",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rooster Tail",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rusty's",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Saddle Bowl",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Santiago",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Santiago Bowl",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Scotty's",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Secret Spot",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sesame Street",
+   "sector": "Main Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silver Tip",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skyline",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "St. Anton",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "St. Anton (Lower)",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "St. Anton (Upper)",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Starr Chutes",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "St. Moritz",
+   "sector": "Main Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stump Alley",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Surprise",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Terry's Run",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "The Bear",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Hemlocks",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Hemlocks (Terrain Features)",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Snowflakes / Fascination",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Top of the World",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Training Wheels",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Twilight Zone",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Wall",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wall Street",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Walter's",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "West Bowl",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Whitebark Bowl (Lower)",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Whitebark Bowl (Upper)",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Whitebark Ridge",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wipeout Chutes",
+   "sector": "Main Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Woolly's Woods",
+   "sector": "Main Lodge",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "World Cup",
+   "sector": "Main Lodge",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Antin Alley / Chickadee",
+   "sector": "Canyon Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Avalanche",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Avalanche Chutes",
+   "sector": "Canyon Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Big Bird",
+   "sector": "Canyon Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bluejay",
+   "sector": "Canyon Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Canyon Connector",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Carousel",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Cloverleaf",
+   "sector": "Canyon Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crosswalk",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Downhill (Lower)",
+   "sector": "Canyon Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Downhill (Upper)",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Encore",
+   "sector": "Canyon Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Face of Five (Lower)",
+   "sector": "Canyon Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Face of Five (Upper)",
+   "sector": "Canyon Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Follow Me",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Ginger Bread",
+   "sector": "Canyon Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grizzly Lower",
+   "sector": "Canyon Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grizzly (Upper)",
+   "sector": "Canyon Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hansel",
+   "sector": "Canyon Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Haven't the Foggiest",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Huck's Drop",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Hully Gully",
+   "sector": "Canyon Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jibs & More",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Jibs & More (Trail)",
+   "sector": "Canyon Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Bird",
+   "sector": "Canyon Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Milk Run",
+   "sector": "Canyon Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Quicksilver",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Redtail",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Redwing",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Relief",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Repeat 22",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Roller Coaster (Lower)",
+   "sector": "Canyon Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roller Coaster (Upper)",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Round About",
+   "sector": "Canyon Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Round Robin",
+   "sector": "Canyon Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sanctuary",
+   "sector": "Canyon Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "School Yard",
+   "sector": "Canyon Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shaft",
+   "sector": "Canyon Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Side Show",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Sliver",
+   "sector": "Canyon Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snake Run",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Solitude (Lower)",
+   "sector": "Canyon Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Solitude (Upper)",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "South Park",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Spring Canyon",
+   "sector": "Canyon Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunset",
+   "sector": "Canyon Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunshine Glades",
+   "sector": "Canyon Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Swell",
+   "sector": "Canyon Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Acts",
+   "sector": "Canyon Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Triangle",
+   "sector": "Canyon Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Village Ski Back Trail",
+   "sector": "Canyon Lodge",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Viva (Lower)",
+   "sector": "Canyon Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Viva (Upper)",
+   "sector": "Canyon Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Way Home",
+   "sector": "Canyon Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wonderland Playground",
+   "sector": "Canyon Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Back for More (Lower)",
+   "sector": "Eagle Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Back for More (Upper)",
+   "sector": "Eagle Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Bridges",
+   "sector": "Eagle Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Christmas Tree",
+   "sector": "Eagle Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dave's Glades",
+   "sector": "Eagle Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dave's Run",
+   "sector": "Eagle Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dragon Alley",
+   "sector": "Eagle Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Dragon's Back",
+   "sector": "Eagle Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dragon's Pass",
+   "sector": "Eagle Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dragon's Tail",
+   "sector": "Eagle Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eagle Playground",
+   "sector": "Eagle Lodge",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Goldhill (Lower)",
+   "sector": "Eagle Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Goldhill (Upper)",
+   "sector": "Eagle Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Goldie's Flight",
+   "sector": "Eagle Lodge",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Head Chutes",
+   "sector": "Eagle Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Holiday",
+   "sector": "Eagle Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Juniper",
+   "sector": "Eagle Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lupin",
+   "sector": "Eagle Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Main Traverse",
+   "sector": "Eagle Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Manzanita",
+   "sector": "Eagle Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pumpkin",
+   "sector": "Eagle Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ricochet (Lower)",
+   "sector": "Eagle Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Ricochet (Upper)",
+   "sector": "Eagle Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roma's Glades",
+   "sector": "Eagle Lodge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roma's Road",
+   "sector": "Eagle Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sleepy Hollow",
+   "sector": "Eagle Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Slot",
+   "sector": "Eagle Lodge",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Watertank",
+   "sector": "Eagle Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wazoo",
+   "sector": "Eagle Lodge",
+   "level": "black",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

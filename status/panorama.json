@@ -1,0 +1,949 @@
+{
+ "resort": "Panorama Mountain Resort",
+ "operator": "Panorama Mountain Resort",
+ "source": "https://www.panoramaresort.com/panorama-today/daily-snow-report",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Village Gondola",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Ripper Carpet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Red Carpet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silver Platter",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Discovery Quad",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Toby Chair",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mile 1 Express",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunbird Chair",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Champagne Express",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summit Quad",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Monster X Snowcat",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/Edmonton",
+ "runs": [
+  {
+   "name": "Showoff Green",
+   "sector": "Mile One",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powder Trail Green",
+   "sector": "Mile One",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Moose Trail",
+   "sector": "Mile One",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Horseshoe",
+   "sector": "Mile One",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Showoff Blue",
+   "sector": "Mile One",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Loose Moose",
+   "sector": "Mile One",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powder Trail Blue",
+   "sector": "Mile One",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Old Timer",
+   "sector": "Mile One",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Secret Forest",
+   "sector": "Mile One",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hay Fever",
+   "sector": "Mile One",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Highway 1",
+   "sector": "Discovery Zone",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stringer",
+   "sector": "Discovery Zone",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Beginner",
+   "sector": "Discovery Zone",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Campbell's Canyon",
+   "sector": "Discovery Zone",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Canadian Discovery",
+   "sector": "Discovery Zone",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trapper’s Lynx",
+   "sector": "Discovery Zone",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trapper's Ridge",
+   "sector": "Discovery Zone",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hoggs Flats",
+   "sector": "Toby",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eagle Glide",
+   "sector": "Toby",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "New Timer",
+   "sector": "Toby",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "2 Toby",
+   "sector": "Toby",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Over Easy",
+   "sector": "Toby",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Out Rider",
+   "sector": "Sunbird",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boomerang",
+   "sector": "Sunbird",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Triple Traverse",
+   "sector": "Sunbird",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chicken's Choice",
+   "sector": "Sunbird",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Detour",
+   "sector": "Sunbird",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Heaven Can Wait - Upper",
+   "sector": "Sunbird",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Dipper - Upper",
+   "sector": "Sunbird",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Heaven Can Wait - Lower",
+   "sector": "Sunbird",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Dipper - Lower",
+   "sector": "Sunbird",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Whiskey Jack",
+   "sector": "Sunbird",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunbird",
+   "sector": "Sunbird",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fritz's",
+   "sector": "Sunbird",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silky",
+   "sector": "Champagne",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "World Cup Way",
+   "sector": "Champagne",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skyway",
+   "sector": "Champagne",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grice Paddy",
+   "sector": "Champagne",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rollercoaster",
+   "sector": "Champagne",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chute",
+   "sector": "Champagne",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skyline",
+   "sector": "Champagne",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cow's Face",
+   "sector": "Champagne",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Millennium Blue",
+   "sector": "Champagne",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Canadian Way - Upper",
+   "sector": "Champagne",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Liftline",
+   "sector": "Champagne",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pod's",
+   "sector": "Champagne",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tacky",
+   "sector": "Champagne",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Downhill",
+   "sector": "Champagne",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Millennium Black",
+   "sector": "Champagne",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Elkhorn",
+   "sector": "Champagne",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Canadian Way - Lower",
+   "sector": "Champagne",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Deck's Cross",
+   "sector": "Founder's Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Madson's Mile",
+   "sector": "Founder's Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Strobl Strasse",
+   "sector": "Founder's Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ostrander Alley",
+   "sector": "Founder's Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bell's Landing",
+   "sector": "Founder's Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "McIntosh Way",
+   "sector": "Founder's Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zehnder Way",
+   "sector": "Founder's Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Delesalle",
+   "sector": "Founder's Ridge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Alive Glades",
+   "sector": "Sun Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunshine",
+   "sector": "Sun Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sun Bowl Trail",
+   "sector": "Sun Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunburst",
+   "sector": "Sun Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sundog",
+   "sector": "Sun Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunset",
+   "sector": "Sun Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunna",
+   "sector": "Sun Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunseeker",
+   "sector": "Sun Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stump Farm",
+   "sector": "Sun Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Draino",
+   "sector": "Sun Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Bowl",
+   "sector": "Sun Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Marker's Mark",
+   "sector": "Sun Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Solarium",
+   "sector": "Sun Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "C.f.i.",
+   "sector": "Sun Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Marshall",
+   "sector": "Sun Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sun's Out",
+   "sector": "Sun Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Village Way - Lower",
+   "sector": "Sun Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Village Way - Upper",
+   "sector": "Sun Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Laresser Lane",
+   "sector": "Extreme Dream Zone",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Messerli's Mile",
+   "sector": "Extreme Dream Zone",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tombstone",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "First Chance",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Last Chance",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fat Chance",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zone 2",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gun Barrel",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trigger",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Elmo",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Orca",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mocha",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Latte",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cafe",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Champagne Surf",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dunes",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pi",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Toadstool",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Surf",
+   "sector": "Extreme Dream Zone",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Picture Perfect",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Getmedown",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schober's Dream - Lower",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schober's Glade",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "View of 1000 Peaks",
+   "sector": "Summit",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Top of the World",
+   "sector": "Summit",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tree Time",
+   "sector": "Summit",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "HLH",
+   "sector": "Summit",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tight Spots",
+   "sector": "Summit",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roy's Run",
+   "sector": "Summit",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hideaway",
+   "sector": "Summit",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schober's Dream - Upper",
+   "sector": "Summit",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Outer Limits",
+   "sector": "Summit",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Taynton Trail",
+   "sector": "Taynton Bowl",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Landing Strip",
+   "sector": "Taynton Bowl",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stumbock's",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Outback Ridge",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sidebocks",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sidewinder Glades",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "White Room",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Turnpike 1",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Star Fire",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Star Fire Cliffs",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cauldron",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Heli High",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Heli Face",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "B-1st",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Donny B's",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Funnel",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Devil's Drop",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ktunaxa",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "C-Spine",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stinger",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kinbasket",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Whitetail",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Never Never Land",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jekyll & Hyde",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Get Out!",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stash",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Monster",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Spectre",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ridgeback",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Paranormal",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Yeti",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Evasion Traverse",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wild Thing",
+   "sector": "Taynton Bowl",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jib Park",
+   "sector": "Terrain Park",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stringer Park",
+   "sector": "Terrain Park",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Powder Trail Park",
+   "sector": "Terrain Park",
+   "level": "black",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

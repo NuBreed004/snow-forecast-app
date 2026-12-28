@@ -1,0 +1,343 @@
+{
+ "resort": "Whitewater Ski Resort",
+ "operator": "Whitewater Ski Resort",
+ "source": "https://whitewatermountainresort.com/lift-grooming-status/",
+ "updated": "2026-12-28T10:00:00-07:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Raven",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summit",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Glory",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nordic",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Vancouver",
+ "runs": [
+  {
+   "name": "Little Mucker",
+   "sector": "Raven",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Yankee Girl",
+   "sector": "Raven",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Sluice Box",
+   "sector": "Raven",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Sluice Box",
+   "sector": "Raven",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Concentrator",
+   "sector": "Raven",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kootenay Flats",
+   "sector": "Raven",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silver King Ski Way",
+   "sector": "Raven",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hummingbird Ski Way",
+   "sector": "Raven",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crystal Ski Way",
+   "sector": "Raven",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Jackpot",
+   "sector": "Raven",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Racer's Line",
+   "sector": "Raven",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Silverledge",
+   "sector": "Raven",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Silverledge",
+   "sector": "Raven",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Huckleberry Trail",
+   "sector": "Raven",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Huckleberry Trail",
+   "sector": "Raven",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ymir Ski Way",
+   "sector": "Raven",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "White Queen Ski Way",
+   "sector": "Raven",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Goat's Ski Way",
+   "sector": "Raven",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Goat's Ski Way",
+   "sector": "Raven",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Goat's Ski Out",
+   "sector": "Raven",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Bonanza",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Bonanza",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Motherlode",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Motherlode",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summit Ski Way",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blast Ski Way",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summit Chair Ski Way",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sleeper Ski Way",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Catch Basin Ski Way",
+   "sector": "Summit",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Parking Lot Ski Way",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Joker",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gold Pan",
+   "sector": "Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hummer",
+   "sector": "Summit",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Claim Jumper",
+   "sector": "Glory",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Morning Glory",
+   "sector": "Glory",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Morning Glory",
+   "sector": "Glory",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Ramble On",
+   "sector": "Glory",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Ramble On",
+   "sector": "Glory",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Buckshot",
+   "sector": "Glory",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Backside Ski Out",
+   "sector": "Glory",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Backside Ski Way",
+   "sector": "Glory",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Golddigger",
+   "sector": "Glory",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nickel & Dime",
+   "sector": "Glory",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Glory Ski Way",
+   "sector": "Glory",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shrine Ski Way",
+   "sector": "Glory",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Meadow Trail",
+   "sector": "Nordic",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cat's Paw",
+   "sector": "Nordic",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Polka Dot Trail",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Haul Back",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Reiner's Run",
+   "sector": "Nordic",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Branch Trail",
+   "sector": "Nordic",
+   "level": "black",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

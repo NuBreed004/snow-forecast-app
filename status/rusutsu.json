@@ -1,0 +1,481 @@
+{
+ "resort": "Rusutsu Resort Ski Area",
+ "operator": "Rusutsu Resort",
+ "source": "https://rusutsu.com/lift-and-trail-status/",
+ "updated": "2026-12-28T19:46:50+09:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "羊蹄ゴンドラ",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "ウエスト第1クワッド",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "ウエスト第2クワッド",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "ウエストタイガーペアリフト",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "イーストゴンドラ1号線",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "イーストゴンドラ2号線",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "イーストクワッド",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "イースト第1ペアリフト",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "イースト第2ペアリフト",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "タワーペアリフト",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "イゾラゴンドラ",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "アクロス第1ペアリフト",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "アクロス第2ペアリフト",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "イゾラ第1クワッド",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "イゾラ第2クワッド",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "イゾラ第3クワッド",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "イゾラ第4超高速クワッド",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "イゾラ第5ペアリフト",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "Asia/Tokyo",
+ "runs": [
+  {
+   "name": "ファミリーコース",
+   "sector": "West Mt.",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "ホワイトラバーコース",
+   "sector": "West Mt.",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "バンビコース - 上部",
+   "sector": "West Mt.",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "バンビコース - 下部",
+   "sector": "West Mt.",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "エバーコース",
+   "sector": "West Mt.",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "エリートコース",
+   "sector": "West Mt.",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "林間コース",
+   "sector": "West Mt.",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "タイガーコース",
+   "sector": "West Mt.",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "レインボーコース - 上部",
+   "sector": "West Mt.",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "レインボーコース - 中部",
+   "sector": "West Mt.",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "レインボーコース - 下部",
+   "sector": "West Mt.",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "ダイナミックコース",
+   "sector": "West Mt.",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "スカイコース - 上部",
+   "sector": "West Mt.",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "スカイコース - 下部",
+   "sector": "West Mt.",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "ジャイアントコース - 上部",
+   "sector": "West Mt.",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "ジャイアントコース - 下部",
+   "sector": "West Mt.",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "イーストビバルディコース",
+   "sector": "East Mt.",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "イージートレイル",
+   "sector": "East Mt.",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "フーボルコース",
+   "sector": "East Mt.",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "イーストティーニュコース - 上部",
+   "sector": "East Mt.",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "イーストティーニュコース - 下部",
+   "sector": "East Mt.",
+   "level": "red",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "スーパーイーストコース",
+   "sector": "East Mt.",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "アクロスaコース",
+   "sector": "East Mt.",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "アクロスbコース",
+   "sector": "East Mt.",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "連絡コース",
+   "sector": "East Mt.",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "フリコ沢コース - 上部",
+   "sector": "Mt. Isola",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "フリコ沢コース - 中部",
+   "sector": "Mt. Isola",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "フリコ沢コース - 下部",
+   "sector": "Mt. Isola",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "イゾラグランコース - 上部",
+   "sector": "Mt. Isola",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "イゾラグランコース - 中部",
+   "sector": "Mt. Isola",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "イゾラグランコース - 下部",
+   "sector": "Mt. Isola",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "イゾラaコース",
+   "sector": "Mt. Isola",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "イゾラbコース",
+   "sector": "Mt. Isola",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "イゾラcコース",
+   "sector": "Mt. Isola",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "イゾラdコース",
+   "sector": "Mt. Isola",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "イゾラd迂回コース",
+   "sector": "Mt. Isola",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "イゾラ山頂迂回コース",
+   "sector": "Mt. Isola",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "イゾラグラン迂回コース",
+   "sector": "Mt. Isola",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "スティームボートaコース - 上部",
+   "sector": "Mt. Isola",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "スティームボートaコース - 下部",
+   "sector": "Mt. Isola",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "スティームボートbコース - 上部",
+   "sector": "Mt. Isola",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "スティームボートbコース - 中部",
+   "sector": "Mt. Isola",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "スティームボートbコース - 下部",
+   "sector": "Mt. Isola",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "ルスツNo.1コース",
+   "sector": "Mt. Isola",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "ヘブンリーキャニオンコース",
+   "sector": "Mt. Isola",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "ヘブンリースピリットコース",
+   "sector": "Mt. Isola",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "ヘブンリービューコース",
+   "sector": "Mt. Isola",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "ヘブンリーリッジaコース",
+   "sector": "Mt. Isola",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "ヘブンリーリッジbコース",
+   "sector": "Mt. Isola",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "ヘブンリートレイル",
+   "sector": "Mt. Isola",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "サイドカントリーパーク",
+   "sector": "spark",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "フリーダムパーク",
+   "sector": "spark",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "デビューパーク",
+   "sector": "spark",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "サムライキッズパーク",
+   "sector": "kpark",
+   "level": "green",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "クレヨンしんちゃんクロス",
+   "sector": "kpark",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "クレヨンしんちゃんキッツリーラン",
+   "sector": "kpark",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "イーストMt. 駐車場",
+   "sector": "parking",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "山頂散策コース",
+   "sector": "trail",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "トレッキングコース",
+   "sector": "trail",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "ジョギングコース",
+   "sector": "trail",
+   "level": "green",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

@@ -1,0 +1,41 @@
+{
+ "resort": "Buttermilk",
+ "operator": "Aspen Skiing Company",
+ "source": "https://www.aspensnowmass.com/four-mountains/buttermilk/lift-status",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Magic Carpet",
+   "sector": "Main",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panda Peak",
+   "sector": "Main",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summit Express",
+   "sector": "Main",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tiehack Express",
+   "sector": "Tiehack",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "West Buttermilk Express",
+   "sector": "West Buttermilk",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Denver",
+ "checked": "2026-12-28T19:27:20+00:00"
+}

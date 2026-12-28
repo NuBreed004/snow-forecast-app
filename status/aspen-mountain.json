@@ -1,0 +1,47 @@
+{
+ "resort": "Aspen Mountain",
+ "operator": "Aspen Skiing Company",
+ "source": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/lift-status",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Hero's",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nell Bell",
+   "sector": "Lower Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silver Queen Gondola",
+   "sector": "Lower Mountain",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ajax Express",
+   "sector": "Upper Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F.i.s.",
+   "sector": "Upper Mountain",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ruthies",
+   "sector": "Upper Mountain",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Denver",
+ "checked": "2026-12-28T19:27:20+00:00"
+}

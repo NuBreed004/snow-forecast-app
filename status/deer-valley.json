@@ -1,0 +1,1617 @@
+{
+ "resort": "Deer Valley Resort",
+ "operator": "Deer Valley Resort",
+ "source": "https://www.deervalley.com/explore-the-mountain/mountain-report",
+ "updated": "2026-12-27T06:41:40-07:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "Mayflower",
+   "sector": "Bald Mountain",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sterling Express",
+   "sector": "Bald Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sultan Express",
+   "sector": "Bald Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wasatch Express",
+   "sector": "Bald Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Aurora",
+   "sector": "Keetley Point",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Galena Express",
+   "sector": "Keetley Point",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hoodoo Express",
+   "sector": "Keetley Point",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Keetley Express",
+   "sector": "Keetley Point",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lady Morgan Express",
+   "sector": "Lady Morgan",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Judge",
+   "sector": "Flagstaff Mountain",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Northside Express",
+   "sector": "Flagstaff Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Quincy Express",
+   "sector": "Flagstaff Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Red Cloud",
+   "sector": "Flagstaff Mountain",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ruby Express",
+   "sector": "Flagstaff Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silver Strike Express",
+   "sector": "Flagstaff Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Viking",
+   "sector": "Flagstaff Mountain",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Village Gondola",
+   "sector": "Park Peak",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Village Gondola Mid Station",
+   "sector": "Park Peak",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pinyon Express",
+   "sector": "Park Peak",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Revelator Express",
+   "sector": "Park Peak",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vulcan Express",
+   "sector": "Park Peak",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Neptune Express",
+   "sector": "Pioche Point",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pioche Express",
+   "sector": "Pioche Point",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Empire Express",
+   "sector": "Empire",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jordanelle Express Gondola",
+   "sector": "Little Baldy Peak",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mountaineer Express",
+   "sector": "Little Baldy Peak",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Burns Express",
+   "sector": "Bald Eagle Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Carpenter Express",
+   "sector": "Bald Eagle Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crown Point",
+   "sector": "Bald Eagle Mountain",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Homestake Express",
+   "sector": "Bald Eagle Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silver Lake Express",
+   "sector": "Bald Eagle Mountain",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snowflake",
+   "sector": "Bald Eagle Mountain",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hail Peak Express",
+   "sector": "Hail Peak",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "Birdseye",
+   "sector": "Bald Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Black Forest",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blue Ledge",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Edgar's Alley",
+   "sector": "Bald Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Emerald",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Evergreen",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Finis",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fortune Teller",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Free Thinker",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gilt Edge",
+   "sector": "Bald Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grizzly",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Homeward Bound (Lower)",
+   "sector": "Bald Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Homeward Bound (Mid)",
+   "sector": "Bald Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Homeward Bound (Upper)",
+   "sector": "Bald Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kebob",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Keno",
+   "sector": "Bald Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Legal Tender",
+   "sector": "Bald Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Reb",
+   "sector": "Bald Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mayflower Bowl",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mayflower Chutes",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "McHenry (Lower)",
+   "sector": "Bald Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "McHenry (Mid)",
+   "sector": "Bald Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "McHenry (Upper)",
+   "sector": "Bald Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Miners Delight",
+   "sector": "Bald Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Morning Star",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nabob",
+   "sector": "Bald Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Narrow Gauge",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Northern Light (Lower)",
+   "sector": "Bald Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Northern Light (Upper)",
+   "sector": "Bald Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "North Star",
+   "sector": "Bald Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Orient Express",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ottobahn",
+   "sector": "Bald Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paradise",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Peerless",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Perseverance",
+   "sector": "Bald Mountain",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Perseverance Bowl",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rattler",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Reward",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ruins Of Pompeii",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Seldom Seen",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Son of Rattler",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Star",
+   "sector": "Bald Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stein's Way",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sultan Connection",
+   "sector": "Bald Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sunset",
+   "sector": "Bald Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunset Glade",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Thunderer",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trainer",
+   "sector": "Bald Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Triangle Trees",
+   "sector": "Bald Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tycoon",
+   "sector": "Bald Mountain",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Wizard",
+   "sector": "Bald Mountain",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "All Right",
+   "sector": "Keetley Point",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Corner Stone",
+   "sector": "Keetley Point",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dart",
+   "sector": "Keetley Point",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Daylight",
+   "sector": "Keetley Point",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lady of the Lake",
+   "sector": "Keetley Point",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lake Shore",
+   "sector": "Keetley Point",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Little Giant",
+   "sector": "Keetley Point",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lone Tree",
+   "sector": "Keetley Point",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lucky Find",
+   "sector": "Keetley Point",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mayflower Link",
+   "sector": "Keetley Point",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Overlooked",
+   "sector": "Keetley Point",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Prospect",
+   "sector": "Keetley Point",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Road to Sultan",
+   "sector": "Keetley Point",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Short Line",
+   "sector": "Keetley Point",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Waterloo",
+   "sector": "Keetley Point",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Yaup",
+   "sector": "Keetley Point",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Argus",
+   "sector": "Lady Morgan",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Centennial",
+   "sector": "Lady Morgan",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dakota",
+   "sector": "Lady Morgan",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hillside",
+   "sector": "Lady Morgan",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Magnet (Lower)",
+   "sector": "Lady Morgan",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Magnet (Upper)",
+   "sector": "Lady Morgan",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Margus",
+   "sector": "Lady Morgan",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pearl",
+   "sector": "Lady Morgan",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Walker",
+   "sector": "Lady Morgan",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Webster",
+   "sector": "Lady Morgan",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bandana",
+   "sector": "Flagstaff Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Banner",
+   "sector": "Flagstaff Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bluebell",
+   "sector": "Flagstaff Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boulder Bumps",
+   "sector": "Flagstaff Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Custer",
+   "sector": "Flagstaff Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "DT's Trees",
+   "sector": "Flagstaff Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Four Ply",
+   "sector": "Flagstaff Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gemini",
+   "sector": "Flagstaff Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Guardsman Glade",
+   "sector": "Flagstaff Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gumby Glade",
+   "sector": "Flagstaff Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hawkeye",
+   "sector": "Flagstaff Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hidden Treasure",
+   "sector": "Flagstaff Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lily (Lower)",
+   "sector": "Flagstaff Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lily (Upper)",
+   "sector": "Flagstaff Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lost Boulder",
+   "sector": "Flagstaff Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lucky Jack",
+   "sector": "Flagstaff Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lucky Star",
+   "sector": "Flagstaff Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mountain Daisy",
+   "sector": "Flagstaff Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ontario Bowl",
+   "sector": "Flagstaff Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ontario (Lower)",
+   "sector": "Flagstaff Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ontario (Upper)",
+   "sector": "Flagstaff Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Peeler",
+   "sector": "Flagstaff Mountain",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Sidewinder",
+   "sector": "Flagstaff Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silver Buck (Lower)",
+   "sector": "Flagstaff Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silver Buck (Upper)",
+   "sector": "Flagstaff Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Square Deal",
+   "sector": "Flagstaff Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Star Gazer",
+   "sector": "Flagstaff Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Three Ply",
+   "sector": "Flagstaff Mountain",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trump",
+   "sector": "Flagstaff Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Woodside",
+   "sector": "Flagstaff Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Age of Reason (Lower)",
+   "sector": "Park Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Age of Reason (Mid)",
+   "sector": "Park Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Age of Reason (Upper)",
+   "sector": "Park Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bet Your Boots",
+   "sector": "Park Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Carbenite (Lower)",
+   "sector": "Park Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Carbenite (Upper)",
+   "sector": "Park Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cataract",
+   "sector": "Park Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Catch All (Lower)",
+   "sector": "Park Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Catch All (Upper)",
+   "sector": "Park Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Clipper (Lower)",
+   "sector": "Park Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Clipper (Upper)",
+   "sector": "Park Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crown Prince",
+   "sector": "Park Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Deep Enuf",
+   "sector": "Park Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dream",
+   "sector": "Park Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dream Meadow",
+   "sector": "Park Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Exchange",
+   "sector": "Park Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fallon",
+   "sector": "Park Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Free Will",
+   "sector": "Park Peak",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Golden Age",
+   "sector": "Park Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Green Monster (Lower)",
+   "sector": "Park Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Green Monster (Mid)",
+   "sector": "Park Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Green Monster (Upper)",
+   "sector": "Park Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hellcat",
+   "sector": "Park Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Humbug",
+   "sector": "Park Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "June Bug",
+   "sector": "Park Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nemesis",
+   "sector": "Park Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nondescript",
+   "sector": "Park Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ophelia",
+   "sector": "Park Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Papa Joe",
+   "sector": "Park Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pay Rock",
+   "sector": "Park Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Persistance",
+   "sector": "Park Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pinto",
+   "sector": "Park Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Redemption",
+   "sector": "Park Peak",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Reliance",
+   "sector": "Park Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Straddle Bug",
+   "sector": "Park Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trilby",
+   "sector": "Park Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ampheon",
+   "sector": "Pioche Point",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dispute",
+   "sector": "Pioche Point",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Divide",
+   "sector": "Pioche Point",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Minnow",
+   "sector": "Pioche Point",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nettie",
+   "sector": "Pioche Point",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Niagara",
+   "sector": "Pioche Point",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Olive Branch",
+   "sector": "Pioche Point",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pioche Access",
+   "sector": "Pioche Point",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pirate King",
+   "sector": "Pioche Point",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Uno",
+   "sector": "Pioche Point",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Anchor Trees",
+   "sector": "Empire",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Buckeye",
+   "sector": "Empire",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Conviction",
+   "sector": "Empire",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Daly Bowl",
+   "sector": "Empire",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Daly Chutes",
+   "sector": "Empire",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Domingo",
+   "sector": "Empire",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Empire Bowl",
+   "sector": "Empire",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lady Morgan Bowl",
+   "sector": "Empire",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nugget",
+   "sector": "Empire",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ore Cart",
+   "sector": "Empire",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Orion",
+   "sector": "Empire",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Quincy Knoll",
+   "sector": "Empire",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Solace",
+   "sector": "Empire",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Supreme (Lower)",
+   "sector": "Empire",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Supreme (Upper)",
+   "sector": "Empire",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "X-Files",
+   "sector": "Empire",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zebra Trees",
+   "sector": "Empire",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cascade",
+   "sector": "Little Baldy Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Crescent",
+   "sector": "Little Baldy Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Deer Hollow (Lower)",
+   "sector": "Little Baldy Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Deer Hollow (Upper)",
+   "sector": "Little Baldy Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Deertrail",
+   "sector": "Little Baldy Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dynamic",
+   "sector": "Little Baldy Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fairview",
+   "sector": "Little Baldy Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gnat's Eye",
+   "sector": "Little Baldy Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jordanelle",
+   "sector": "Little Baldy Peak",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mountaineer",
+   "sector": "Little Baldy Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Silver Hill",
+   "sector": "Little Baldy Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Caledonia",
+   "sector": "Big Dutch Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Evening Star",
+   "sector": "Big Dutch Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Glencoe",
+   "sector": "Big Dutch Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Good Luck",
+   "sector": "Big Dutch Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Joker",
+   "sector": "Big Dutch Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Klondyke",
+   "sector": "Big Dutch Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Magnolia",
+   "sector": "Big Dutch Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Matchless",
+   "sector": "Big Dutch Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mountain Monarch",
+   "sector": "Big Dutch Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pinafore",
+   "sector": "Big Dutch Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Primrose",
+   "sector": "Big Dutch Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rebellion",
+   "sector": "Big Dutch Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Spitfire",
+   "sector": "Big Dutch Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sure Thing",
+   "sector": "Big Dutch Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Torpedo",
+   "sector": "Big Dutch Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "To the Max",
+   "sector": "Big Dutch Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tug of War (Lower)",
+   "sector": "Big Dutch Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tug of War (Upper)",
+   "sector": "Big Dutch Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "U Bet",
+   "sector": "Big Dutch Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Welcome Stranger",
+   "sector": "Big Dutch Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big Stick (Lower)",
+   "sector": "Bald Eagle Mountain",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Big Stick (Upper)",
+   "sector": "Bald Eagle Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Champion",
+   "sector": "Bald Eagle Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dew Drop",
+   "sector": "Bald Eagle Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kimberly",
+   "sector": "Bald Eagle Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Know You Don't",
+   "sector": "Bald Eagle Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Last Chance",
+   "sector": "Bald Eagle Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Bell",
+   "sector": "Bald Eagle Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Little Kate",
+   "sector": "Bald Eagle Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Little Stick (Lower)",
+   "sector": "Bald Eagle Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Stick (Mid)",
+   "sector": "Bald Eagle Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Stick (Upper)",
+   "sector": "Bald Eagle Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lucky Bill",
+   "sector": "Bald Eagle Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lucky Bud",
+   "sector": "Bald Eagle Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Navigator",
+   "sector": "Bald Eagle Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rising Star",
+   "sector": "Bald Eagle Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Roamer",
+   "sector": "Bald Eagle Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rosebud",
+   "sector": "Bald Eagle Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silver Dollar",
+   "sector": "Bald Eagle Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Silver Link",
+   "sector": "Bald Eagle Mountain",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Solid Muldoon",
+   "sector": "Bald Eagle Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Success",
+   "sector": "Bald Eagle Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunrise",
+   "sector": "Bald Eagle Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "White Owl",
+   "sector": "Bald Eagle Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wide West",
+   "sector": "Bald Eagle Mountain",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Yes You Do",
+   "sector": "Bald Eagle Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Conflict",
+   "sector": "Hail Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eclipse",
+   "sector": "Hail Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Euclid",
+   "sector": "Hail Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hill Yeah (Lower)",
+   "sector": "Hail Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hill Yeah (Upper)",
+   "sector": "Hail Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Olympia",
+   "sector": "Hail Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Roaring Lion",
+   "sector": "Hail Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

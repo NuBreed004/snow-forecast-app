@@ -1,0 +1,279 @@
+{
+ "resort": "Snow Summit",
+ "operator": "Big Bear Mountain Resort",
+ "source": "https://www.bigbearmountainresort.com/mountain-information",
+ "updated": "2026-12-28T10:52:33-08:00",
+ "station": {
+  "open": true
+ },
+ "lifts": [
+  {
+   "name": "Chair 1",
+   "sector": "Snow Summit",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mc 1",
+   "sector": "Snow Summit",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 2",
+   "sector": "Snow Summit",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 3",
+   "sector": "Snow Summit",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 4",
+   "sector": "Snow Summit",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 5",
+   "sector": "Snow Summit",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chair 6",
+   "sector": "Snow Summit",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chair 7",
+   "sector": "Snow Summit",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 8",
+   "sector": "Snow Summit",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 9",
+   "sector": "Snow Summit",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chair 10",
+   "sector": "Snow Summit",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Los_Angeles",
+ "runs": [
+  {
+   "name": "7 Down",
+   "sector": "Snow Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bear Bottom Beginner Area",
+   "sector": "Snow Summit",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cruiser",
+   "sector": "Snow Summit",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dicky's",
+   "sector": "Snow Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "East Why",
+   "sector": "Snow Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ego Trip",
+   "sector": "Snow Summit",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hog Back",
+   "sector": "Snow Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jo's",
+   "sector": "Snow Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Last Chance",
+   "sector": "Snow Summit",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Log Chute (Lower)",
+   "sector": "Snow Summit",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Log Chute (Upper)",
+   "sector": "Snow Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mainstream",
+   "sector": "Snow Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Miracle Mile (Lower)",
+   "sector": "Snow Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Miracle Mile (Upper)",
+   "sector": "Snow Summit",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Off Chute",
+   "sector": "Snow Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Olympic",
+   "sector": "Snow Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Perfect Pitches",
+   "sector": "Snow Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pipe Dream",
+   "sector": "Snow Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Side Chute",
+   "sector": "Snow Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Side Show",
+   "sector": "Snow Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skyline Creek",
+   "sector": "Snow Summit",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sugarpine",
+   "sector": "Snow Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summit Connection",
+   "sector": "Snow Summit",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summit Run (Lower)",
+   "sector": "Snow Summit",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Summit Run (Upper)",
+   "sector": "Snow Summit",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sundown",
+   "sector": "Snow Summit",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Wall",
+   "sector": "Snow Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Timber Ridge (Lower)",
+   "sector": "Snow Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Timber Ridge (Upper)",
+   "sector": "Snow Summit",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tommi's",
+   "sector": "Snow Summit",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Westridge Park (Lower)",
+   "sector": "Snow Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Westridge Park (Upper)",
+   "sector": "Snow Summit",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "ZZYZX Park",
+   "sector": "Snow Summit",
+   "level": "blue",
+   "status": "OPEN"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

@@ -1,0 +1,295 @@
+{
+ "resort": "Revelstoke Mountain Resort",
+ "operator": "Revelstoke Mountain Resort",
+ "source": "https://www.revelstokemountainresort.com/mountain/conditions/lifts-grooming/",
+ "updated": "2026-12-27T01:13:00-07:00",
+ "station": null,
+ "lifts": [
+  {
+   "name": "Stoke Chair",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stellar Chair",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ripper Chair",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Vancouver",
+ "runs": [
+  {
+   "name": "The Last Spike",
+   "sector": "Stoke Chair",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Greenhorn",
+   "sector": "Stoke Chair",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ripper Connector",
+   "sector": "Stoke Chair",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hollywood",
+   "sector": "Stoke Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Critical Path",
+   "sector": "Stoke Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bread & Butter",
+   "sector": "Stoke Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snow Rodeo",
+   "sector": "Stoke Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pitch Black",
+   "sector": "Stoke Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Devil's Club",
+   "sector": "Stoke Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hot Sauce",
+   "sector": "Stoke Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Big Bend",
+   "sector": "Stellar Chair",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Over Easy",
+   "sector": "Stellar Chair",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bacon & Eggs",
+   "sector": "Stellar Chair",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fowlie's Lap",
+   "sector": "Stellar Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Practically Pro",
+   "sector": "Stellar Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pole Drop",
+   "sector": "Stellar Chair",
+   "level": "blue",
+   "status": "HOLD"
+  },
+  {
+   "name": "Downtowner",
+   "sector": "Ripper Chair",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sally Alley",
+   "sector": "Ripper Chair",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Burn Down",
+   "sector": "Ripper Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Coursier Way",
+   "sector": "Ripper Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chopper",
+   "sector": "Ripper Chair",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Denver Dollars",
+   "sector": "Ripper Chair",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Last Spike",
+   "sector": "Stoke Base to Revelation Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunshine",
+   "sector": "Stoke Base to Revelation Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Little Bit",
+   "sector": "Stoke Base to Revelation Lodge",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snow Rodeo",
+   "sector": "Stoke Base to Revelation Lodge",
+   "level": "blue",
+   "status": "HOLD"
+  },
+  {
+   "name": "Fast Fred's",
+   "sector": "Stoke Base to Revelation Lodge",
+   "level": "blue",
+   "status": "HOLD"
+  },
+  {
+   "name": "Feller Buncher",
+   "sector": "Stoke Base to Revelation Lodge",
+   "level": "blue",
+   "status": "HOLD"
+  },
+  {
+   "name": "Wooley Bully",
+   "sector": "Stoke Base to Revelation Lodge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Devil's Club",
+   "sector": "Stoke Base to Revelation Lodge",
+   "level": "blue",
+   "status": "HOLD"
+  },
+  {
+   "name": "Short Final",
+   "sector": "Stoke Base to Revelation Lodge",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lightning Rod",
+   "sector": "Stoke Base to Revelation Lodge",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pitch Black",
+   "sector": "Stoke Base to Revelation Lodge",
+   "level": "black",
+   "status": "HOLD"
+  },
+  {
+   "name": "Cannonball",
+   "sector": "Stoke Base to Revelation Lodge",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hickory Run",
+   "sector": "Stoke Base to Revelation Lodge",
+   "level": "black",
+   "status": "HOLD"
+  },
+  {
+   "name": "Short Shot",
+   "sector": "Stoke Base to Revelation Lodge",
+   "level": "black",
+   "status": "HOLD"
+  },
+  {
+   "name": "The Last Spike",
+   "sector": "Revelation Lodge to Village Base",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tickle Trunk",
+   "sector": "Revelation Lodge to Village Base",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Home Run",
+   "sector": "Revelation Lodge to Village Base",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Locomotion",
+   "sector": "Revelation Lodge to Village Base",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tumbelina",
+   "sector": "Revelation Lodge to Village Base",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snow Rodeo",
+   "sector": "Revelation Lodge to Village Base",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Devil's Club",
+   "sector": "Revelation Lodge to Village Base",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Follow Me",
+   "sector": "Revelation Lodge to Village Base",
+   "level": "blue",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

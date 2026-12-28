@@ -1,0 +1,925 @@
+{
+ "resort": "Snowbasin Resort",
+ "operator": "Snowbasin Resort",
+ "source": "https://www.snowbasin.com/the-mountain/mountain-report/",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Allen Peak Tram",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Needles Gondola",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Strawberry Gondola",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "DeMoisy Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "John Paul Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Littlecat Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Middle Bowl Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wildcat Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Becker",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Porcupine",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grizzly Carpet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wildflower Carpet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wildcat Handle Tow",
+   "sector": null,
+   "kind": "Rope tow",
+   "status": "OPEN"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "Easter Bowl Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Flank Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lone Tree Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Demoisy Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Mt Ogden Bowl Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Sister's Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Middle Bowl Cirque Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mt Ogden Road Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "No Name Peak Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sister's Ridge Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Surprise Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Burn Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Wallow",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tram Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Sister's Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Needles Ridge Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Silicone Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Mt Ogden Bowl Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Deane's",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easter Bowl",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ellison's",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "FTS",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grizzly Downhill",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grizzly Finish",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grizzly Start",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hollywood",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Janis'",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "John Paul Face",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Pyramid",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mt. Ogden Bowl",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mt. Ogden Bowl Road",
+   "sector": "John Paul",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "No Name",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Parson's",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Roy's",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shooting Star",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snow King",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Burn",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Jungle",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wildflower Downhill",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wildflower Finish",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wildflower Start",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "119",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "25th St.",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 Skis",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bash",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bear Hollow",
+   "sector": "Needles",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bear Hollow Woods",
+   "sector": "Needles",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Beaver Slide",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Becks",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boardwalk",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bobcat Ridge",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bullwinkle",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Centennial",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cirque",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "City Hill",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dan's Run",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dog Leg",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dwayne's",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ease-a-long",
+   "sector": "Needles",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fro Zone",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grizz",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Harold's",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Herbert's",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Littlecat",
+   "sector": "Needles",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lo Fro Zone",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Moose Mound",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Moose Mound",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Needles",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Needles Way",
+   "sector": "Needles",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Penny Lane",
+   "sector": "Needles",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pfeiffalina",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Philpot Ridge",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pineview",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Porcupine Traverse",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pork Barrel",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powder Puff",
+   "sector": "Needles",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rocky J",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "School Hill",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Showboat",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Slo Road",
+   "sector": "Needles",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snow Shoe",
+   "sector": "Needles",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Squirrel",
+   "sector": "Needles",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Strawberry Traverse",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunny Side",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunshine",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunshine Bowl",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sweet Revenge",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Wallow",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Two Bit Street",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper 119",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Utah Express",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wildcat Bowl",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wildcat Ridge",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wildcat Traverse",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Willow",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Women's GS",
+   "sector": "Needles",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Becker Face",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stein's",
+   "sector": "Needles",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Middle Bowl Traverse",
+   "sector": "Porcupine",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Porky Face",
+   "sector": "Porcupine",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powderhound Bowl",
+   "sector": "Porcupine",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rainer's Run",
+   "sector": "Porcupine",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Surprise",
+   "sector": "Porcupine",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Flank",
+   "sector": "Porcupine",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Coyote Bowl",
+   "sector": "Strawberry",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gordon's",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gordon's Gully",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gun Tower",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Last Chance",
+   "sector": "Strawberry",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lone Tree",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Bear Springs",
+   "sector": "Strawberry",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Main Street",
+   "sector": "Strawberry",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mid Elk Ridge",
+   "sector": "Strawberry",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mid Main Street",
+   "sector": "Strawberry",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Middle Bowl Cirque",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Moonshine Bowl",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sister's Bowl",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Smokey's",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sow Back",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Strawberry Fields",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sun King",
+   "sector": "Strawberry",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Diamond",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "The Walrus",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trappers Trail",
+   "sector": "Strawberry",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Twist & Shout",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Bear Springs",
+   "sector": "Strawberry",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Elk Ridge",
+   "sector": "Strawberry",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Main Street",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "WFO",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "White Lightning",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "White Room",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wolverine",
+   "sector": "Strawberry",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Carnahan's",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hohmann's",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Elk Ridge",
+   "sector": "Strawberry",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Needles Cirque",
+   "sector": "Strawberry",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blue Grouse",
+   "sector": "Terrain Parks",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Littlecat Terrain Park",
+   "sector": "Terrain Parks",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Orson's",
+   "sector": "Terrain Parks",
+   "level": null,
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

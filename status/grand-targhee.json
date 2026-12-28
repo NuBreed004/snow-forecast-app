@@ -1,0 +1,727 @@
+{
+ "resort": "Grand Targhee Resort",
+ "operator": "Grand Targhee Resort",
+ "source": "https://www.grandtarghee.com/mountain/reports-hours/lifts-trails-report",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Blackfoot",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Colter",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Dreamcatcher",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Sacajawea",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Shoshone",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Huckleberry",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "Blackfoot Traverse",
+   "sector": "Blackfoot",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Chief Joseph Bowl",
+   "sector": "Blackfoot",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Chief Joseph Traverse",
+   "sector": "Blackfoot",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Floyd's Fantasy",
+   "sector": "Blackfoot",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Funnel",
+   "sector": "Blackfoot",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "North Boundary Traverse",
+   "sector": "Blackfoot",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Steamvent",
+   "sector": "Blackfoot",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Williamson Bowl",
+   "sector": "Blackfoot",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Arrowhead",
+   "sector": "Blackfoot",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Fallen Timber",
+   "sector": "Blackfoot",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Lost Warrior",
+   "sector": "Blackfoot",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Powder Cache",
+   "sector": "Blackfoot",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Raven Wood",
+   "sector": "Blackfoot",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Ermine",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Goat Path",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Jack Straw Lower",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Jack Straw Middle",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Jack Straw Upper",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Paintbrush",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Poudrerie",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rendezvous Lower",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rendezvous Middle",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rendezvous Upper",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rolling Thunder Lower",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rolling Thunder Middle",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rolling Thunder Upper",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Beaver Dick's Lower",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Beaver Dick's Upper",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Eleanor",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Pierre's Hole Lower",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Pierre's Hole Upper",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Silver Jae Lower",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Silver Jae Upper",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Tanglefoot",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Bobcat",
+   "sector": "Colter",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Cornice Interruptus",
+   "sector": "Colter",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Das Boat",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Otter Dog",
+   "sector": "Colter",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Reliable",
+   "sector": "Colter",
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Toilet Bowl",
+   "sector": "Colter",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Teton Vista Traverse",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Big Thunder",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Crazy Horse",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Headwall Traverse",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Lost Groomers",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Midway Traverse",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Painted Pony",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Powder Reserve Traverse",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rock Garden",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sitting Bull Ridge",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Six Shooter",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Slim's Shot",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sweetwater",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Wandering Moose",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Wild Turkey",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Wild Willie",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Blackfoot Traverse Trees",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Crazy Horse Woods",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "East Woods",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Happy Hunting Grounds",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Headwall",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Instructor Chute",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Ladies Waist",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Lightning Trees",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Middle Earth",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Nasty Gash",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Patrol Chute",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "The Bad",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "The Face",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "The Good",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "The Ugly",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Waterfall",
+   "sector": "Dreamcatcher",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Sweetwater Terrain Park",
+   "sector": "Dreamcatcher",
+   "status": "CLOSED",
+   "level": null
+  },
+  {
+   "name": "Bird Woman",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Dreamweaver Lower",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Dreamweaver Middle",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Dreamweaver Upper",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Medicine Bowl",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Mill Creek Traverse",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Powwow",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Screaming Cheetah",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Shadow Woman",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Shaman",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Snowdancer Lower",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Snowdancer Upper",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Wampum",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Wolverine",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Northern Lights",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Quiver",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Wachabe Woods",
+   "sector": "Sacajawea",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Alley Oop Alley",
+   "sector": "Shoshone",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Big Horn",
+   "sector": "Shoshone",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Bobsled",
+   "sector": "Shoshone",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Fred's Chute",
+   "sector": "Shoshone",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Huckleberry",
+   "sector": "Shoshone",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Little Beaver Traverse",
+   "sector": "Shoshone",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Little Big Horn",
+   "sector": "Shoshone",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Lower Exhibition",
+   "sector": "Shoshone",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Mark's Meadow",
+   "sector": "Shoshone",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Outback",
+   "sector": "Shoshone",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Palmer's Raceway",
+   "sector": "Shoshone",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Pie Highway",
+   "sector": "Shoshone",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Rainbow Road",
+   "sector": "Shoshone",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Upper Exhibition",
+   "sector": "Shoshone",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "North Pole Terrain Park",
+   "sector": "Shoshone",
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "South Beach",
+   "sector": "Huckleberry",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "K1",
+   "sector": "Huckleberry",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Mary's Nipple",
+   "sector": "Huckleberry",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Classic Track Set",
+   "sector": "Huckleberry",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Hamster Loop",
+   "sector": "Huckleberry",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Snowdrift Loop",
+   "sector": "Huckleberry",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
+   "name": "Nordic Connector",
+   "sector": "Huckleberry",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Rick's Basin Loop",
+   "sector": "Huckleberry",
+   "status": "OPEN",
+   "level": "blue"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

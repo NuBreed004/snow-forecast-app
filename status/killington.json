@@ -1,0 +1,1171 @@
+{
+ "resort": "Killington Resort",
+ "operator": "Killington Resort (POWDR)",
+ "source": "https://killington.com/lifts-and-trails-status",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "North Ridge Quad",
+   "sector": "North Ridge Area",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Learn To Carpet",
+   "sector": "Snowshed",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snowshed Double",
+   "sector": "Snowshed",
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Snowshed Express Quad",
+   "sector": "Snowshed",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Progression Carpet I",
+   "sector": "Ramshead",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ramshead Express Quad",
+   "sector": "Ramshead",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bear Mountain Quad",
+   "sector": "Bear Mountain",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Canyon Quad",
+   "sector": "Canyon Area",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "K-1 Express Gondola",
+   "sector": "Killington Peak",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Needle's Eye Express Quad",
+   "sector": "Skye Peak",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Northbrook Quad",
+   "sector": "Skye Peak",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skye Peak Express Quad",
+   "sector": "Skye Peak",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skyeship Express Gondola Stage I",
+   "sector": "Skye Peak",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skyeship Express Gondola Stage II",
+   "sector": "Skye Peak",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Superstar Six",
+   "sector": "Skye Peak",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunrise Village Triple",
+   "sector": "Sunrise",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "South Ridge Quad",
+   "sector": "South Ridge Area",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snowdon Quad",
+   "sector": "Snowdon",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snowdon Six Express",
+   "sector": "Snowdon",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/New_York",
+ "runs": [
+  {
+   "name": "East Fall - Upper",
+   "sector": "North Ridge Area",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powerline",
+   "sector": "North Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Reason",
+   "sector": "North Ridge Area",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ridge Run - Lower",
+   "sector": "North Ridge Area",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ridge Run - Upper",
+   "sector": "North Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rime",
+   "sector": "North Ridge Area",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Reason Park",
+   "sector": "North Ridge Area",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Highlander",
+   "sector": "Snowshed",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Idler",
+   "sector": "Snowshed",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Learn-to-Ski & Snowboard Area",
+   "sector": "Snowshed",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Snowshed Slope",
+   "sector": "Snowshed",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Yodeler",
+   "sector": "Snowshed",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Alpine Training Venue",
+   "sector": "Ramshead",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Caper",
+   "sector": "Ramshead",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Easy Street",
+   "sector": "Ramshead",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Easy Street Park",
+   "sector": "Ramshead",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Header",
+   "sector": "Ramshead",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lil' Stash",
+   "sector": "Ramshead",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Squeeze Play",
+   "sector": "Ramshead",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Timberline",
+   "sector": "Ramshead",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Timberline Park",
+   "sector": "Ramshead",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Treezy",
+   "sector": "Ramshead",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Twister",
+   "sector": "Ramshead",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Anarchy",
+   "sector": "Killington Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bear Trax - Lower",
+   "sector": "Killington Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bear Trax - Upper",
+   "sector": "Killington Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Blue Heaven",
+   "sector": "Killington Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cascade",
+   "sector": "Killington Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cascade - Headwall",
+   "sector": "Killington Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Catwalk - Lower",
+   "sector": "Killington Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Catwalk - Upper",
+   "sector": "Killington Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Escapade",
+   "sector": "Killington Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "FIS",
+   "sector": "Killington Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Flume",
+   "sector": "Killington Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Great Northern - Upper",
+   "sector": "Killington Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Helter Skelter",
+   "sector": "Killington Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Home Run",
+   "sector": "Killington Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Spillway",
+   "sector": "Killington Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big Dipper",
+   "sector": "Canyon Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cascade - Runout",
+   "sector": "Canyon Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Double Dipper - Lower",
+   "sector": "Canyon Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Double Dipper - Upper",
+   "sector": "Canyon Area",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Downdraft - Headwall",
+   "sector": "Canyon Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Downdraft - Lower",
+   "sector": "Canyon Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Downdraft - Middle",
+   "sector": "Canyon Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Downdraft - Upper",
+   "sector": "Canyon Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "East Fall - Lower",
+   "sector": "Canyon Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "High Traverse",
+   "sector": "Canyon Area",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bear Claw",
+   "sector": "Bear Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bear Cub",
+   "sector": "Bear Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bearly",
+   "sector": "Bear Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Centerpiece",
+   "sector": "Bear Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Devil's Den",
+   "sector": "Bear Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Devil's Fiddle",
+   "sector": "Bear Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dream Maker",
+   "sector": "Bear Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dream Maker - Headwall",
+   "sector": "Bear Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Growler",
+   "sector": "Bear Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "OL Express",
+   "sector": "Bear Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Outer Limits",
+   "sector": "Bear Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ridgeview",
+   "sector": "Bear Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Shorty",
+   "sector": "Bear Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skye Peak Liftline",
+   "sector": "Bear Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skyeburst - Lower",
+   "sector": "Bear Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skyeburst - Middle",
+   "sector": "Bear Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snowshed Crossover",
+   "sector": "Bear Mountain",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Space Walk",
+   "sector": "Bear Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stashway",
+   "sector": "Bear Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Superpipe Trail",
+   "sector": "Bear Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Northway",
+   "sector": "Bear Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Stash",
+   "sector": "Bear Mountain",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wildfire - Lower",
+   "sector": "Bear Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wildfire - Upper",
+   "sector": "Bear Mountain",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bittersweet - Lower",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bittersweet - Upper",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Carpenter's Run",
+   "sector": "Skye Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chunnel",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cruise Control - Lower",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cruise Control - Upper",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dream Maker",
+   "sector": "Skye Peak",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Field Goal",
+   "sector": "Skye Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gateway",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Great Eastern - Lower",
+   "sector": "Skye Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Great Eastern - Upper",
+   "sector": "Skye Peak",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grizzly",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "High Road - Lower",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "High Road - Upper",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Home Stretch - Lower",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Home Stretch - Upper",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Juanita",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Julio",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Launch Pad",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ledgewood Yurt Trail",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Low Road",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Needles Eye - Lower",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Needles Eye - Middle",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Needles Eye - Upper",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nivis Walk",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Northbrook Trail - Upper",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Northbrook Trail - Lower",
+   "sector": "Skye Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nowhere",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Old Superstar",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ovation - Headwall",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ovation - Lower",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ovation - Middle",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Panic Button",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skye Hawk - Lower",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skye Hawk - Upper",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skyebits",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skyeburst - Upper",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skyelark - Lower",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skyelark - Upper",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skyewalker",
+   "sector": "Skye Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Somewhere",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "South Ridge Link",
+   "sector": "Skye Peak",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stitch Line",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Superstar - Headwall",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Superstar - Middle",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Superstar - Lower",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Stairs",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Stash",
+   "sector": "Skye Peak",
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "Thimble",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Touch Down",
+   "sector": "Skye Peak",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Valley Plunge",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vertigo - Headwall",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vertigo - Lower",
+   "sector": "Skye Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bear View",
+   "sector": "Sunrise",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rendezvous",
+   "sector": "Sunrise",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sun Dog",
+   "sector": "Sunrise",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sunrise Trail",
+   "sector": "Sunrise",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Breakaway",
+   "sector": "South Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Escape",
+   "sector": "South Ridge Area",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jug Handle",
+   "sector": "South Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pipe Dream - Lower",
+   "sector": "South Ridge Area",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pipe Dream - Upper",
+   "sector": "South Ridge Area",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Roundabout",
+   "sector": "South Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Roundabout Glade",
+   "sector": "South Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sassafras",
+   "sector": "South Ridge Area",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Solitude",
+   "sector": "South Ridge Area",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Jug - Lower",
+   "sector": "South Ridge Area",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Jug - Upper",
+   "sector": "South Ridge Area",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bunny Buster - Lower",
+   "sector": "Snowdon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bunny Buster - Upper",
+   "sector": "Snowdon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chop Chop",
+   "sector": "Snowdon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Chute - Lower",
+   "sector": "Snowdon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chute - Middle",
+   "sector": "Snowdon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chute - Upper",
+   "sector": "Snowdon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Conclusion - Lower",
+   "sector": "Snowdon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Conclusion - Upper",
+   "sector": "Snowdon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Frolic",
+   "sector": "Snowdon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Full House",
+   "sector": "Snowdon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Great Bear - Lower",
+   "sector": "Snowdon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Great Bear - Upper",
+   "sector": "Snowdon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Great Northern - Lower",
+   "sector": "Snowdon",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Great Northern - Middle",
+   "sector": "Snowdon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Highline Race Trail",
+   "sector": "Snowdon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Killink",
+   "sector": "Snowdon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Low Rider",
+   "sector": "Snowdon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mouse Run - Lower",
+   "sector": "Snowdon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mouse Run - Upper",
+   "sector": "Snowdon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mouse Run Park",
+   "sector": "Snowdon",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Mouse Trap",
+   "sector": "Snowdon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "North Star",
+   "sector": "Snowdon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Patsy's",
+   "sector": "Snowdon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Racer's Edge",
+   "sector": "Snowdon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Royal Flush - Lower",
+   "sector": "Snowdon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Royal Flush - Upper",
+   "sector": "Snowdon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Scarecrow",
+   "sector": "Snowdon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Throne",
+   "sector": "Snowdon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tin Man",
+   "sector": "Snowdon",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vagabond",
+   "sector": "Snowdon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Edgemont / Whiffletree",
+   "sector": "Condo Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fall Line",
+   "sector": "Condo Trails",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Highridge",
+   "sector": "Condo Trails",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Trail Creek",
+   "sector": "Condo Trails",
+   "level": "green",
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}

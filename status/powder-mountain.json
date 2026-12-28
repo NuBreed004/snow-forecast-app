@@ -1,0 +1,967 @@
+{
+ "resort": "Powder Mountain Ski Resort",
+ "operator": "Powder Mountain",
+ "source": "https://powdermountain.com/conditions",
+ "updated": null,
+ "station": null,
+ "lifts": [
+  {
+   "name": "Lightning Ridge",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Paradise Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hidden Lake Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sundown Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Timberline",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunrise",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sun Tunnel",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "DMI",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
+  }
+ ],
+ "tz": "America/Denver",
+ "runs": [
+  {
+   "name": "Big Kash",
+   "sector": "Lightning Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Doglandia",
+   "sector": "Lightning Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lightning Ridge",
+   "sector": "Lightning Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "T.o.m.",
+   "sector": "Lightning Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Weber Return",
+   "sector": "Lightning Ridge",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boot Hill",
+   "sector": "Lightning Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cache Bowl",
+   "sector": "Lightning Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Coup d'etat",
+   "sector": "Lightning Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hair Raiser",
+   "sector": "Lightning Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hannah's Hideout",
+   "sector": "Lightning Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Last Resort",
+   "sector": "Lightning Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lone Tree",
+   "sector": "Lightning Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lumber Yard",
+   "sector": "Lightning Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Motherlode",
+   "sector": "Lightning Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Weber Bowl",
+   "sector": "Lightning Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Big Middle",
+   "sector": "Lightning Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hook Chute",
+   "sector": "Lightning Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Waterfall",
+   "sector": "Lightning Ridge",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gateway",
+   "sector": "Paradise Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Meadow's Express",
+   "sector": "Paradise Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rendezvous",
+   "sector": "Paradise Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sun Catcher",
+   "sector": "Paradise Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eureka",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gold Digger",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Huck's",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lake View 1",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lake View 2",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lake View 3",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lake View 4",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Snowchaser",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Medicine Man",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Miller Time",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Paradise",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Powder Chamber 1",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powder Chamber 2",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powder Chamber 3",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powder Horn",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Saddle Chute",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Silver Bowl",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Snowchaser",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Straight Shot",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sun Slope",
+   "sector": "Paradise Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Amy's 3 Mile",
+   "sector": "Hidden Lake Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Catcher Road",
+   "sector": "Hidden Lake Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "East 40",
+   "sector": "Hidden Lake Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "East 40 to Sunrise Lift Connector",
+   "sector": "Hidden Lake Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Burntwood",
+   "sector": "Hidden Lake Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Boardercross",
+   "sector": "Hidden Lake Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dilly Dally Alley",
+   "sector": "Hidden Lake Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hidden Lake",
+   "sector": "Hidden Lake Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Burntwood",
+   "sector": "Hidden Lake Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "White Pine",
+   "sector": "Hidden Lake Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Breakaway",
+   "sector": "Hidden Lake Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cornice",
+   "sector": "Hidden Lake Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mainline",
+   "sector": "Hidden Lake Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Whiskey Springs",
+   "sector": "Hidden Lake Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hidden Lake Terrain Park",
+   "sector": "Hidden Lake Express",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "Confidence",
+   "sector": "Sundown Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dead Horse",
+   "sector": "Sundown Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Slow Poke",
+   "sector": "Sundown Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ambush",
+   "sector": "Sundown Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kwickdraw",
+   "sector": "Sundown Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Shotgun",
+   "sector": "Sundown Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Winchester",
+   "sector": "Sundown Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Showdown",
+   "sector": "Sundown Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Drifter",
+   "sector": "Timberline",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lodge Trail",
+   "sector": "Timberline",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Powder Keg",
+   "sector": "Timberline",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sidewinder",
+   "sector": "Timberline",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sidewinder Connector",
+   "sector": "Timberline",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bob's Knob",
+   "sector": "Timberline",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Booger Ridge",
+   "sector": "Timberline",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dynamite",
+   "sector": "Timberline",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Exterminator",
+   "sector": "Timberline",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hidden Valley",
+   "sector": "Timberline",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Runaway",
+   "sector": "Timberline",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Short Fuse",
+   "sector": "Timberline",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cat Walk",
+   "sector": "Sunrise",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mushroom Valley",
+   "sector": "Sunrise",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Picnic",
+   "sector": "Sunrise",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sunrise",
+   "sector": "Sunrise",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Clair's Run",
+   "sector": "Sunrise",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dr. C",
+   "sector": "Sunrise",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hey Maybe Not",
+   "sector": "Sunrise",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Sunrise",
+   "sector": "Sunrise",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "North Slope",
+   "sector": "Sunrise",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "BTF",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bill's Bowl",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bootleg",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Double Negative",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Duracell",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Energizer",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Friend Zone",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hooch",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Julie's Gyration",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Moonshine Bowl",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "OOF",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Once in a Lifetime",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pure Beauty",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sunset Bowl",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Apron",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Funnel",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wolf Canyon",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Big Shot",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grinder",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hollow Shot",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Little Shot",
+   "sector": "DMI",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cut Run",
+   "sector": "Woody’s World",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Faceshot",
+   "sector": "Woody’s World",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Moose Hollow",
+   "sector": "Woody’s World",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Powder Hog",
+   "sector": "Woody’s World",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pumphouse",
+   "sector": "Woody’s World",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Southface",
+   "sector": "Woody’s World",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Woody's World",
+   "sector": "Woody’s World",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Baldy Face",
+   "sector": "Powder Country",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "DaKine",
+   "sector": "Powder Country",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Dead Horse Point",
+   "sector": "Powder Country",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eden View",
+   "sector": "Powder Country",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Freeride",
+   "sector": "Powder Country",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sounder Ridge",
+   "sector": "Powder Country",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cobabe Canyon",
+   "sector": "Cobabe Canyon",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bluebell",
+   "sector": "Cobabe Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "East Yo",
+   "sector": "Cobabe Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Sanctuary",
+   "sector": "Cobabe Canyon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Magic Bus",
+   "sector": "Cobabe Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "On Your Mark",
+   "sector": "Cobabe Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rod's Run",
+   "sector": "Cobabe Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Side Kick",
+   "sector": "Cobabe Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Thimbleberry",
+   "sector": "Cobabe Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Yang",
+   "sector": "Cobabe Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Yin",
+   "sector": "Cobabe Canyon",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Black Hawk",
+   "sector": "Cobabe Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Chuck's Hideout",
+   "sector": "Cobabe Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Dom",
+   "sector": "Cobabe Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Fletcher's Bowl",
+   "sector": "Cobabe Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Larry's Leap",
+   "sector": "Cobabe Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Omar's Ear",
+   "sector": "Cobabe Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pay Dirt",
+   "sector": "Cobabe Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Proving Grounds",
+   "sector": "Cobabe Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Totem",
+   "sector": "Cobabe Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Sanctuary",
+   "sector": "Cobabe Canyon",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Candy Land",
+   "sector": "James Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Carpe Diem",
+   "sector": "James Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "James Face",
+   "sector": "James Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "K2",
+   "sector": "James Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Shug's",
+   "sector": "James Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Y Chute",
+   "sector": "James Peak",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cloud Kicker",
+   "sector": "Lefty's Canyon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Colt 45",
+   "sector": "Lefty's Canyon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Spring Creek",
+   "sector": "Lefty's Canyon",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lefty's Left",
+   "sector": "Lefty's Canyon",
+   "level": null,
+   "status": "CLOSED"
+  }
+ ],
+ "checked": "2026-12-28T19:27:20+00:00"
+}
