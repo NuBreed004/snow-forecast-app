@@ -144,7 +144,7 @@ def eaws(provider, now):
         except urllib.error.HTTPError as e:
             if e.code != 404:
                 raise
-        time.sleep(1)
+        time.sleep(2)
     if not out:
         raise ValueError(f"no {provider} bulletin for today or tomorrow")
     return out
@@ -218,6 +218,7 @@ def main():
                                       if src == "SLF" else eaws(src, now))
                     except Exception as e:
                         cache[src] = e
+                    time.sleep(3)  # one service after another, gently: the shared host refuses a quick burst
                 if isinstance(cache[src], Exception):
                     raise cache[src]
                 b = pick(cache[src], region, now)
