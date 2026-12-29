@@ -2,9 +2,15 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-29T14:07:00+01:00",
+ "updated": "2026-12-29T14:27:00+01:00",
  "station": null,
  "lifts": [
+  {
+   "name": "A1 Schattberg X-press I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
   {
    "name": "E1 Reckmoos Nord I",
    "sector": null,
@@ -12,13 +18,13 @@
    "status": "OPEN"
   },
   {
-   "name": "C1 Hochalmbahn",
+   "name": "L1 Asitzbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "L1 Asitzbahn I",
+   "name": "C1 Hochalmbahn",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -54,31 +60,25 @@
    "status": "OPEN"
   },
   {
-   "name": "B1 12er KOGEL I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "H1 Kohlmaisbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "A1 Schattberg X-press I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "B2 12er KOGEL II",
+   "name": "B1 12er KOGEL I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
    "name": "H2 Kohlmaisbahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "B2 12er KOGEL II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -204,6 +204,12 @@
    "status": "OPEN"
   },
   {
+   "name": "I3 Schönleiten 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "H3 Turm 6er",
    "sector": null,
    "kind": "Chairlift",
@@ -234,12 +240,6 @@
    "status": "OPEN"
   },
   {
-   "name": "I3 Schönleiten 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "I4 Polten 8er",
    "sector": null,
    "kind": "Chairlift",
@@ -253,6 +253,12 @@
   },
   {
    "name": "F4 Lärchfilzen 4er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "A5 Limberg 8er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -277,12 +283,6 @@
   },
   {
    "name": "D5 Sunliner 4er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "A5 Limberg 8er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -378,13 +378,13 @@
    "status": "OPEN"
   },
   {
-   "name": "L10 Riederfeldlift",
+   "name": "A10 Bergfriedlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
   },
   {
-   "name": "A10 Bergfriedlift",
+   "name": "L10 Riederfeldlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T13:07:20+00:00"
+ "checked": "2026-12-29T13:27:19+00:00"
 }
