@@ -2,23 +2,17 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-29T12:07:00+01:00",
+ "updated": "2026-12-29T12:27:00+01:00",
  "station": null,
  "lifts": [
   {
-   "name": "D1b Reiterkogel II",
+   "name": "B1 12er KOGEL I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
    "name": "H1 Kohlmaisbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "B1 12er KOGEL I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -36,13 +30,13 @@
    "status": "OPEN"
   },
   {
-   "name": "L1 Asitzbahn I",
+   "name": "C1 Hochalmbahn",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "C1 Hochalmbahn",
+   "name": "L1 Asitzbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -72,6 +66,12 @@
    "status": "OPEN"
   },
   {
+   "name": "D1b Reiterkogel II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "I2 Schönleitenbahn II",
    "sector": null,
    "kind": "Gondola",
@@ -84,13 +84,13 @@
    "status": "OPEN"
   },
   {
-   "name": "H2 Kohlmaisbahn II",
+   "name": "B2 12er KOGEL II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "B2 12er KOGEL II",
+   "name": "H2 Kohlmaisbahn II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -114,12 +114,6 @@
    "status": "OPEN"
   },
   {
-   "name": "L3 Steinbergbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "F3 Doischberg",
    "sector": null,
    "kind": "Gondola",
@@ -138,7 +132,7 @@
    "status": "OPEN"
   },
   {
-   "name": "E4 Reckmoos Süd",
+   "name": "L3 Steinbergbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -157,6 +151,12 @@
   },
   {
    "name": "L4 Steinbergbahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "E4 Reckmoos Süd",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -204,12 +204,6 @@
    "status": "OPEN"
   },
   {
-   "name": "G3 Wetterkreuz 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "C3 Hochalm 6er",
    "sector": null,
    "kind": "Chairlift",
@@ -240,6 +234,12 @@
    "status": "OPEN"
   },
   {
+   "name": "G3 Wetterkreuz 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "F4 Lärchfilzen 4er",
    "sector": null,
    "kind": "Chairlift",
@@ -253,12 +253,6 @@
   },
   {
    "name": "H4 Panorama 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "H5 Magic 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -283,6 +277,12 @@
   },
   {
    "name": "L5 Asitzgipfelbahn 8er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H5 Magic 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -336,12 +336,6 @@
    "status": "OPEN"
   },
   {
-   "name": "I6 Übungslift Viehhofen",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "H6 Übungslift Kreuzkapelle",
    "sector": null,
    "kind": "Drag lift",
@@ -355,6 +349,12 @@
   },
   {
    "name": "B6 Seekarlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "I6 Übungslift Viehhofen",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -402,13 +402,13 @@
    "status": "OPEN"
   },
   {
-   "name": "L12 Schanteilift",
+   "name": "A12 Mitteregglift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
   },
   {
-   "name": "A12 Mitteregglift",
+   "name": "L12 Schanteilift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -927,6 +927,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Run 33",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Run 34",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "Run 35",
    "sector": null,
    "level": "red",
@@ -1197,18 +1209,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Run 33",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Run 34",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "Run 3a",
    "sector": null,
    "level": "red",
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T11:07:18+00:00"
+ "checked": "2026-12-29T11:27:36+00:00"
 }

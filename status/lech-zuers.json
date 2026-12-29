@@ -6,12 +6,6 @@
  "station": null,
  "lifts": [
   {
-   "name": "Flexenbahn",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Madlochbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -42,12 +36,6 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "Auenfeldjet",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Babylift Zürs",
    "sector": null,
    "kind": "Drag lift",
@@ -61,6 +49,12 @@
   },
   {
    "name": "Bergbahn Lech-Oberlech",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Flexenbahn",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -186,16 +180,22 @@
    "status": "OPEN"
   },
   {
-   "name": "Weibermahdbahn",
-   "sector": null,
-   "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Zugerbergbahn",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
+  },
+  {
+   "name": "Auenfeldjet",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Weibermahdbahn",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T11:07:18+00:00"
+ "checked": "2026-12-29T11:27:36+00:00"
 }
