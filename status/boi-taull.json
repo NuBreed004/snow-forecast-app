@@ -2,17 +2,11 @@
  "resort": "Boí Taüll",
  "operator": "FGC",
  "source": "https://pirineu365.cat/boitaull/en-directe/infoneu/",
- "updated": "2026-12-28T08:44:00+01:00",
+ "updated": "2026-12-29T08:18:00+01:00",
  "station": {
   "open": true
  },
  "lifts": [
-  {
-   "name": "Cinta Neret",
-   "sector": "Boí Taüll",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
   {
    "name": "Cinta Viuet",
    "sector": "Boí Taüll",
@@ -21,6 +15,12 @@
   },
   {
    "name": "Cinta Irgo",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cinta Neret",
    "sector": "Boí Taüll",
    "status": "OPEN",
    "kind": "Magic carpet"
@@ -181,7 +181,7 @@
   {
    "name": "Gran Diagonal",
    "sector": "Boí Taüll",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -329,5 +329,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-28T18:27:20+00:00"
+ "checked": "2026-12-29T07:27:20+00:00"
 }

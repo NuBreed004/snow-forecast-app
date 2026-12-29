@@ -32,7 +32,7 @@
   {
    "name": "Clocheret.",
    "sector": "Arc 1600",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "Transarc 1",
    "sector": "Arc 1800",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
@@ -104,13 +104,13 @@
   {
    "name": "Charmettoger.",
    "sector": "Arc 1800",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "Jardin Alpin",
    "sector": "Arc 1800",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -128,13 +128,13 @@
   {
    "name": "Aiguille Rouge..",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Cable car"
   },
   {
    "name": "Varet",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
@@ -176,25 +176,25 @@
   {
    "name": "Grand Col.",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "Lanchettes",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "St Jacques.",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "Lac des Combes",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -272,7 +272,7 @@
   {
    "name": "Parchey",
    "sector": "Peisey-Vallandry",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -296,7 +296,7 @@
   {
    "name": "Villaroger.",
    "sector": "Villaroger",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
@@ -308,13 +308,13 @@
   {
    "name": "Rhonaz.",
    "sector": "Villaroger",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "Azure",
    "sector": "Villaroger",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Rope tow"
   }
  ],
@@ -707,7 +707,7 @@
   {
    "name": "Arandelieres 2",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -755,7 +755,7 @@
   {
    "name": "Aiguille Rouge",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -815,7 +815,7 @@
   {
    "name": "Robert Blanc",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -1011,5 +1011,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-29T06:47:17+00:00"
+ "checked": "2026-12-29T07:27:20+00:00"
 }

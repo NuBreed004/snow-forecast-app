@@ -2,7 +2,7 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-29T08:07:00+01:00",
+ "updated": "2026-12-29T08:27:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -12,13 +12,13 @@
    "status": "OPEN"
   },
   {
-   "name": "B1 12er KOGEL I",
+   "name": "H1 Kohlmaisbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "H1 Kohlmaisbahn I",
+   "name": "B1 12er KOGEL I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -36,13 +36,13 @@
    "status": "OPEN"
   },
   {
-   "name": "C1 Hochalmbahn",
+   "name": "L1 Asitzbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "L1 Asitzbahn I",
+   "name": "C1 Hochalmbahn",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -84,13 +84,13 @@
    "status": "OPEN"
   },
   {
-   "name": "B2 12er KOGEL II",
+   "name": "H2 Kohlmaisbahn II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "H2 Kohlmaisbahn II",
+   "name": "B2 12er KOGEL II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -168,6 +168,12 @@
    "status": "OPEN"
   },
   {
+   "name": "A6 Schattberg Sprinter",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "E6 TirolS II",
    "sector": null,
    "kind": "Gondola",
@@ -178,12 +184,6 @@
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
-  },
-  {
-   "name": "A6 Schattberg Sprinter",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
   },
   {
    "name": "D2 Hasenauer 8er",
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T07:07:21+00:00"
+ "checked": "2026-12-29T07:27:20+00:00"
 }

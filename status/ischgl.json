@@ -36,6 +36,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Idjochbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Greitspitzlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Sonnenbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -51,6 +63,12 @@
    "name": "Übungslift Viderböden",
    "sector": null,
    "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gratbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -129,6 +147,18 @@
    "name": "Gampenbahn",
    "sector": null,
    "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Velilleckbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pardoramabahn",
+   "sector": null,
+   "kind": "Gondola",
    "status": "OPEN"
   },
   {
@@ -240,39 +270,9 @@
    "status": "OPEN"
   },
   {
-   "name": "Idjochbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Greitspitzlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Gratbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Piz Val Grondabahn",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Velilleckbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Pardoramabahn",
-   "sector": null,
-   "kind": "Gondola",
    "status": "CLOSED"
   },
   {
@@ -597,13 +597,13 @@
    "status": "OPEN"
   },
   {
-   "name": "65a Visnitzbahn Berg - Alp Trida",
+   "name": "65 Visnitzbahn Berg - Alp Trida",
    "sector": null,
    "level": "red",
    "status": "OPEN"
   },
   {
-   "name": "65 Visnitzbahn Berg - Alp Trida",
+   "name": "65a Visnitzbahn Berg - Alp Trida",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T06:47:17+00:00"
+ "checked": "2026-12-29T07:27:20+00:00"
 }
