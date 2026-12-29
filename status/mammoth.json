@@ -2,7 +2,7 @@
  "resort": "Mammoth Mountain",
  "operator": "Mammoth Mountain",
  "source": "https://www.mammothmountain.com/on-the-mountain/mountain-report",
- "updated": "2026-12-29T08:07:21-08:00",
+ "updated": "2026-12-29T08:22:41-08:00",
  "station": {
   "open": true
  },
@@ -71,7 +71,7 @@
    "name": "Panorama Lower",
    "sector": "Main Lodge",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Panorama Upper",
@@ -131,7 +131,7 @@
    "name": "Chair 22",
    "sector": "Canyon Lodge",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Village Gondola",
@@ -1265,5 +1265,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-29T16:07:21+00:00"
+ "checked": "2026-12-29T16:27:18+00:00"
 }

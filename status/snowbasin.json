@@ -255,12 +255,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Lower Pyramid",
-   "sector": "John Paul",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "Mt. Ogden Bowl",
    "sector": "John Paul",
    "level": "black",
@@ -331,6 +325,12 @@
    "sector": "John Paul",
    "level": "black",
    "status": "OPEN"
+  },
+  {
+   "name": "Lower Pyramid",
+   "sector": "John Paul",
+   "level": "black",
+   "status": "CLOSED"
   },
   {
    "name": "119",
@@ -921,5 +921,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T22:50:14+00:00"
+ "checked": "2026-12-29T16:27:18+00:00"
 }

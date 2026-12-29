@@ -579,6 +579,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Brick's Island",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "I-80",
    "sector": "Warm Springs",
    "level": "blue",
@@ -603,6 +609,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Lower Greyhawk",
+   "sector": "Warm Springs",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
    "name": "Lower Limelight",
    "sector": "Warm Springs",
    "level": "blue",
@@ -624,6 +636,12 @@
    "name": "Maiden Lane",
    "sector": "Warm Springs",
    "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mid Greyhawk",
+   "sector": "Warm Springs",
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -685,24 +703,6 @@
    "sector": "Warm Springs",
    "level": "blue",
    "status": "OPEN"
-  },
-  {
-   "name": "Lower Greyhawk",
-   "sector": "Warm Springs",
-   "level": "green",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "Mid Greyhawk",
-   "sector": "Warm Springs",
-   "level": "blue",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "Brick's Island",
-   "sector": "Warm Springs",
-   "level": "blue",
-   "status": "CLOSED"
   },
   {
    "name": "Little Scorpion",
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T16:07:21+00:00"
+ "checked": "2026-12-29T16:27:18+00:00"
 }

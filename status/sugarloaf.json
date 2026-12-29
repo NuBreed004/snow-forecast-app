@@ -2,7 +2,7 @@
  "resort": "Sugarloaf",
  "operator": "Sugarloaf (Boyne Resorts)",
  "source": "https://www.sugarloaf.com/mountain-report",
- "updated": "2026-12-29T14:45:47Z",
+ "updated": "2026-12-29T16:26:05Z",
  "station": {
   "open": true,
   "hours": "08:30–14:50"
@@ -42,7 +42,7 @@
    "name": "Double Runner West",
    "sector": "Double Runner",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "SuperQuad",
@@ -237,7 +237,7 @@
    "name": "Lower Double Bitter",
    "sector": "SuperQuad",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Lower Sheer Boom",
@@ -381,7 +381,7 @@
    "name": "Sluice",
    "sector": "Skyline",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Spillway X-Cut",
@@ -1158,5 +1158,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T14:47:20+00:00"
+ "checked": "2026-12-29T16:27:18+00:00"
 }
