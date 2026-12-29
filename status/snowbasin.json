@@ -9,7 +9,7 @@
    "name": "Allen Peak Tram",
    "sector": null,
    "kind": "Cable car",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Needles Gondola",
@@ -609,12 +609,6 @@
    "status": "OPEN"
   },
   {
-   "name": "The Wallow",
-   "sector": "Needles",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "Two Bit Street",
    "sector": "Needles",
    "level": "blue",
@@ -672,6 +666,12 @@
    "name": "Stein's",
    "sector": "Needles",
    "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "The Wallow",
+   "sector": "Needles",
+   "level": "black",
    "status": "CLOSED"
   },
   {
@@ -921,5 +921,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T17:47:19+00:00"
+ "checked": "2026-12-29T19:07:17+00:00"
 }
