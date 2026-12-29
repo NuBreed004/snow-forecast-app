@@ -2,7 +2,7 @@
  "resort": "Silver Star Mountain Resort",
  "operator": "SilverStar Mountain Resort",
  "source": "https://www.skisilverstar.com/the-mountain/weather-conditions/lift-trail-status/",
- "updated": "2026-12-28T16:37:00-07:00",
+ "updated": "2026-12-29T05:39:07-07:00",
  "station": null,
  "lifts": [
   {
@@ -21,7 +21,7 @@
    "name": "Des Schumann Summit Express",
    "sector": "Comet - Alpine Trails",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Silver Woods Express",
@@ -45,13 +45,13 @@
    "name": "Silver Queen",
    "sector": "Silver Queen - Beginner Area",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tube Town Carpet",
    "sector": "Tube Town",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Adventure Centre Carpet",
@@ -63,7 +63,7 @@
    "name": "Discovery Carpet",
    "sector": "Discovery Zone - Beginner Area",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "America/Vancouver",
@@ -180,7 +180,7 @@
    "name": "Chalet Alley",
    "sector": "Comet - Alpine Trails",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Christmas Bowl",
@@ -246,7 +246,7 @@
    "name": "Face",
    "sector": "Comet - Alpine Trails",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Far Out",
@@ -270,7 +270,7 @@
    "name": "Hot Dog",
    "sector": "Comet - Alpine Trails",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Little Dipper",
@@ -300,7 +300,7 @@
    "name": "Milky Way",
    "sector": "Comet - Alpine Trails",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Moonbeam",
@@ -324,7 +324,7 @@
    "name": "Show Off",
    "sector": "Comet - Alpine Trails",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Skunk Hollow",
@@ -480,19 +480,19 @@
    "name": "Creekside",
    "sector": "Silver Queen - Beginner Area",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "OP1",
    "sector": "Silver Queen - Beginner Area",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Silver Queen",
    "sector": "Silver Queen - Beginner Area",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "25 North",
@@ -867,5 +867,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T23:47:23+00:00"
+ "checked": "2026-12-29T14:09:01+00:00"
 }

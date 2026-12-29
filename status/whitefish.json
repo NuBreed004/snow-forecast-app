@@ -99,12 +99,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Bad Rock",
-   "sector": "Chair 1 - Big Mountain Express",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "Bench Runs",
    "sector": "Chair 1 - Big Mountain Express",
    "level": "blue",
@@ -123,21 +117,27 @@
    "status": "OPEN"
   },
   {
+   "name": "Easy Out",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
    "name": "Inspiration",
    "sector": "Chair 1 - Big Mountain Express",
    "level": "blue",
    "status": "OPEN"
   },
   {
-   "name": "Over the Hill Gang",
+   "name": "No Name",
    "sector": "Chair 1 - Big Mountain Express",
-   "level": "blue",
+   "level": "black",
    "status": "OPEN"
   },
   {
-   "name": "Ptarmigan Bowl",
+   "name": "Over the Hill Gang",
    "sector": "Chair 1 - Big Mountain Express",
-   "level": "black",
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -156,6 +156,12 @@
    "name": "Bad Medicine",
    "sector": "Chair 1 - Big Mountain Express",
    "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bad Rock",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -186,12 +192,6 @@
    "name": "Chute",
    "sector": "Chair 1 - Big Mountain Express",
    "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "Easy Out",
-   "sector": "Chair 1 - Big Mountain Express",
-   "level": "green",
    "status": "OPEN"
   },
   {
@@ -267,12 +267,6 @@
    "status": "OPEN"
   },
   {
-   "name": "No Name",
-   "sector": "Chair 1 - Big Mountain Express",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "North Bowl Face",
    "sector": "Chair 1 - Big Mountain Express",
    "level": "black",
@@ -280,6 +274,12 @@
   },
   {
    "name": "Powder Bowl",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ptarmigan Bowl",
    "sector": "Chair 1 - Big Mountain Express",
    "level": "black",
    "status": "OPEN"
@@ -369,12 +369,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Central Avenue",
-   "sector": "Chair 3 - Tenderfoot",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "Hailey's",
    "sector": "Chair 3 - Tenderfoot",
    "level": "green",
@@ -396,6 +390,12 @@
    "name": "Alpinglow Alley",
    "sector": "Chair 3 - Tenderfoot",
    "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Central Avenue",
+   "sector": "Chair 3 - Tenderfoot",
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -597,12 +597,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Lacy Lane",
-   "sector": "Chair 8 - Hellroaring",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "Chet's Stache",
    "sector": "Chair 8 - Hellroaring",
    "level": "black",
@@ -618,6 +612,12 @@
    "name": "Gray's Golf Course",
    "sector": "Chair 8 - Hellroaring",
    "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lacy Lane",
+   "sector": "Chair 8 - Hellroaring",
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -681,6 +681,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Big Creek",
+   "sector": "Chair 11 - Flower Point",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "Inside Road",
    "sector": "Chair 11 - Flower Point",
    "level": "blue",
@@ -694,12 +700,6 @@
   },
   {
    "name": "Ridge Run",
-   "sector": "Chair 11 - Flower Point",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "Big Creek",
    "sector": "Chair 11 - Flower Point",
    "level": "blue",
    "status": "OPEN"
@@ -741,15 +741,15 @@
    "status": "OPEN"
   },
   {
-   "name": "Stumptown",
-   "sector": "Bigfoot T-Bar 2",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "Whiskey Spring",
    "sector": "Bigfoot T-Bar 2",
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stumptown",
+   "sector": "Bigfoot T-Bar 2",
+   "level": "black",
    "status": "OPEN"
   },
   {
@@ -766,6 +766,12 @@
   },
   {
    "name": "Depot Terrain Park",
+   "sector": "Terrain Parks",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Central Avenue",
    "sector": "Terrain Parks",
    "level": "blue",
    "status": "OPEN"
@@ -793,13 +799,7 @@
    "sector": "Terrain Parks",
    "level": "blue",
    "status": "CLOSED"
-  },
-  {
-   "name": "Lower Central Avenue",
-   "sector": "Terrain Parks",
-   "level": "blue",
-   "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T19:27:20+00:00"
+ "checked": "2026-12-29T14:09:01+00:00"
 }

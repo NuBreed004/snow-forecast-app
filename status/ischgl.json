@@ -174,12 +174,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Doppelstöckige Pendelbahn",
-   "sector": null,
-   "kind": "Cable car",
-   "status": "OPEN"
-  },
-  {
    "name": "Luftseilbahn",
    "sector": null,
    "kind": "Cable car",
@@ -271,6 +265,12 @@
   },
   {
    "name": "Piz Val Grondabahn",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Doppelstöckige Pendelbahn",
    "sector": null,
    "kind": "Cable car",
    "status": "CLOSED"
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T13:27:19+00:00"
+ "checked": "2026-12-29T14:09:01+00:00"
 }
