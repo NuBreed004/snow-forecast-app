@@ -9,7 +9,7 @@
    "name": "Aerial Tram",
    "sector": "Peruvian Gulch",
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Peruvian",
@@ -21,73 +21,73 @@
    "name": "Peruvian Tunnel",
    "sector": "Mineral Basin",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chickadee",
    "sector": "Peruvian Gulch",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Little Cloud",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Mineral Basin",
    "sector": "Mineral Basin",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Baldy",
    "sector": "Mineral Basin",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chickadee Conveyor",
    "sector": "Peruvian Gulch",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Gad 2",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Gadzoom",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Mid-Gad",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Wilbere",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Baby Thunder",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Baby Thunder Conveyor",
    "sector": "Gad Valley",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
  "tz": "America/Denver",
@@ -588,7 +588,7 @@
    "name": "Road to Provo",
    "sector": "Gad Valley",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Old Ladies",
@@ -1299,5 +1299,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-29T00:07:24+00:00"
+ "checked": "2026-12-29T16:07:21+00:00"
 }

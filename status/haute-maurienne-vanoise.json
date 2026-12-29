@@ -113,7 +113,7 @@
   {
    "name": "TC Arrondaz",
    "sector": "Plateau d'Arrondaz",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -149,7 +149,7 @@
   {
    "name": "Tapis",
    "sector": "Plateau d'Arrondaz",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Magic carpet"
   },
   {
@@ -203,7 +203,7 @@
   {
    "name": "TSD La Repose",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -221,19 +221,19 @@
   {
    "name": "TK Les Granges",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK Les Mélèzes",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK St Joseph",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -248,25 +248,25 @@
   {
    "name": "L'Eterlou",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "La Charrière",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "La Mulinière",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Le Jeu",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -284,13 +284,13 @@
   {
    "name": "L'Armoise",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "L'Ortet",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -302,7 +302,7 @@
   {
    "name": "Le Paerot",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -314,19 +314,19 @@
   {
    "name": "Bellecote",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "La Choulliére",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "La Cochette",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -350,7 +350,7 @@
   {
    "name": "Plan Sec",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -530,31 +530,31 @@
   {
    "name": "Chalets",
    "sector": "Plateau d'Arrondaz",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Pigniers",
    "sector": "Plateau d'Arrondaz",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Plateau 1",
    "sector": "Plateau d'Arrondaz",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Plateau 2",
    "sector": "Plateau d'Arrondaz",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Arolles",
    "sector": "Plateau d'Arrondaz",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -596,13 +596,13 @@
   {
    "name": "Lagopède",
    "sector": "Plateau d'Arrondaz",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Arrondaz",
    "sector": "Plateau d'Arrondaz",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -632,7 +632,7 @@
   {
    "name": "Col",
    "sector": "Punta Bagna",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -662,7 +662,7 @@
   {
    "name": "Argentier",
    "sector": "Punta Bagna",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -704,7 +704,7 @@
   {
    "name": "Corniche",
    "sector": "Punta Bagna",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -722,7 +722,7 @@
   {
    "name": "Route de la Repose",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -734,7 +734,7 @@
   {
    "name": "Les Marmottes",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -746,7 +746,7 @@
   {
    "name": "Carrelet",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -764,7 +764,7 @@
   {
    "name": "Le Stade",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -818,55 +818,55 @@
   {
    "name": "Grange 1",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Les Blanchons",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Retour des Granges",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Ste Anne",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Grange 2",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Les Myrtilles",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Les Piniers",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Mélèzes",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "L'Arlette",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -878,7 +878,7 @@
   {
    "name": "Les Cerfs",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -894,5 +894,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-29T15:47:25+00:00"
+ "checked": "2026-12-29T16:07:21+00:00"
 }

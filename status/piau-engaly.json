@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-29T15:35:00+01:00",
+ "updated": "2026-12-29T16:05:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -12,13 +12,13 @@
    "name": "Campbielh",
    "sector": "Remontees Mecaniques",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tapis école",
    "sector": "Remontees Mecaniques",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Engaly",
@@ -54,13 +54,13 @@
    "name": "Marmottes 1",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Marmottes 2",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Paris",
@@ -312,5 +312,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-29T15:47:25+00:00"
+ "checked": "2026-12-29T16:07:21+00:00"
 }

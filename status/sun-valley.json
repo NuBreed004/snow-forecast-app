@@ -9,7 +9,7 @@
    "name": "Broadway",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lookout",
@@ -21,7 +21,7 @@
    "name": "Mayday",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Frenchman's",
@@ -33,49 +33,49 @@
    "name": "Roundhouse Express",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Christmas",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lookout Express",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "River Run",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Kinderspielplatz",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Seattle Ridge",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Challenger",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Flying Squirrel",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
  "tz": "America/Denver",
@@ -651,6 +651,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Race Arena",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "Upper Flying Squirrel",
    "sector": "Warm Springs",
    "level": "blue",
@@ -681,6 +687,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Lower Greyhawk",
+   "sector": "Warm Springs",
+   "level": "green",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Mid Greyhawk",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "IN_PREVISION"
+  },
+  {
    "name": "Brick's Island",
    "sector": "Warm Springs",
    "level": "blue",
@@ -696,12 +714,6 @@
    "name": "Lower Cozy",
    "sector": "Warm Springs",
    "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Lower Greyhawk",
-   "sector": "Warm Springs",
-   "level": "green",
    "status": "CLOSED"
   },
   {
@@ -723,19 +735,7 @@
    "status": "CLOSED"
   },
   {
-   "name": "Mid Greyhawk",
-   "sector": "Warm Springs",
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "Mid Hemingway",
-   "sector": "Warm Springs",
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Race Arena",
    "sector": "Warm Springs",
    "level": "blue",
    "status": "CLOSED"
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T15:47:25+00:00"
+ "checked": "2026-12-29T16:07:21+00:00"
 }
