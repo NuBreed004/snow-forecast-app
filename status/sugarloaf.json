@@ -2,7 +2,7 @@
  "resort": "Sugarloaf",
  "operator": "Sugarloaf (Boyne Resorts)",
  "source": "https://www.sugarloaf.com/mountain-report",
- "updated": "2026-12-29T13:00:01Z",
+ "updated": "2026-12-29T13:47:24Z",
  "station": {
   "open": true,
   "hours": "08:30–14:50"
@@ -12,13 +12,13 @@
    "name": "Moose-calator",
    "sector": "Base Area",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Sawduster",
    "sector": "Base Area",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Snubber",
@@ -30,7 +30,7 @@
    "name": "Skidway",
    "sector": "Base Area",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Double Runner East",
@@ -90,7 +90,7 @@
    "name": "Bucksaw Express",
    "sector": "West Mountain",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "West Mountain",
@@ -1158,5 +1158,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T13:07:20+00:00"
+ "checked": "2026-12-29T13:47:24+00:00"
 }
