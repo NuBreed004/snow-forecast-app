@@ -6,52 +6,10 @@
  "station": null,
  "lifts": [
   {
-   "name": "Base Lift (ベースリフト)",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "Red chair (レッドチェア)",
+   "name": "Base Lift (ベースリフト) 8:15~17:00 2. Red chair (レッドチェア)",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
-  },
-  {
-   "name": "Mid chair (ミッドチェア)",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "Green chair (グリーンチェア)",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "Blue chair (ブルーチェア)",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "Seventh heaven (セブンス ヘブン)",
-   "sector": null,
-   "kind": "Lift",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "Crystal chair (クリスタル チェア)",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "Rw.ロープウェイ",
-   "sector": null,
-   "kind": "Cable car",
-   "status": "IN_PREVISION"
   }
  ],
  "tz": "Asia/Tokyo",
@@ -84,7 +42,7 @@
    "name": "Blue ゲレンデ",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "スノボデビューエリア",
@@ -141,5 +99,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T19:47:38+00:00"
+ "checked": "2026-12-29T00:47:19+00:00"
 }
