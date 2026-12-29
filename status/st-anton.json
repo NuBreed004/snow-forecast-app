@@ -12,6 +12,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Albonabahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Albonagratbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Angerlift",
    "sector": null,
    "kind": "Drag lift",
@@ -156,22 +168,16 @@
    "status": "OPEN"
   },
   {
+   "name": "Valfagehrbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Walchlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
-  },
-  {
-   "name": "Albonabahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Albonagratbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
   },
   {
    "name": "Arlenmähderbahn",
@@ -199,12 +205,6 @@
   },
   {
    "name": "Tanzbödenbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Valfagehrbahn",
    "sector": null,
    "kind": "Detachable chairlift",
    "status": "CLOSED"
@@ -417,6 +417,12 @@
    "status": "OPEN"
   },
   {
+   "name": "100 Valfagehr",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "102 Rauztobel",
    "sector": null,
    "level": "blue",
@@ -436,6 +442,18 @@
   },
   {
    "name": "104 Mittelstation - Passage - Stuben",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "106 Albona",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "107 Sonnleiten",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -681,12 +699,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "100 Valfagehr",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "101 Pfannenköpfe",
    "sector": null,
    "level": "route",
@@ -694,18 +706,6 @@
   },
   {
    "name": "105 Seelehang",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "106 Albona",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "107 Sonnleiten",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T13:47:30+00:00"
+ "checked": "2026-12-29T07:07:21+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Panticosa",
  "operator": "Aramón",
  "source": "https://www.aramon.com/formigal-panticosa/partes/parteNieve",
- "updated": "2026-12-28T16:08:00+01:00",
+ "updated": "2026-12-29T07:48:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -26,7 +26,7 @@
   {
    "name": "Ibon de Sabocos",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -155,13 +155,13 @@
   {
    "name": "Ibón",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "La Ripera",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -179,7 +179,7 @@
   {
    "name": "Tendeñera",
    "sector": "Sabocos",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -375,6 +375,5 @@
    "level": "route"
   }
  ],
- "plan_for": "2026-12-29",
- "checked": "2026-12-28T15:07:18+00:00"
+ "checked": "2026-12-29T07:07:21+00:00"
 }

@@ -483,6 +483,12 @@
    "level": "blue"
   },
   {
+   "name": "5b Übungspiste Bingojet",
+   "sector": "Flachau",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
    "name": "5c Übungspiste Dinojet",
    "sector": "Flachau",
    "status": "OPEN",
@@ -505,12 +511,6 @@
    "sector": "Flachau",
    "status": "OPEN",
    "level": "blue"
-  },
-  {
-   "name": "1 Hermann Maier Weltcupstrecke (Abfahrt Starjet 1)",
-   "sector": "Flachau",
-   "status": "OPEN",
-   "level": "red"
   },
   {
    "name": "3 Abfahrt Starjet 3",
@@ -555,10 +555,10 @@
    "level": "blue"
   },
   {
-   "name": "5b Übungspiste Bingojet",
+   "name": "1 Hermann Maier Weltcupstrecke (Abfahrt Starjet 1)",
    "sector": "Flachau",
    "status": "CLOSED",
-   "level": "blue"
+   "level": "red"
   },
   {
    "name": "7 Abfahrt Spacejet 3 (rechts)",
@@ -1341,5 +1341,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-28T16:27:20+00:00"
+ "checked": "2026-12-29T07:07:21+00:00"
 }
