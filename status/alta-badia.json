@@ -729,12 +729,6 @@
    "level": "blue"
   },
   {
-   "name": "Collegamento Armentarola - Piz Sorega",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
    "name": "Piz Sorega A",
    "sector": null,
    "status": "OPEN",
@@ -753,13 +747,19 @@
    "level": "blue"
   },
   {
+   "name": "Codes",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
    "name": "Raccordo Piz Sorega B - Armentarola",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
   },
   {
-   "name": "Codes",
+   "name": "Collegamento Armentarola - Piz Sorega",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
@@ -939,5 +939,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-28T20:07:19+00:00"
+ "checked": "2026-12-29T09:27:19+00:00"
 }
