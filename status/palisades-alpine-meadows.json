@@ -2,7 +2,7 @@
  "resort": "Palisades Tahoe Alpine Meadows",
  "operator": "Palisades Tahoe",
  "source": "https://www.palisadestahoe.com/mountain-information/mountain-report",
- "updated": "2026-12-29T07:23:12-08:00",
+ "updated": "2026-12-29T07:42:48-08:00",
  "station": {
   "open": true
  },
@@ -47,7 +47,7 @@
    "name": "Yellow",
    "sector": "Summit Peak",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Lakeview",
@@ -65,7 +65,7 @@
    "name": "Scott",
    "sector": "Scott/Lakeview Peak",
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Subway",
@@ -743,5 +743,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T15:27:20+00:00"
+ "checked": "2026-12-29T15:47:25+00:00"
 }
