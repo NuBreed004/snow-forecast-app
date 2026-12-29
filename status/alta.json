@@ -2,7 +2,7 @@
  "resort": "Alta Ski Area",
  "operator": "Alta Ski Area",
  "source": "https://www.alta.com/lift-terrain-status",
- "updated": "2026-12-29T15:31:00-07:00",
+ "updated": "2026-12-29T16:00:00-07:00",
  "station": null,
  "lifts": [
   {
@@ -21,7 +21,7 @@
    "name": "Sugarloaf",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Collins",
@@ -33,7 +33,7 @@
    "name": "Wildcat",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "America/Denver",
@@ -252,31 +252,31 @@
    "name": "Devil's Elbow",
    "sector": "Sugarloaf",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Rollercoaster",
    "sector": "Sugarloaf",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Razor Back",
    "sector": "Sugarloaf",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sugar Bowl",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gravy Boat",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "East Baldy Traverse (EBT)",
@@ -288,19 +288,19 @@
    "name": "Extrovert",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Amen",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Supreme Access",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Cecret Chutes",
@@ -324,37 +324,37 @@
    "name": "Chartreuse",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Glory Gulch",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Running Dog Nose",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Glory Hole",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Yellow Trail",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "East Greeley",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "East Baldy",
@@ -480,7 +480,7 @@
    "name": "Eddie's High Nowhere",
    "sector": "Collins",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gunsight",
@@ -648,104 +648,104 @@
    "name": "Ballroom",
    "sector": "Collins",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Harold's",
    "sector": "Collins",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Shoulder Traverse",
    "sector": "Collins",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Baldy Shoulder",
    "sector": "Collins",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tombstone",
    "sector": "Collins",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Aggie's Alley",
    "sector": "Wildcat",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Blitz",
    "sector": "Wildcat",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Taint",
    "sector": "Wildcat",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Stimulation",
    "sector": "Wildcat",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Johnson's Warm-up",
    "sector": "Wildcat",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Punch Bowl",
    "sector": "Wildcat",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Bear Paw",
    "sector": "Wildcat",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Rock Gully",
    "sector": "Wildcat",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Wildcat Face",
    "sector": "Wildcat",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Wildcat Bowl",
    "sector": "Wildcat",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Westward Ho",
    "sector": "Wildcat",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Blackjack/Snowbird Return",
    "sector": "Wildcat",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T22:47:36+00:00"
+ "checked": "2026-12-29T23:07:35+00:00"
 }
