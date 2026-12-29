@@ -2,7 +2,7 @@
  "resort": "Loser-Altaussee",
  "operator": "Loser Bergbahnen",
  "source": "https://www.loser.at/wp-json/loser/v2/live",
- "updated": "2026-12-27T06:50:35+01:00",
+ "updated": "2026-12-29T07:20:34+01:00",
  "station": null,
  "lifts": [
   {
@@ -39,13 +39,13 @@
    "name": "L4 Sonnleiten",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "L5 Sommersitz",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "L6 Ramsau",
@@ -72,25 +72,25 @@
    "name": "12 Egglgrube",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "10 Skiweg Augstsee",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "9 Sonnleiten",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "8 Sonnenhang",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "26 Skikinderland",
@@ -195,5 +195,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-28T20:07:19+00:00"
+ "checked": "2026-12-29T06:27:17+00:00"
 }
