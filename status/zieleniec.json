@@ -12,6 +12,12 @@
    "status": "OPEN"
   },
   {
+   "name": "B2 Talerzyk",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "BT Taśma",
    "sector": null,
    "kind": "Magic carpet",
@@ -126,16 +132,16 @@
    "status": "OPEN"
   },
   {
-   "name": "WT2 Taśma",
+   "name": "WT1 Taśma",
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
   },
   {
-   "name": "B2 Talerzyk",
+   "name": "WT2 Taśma",
    "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
+   "kind": "Magic carpet",
+   "status": "OPEN"
   },
   {
    "name": "NT Taśma",
@@ -184,18 +190,18 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "CLOSED"
-  },
-  {
-   "name": "WT1 Taśma",
-   "sector": null,
-   "kind": "Magic carpet",
-   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Warsaw",
  "runs": [
   {
    "name": "B1 Ośla łączka",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "B2 Prawa",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -405,16 +411,16 @@
    "status": "OPEN"
   },
   {
-   "name": "WT2",
+   "name": "WT1",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
   },
   {
-   "name": "B2 Prawa",
+   "name": "WT2",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "NT",
@@ -469,13 +475,7 @@
    "sector": null,
    "level": "red",
    "status": "CLOSED"
-  },
-  {
-   "name": "WT1",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T20:07:19+00:00"
+ "checked": "2026-12-29T09:56:17+00:00"
 }

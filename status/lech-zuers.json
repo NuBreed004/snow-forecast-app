@@ -6,6 +6,36 @@
  "station": null,
  "lifts": [
   {
+   "name": "Flexenbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Rüfikopfbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Rüfikopfbahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Seekopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Zürserseebahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "UNKNOWN"
+  },
+  {
    "name": "Auenfeldjet",
    "sector": null,
    "kind": "Gondola",
@@ -25,12 +55,6 @@
   },
   {
    "name": "Bergbahn Lech-Oberlech",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Flexenbahn",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -84,18 +108,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Rüfikopfbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Rüfikopfbahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Schafalplift",
    "sector": null,
    "kind": "Drag lift",
@@ -123,12 +135,6 @@
    "name": "Schüttbodenlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Seekopfbahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -189,12 +195,6 @@
    "name": "Zugerbergbahn",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Zürserseebahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "OPEN"
   }
  ],
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T08:27:19+00:00"
+ "checked": "2026-12-29T09:56:17+00:00"
 }
