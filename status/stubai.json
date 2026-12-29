@@ -465,6 +465,12 @@
    "status": "OPEN"
   },
   {
+   "name": "3 Seeschuss",
+   "sector": "Stubaier Gletscher",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "4 Schaufelschuss",
    "sector": "Stubaier Gletscher",
    "level": "blue",
@@ -627,10 +633,22 @@
    "status": "OPEN"
   },
   {
+   "name": "Schartenschuss",
+   "sector": "Stubaier Gletscher",
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
    "name": "Steile Zunge",
    "sector": "Stubaier Gletscher",
    "level": "route",
    "status": "CLOSED"
+  },
+  {
+   "name": "Bildstöckljoch",
+   "sector": "Stubaier Gletscher",
+   "level": "route",
+   "status": "OPEN"
   },
   {
    "name": "Kanonenrohr",
@@ -645,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T06:47:17+00:00"
+ "checked": "2026-12-29T08:47:20+00:00"
 }

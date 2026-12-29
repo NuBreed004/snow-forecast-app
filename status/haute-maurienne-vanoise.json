@@ -29,7 +29,7 @@
   {
    "name": "TS Fournache",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -215,7 +215,7 @@
   {
    "name": "TS Le Clot",
    "sector": "Repose",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -656,7 +656,7 @@
   {
    "name": "Jeu",
    "sector": "Punta Bagna",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -704,13 +704,13 @@
   {
    "name": "Corniche",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "Punta Bagna",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -872,7 +872,7 @@
   {
    "name": "Le Clot",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -894,5 +894,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-29T08:27:19+00:00"
+ "checked": "2026-12-29T08:47:20+00:00"
 }

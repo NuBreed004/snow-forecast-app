@@ -50,25 +50,25 @@
   {
    "name": "GLACIERS 1 - Retour Roche de Mio",
    "sector": "Live 3000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "GLACIERS 1 - Vers Live3000",
    "sector": "Live 3000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "Glaciers 2",
    "sector": "Live 3000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "Chalet de Bellecôte",
    "sector": "Live 3000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -290,7 +290,7 @@
   {
    "name": "Inversens.",
    "sector": "Plagne Bellecote",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -308,7 +308,7 @@
   {
    "name": "Tyrolien",
    "sector": "Plagne Bellecote",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -332,7 +332,7 @@
   {
    "name": "Plateau de Carella",
    "sector": "Plagne Bellecote",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Rope tow"
   },
   {
@@ -590,7 +590,7 @@
   {
    "name": "Aiguille Rouge..",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Cable car"
   },
   {
@@ -638,7 +638,7 @@
   {
    "name": "Grand Col.",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -905,19 +905,19 @@
   {
    "name": "Frete",
    "sector": "Live 3000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Combe",
    "sector": "Live 3000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Lanche Ronde",
    "sector": "Live 3000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1037,7 +1037,7 @@
   {
    "name": "Esselet",
    "sector": "Montchavin - les Coches",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1073,7 +1073,7 @@
   {
    "name": "Malatray",
    "sector": "Montchavin - les Coches",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -1199,7 +1199,7 @@
   {
    "name": "Coqs",
    "sector": "Plagne Aime 2000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -2003,13 +2003,13 @@
   {
    "name": "Arandelieres 2",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Grand Col",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -2051,7 +2051,7 @@
   {
    "name": "Aiguille Rouge",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -2105,13 +2105,13 @@
   {
    "name": "Refuge",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "Robert Blanc",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -2307,5 +2307,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-29T08:27:19+00:00"
+ "checked": "2026-12-29T08:47:20+00:00"
 }

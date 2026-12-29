@@ -386,7 +386,7 @@
   {
    "name": "Drosera",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "DELAYED",
    "level": "blue"
   },
   {
@@ -440,7 +440,7 @@
   {
    "name": "Les Esserts",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -488,7 +488,7 @@
   {
    "name": "Liaison Ruan-Drosera",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -506,7 +506,7 @@
   {
    "name": "Marie Bochet",
    "sector": "Domaine Alpin",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -596,7 +596,7 @@
   {
    "name": "Cave",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "DELAYED",
    "level": "red"
   },
   {
@@ -626,7 +626,7 @@
   {
    "name": "Franck Piccard",
    "sector": "Domaine Alpin",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -656,7 +656,7 @@
   {
    "name": "Liaison Bellevue-Cave",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -668,13 +668,13 @@
   {
    "name": "Ruan Partie Basse",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "DELAYED",
    "level": "red"
   },
   {
    "name": "Ruan Partie Haute",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "DELAYED",
    "level": "red"
   },
   {
@@ -686,7 +686,7 @@
   {
    "name": "Stade Eterlou",
    "sector": "Domaine Alpin",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -722,9 +722,9 @@
   {
    "name": "Plan Partie Basse",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   }
  ],
- "checked": "2026-12-29T08:27:19+00:00"
+ "checked": "2026-12-29T08:47:20+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Peyragudes",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
- "updated": "2026-12-29T08:25:00+01:00",
+ "updated": "2026-12-29T08:40:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -219,7 +219,7 @@
    "name": "Faucon Haut",
    "sector": "Cimes",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Blanche Neige",
@@ -273,7 +273,7 @@
    "name": "Privilège",
    "sector": "Peyresourde Bas",
    "level": "blue",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Retour Privilège",
@@ -402,5 +402,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T08:27:19+00:00"
+ "checked": "2026-12-29T08:47:20+00:00"
 }
