@@ -180,12 +180,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Daunjoch",
-   "sector": "Stubaier Gletscher",
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Pfaffengrat",
    "sector": "Stubaier Gletscher",
    "kind": "Chairlift",
@@ -471,12 +465,6 @@
    "status": "OPEN"
   },
   {
-   "name": "3 Seeschuss",
-   "sector": "Stubaier Gletscher",
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "4 Schaufelschuss",
    "sector": "Stubaier Gletscher",
    "level": "blue",
@@ -510,7 +498,7 @@
    "name": "9 Kogelferner",
    "sector": "Stubaier Gletscher",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "10 Windachferner Nord",
@@ -615,12 +603,6 @@
    "status": "OPEN"
   },
   {
-   "name": "27 Daunhill",
-   "sector": "Stubaier Gletscher",
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "28 Skiweg Mutterberg",
    "sector": "Stubaier Gletscher",
    "level": "blue",
@@ -636,28 +618,16 @@
    "name": "Fernau",
    "sector": "Stubaier Gletscher",
    "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Wilde Grube",
    "sector": "Stubaier Gletscher",
    "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Schartenschuss",
-   "sector": "Stubaier Gletscher",
-   "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Steile Zunge",
-   "sector": "Stubaier Gletscher",
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Bildstöckljoch",
    "sector": "Stubaier Gletscher",
    "level": "route",
    "status": "CLOSED"
@@ -675,5 +645,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T20:07:19+00:00"
+ "checked": "2026-12-29T06:47:17+00:00"
 }

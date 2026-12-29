@@ -60,12 +60,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Daunjoch",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Pfaffengrat",
    "sector": null,
    "kind": "Chairlift",
@@ -171,12 +165,6 @@
    "status": "OPEN"
   },
   {
-   "name": "3 Seeschuss",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "4 Schaufelschuss",
    "sector": null,
    "level": "blue",
@@ -210,7 +198,7 @@
    "name": "9 Kogelferner",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "10 Windachferner Nord",
@@ -315,12 +303,6 @@
    "status": "OPEN"
   },
   {
-   "name": "27 Daunhill",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "28 Skiweg Mutterberg",
    "sector": null,
    "level": "blue",
@@ -336,28 +318,16 @@
    "name": "Fernau",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Wilde Grube",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Schartenschuss",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Steile Zunge",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Bildstöckljoch",
    "sector": null,
    "level": "route",
    "status": "CLOSED"
@@ -375,5 +345,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T20:07:19+00:00"
+ "checked": "2026-12-29T06:47:17+00:00"
 }
