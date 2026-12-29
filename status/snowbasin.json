@@ -87,12 +87,6 @@
  "tz": "America/Denver",
  "runs": [
   {
-   "name": "Easter Bowl Gate",
-   "sector": "Access Gates",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "Flank Gate",
    "sector": "Access Gates",
    "level": "black",
@@ -117,12 +111,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Lower Sister's Gate",
-   "sector": "Access Gates",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "Mt Ogden Road Gate",
    "sector": "Access Gates",
    "level": "black",
@@ -141,22 +129,22 @@
    "status": "OPEN"
   },
   {
-   "name": "The Burn Gate",
-   "sector": "Access Gates",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "Tram Gate",
    "sector": "Access Gates",
    "level": "black",
    "status": "OPEN"
   },
   {
-   "name": "Upper Sister's Gate",
+   "name": "Easter Bowl Gate",
    "sector": "Access Gates",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Sister's Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "CLOSED"
   },
   {
    "name": "Middle Bowl Cirque Gate",
@@ -183,6 +171,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "The Burn Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
    "name": "The Wallow",
    "sector": "Access Gates",
    "level": "black",
@@ -190,6 +184,12 @@
   },
   {
    "name": "Upper Mt Ogden Bowl Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Upper Sister's Gate",
    "sector": "Access Gates",
    "level": "black",
    "status": "CLOSED"
@@ -921,5 +921,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T19:47:37+00:00"
+ "checked": "2026-12-29T20:27:19+00:00"
 }
