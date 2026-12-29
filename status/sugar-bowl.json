@@ -6,18 +6,60 @@
  "station": null,
  "lifts": [
   {
+   "name": "Jerome Hill Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Summit Chair",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
+   "name": "White Pine",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Flume Carpet",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Christmas Tree Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mt. Disney Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nob Hill",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Gondola",
    "sector": null,
    "kind": "Gondola",
    "status": "CLOSED"
+  },
+  {
+   "name": "Crow's Peak",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
   }
  ],
  "tz": "America/Los_Angeles",
- "checked": "2026-12-29T01:07:18+00:00"
+ "checked": "2026-12-29T17:27:22+00:00"
 }

@@ -2,15 +2,9 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-29T18:07:00+01:00",
+ "updated": "2026-12-29T18:27:00+01:00",
  "station": null,
  "lifts": [
-  {
-   "name": "I1 Schönleitenbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
   {
    "name": "G1 Bernkogelbahn I",
    "sector": null,
@@ -72,6 +66,12 @@
    "status": "OPEN"
   },
   {
+   "name": "I1 Schönleitenbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "I2 Schönleitenbahn II",
    "sector": null,
    "kind": "Gondola",
@@ -114,12 +114,6 @@
    "status": "OPEN"
   },
   {
-   "name": "B3 12er Express",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "A3 Westgipfelbahn I",
    "sector": null,
    "kind": "Gondola",
@@ -133,6 +127,12 @@
   },
   {
    "name": "F3 Doischberg",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "B3 12er Express",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -204,12 +204,6 @@
    "status": "OPEN"
   },
   {
-   "name": "E3 Hochhörndl 4er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "D3 Rosswald 6er",
    "sector": null,
    "kind": "Chairlift",
@@ -235,6 +229,12 @@
   },
   {
    "name": "H3 Turm 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "E3 Hochhörndl 4er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -336,12 +336,6 @@
    "status": "OPEN"
   },
   {
-   "name": "F6 Zillstattlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "B6 Seekarlift",
    "sector": null,
    "kind": "Drag lift",
@@ -355,6 +349,12 @@
   },
   {
    "name": "H6 Übungslift Kreuzkapelle",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F6 Zillstattlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T17:07:21+00:00"
+ "checked": "2026-12-29T17:27:22+00:00"
 }
