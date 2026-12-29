@@ -75,7 +75,7 @@
    "name": "Flying Squirrel",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   }
  ],
  "tz": "America/Denver",
@@ -381,6 +381,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Sleeping Bear",
+   "sector": "River Run",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "Sunny Side Bowl",
    "sector": "River Run",
    "level": "black",
@@ -456,12 +462,6 @@
    "name": "Sheep Camp",
    "sector": "River Run",
    "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Sleeping Bear",
-   "sector": "River Run",
-   "level": "black",
    "status": "CLOSED"
   },
   {
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T18:27:20+00:00"
+ "checked": "2026-12-29T18:47:19+00:00"
 }

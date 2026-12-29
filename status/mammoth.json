@@ -2,7 +2,7 @@
  "resort": "Mammoth Mountain",
  "operator": "Mammoth Mountain",
  "source": "https://www.mammothmountain.com/on-the-mountain/mountain-report",
- "updated": "2026-12-29T10:12:24-08:00",
+ "updated": "2026-12-29T10:36:47-08:00",
  "station": {
   "open": true
  },
@@ -11,7 +11,7 @@
    "name": "Broadway Express 1",
    "sector": "Main Lodge",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Stump Alley Express 2",
@@ -53,19 +53,19 @@
    "name": "Chair 13",
    "sector": "Main Lodge",
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Chair 14",
    "sector": "Main Lodge",
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Chair 23",
    "sector": "Main Lodge",
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Panorama Lower",
@@ -107,7 +107,7 @@
    "name": "Canyon Express 16",
    "sector": "Canyon Lodge",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Schoolyard Express 17",
@@ -143,7 +143,7 @@
    "name": "Cloud Nine Express 9",
    "sector": "Eagle Lodge",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Eagle Express 15",
@@ -155,7 +155,7 @@
    "name": "Chair 25",
    "sector": "Eagle Lodge",
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "CLOSED"
   }
  ],
  "tz": "America/Los_Angeles",
@@ -1265,5 +1265,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-29T18:27:20+00:00"
+ "checked": "2026-12-29T18:47:19+00:00"
 }
