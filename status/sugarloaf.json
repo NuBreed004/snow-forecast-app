@@ -2,7 +2,7 @@
  "resort": "Sugarloaf",
  "operator": "Sugarloaf (Boyne Resorts)",
  "source": "https://www.sugarloaf.com/mountain-report",
- "updated": "2026-12-29T16:26:05Z",
+ "updated": "2026-12-29T16:41:07Z",
  "station": {
   "open": true,
   "hours": "08:30–14:50"
@@ -48,7 +48,7 @@
    "name": "SuperQuad",
    "sector": "SuperQuad",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "CVA/Colby T-Bar",
@@ -189,7 +189,7 @@
    "name": "Double Bitter",
    "sector": "SuperQuad",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Gin Pole",
@@ -351,7 +351,7 @@
    "name": "Lower Spillway",
    "sector": "Skyline",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Midstation X-Cut",
@@ -999,7 +999,7 @@
    "name": "Upper Glancer",
    "sector": "West Mountain",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Upper Scoot",
@@ -1017,7 +1017,7 @@
    "name": "Upper Windrow",
    "sector": "West Mountain",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Whistle Punk",
@@ -1158,5 +1158,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T16:27:18+00:00"
+ "checked": "2026-12-29T16:47:21+00:00"
 }

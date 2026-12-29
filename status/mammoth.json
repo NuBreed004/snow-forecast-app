@@ -2,7 +2,7 @@
  "resort": "Mammoth Mountain",
  "operator": "Mammoth Mountain",
  "source": "https://www.mammothmountain.com/on-the-mountain/mountain-report",
- "updated": "2026-12-29T08:22:41-08:00",
+ "updated": "2026-12-29T08:40:59-08:00",
  "station": {
   "open": true
  },
@@ -23,7 +23,7 @@
    "name": "Face Lift Express 3",
    "sector": "Main Lodge",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Unbound Express 6",
@@ -41,7 +41,7 @@
    "name": "Discovery Express 11",
    "sector": "Main Lodge",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Chair 12",
@@ -95,13 +95,13 @@
    "name": "Chair 7",
    "sector": "Canyon Lodge",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chair 8",
    "sector": "Canyon Lodge",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Canyon Express 16",
@@ -113,7 +113,7 @@
    "name": "Schoolyard Express 17",
    "sector": "Canyon Lodge",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chair 20",
@@ -1265,5 +1265,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-29T16:27:18+00:00"
+ "checked": "2026-12-29T16:47:21+00:00"
 }

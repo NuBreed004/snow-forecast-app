@@ -2,44 +2,44 @@
  "resort": "Red Mountain Resort",
  "operator": "RED Mountain Resort",
  "source": "https://www.redresort.com/snow-report/report-data",
- "updated": "2026-12-29T09:16:00-07:00",
+ "updated": "2026-12-29T09:40:00-07:00",
  "station": null,
  "lifts": [
   {
    "name": "Magic Carpet",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "T-Bar",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Red Chair (2)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Silverlode Chair (quad)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Topping Creek Chair (triple)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Motherlode Chair (triple)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Paradise Chair (triple)",
@@ -72,7 +72,7 @@
    "name": "T-Bar Slope",
    "sector": "Red Mountain",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Back Trail",
@@ -240,7 +240,7 @@
    "name": "Surprise",
    "sector": "Grey Mountain",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Topping Towers",
@@ -312,7 +312,7 @@
    "name": "Buffalo Ridge",
    "sector": "Granite Mountain",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Centre Star",
@@ -354,7 +354,7 @@
    "name": "Main Run",
    "sector": "Granite Mountain",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Papoose Bowl",
@@ -396,7 +396,7 @@
    "name": "2nd Slide",
    "sector": "Granite Mountain",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "3rd Slide",
@@ -408,7 +408,7 @@
    "name": "Booty's Run",
    "sector": "Granite Mountain",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Cambodia",
@@ -636,7 +636,7 @@
    "name": "Juiced",
    "sector": "Grey Mountain",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Little Bones",
@@ -699,5 +699,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T16:27:18+00:00"
+ "checked": "2026-12-29T16:47:21+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-29T17:27:00+01:00",
+ "updated": "2026-12-29T17:47:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -36,13 +36,13 @@
    "status": "OPEN"
   },
   {
-   "name": "B1 12er KOGEL I",
+   "name": "H1 Kohlmaisbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "H1 Kohlmaisbahn I",
+   "name": "B1 12er KOGEL I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -102,19 +102,13 @@
    "status": "OPEN"
   },
   {
-   "name": "B2 12er KOGEL II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "H2 Kohlmaisbahn II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "F3 Doischberg",
+   "name": "B2 12er KOGEL II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -133,6 +127,12 @@
   },
   {
    "name": "L3 Steinbergbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "F3 Doischberg",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -168,13 +168,13 @@
    "status": "OPEN"
   },
   {
-   "name": "A6 Schattberg Sprinter",
+   "name": "E6 TirolS II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "E6 TirolS II",
+   "name": "A6 Schattberg Sprinter",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -186,12 +186,6 @@
    "status": "OPEN"
   },
   {
-   "name": "D2 Hasenauer 8er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "G2 Bernkogel 6er",
    "sector": null,
    "kind": "Chairlift",
@@ -199,6 +193,12 @@
   },
   {
    "name": "C2 Spieleck 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D2 Hasenauer 8er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T16:27:18+00:00"
+ "checked": "2026-12-29T16:47:21+00:00"
 }
