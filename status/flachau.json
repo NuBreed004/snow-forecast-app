@@ -156,6 +156,12 @@
    "kind": "Lift"
   },
   {
+   "name": "14 Topliner - Mulde",
+   "sector": "Wagrain",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
    "name": "13a Wagrainis Schnurlift",
    "sector": "Wagrain",
    "status": "OPEN",
@@ -213,12 +219,6 @@
    "name": "23b Übungslift Grafenberg",
    "sector": "Wagrain",
    "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
-   "name": "14 Topliner - Mulde",
-   "sector": "Wagrain",
-   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -819,6 +819,12 @@
    "level": "red"
   },
   {
+   "name": "35 Obergass",
+   "sector": "St. Johann",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
    "name": "30 Habergeiss-Ritt",
    "sector": "St. Johann",
    "status": "OPEN",
@@ -850,12 +856,6 @@
   },
   {
    "name": "34 Buchau Abfahrt",
-   "sector": "St. Johann",
-   "status": "CLOSED",
-   "level": "red"
-  },
-  {
-   "name": "35 Obergass",
    "sector": "St. Johann",
    "status": "CLOSED",
    "level": "red"
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-29T08:47:20+00:00"
+ "checked": "2026-12-29T09:07:20+00:00"
 }

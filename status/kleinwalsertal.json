@@ -30,6 +30,12 @@
    "kind": "Cable car"
   },
   {
+   "name": "Förderband Rodelpark",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Rope tow"
+  },
+  {
    "name": "Förderband Schützabühl",
    "sector": null,
    "status": "OPEN",
@@ -204,6 +210,12 @@
    "kind": "Chairlift"
   },
   {
+   "name": "Swisscord",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
    "name": "Walmendingerhornbahn",
    "sector": null,
    "status": "OPEN",
@@ -222,22 +234,10 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Förderband Rodelpark",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Rope tow"
-  },
-  {
    "name": "Nebelhorn Gipfelbahn",
    "sector": null,
    "status": "IN_PREVISION",
    "kind": "Gondola"
-  },
-  {
-   "name": "Swisscord",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Lift"
   },
   {
    "name": "Fellhornbahn I",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-29T08:27:19+00:00"
+ "checked": "2026-12-29T09:07:20+00:00"
 }
