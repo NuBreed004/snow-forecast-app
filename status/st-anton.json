@@ -204,6 +204,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Vallugabahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Vallugalift",
    "sector": null,
    "kind": "Drag lift",
@@ -220,12 +226,6 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
-  },
-  {
-   "name": "Vallugabahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
   },
   {
    "name": "Vallugabahn II",
@@ -621,6 +621,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Piste Fun Slope",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "Piste Kindlisfeldlift",
    "sector": null,
    "level": "blue",
@@ -711,17 +717,11 @@
    "status": "CLOSED"
   },
   {
-   "name": "Piste Fun Slope",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "108 Direktzufahrt Albona",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T08:07:20+00:00"
+ "checked": "2026-12-29T08:27:19+00:00"
 }

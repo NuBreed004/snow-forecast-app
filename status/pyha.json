@@ -2,7 +2,7 @@
  "resort": "Pyhätunturi - Luosto",
  "operator": "Pyhä (Panoraama)",
  "source": "https://www.pyha.fi/fi/hiihtokeskus/rinteet",
- "updated": "2026-12-29T10:08:00+02:00",
+ "updated": "2026-12-29T10:12:00+02:00",
  "station": null,
  "lifts": [
   {
@@ -57,7 +57,7 @@
    "name": "I Huttuhissi",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Helsinki",
@@ -76,7 +76,7 @@
   },
   {
    "name": "3 Piste Palander",
-   "sector": "90",
+   "sector": null,
    "level": "black",
    "status": "OPEN"
   },
@@ -118,7 +118,7 @@
   },
   {
    "name": "7 Pohjoisrinne Sininen",
-   "sector": "40",
+   "sector": null,
    "level": "blue",
    "status": "OPEN"
   },
@@ -148,7 +148,7 @@
   },
   {
    "name": "13 Perherinne",
-   "sector": "60",
+   "sector": null,
    "level": "green",
    "status": "OPEN"
   },
@@ -243,5 +243,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-29T08:07:20+00:00"
+ "checked": "2026-12-29T08:27:19+00:00"
 }

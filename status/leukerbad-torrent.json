@@ -2,7 +2,7 @@
  "resort": "Leukerbad (Torrent)",
  "operator": "Torrent-Bahnen Leukerbad-Albinen",
  "source": "https://leukerbad.ch/anlagen",
- "updated": "2026-12-29T08:59:00+01:00",
+ "updated": "2026-12-29T09:23:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -15,25 +15,25 @@
    "name": "Flaschen - Torrentalp",
    "sector": null,
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Torrentalp - Rinderhütte",
    "sector": null,
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Schwalbennest",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Kumme",
    "sector": null,
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Rinderhalde",
@@ -45,7 +45,7 @@
    "name": "Rinderhütte Kinderland",
    "sector": null,
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Leukerbad - Gemmi",
@@ -57,7 +57,7 @@
    "name": "Daubensee - Gemmi",
    "sector": null,
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Thermi",
@@ -225,5 +225,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T08:07:20+00:00"
+ "checked": "2026-12-29T08:27:19+00:00"
 }

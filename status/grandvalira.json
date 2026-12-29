@@ -2,7 +2,7 @@
  "resort": "Grandvalira",
  "operator": "Grandvalira",
  "source": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
- "updated": "2026-12-29T09:04:00+01:00",
+ "updated": "2026-12-29T09:19:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -32,7 +32,7 @@
   {
    "name": "TSD6 Pla de les Pedres",
    "sector": "Encamp",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -320,7 +320,7 @@
   {
    "name": "TK Moretó",
    "sector": "Grau Roig",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -338,7 +338,7 @@
   {
    "name": "TK Valira",
    "sector": "Grau Roig",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -539,7 +539,7 @@
   {
    "name": "Riu Solanelles",
    "sector": "Encamp",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -995,13 +995,13 @@
   {
    "name": "Valira 1",
    "sector": "Grau Roig",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Valira 2",
    "sector": "Grau Roig",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -1043,7 +1043,7 @@
   {
    "name": "Fugida III",
    "sector": "Grau Roig",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1287,5 +1287,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-29T08:07:20+00:00"
+ "checked": "2026-12-29T08:27:19+00:00"
 }

@@ -144,6 +144,12 @@
    "kind": "Cable car"
   },
   {
+   "name": "Scheidtobel",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Schöntallift",
    "sector": null,
    "status": "OPEN",
@@ -228,12 +234,6 @@
    "kind": "Gondola"
   },
   {
-   "name": "Scheidtobel",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Swisscord",
    "sector": null,
    "status": "IN_PREVISION",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-29T08:07:20+00:00"
+ "checked": "2026-12-29T08:27:19+00:00"
 }

@@ -110,7 +110,7 @@
   {
    "name": "TK Signal",
    "sector": "Fornet/Iseran",
-   "status": "OPEN",
+   "status": "HOLD",
    "kind": "Drag lift"
   },
   {
@@ -479,7 +479,7 @@
   {
    "name": "Lac Cema",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -509,31 +509,31 @@
   {
    "name": "Pisaillas",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Trav.des Arses",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Cascade",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Combe du Geant",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Moraine",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -705,5 +705,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-29T08:07:20+00:00"
+ "checked": "2026-12-29T08:27:19+00:00"
 }

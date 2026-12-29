@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-29T09:05:00+01:00",
+ "updated": "2026-12-29T09:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -186,6 +186,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Fornet",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Cretaz",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -204,12 +210,6 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "Fornet",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Bontadini",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -219,7 +219,7 @@
    "name": "Gran Sometta",
    "sector": "Valtournenche",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Zurich",
@@ -543,6 +543,12 @@
    "status": "OPEN"
   },
   {
+   "name": "6bis Theodulo - Plan Maison",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "8bis Baby la Vieille 2",
    "sector": "Breuil-Cervinia",
    "level": "blue",
@@ -600,6 +606,12 @@
    "name": "5 Plan Maison - Cervinia",
    "sector": "Breuil-Cervinia",
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "6.0 Fornet 1",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -699,6 +711,12 @@
    "status": "OPEN"
   },
   {
+   "name": "47 Fornet 2",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "6a Testa-Bontadini",
    "sector": "Breuil-Cervinia",
    "level": "red",
@@ -711,31 +729,13 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "6bis Theodulo - Plan Maison",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "6 Plateau Rosa - Bontadini",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "UNKNOWN"
   },
   {
-   "name": "6.0 Fornet 1",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "46 Bontadini 2",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "47 Fornet 2",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "UNKNOWN"
@@ -801,6 +801,24 @@
    "status": "OPEN"
   },
   {
+   "name": "10 Du Col",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Gran Sometta",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "12 Gran Lago",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "14 Tunnel",
    "sector": "Valtournenche",
    "level": "blue",
@@ -817,25 +835,7 @@
    "sector": "Valtournenche",
    "level": "red",
    "status": "OPEN"
-  },
-  {
-   "name": "10 Du Col",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "11 Gran Sometta",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "12 Gran Lago",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-29T08:07:20+00:00"
+ "checked": "2026-12-29T08:27:19+00:00"
 }
