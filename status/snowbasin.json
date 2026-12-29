@@ -93,12 +93,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Lone Tree Gate",
-   "sector": "Access Gates",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "Lower Demoisy Gate",
    "sector": "Access Gates",
    "level": "black",
@@ -136,6 +130,12 @@
   },
   {
    "name": "Easter Bowl Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lone Tree Gate",
    "sector": "Access Gates",
    "level": "black",
    "status": "CLOSED"
@@ -921,5 +921,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T20:27:19+00:00"
+ "checked": "2026-12-29T23:47:19+00:00"
 }
