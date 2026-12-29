@@ -106,11 +106,12 @@ SOURCES = {
                   "sectors": ["Sabocos", "Petrosos"]},
     "ordino-arcalis": {"resort": "Ordino Arcalís", "provider": "nevasa", "operator": "Ordino Arcalís", "url": "https://www.ordinoarcalis.com/ca/estacio/estat-de-pistes", "tz": "Europe/Andorra", "sectors": ["Ordino Arcalís"]},
     # Spanish mountains: Cantabrian range, Sistema Central, La Rioja, Galicia
-    "san-isidro": {"resort": "San Isidro", "provider": "dipuleon", "operator": "Diputación de León", "url": "https://www.nieveleonsanisidro.com/pistas_remontes/resumen_estado/",
-                   "base": "https://www.nieveleonsanisidro.com", "tz": "Europe/Madrid",
-                   "sectors": {"cebolledo": "Cebolledo", "requejines": "Requejines", "riopinos": "Riopinos", "salencias": "Salencias"}},
-    "leitariegos": {"resort": "Valle Laciana-Leitariegos", "provider": "dipuleon", "operator": "Diputación de León", "url": "https://www.nieveleonleitariegos.com/pistas_remontes/sector/",
-                    "base": "https://www.nieveleonleitariegos.com", "tz": "Europe/Madrid", "sectors": {"sector": None}},
+    # San Isidro and Leitariegos: since 28 Dec 2026 the sites' F5 firewall rejects automated reading (403/503).
+    # "san-isidro": {"resort": "San Isidro", "provider": "dipuleon", "operator": "Diputación de León", "url": "https://www.nieveleonsanisidro.com/pistas_remontes/resumen_estado/",
+    #                "base": "https://www.nieveleonsanisidro.com", "tz": "Europe/Madrid",
+    #                "sectors": {"cebolledo": "Cebolledo", "requejines": "Requejines", "riopinos": "Riopinos", "salencias": "Salencias"}},
+    # "leitariegos": {"resort": "Valle Laciana-Leitariegos", "provider": "dipuleon", "operator": "Diputación de León", "url": "https://www.nieveleonleitariegos.com/pistas_remontes/sector/",
+    #                 "base": "https://www.nieveleonleitariegos.com", "tz": "Europe/Madrid", "sectors": {"sector": None}},
     "alto-campoo": {"resort": "Alto Campoo", "provider": "altocampoo", "operator": "Cantur (Gobierno de Cantabria)", "url": "https://altocampoo.com/partes-de-nieve-estacion/", "tz": "Europe/Madrid"},
     "valgrande-pajares": {"resort": "Valgrande-Pajares", "provider": "valgrande", "operator": "Valgrande-Pajares (Principado de Asturias)", "url": "https://www.valgrande-pajares.com/parte-de-nieve-meteo/", "tz": "Europe/Madrid"},
     "fuentes-de-invierno": {"resort": "Fuentes de Invierno", "provider": "fuentes", "operator": "Fuentes de Invierno (Principado de Asturias)", "url": "https://www.fuentesdeinvierno.com/es/2326/parte-meteorologico.html", "tz": "Europe/Madrid"},

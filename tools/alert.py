@@ -3,7 +3,9 @@
 
 A single source that fails once (a timeout, a DNS hiccup) is only logged. The run fails when
 - the same source failed REPEAT runs in a row in logs/runs.jsonl (then again every DAILY
-  failed runs in a row, about once a day, not on every run while it stays broken), or
+  failed runs in a row, about once a day, not on every run while it stays broken); a lift source
+  only after LIFT_REPEAT runs (3 hours): with 460 resort sites, one that is down for an hour is
+  common and not worth a message, or
 - MANY or more sources failed in this run (a network problem on the runner, or a broken script); for lift
   status, MANY or a tenth of all lift sources, whichever is more.
 Avalanche failures are counted by bulletin service, not by resort: one service that has not
@@ -14,7 +16,7 @@ import json
 import pathlib
 import sys
 
-LOG, REPEAT, MANY, DAILY = pathlib.Path("logs/runs.jsonl"), 3, 5, 72
+LOG, REPEAT, LIFT_REPEAT, MANY, DAILY = pathlib.Path("logs/runs.jsonl"), 3, 9, 5, 72
 
 
 def services():
@@ -76,8 +78,8 @@ def main():
         if len(now) >= (lift_many() if field == "lifts_failed" else MANY):
             problems.append(f"{len(now)} {kind}{'s' if kind.endswith('service') else ' sources'} failed in this run: {', '.join(now)}")
         for src in now:
-            n = streak(runs, field, src)
-            if n == REPEAT or (n > REPEAT and (n - REPEAT) % DAILY == 0):
+            n, first = streak(runs, field, src), (LIFT_REPEAT if field == "lifts_failed" else REPEAT)
+            if n == first or (n > first and (n - first) % DAILY == 0):
                 problems.append(f"{kind} for {src} failed {n} runs in a row")
     for p in problems:
         print(f"::error::{p}")

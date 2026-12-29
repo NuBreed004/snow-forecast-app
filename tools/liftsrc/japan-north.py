@@ -431,3 +431,7 @@ SOURCES["marunuma"] = {"resort": "Marunuma Kogen Ski Resort", "provider": "jprx"
 # Off for now: the resort publishes an empty lift list until it opens (Inawashiro), 28 Dec 2026
 for _k in ('inawashiro',):
     SOURCES.pop(_k, None)
+
+# Off for now: times out from GitHub's runners only (Gala Yuzawa), 29 Dec 2026
+for _k in ('gala-yuzawa',):
+    SOURCES.pop(_k, None)

@@ -581,10 +581,11 @@ def p_nevisrange(src):
     if i < 0:
         return [], [], None, None
     lifts = []
-    for cls, name, st in re.findall(r'<dt class="([\w -]*)">([^<]+)</dt>\s*<dd class="([\w -]*)">', page[i:page.find("</div>", i)]):
+    # an open facility's <dd> has no class, only its text ("Open")
+    for cls, name, st, txt in re.findall(r'<dt class="([\w -]*)">([^<]+)</dt>\s*<dd(?: class="([\w -]*)")?>([^<]*)</dd>', page[i:page.find("</div>", i)]):
         if "bike" in cls:
             continue  # summer bike trails share the list
-        st = st.strip().lower()
+        st = (st or txt).strip().lower()
         status = {"open": "OPEN", "expected": "IN_PREVISION", "hold": "HOLD", "on-hold": "HOLD", "standby": "HOLD"}.get(st, "CLOSED")
         lifts.append({"name": clean(html.unescape(name)), "sector": None, "kind": kind_of(name + " " + cls), "status": status})
     u = re.search(r"Updated (\d{2})/(\d{2})/(\d{4}) at (\d{1,2}):(\d{2})\s*([ap]m)", page)
