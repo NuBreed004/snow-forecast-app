@@ -6,33 +6,69 @@
  "station": null,
  "lifts": [
   {
-   "name": "Schlossalmbahn I",
-   "sector": "Schlossalm",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Schlossalmbahn II",
-   "sector": "Schlossalm",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Sendleitenbahn",
    "sector": "Schlossalm",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Weitmoserlift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Hohe Scharte Lift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Angertalbahn",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kaserebenbahn",
+   "sector": "Schlossalm",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jungeralmbahn",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Burgstalllift",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Senderbahn I",
+   "sector": "Schlossalm",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Senderbahn II",
+   "sector": "Schlossalm",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schlossalmbahn I",
+   "sector": "Schlossalm",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Schlossalmbahn II",
+   "sector": "Schlossalm",
+   "kind": "Gondola",
    "status": "CLOSED"
   },
   {
@@ -42,84 +78,48 @@
    "status": "CLOSED"
   },
   {
-   "name": "Angertalbahn",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Kaserebenbahn",
-   "sector": "Schlossalm",
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Jungeralmbahn",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Burgstalllift",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Senderbahn I",
-   "sector": "Schlossalm",
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Senderbahn II",
-   "sector": "Schlossalm",
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
    "name": "Übungslift Judau",
    "sector": "Angertal",
    "kind": "Rope tow",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Übungslift Wolfstall",
    "sector": "Angertal",
    "kind": "Rope tow",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Förderbänder Angertal",
    "sector": "Angertal",
    "kind": "Magic carpet",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Stubnerkogelbahn I",
+   "sector": "Stubnerkogel",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stubnerkogelbahn II",
+   "sector": "Stubnerkogel",
+   "kind": "Gondola",
    "status": "OPEN"
   },
   {
    "name": "Übungsbereich Bucheben",
    "sector": "Stubnerkogel",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Buchebenlift",
    "sector": "Stubnerkogel",
    "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Stubnerkogelbahn I",
-   "sector": "Stubnerkogel",
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Stubnerkogelbahn II",
-   "sector": "Stubnerkogel",
-   "kind": "Gondola",
    "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-29T14:47:20+00:00"
+ "checked": "2026-12-29T15:07:20+00:00"
 }

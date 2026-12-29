@@ -132,12 +132,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Steinmähderbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Superbabylift",
    "sector": null,
    "kind": "Drag lift",
@@ -196,18 +190,18 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
+  },
+  {
+   "name": "Steinmähderbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
  "runs": [
   {
    "name": "120 Hexenboden Standard",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "122 Pazieltal",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -543,6 +537,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "122 Pazieltal",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "124 Südhang",
    "sector": null,
    "level": "red",
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T13:07:20+00:00"
+ "checked": "2026-12-29T15:07:20+00:00"
 }

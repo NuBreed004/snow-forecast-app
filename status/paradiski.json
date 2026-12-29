@@ -134,7 +134,7 @@
   {
    "name": "Bauches.",
    "sector": "Montchavin - les Coches",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -260,7 +260,7 @@
   {
    "name": "Roche de Mio 2",
    "sector": "Plagne Bellecote",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -278,7 +278,7 @@
   {
    "name": "Carella",
    "sector": "Plagne Bellecote",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -290,7 +290,7 @@
   {
    "name": "Inversens.",
    "sector": "Plagne Bellecote",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -572,7 +572,7 @@
   {
    "name": "Jardin Alpin",
    "sector": "Arc 1800",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -596,7 +596,7 @@
   {
    "name": "Varet",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
@@ -638,7 +638,7 @@
   {
    "name": "Grand Col.",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -758,7 +758,7 @@
   {
    "name": "Villaroger.",
    "sector": "Villaroger",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
@@ -770,13 +770,13 @@
   {
    "name": "Rhonaz.",
    "sector": "Villaroger",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "Azure",
    "sector": "Villaroger",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Rope tow"
   }
  ],
@@ -791,7 +791,7 @@
   {
    "name": "Bouquetins",
    "sector": "Champagny en Vanoise",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -893,7 +893,7 @@
   {
    "name": "Bosses",
    "sector": "Champagny en Vanoise",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -947,7 +947,7 @@
   {
    "name": "Bauches",
    "sector": "Montchavin - les Coches",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1307,7 +1307,7 @@
   {
    "name": "Quillis",
    "sector": "Plagne Bellecote",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1493,7 +1493,7 @@
   {
    "name": "Frisbee",
    "sector": "Plagne Centre",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -2003,7 +2003,7 @@
   {
    "name": "Arandelieres 2",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -2051,7 +2051,7 @@
   {
    "name": "Aiguille Rouge",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -2111,7 +2111,7 @@
   {
    "name": "Robert Blanc",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -2307,5 +2307,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-29T14:47:20+00:00"
+ "checked": "2026-12-29T15:07:20+00:00"
 }
