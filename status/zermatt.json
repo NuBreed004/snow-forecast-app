@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-29T15:05:00+01:00",
+ "updated": "2026-12-29T15:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -63,7 +63,7 @@
    "name": "Furggsattel",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Zermatt - Sunnegga",
@@ -108,12 +108,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Eja - Breitenboden",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Patrullarve",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
@@ -129,6 +123,12 @@
    "name": "Blauherd - Rothorn",
    "sector": "Sunnegga – Rothorn",
    "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eja - Breitenboden",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -165,7 +165,7 @@
    "name": "Gant - Hohtälli",
    "sector": "Gornergrat",
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Plan Maison",
@@ -843,5 +843,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-29T14:09:01+00:00"
+ "checked": "2026-12-29T14:27:20+00:00"
 }
