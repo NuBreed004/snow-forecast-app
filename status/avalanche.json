@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-29T20:07:58+00:00",
- "read": "2026-12-29T20:07:58+00:00",
+ "checked": "2026-12-29T21:07:58+00:00",
+ "read": "2026-12-29T21:07:58+00:00",
  "regions": {
   "FR:\"FR-03\"": {
    "level": 2,
@@ -749,6 +749,183 @@
    "kind": "forecast",
    "region": "ES-AR-03"
   },
+  "ES-CT:\"ES-CT-VN\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-29T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-VN"
+  },
+  "ES-CT:\"ES-CT-TF\"": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-29T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-TF"
+  },
+  "ES-CT:\"ES-CT-PA\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": 2200,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 1,
+     "above": null,
+     "below": 2200,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-29T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-PA"
+  },
+  "ES-CT:\"ES-CT-RF\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": 2200,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 1,
+     "above": null,
+     "below": 2200,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-29T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-RF"
+  },
+  "ES-CT:\"ES-CT-PR\"": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-28T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-29T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-PR"
+  },
   "SLF:\"CH-4222\"": {
    "level": 2,
    "ratings": [
@@ -958,41 +1135,41 @@
     },
     {
      "name": "Below treeline",
-     "level": 2
+     "level": 1
     }
    ],
    "problems": [],
-   "published": "2026-12-29T06:00:00+09:00",
-   "from": "2026-12-29T06:00:00+09:00",
-   "until": "2026-12-30T06:00:00+09:00",
+   "published": "2026-12-30T05:00:00+09:00",
+   "from": "2026-12-30T05:00:00+09:00",
+   "until": "2026-12-31T05:00:00+09:00",
    "provider": "Japan Avalanche Network",
-   "link": "https://data.nadare.jp/avalanche_informations/11796",
+   "link": "https://data.nadare.jp/avalanche_informations/11828",
    "kind": "current",
    "region": null
   },
   "JAN:2": {
-   "level": 3,
+   "level": 4,
    "ratings": [],
    "bands": [
     {
      "name": "Alpine",
-     "level": 3
+     "level": 4
     },
     {
      "name": "Treeline",
-     "level": 3
+     "level": 4
     },
     {
      "name": "Below treeline",
-     "level": 0
+     "level": 2
     }
    ],
    "problems": [],
-   "published": "2026-12-29T06:00:00+09:00",
-   "from": "2026-12-29T06:00:00+09:00",
-   "until": "2026-12-30T06:00:00+09:00",
+   "published": "2026-12-30T06:00:00+09:00",
+   "from": "2026-12-30T06:00:00+09:00",
+   "until": "2026-12-31T06:00:00+09:00",
    "provider": "Japan Avalanche Network",
-   "link": "https://data.nadare.jp/avalanche_informations/11795",
+   "link": "https://data.nadare.jp/avalanche_informations/11829",
    "kind": "current",
    "region": null
   },
@@ -4323,183 +4500,6 @@
    "link": "https://lauegi.report/en",
    "kind": "forecast",
    "region": "ES-CT-L-01"
-  },
-  "ES-CT:\"ES-CT-VN\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-28T00:00:00+01:00",
-   "from": "2026-12-29T00:00:00+01:00",
-   "until": "2026-12-29T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-VN"
-  },
-  "ES-CT:\"ES-CT-TF\"": {
-   "level": 1,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-28T00:00:00+01:00",
-   "from": "2026-12-29T00:00:00+01:00",
-   "until": "2026-12-29T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-TF"
-  },
-  "ES-CT:\"ES-CT-PA\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 2,
-     "above": 2200,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 1,
-     "above": null,
-     "below": 2200,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-28T00:00:00+01:00",
-   "from": "2026-12-29T00:00:00+01:00",
-   "until": "2026-12-29T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-PA"
-  },
-  "ES-CT:\"ES-CT-RF\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 2,
-     "above": 2200,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 1,
-     "above": null,
-     "below": 2200,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-28T00:00:00+01:00",
-   "from": "2026-12-29T00:00:00+01:00",
-   "until": "2026-12-29T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-RF"
-  },
-  "ES-CT:\"ES-CT-PR\"": {
-   "level": 1,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-28T00:00:00+01:00",
-   "from": "2026-12-29T00:00:00+01:00",
-   "until": "2026-12-29T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-PR"
   },
   "AT-05:\"AT-05-08\"": {
    "level": 2,
@@ -10236,6 +10236,14 @@
   "Cerler": "ES-AR:\"ES-AR-19\"",
   "Candanchú": "ES-AR:\"ES-AR-03\"",
   "Astún": "ES-AR:\"ES-AR-03\"",
+  "La Molina": "ES-CT:\"ES-CT-VN\"",
+  "Masella": "ES-CT:\"ES-CT-VN\"",
+  "Vall de Núria": "ES-CT:\"ES-CT-TF\"",
+  "Vallter": "ES-CT:\"ES-CT-TF\"",
+  "Espot": "ES-CT:\"ES-CT-PA\"",
+  "Port Ainé": "ES-CT:\"ES-CT-PA\"",
+  "Boí Taüll": "ES-CT:\"ES-CT-RF\"",
+  "Port del Comte": "ES-CT:\"ES-CT-PR\"",
   "Zermatt": "SLF:\"CH-4222\"",
   "Verbier (4 Vallées)": "SLF:\"CH-4115\"",
   "Saas-Fee": "SLF:\"CH-4223\"",
@@ -10483,14 +10491,6 @@
   "Yuzawa Nakazato Ski Resort": "JAN:4",
   "Zinal / Grimentz": "SLF:\"CH-4124\"",
   "Baqueira Beret": "ES-CT-L:\"ES-CT-L-01\"",
-  "La Molina": "ES-CT:\"ES-CT-VN\"",
-  "Masella": "ES-CT:\"ES-CT-VN\"",
-  "Vall de Núria": "ES-CT:\"ES-CT-TF\"",
-  "Vallter": "ES-CT:\"ES-CT-TF\"",
-  "Espot": "ES-CT:\"ES-CT-PA\"",
-  "Port Ainé": "ES-CT:\"ES-CT-PA\"",
-  "Boí Taüll": "ES-CT:\"ES-CT-RF\"",
-  "Port del Comte": "ES-CT:\"ES-CT-PR\"",
   "Flachau": "AT-05:\"AT-05-08\"",
   "St. Anton am Arlberg": "AT-07:\"AT-07-07\"",
   "Krvavec": "SI:\"SI-3\"",
