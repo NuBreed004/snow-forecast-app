@@ -6,6 +6,24 @@
  "station": null,
  "lifts": [
   {
+   "name": "Tottomandl",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Bernhard Glück",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alm-Express",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Seenock",
    "sector": null,
    "kind": "Chairlift",
@@ -18,76 +36,52 @@
    "status": "OPEN"
   },
   {
-   "name": "Tottomandl",
-   "sector": null,
-   "kind": "Magic carpet",
-   "status": "OPEN"
-  },
-  {
    "name": "Sonnklar",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
-   "name": "Family-Funpark | Toni",
-   "sector": null,
-   "kind": "Magic carpet",
-   "status": "OPEN"
-  },
-  {
-   "name": "Alm-Express",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Family-Funpark | Leni",
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
   },
   {
-   "name": "Bernhard Glück",
+   "name": "Family-Funpark | Toni",
    "sector": null,
-   "kind": "Chairlift",
+   "kind": "Magic carpet",
    "status": "OPEN"
   }
  ],
  "tz": "Europe/Rome",
  "runs": [
   {
-   "name": "Family-Funpark | Leni",
+   "name": "Bernhard Glück",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Tobogganing + ski route | Luttach",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Speedline - Speedcheck",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Snowpark | Seenock",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Family-Funpark | Toni",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Smiley | Alm-Express",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Alm",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Speiky | Alm-Express",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Tobogganing + ski route | Luttach",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
@@ -99,13 +93,13 @@
    "level": "black"
   },
   {
-   "name": "Tottomandl 2",
+   "name": "Speedy | Seenock",
    "sector": null,
    "status": "OPEN",
-   "level": "blue"
+   "level": "black"
   },
   {
-   "name": "Skimovie",
+   "name": "Tottomandl 1",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
@@ -117,37 +111,25 @@
    "level": "black"
   },
   {
-   "name": "Tobogganing + ski route | Weißenbach",
+   "name": "Tottomandl 2",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
   },
   {
-   "name": "Sonnenpiste | Seenock",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Tottomandl 1",
+   "name": "Speiky | Alm-Express",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
-  },
-  {
-   "name": "Slope to the valley | Speikboden",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Bernhard Glück",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
   },
   {
    "name": "Zirm | Bernhard Glück",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Slope to the valley | Speikboden",
    "sector": null,
    "status": "OPEN",
    "level": "red"
@@ -159,23 +141,41 @@
    "level": "red"
   },
   {
-   "name": "Speedline - Speedcheck",
+   "name": "Family-Funpark | Leni",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Tobogganing + ski route | Weißenbach",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Smiley | Alm-Express",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sonnenpiste | Seenock",
+   "sector": null,
+   "status": "OPEN",
    "level": "red"
   },
   {
-   "name": "Speedy | Seenock",
+   "name": "Skimovie",
    "sector": null,
    "status": "OPEN",
-   "level": "black"
+   "level": "blue"
   },
   {
-   "name": "Snowpark | Seenock",
+   "name": "Alm",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
   }
  ],
- "checked": "2026-12-29T10:47:21+00:00"
+ "checked": "2026-12-29T11:07:18+00:00"
 }

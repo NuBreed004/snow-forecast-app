@@ -30,6 +30,12 @@
    "kind": "Lift"
   },
   {
+   "name": "Spacejet 2",
+   "sector": "Flachau",
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
    "name": "Starjet 1",
    "sector": "Flachau",
    "status": "OPEN",
@@ -81,12 +87,6 @@
    "name": "5f Minijet",
    "sector": "Flachau",
    "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
-   "name": "Spacejet 2",
-   "sector": "Flachau",
-   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-29T10:27:32+00:00"
+ "checked": "2026-12-29T11:07:18+00:00"
 }
