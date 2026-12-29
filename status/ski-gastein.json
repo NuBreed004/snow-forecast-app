@@ -48,6 +48,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Jungeralmbahn",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Burgstalllift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
@@ -64,12 +70,6 @@
    "sector": "Schlossalm",
    "kind": "Gondola",
    "status": "OPEN"
-  },
-  {
-   "name": "Jungeralmbahn",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "UNKNOWN"
   },
   {
    "name": "Schlosshochalmlift",
@@ -108,18 +108,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Stubnerkogelbahn II",
+   "sector": "Stubnerkogel",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Buchebenlift",
    "sector": "Stubnerkogel",
    "kind": "Drag lift",
    "status": "OPEN"
-  },
-  {
-   "name": "Stubnerkogelbahn II",
-   "sector": "Stubnerkogel",
-   "kind": "Gondola",
-   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-29T07:47:19+00:00"
+ "checked": "2026-12-29T08:07:20+00:00"
 }

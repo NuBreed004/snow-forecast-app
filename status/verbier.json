@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2026-12-29T08:35:00+01:00",
+ "updated": "2026-12-29T08:52:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -381,7 +381,7 @@
    "name": "Jumbo",
    "sector": "4 Vallées",
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Gentianes",
@@ -444,7 +444,7 @@
    "name": "Col des Mines",
    "sector": "Verbier",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Combe",
@@ -570,7 +570,7 @@
    "name": "Vallon d'Arbi",
    "sector": "Verbier",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Combe du Nord",
@@ -708,13 +708,13 @@
    "name": "Baby-lift Siviez",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Bambino",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Cabane",
@@ -726,13 +726,13 @@
    "name": "Cheminée",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Combatseline",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Ethérolla",
@@ -768,31 +768,31 @@
    "name": "Greppon Blanc piste de liaison",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Greppon Blanc piste de téléskis, partie inférieure (III)",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Greppon Blanc, piste des téléskis, partie supérieure (I et II)",
    "sector": "4 Vallées",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Greppon Blanc, piste du télésiège (III)",
    "sector": "4 Vallées",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Inalpe",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Jean-Pierre-rouge",
@@ -816,7 +816,7 @@
    "name": "L'Eteygeon",
    "sector": "4 Vallées",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "La Dent",
@@ -834,13 +834,13 @@
    "name": "La Meina",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La Nationale",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La petite Combe",
@@ -852,7 +852,7 @@
    "name": "Les Chottes",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Crêtes",
@@ -864,7 +864,7 @@
    "name": "Les Drus",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Masses",
@@ -876,7 +876,7 @@
    "name": "Les Mayens",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Matze",
@@ -912,7 +912,7 @@
    "name": "Novelly",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Patiefray",
@@ -936,7 +936,7 @@
    "name": "Piste de l'Ours",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Plan du Fou - Les Fontaines",
@@ -948,19 +948,19 @@
    "name": "Plan du Fou - Siviez",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Plan du Fou – Fontaines",
    "sector": "4 Vallées",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Siviez",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Siviez - Verbier (Via Chassoure)",
@@ -972,7 +972,7 @@
    "name": "Siviez - Verbier (via Mont-Fort)",
    "sector": "4 Vallées",
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Siviez-Veysonnaz/Thyon (via Greppon blanc)",
@@ -984,7 +984,7 @@
    "name": "Tapis roulant Tracouet",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Theytaz 1 ( Slow zone)",
@@ -1008,7 +1008,7 @@
    "name": "Tortin-Siviez",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Trabanta",
@@ -1032,20 +1032,20 @@
    "name": "Tracouet - Prarion",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tsa",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Variante Pracondu",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
- "checked": "2026-12-29T07:47:19+00:00"
+ "checked": "2026-12-29T08:07:20+00:00"
 }

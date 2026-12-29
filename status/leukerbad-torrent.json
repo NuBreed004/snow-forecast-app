@@ -2,14 +2,14 @@
  "resort": "Leukerbad (Torrent)",
  "operator": "Torrent-Bahnen Leukerbad-Albinen",
  "source": "https://leukerbad.ch/anlagen",
- "updated": "2026-12-29T08:36:00+01:00",
+ "updated": "2026-12-29T08:59:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Leukerbad - Rinderhütte",
    "sector": null,
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Flaschen - Torrentalp",
@@ -39,7 +39,7 @@
    "name": "Rinderhalde",
    "sector": null,
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Rinderhütte Kinderland",
@@ -51,7 +51,7 @@
    "name": "Leukerbad - Gemmi",
    "sector": null,
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Daubensee - Gemmi",
@@ -63,31 +63,31 @@
    "name": "Thermi",
    "sector": null,
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Känguru",
    "sector": null,
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Schlange",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Pinguin",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Bär",
    "sector": null,
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Zurich",
@@ -225,5 +225,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T07:47:19+00:00"
+ "checked": "2026-12-29T08:07:20+00:00"
 }

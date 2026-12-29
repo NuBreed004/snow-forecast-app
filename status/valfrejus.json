@@ -11,55 +11,55 @@
   {
    "name": "TC Arrondaz",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "TS Charmasson",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "TS Petit Vallon",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "TK Chalets",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Challe",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Pigniers",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Tapis",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "TSD Punta Bagna",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS Envers Col",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   }
  ],
@@ -74,49 +74,49 @@
   {
    "name": "Pigniers",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Plateau 1",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Plateau 2",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Arolles",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Challe",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Chardon Bleu",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Charmasson",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Chôme",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -128,7 +128,7 @@
   {
    "name": "Gentiane",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -140,19 +140,19 @@
   {
    "name": "Arrondaz",
    "sector": "Plateau d'Arrondaz",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Bovenières",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Seuil",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -164,7 +164,7 @@
   {
    "name": "Souches",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -176,13 +176,13 @@
   {
    "name": "Combe",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Crête",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -194,19 +194,19 @@
   {
    "name": "Jeu",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Argentier",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Banked Slalom",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -236,7 +236,7 @@
   {
    "name": "Stade du Col",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -252,5 +252,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-28T19:47:38+00:00"
+ "checked": "2026-12-29T08:07:20+00:00"
 }

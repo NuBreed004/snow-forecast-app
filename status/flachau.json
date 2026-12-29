@@ -711,6 +711,18 @@
    "level": "black"
   },
   {
+   "name": "Zeitmessstrecke Grafenberg",
+   "sector": "Wagrain",
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Wagrainis Winterwelt",
+   "sector": "Wagrain",
+   "status": "OPEN",
+   "level": null
+  },
+  {
    "name": "16a Hintere Widmoos",
    "sector": "Wagrain",
    "status": "CLOSED",
@@ -739,18 +751,6 @@
    "sector": "Wagrain",
    "status": "CLOSED",
    "level": "black"
-  },
-  {
-   "name": "Zeitmessstrecke Grafenberg",
-   "sector": "Wagrain",
-   "status": "CLOSED",
-   "level": null
-  },
-  {
-   "name": "Wagrainis Winterwelt",
-   "sector": "Wagrain",
-   "status": "CLOSED",
-   "level": null
   },
   {
    "name": "31 Hirschkogel",
@@ -813,7 +813,25 @@
    "level": "black"
   },
   {
+   "name": "Snowpark Alpendorf",
+   "sector": "St. Johann",
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Race Run Alpendorf",
+   "sector": "St. Johann",
+   "status": "OPEN",
+   "level": null
+  },
+  {
    "name": "Skimovie Alpendorf",
+   "sector": "St. Johann",
+   "status": "OPEN",
+   "level": null
+  },
+  {
+   "name": "Speedstrecke Obergass",
    "sector": "St. Johann",
    "status": "OPEN",
    "level": null
@@ -859,24 +877,6 @@
    "sector": "St. Johann",
    "status": "CLOSED",
    "level": "route"
-  },
-  {
-   "name": "Snowpark Alpendorf",
-   "sector": "St. Johann",
-   "status": "CLOSED",
-   "level": null
-  },
-  {
-   "name": "Race Run Alpendorf",
-   "sector": "St. Johann",
-   "status": "CLOSED",
-   "level": null
-  },
-  {
-   "name": "Speedstrecke Obergass",
-   "sector": "St. Johann",
-   "status": "CLOSED",
-   "level": null
   },
   {
    "name": "Devils' Route",
@@ -1191,12 +1191,6 @@
    "level": "red"
   },
   {
-   "name": "Gamskogel World Cup Piste Kälberloch",
-   "sector": "Zauchensee",
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
    "name": "Gamskogel World Cup Route Start",
    "sector": "Zauchensee",
    "status": "OPEN",
@@ -1281,6 +1275,12 @@
    "level": "red"
   },
   {
+   "name": "Gamskogel World Cup Piste Kälberloch",
+   "sector": "Zauchensee",
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
    "name": "Kogelalm Medium",
    "sector": "Zauchensee",
    "status": "CLOSED",
@@ -1341,5 +1341,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-29T07:47:19+00:00"
+ "checked": "2026-12-29T08:07:20+00:00"
 }

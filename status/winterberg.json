@@ -6,6 +6,12 @@
  "station": null,
  "lifts": [
   {
+   "name": "Astenstraße",
+   "sector": "Winterberg",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Quick Jet",
    "sector": "Winterberg",
    "kind": "Detachable chairlift",
@@ -76,12 +82,6 @@
    "sector": "Winterberg",
    "kind": "Lift",
    "status": "OPEN"
-  },
-  {
-   "name": "Astenstraße",
-   "sector": "Winterberg",
-   "kind": "Chairlift",
-   "status": "CLOSED"
   },
   {
    "name": "St. Georg Schanze",
@@ -295,5 +295,5 @@
   }
  ],
  "tz": "Europe/Berlin",
- "checked": "2026-12-28T19:47:38+00:00"
+ "checked": "2026-12-29T08:07:20+00:00"
 }
