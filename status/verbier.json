@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2026-12-29T08:26:00+01:00",
+ "updated": "2026-12-29T08:35:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -177,13 +177,13 @@
    "name": "Alpage",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Aviation",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Bambino I",
@@ -219,7 +219,7 @@
    "name": "Greppon Blanc 1",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Inalpe",
@@ -231,7 +231,7 @@
    "name": "Jean-Pierre",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "JOC",
@@ -243,7 +243,7 @@
    "name": "La Dent",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Chottes",
@@ -273,7 +273,7 @@
    "name": "Novelly",
    "sector": "4 Vallées",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Petit Vallon",
@@ -291,19 +291,19 @@
    "name": "Prarion - Plan du Fou",
    "sector": "4 Vallées",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Prarion-Tracouet",
    "sector": "4 Vallées",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Siviez - Plan du fou",
    "sector": "4 Vallées",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Slow Vallon",
@@ -315,13 +315,13 @@
    "name": "Tapis de Siviez",
    "sector": "4 Vallées",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tapis de Tracouet",
    "sector": "4 Vallées",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Theytaz 2",
@@ -339,7 +339,7 @@
    "name": "Tortin",
    "sector": "4 Vallées",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Trabanta",
@@ -351,7 +351,7 @@
    "name": "Tracouet",
    "sector": "4 Vallées",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tsa",
@@ -393,13 +393,13 @@
    "name": "Tapis du lac",
    "sector": "4 Vallées",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Télécorde du snowtubbing",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Zurich",
@@ -810,7 +810,7 @@
    "name": "L'Alpage",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "L'Eteygeon",
@@ -822,13 +822,13 @@
    "name": "La Dent",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La Jean-Pierre",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La Meina",
@@ -906,7 +906,7 @@
    "name": "Nendaz-Siviez par plan du fou",
    "sector": "4 Vallées",
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Novelly",
@@ -966,7 +966,7 @@
    "name": "Siviez - Verbier (Via Chassoure)",
    "sector": "4 Vallées",
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Siviez - Verbier (via Mont-Fort)",
@@ -978,7 +978,7 @@
    "name": "Siviez-Veysonnaz/Thyon (via Greppon blanc)",
    "sector": "4 Vallées",
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Tapis roulant Tracouet",
@@ -1002,7 +1002,7 @@
    "name": "Thyon 2000 - Siviez",
    "sector": "4 Vallées",
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Tortin-Siviez",
@@ -1020,13 +1020,13 @@
    "name": "Tracouet - bas de piste",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tracouet - Hte Nendaz par Alpage",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tracouet - Prarion",
@@ -1047,5 +1047,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-29T07:27:20+00:00"
+ "checked": "2026-12-29T07:47:19+00:00"
 }

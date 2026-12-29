@@ -12,34 +12,34 @@
    "status": "OPEN"
   },
   {
-   "name": "Fellhorn-Gipfelbahn",
-   "sector": "Fellhorn",
-   "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
    "name": "See-Eck Bahn",
    "sector": "Fellhorn",
    "kind": "Lift",
    "status": "OPEN"
   },
   {
+   "name": "Fellhorn-Gipfelbahn",
+   "sector": "Fellhorn",
+   "kind": "Lift",
+   "status": "IN_PREVISION"
+  },
+  {
    "name": "Scheidtobel",
    "sector": "Fellhorn",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Möserbahn",
    "sector": "Fellhorn",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Swisscord",
    "sector": "Fellhorn",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Fellhornbahn I",
@@ -48,34 +48,34 @@
    "status": "CLOSED"
   },
   {
-   "name": "Kanzelwandbahn",
+   "name": "Ideallift",
    "sector": "Kanzelwand",
    "kind": "Lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Kanzelwandbahn",
+   "sector": "Kanzelwand",
+   "kind": "Lift",
+   "status": "IN_PREVISION"
   },
   {
    "name": "Zweiländerbahn",
    "sector": "Kanzelwand",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Zwerenalpbahn",
    "sector": "Kanzelwand",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Kesslerlift",
    "sector": "Kanzelwand",
    "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Ideallift",
-   "sector": "Kanzelwand",
-   "kind": "Lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Schwandlift",
@@ -111,42 +111,6 @@
    "status": "OPEN"
   },
   {
-   "name": "7 Heubichl-Piste",
-   "sector": "Fellhorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "8 Möser-Piste",
-   "sector": "Fellhorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "8a Damenabfahrt",
-   "sector": "Fellhorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "10 Obere Geren-Piste",
-   "sector": "Fellhorn",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "11 Walsergund-Piste",
-   "sector": "Fellhorn",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "13 Standard-Piste",
-   "sector": "Fellhorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "a Buckelpiste Haushang",
    "sector": "Fellhorn",
    "level": "black",
@@ -159,27 +123,63 @@
    "status": "OPEN"
   },
   {
+   "name": "1 Faistenoy-Abfahrt",
+   "sector": "Fellhorn",
+   "level": "red",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "7 Heubichl-Piste",
+   "sector": "Fellhorn",
+   "level": "red",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "8 Möser-Piste",
+   "sector": "Fellhorn",
+   "level": "red",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "8a Damenabfahrt",
+   "sector": "Fellhorn",
+   "level": "red",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "10 Obere Geren-Piste",
+   "sector": "Fellhorn",
+   "level": "blue",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "11 Walsergund-Piste",
+   "sector": "Fellhorn",
+   "level": "blue",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "13 Standard-Piste",
+   "sector": "Fellhorn",
+   "level": "red",
+   "status": "IN_PREVISION"
+  },
+  {
    "name": "c Möserroute",
    "sector": "Fellhorn",
    "level": "black",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "d Route Katzenkopf",
    "sector": "Fellhorn",
    "level": "black",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "7a Bierenwangpiste",
    "sector": "Fellhorn",
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "1 Faistenoy-Abfahrt",
-   "sector": "Fellhorn",
-   "level": "red",
    "status": "IN_PREVISION"
   },
   {
@@ -207,34 +207,34 @@
    "status": "CLOSED"
   },
   {
+   "name": "18 Ideallift-Abfahrt",
+   "sector": "Kanzelwand",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "12 2-Länder-Piste",
    "sector": "Kanzelwand",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "14 Zwerenalp-Piste",
    "sector": "Kanzelwand",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "15 Kanzelwand Talabfahrt",
    "sector": "Kanzelwand",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "16 Kessler-Hang",
    "sector": "Kanzelwand",
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "18 Ideallift-Abfahrt",
-   "sector": "Kanzelwand",
-   "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "e Buckelpiste Zweiländerbahn",
@@ -255,5 +255,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T06:27:17+00:00"
+ "checked": "2026-12-29T07:47:19+00:00"
 }

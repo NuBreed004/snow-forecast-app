@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-29T08:25:00+01:00",
+ "updated": "2026-12-29T08:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -36,34 +36,34 @@
    "status": "OPEN"
   },
   {
+   "name": "Matterhorn Glacier Ride I",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Matterhorn Glacier Ride II",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
    "name": "Furgg - Sandiger Boden",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
-   "name": "Matterhorn Glacier Ride I",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Cable car",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Matterhorn Glacier Ride II",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Cable car",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Hirli",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Furggsattel",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Zermatt - Sunnegga",
@@ -78,9 +78,39 @@
    "status": "OPEN"
   },
   {
-   "name": "Blauherd - Rothorn",
+   "name": "Tuftern - Tufternkumme",
    "sector": "Sunnegga – Rothorn",
-   "kind": "Cable car",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tufternkumme - Rothorn",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hublot-Express: Gant - Blauherd",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eisfluh",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eja - Sunnegga",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eja - Breitenboden",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -90,45 +120,15 @@
    "status": "OPEN"
   },
   {
-   "name": "Tuftern - Tufternkumme",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Tufternkumme - Rothorn",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Hublot-Express: Gant - Blauherd",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Eisfluh",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Eja - Sunnegga",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Eja - Breitenboden",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Leisee-Shuttle",
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blauherd - Rothorn",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Cable car",
    "status": "UNKNOWN"
   },
   {
@@ -165,16 +165,16 @@
    "name": "Gant - Hohtälli",
    "sector": "Gornergrat",
    "kind": "Cable car",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Plan Maison",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Breuil-Cervinia - Plan Maison",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Plan Maison",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "UNKNOWN"
@@ -228,127 +228,127 @@
    "name": "85.2 Matterhorn Glacier Paradise",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "51 Weisse Perle",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "52 Stafelalp",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "53 Oberer Tiefbach",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "54 Hörnli",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "black",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "57 Aroleid",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "61 Skiweg",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "62 Furgg - Furi",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "black",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "63 Sandiger Boden",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "64 Garten",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "65 Rennstrecke/Skimovie",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "66 Theodulsee",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "70 Schusspiste",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "71 Theodulgletscher",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "72 Furggsattel",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "73 Gandegg",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "80 Testa Grigia",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "81 Fiererpiste",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "85.1 Matterhorn Glacier Paradise",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "88 Testa II",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "blue",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "80.1 Testa Grigia",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "50 Blatten",
@@ -360,73 +360,73 @@
    "name": "1 Untere National",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "2 Ried",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "2a Riedweg",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "4 Brunnjeschbord",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "5 Eisfluh",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "7 Standard",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "9 Tuftern",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "11 Rotweng oben",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "11 Rotweng unten",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "14 Kumme",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "15 Tufternkumme",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "19 Fluhalp",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "6a Adlerpiste",
@@ -450,73 +450,145 @@
    "name": "25 Berter",
    "sector": "Gornergrat",
    "level": "black",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "26 Grünsee",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "28 White Hare",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "29 Kelle",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "29 Umfahrung Kelle",
    "sector": "Gornergrat",
    "level": "black",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "35 Gifthittli",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "36 Gornergrat",
    "sector": "Gornergrat",
    "level": "blue",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "39 Riffelalp",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "41 Landtunnel",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "42 Schweigmatten",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "44 Hohtälli",
    "sector": "Gornergrat",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "45 Iglupiste",
    "sector": "Gornergrat",
    "level": "blue",
-   "status": "UNKNOWN"
+   "status": "OPEN"
+  },
+  {
+   "name": "34 Raccordo Cielalto-Bardoney",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "5a Plan Maison - Plan Torrette",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Gran Roc - Pre de Veau",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "2 Cretaz",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 Plan Torrette - Pre de Veau",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3.0 Pre de Veau - Pirovano",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3.00 Pirovano - Cervinia",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3bis Falliniere",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "5 Plan Maison - Cervinia",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "14 Baby Cretaz",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "16 Cieloalto - Cervinia",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "21 Cieloalto 1",
+   "sector": "Breuil-Cervinia",
+   "level": "black",
+   "status": "OPEN"
   },
   {
    "name": "6a Testa-Bontadini",
@@ -534,18 +606,6 @@
    "name": "7a Ventina Alto",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "34 Raccordo Cielalto-Bardoney",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "5a Plan Maison - Plan Torrette",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
    "status": "UNKNOWN"
   },
   {
@@ -573,51 +633,9 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "11 Gran Roc - Pre de Veau",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "29bis Alpe Giomein 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "2 Cretaz",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "3 Plan Torrette - Pre de Veau",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "3.0 Pre de Veau - Pirovano",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "3.00 Pirovano - Cervinia",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "3bis Falliniere",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "5 Plan Maison - Cervinia",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
    "status": "UNKNOWN"
   },
   {
@@ -666,24 +684,6 @@
    "name": "13 Ventina - Cieloalto",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "14 Baby Cretaz",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "16 Cieloalto - Cervinia",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "21 Cieloalto 1",
-   "sector": "Breuil-Cervinia",
-   "level": "black",
    "status": "UNKNOWN"
   },
   {
@@ -741,13 +741,19 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "1m Raine Blanche Media",
+   "name": "1 Raine Blanche - Pistone",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
-   "name": "1 Raine Blanche - Pistone",
+   "name": "8b Salette",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "1m Raine Blanche Media",
    "sector": "Valtournenche",
    "level": "red",
    "status": "UNKNOWN"
@@ -786,12 +792,6 @@
    "name": "7 Rientro 1",
    "sector": "Valtournenche",
    "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "8b Salette",
-   "sector": "Valtournenche",
-   "level": "red",
    "status": "UNKNOWN"
   },
   {
@@ -837,5 +837,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2026-12-29T07:27:20+00:00"
+ "checked": "2026-12-29T07:47:19+00:00"
 }

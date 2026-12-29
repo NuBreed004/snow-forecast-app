@@ -2,7 +2,7 @@
  "resort": "Font-Romeu Pyrénées 2000",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/font-romeu-pyrenees-2000/info-pistes",
- "updated": "2026-12-28T20:00:00+01:00",
+ "updated": "2026-12-29T08:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -38,7 +38,7 @@
   {
    "name": "TC Airelles Express",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -74,13 +74,13 @@
   {
    "name": "TK Sud 1",
    "sector": "Gallinera",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "TK Sud 2",
    "sector": "Gallinera",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -429,5 +429,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-29T06:07:40+00:00"
+ "checked": "2026-12-29T07:47:19+00:00"
 }

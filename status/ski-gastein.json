@@ -48,12 +48,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Jungeralmbahn",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Burgstalllift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
@@ -66,15 +60,21 @@
    "status": "OPEN"
   },
   {
-   "name": "Schlosshochalmlift",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Senderbahn II",
    "sector": "Schlossalm",
    "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jungeralmbahn",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Schlosshochalmlift",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
    "status": "CLOSED"
   },
   {
@@ -121,5 +121,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-29T07:27:20+00:00"
+ "checked": "2026-12-29T07:47:19+00:00"
 }

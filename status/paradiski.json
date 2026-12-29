@@ -86,7 +86,7 @@
   {
    "name": "Coches.",
    "sector": "Montchavin - les Coches",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -98,7 +98,7 @@
   {
    "name": "Télébuffette",
    "sector": "Montchavin - les Coches",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -344,7 +344,7 @@
   {
    "name": "Télébus",
    "sector": "Plagne Centre",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -530,7 +530,7 @@
   {
    "name": "Dahu",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Cable car"
   },
   {
@@ -572,7 +572,7 @@
   {
    "name": "Jardin Alpin",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -656,13 +656,13 @@
   {
    "name": "Lac des Combes",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Rhodos",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -692,13 +692,13 @@
   {
    "name": "Cabriolet",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "Televillage",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -1925,7 +1925,7 @@
   {
    "name": "Lac des Combes",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -2307,5 +2307,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-29T07:27:20+00:00"
+ "checked": "2026-12-29T07:47:19+00:00"
 }

@@ -18,22 +18,10 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Fellhorn-Gipfelbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Gondola"
-  },
-  {
    "name": "Fellhornbahn II",
    "sector": null,
    "status": "OPEN",
    "kind": "Cable car"
-  },
-  {
-   "name": "Förderband Rodelpark",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Rope tow"
   },
   {
    "name": "Förderband Schützabühl",
@@ -84,18 +72,6 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Kanzelwandbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Cable car"
-  },
-  {
-   "name": "Kesslerlift",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Drag lift"
-  },
-  {
    "name": "Koblat",
    "sector": null,
    "status": "OPEN",
@@ -108,34 +84,10 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Möserbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Muttelberg",
    "sector": null,
    "status": "OPEN",
    "kind": "Chairlift"
-  },
-  {
-   "name": "Nebelhorn Gipfelbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Gondola"
-  },
-  {
-   "name": "Nebelhornbahn I",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Cable car"
-  },
-  {
-   "name": "Nebelhornbahn II",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Cable car"
   },
   {
    "name": "Ochsenhöflelift",
@@ -154,12 +106,6 @@
    "sector": null,
    "status": "OPEN",
    "kind": "Cable car"
-  },
-  {
-   "name": "Scheidtobel",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
   },
   {
    "name": "Schöntallift",
@@ -216,27 +162,81 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Swisscord",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
    "name": "Walmendingerhornbahn",
    "sector": null,
    "status": "OPEN",
    "kind": "Gondola"
   },
   {
+   "name": "Fellhorn-Gipfelbahn",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Förderband Rodelpark",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Rope tow"
+  },
+  {
+   "name": "Kanzelwandbahn",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Kesslerlift",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Möserbahn",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Nebelhorn Gipfelbahn",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Nebelhornbahn I",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Nebelhornbahn II",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Scheidtobel",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Swisscord",
+   "sector": null,
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
    "name": "Zweiländerbahn",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "Zwerenalpbahn",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-28T20:07:19+00:00"
+ "checked": "2026-12-29T07:47:19+00:00"
 }
