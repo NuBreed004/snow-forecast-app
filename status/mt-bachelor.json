@@ -27,7 +27,7 @@
    "name": "Red Chair",
    "sector": "FRONTSIDE",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Skyliner Express",
@@ -126,13 +126,13 @@
    "name": "Canyon (lower)",
    "sector": "FRONTSIDE",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Canyon (upper)",
    "sector": "FRONTSIDE",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Cary's Runway",
@@ -168,13 +168,13 @@
    "name": "Coffee",
    "sector": "FRONTSIDE",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Coffee West",
    "sector": "FRONTSIDE",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Corkscrew",
@@ -192,13 +192,13 @@
    "name": "Ed's Garden (upper)",
    "sector": "FRONTSIDE",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Grotto",
    "sector": "FRONTSIDE",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Home Run",
@@ -210,43 +210,43 @@
    "name": "Iceberg (lower)",
    "sector": "FRONTSIDE",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Iceberg (upper)",
    "sector": "FRONTSIDE",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Leeway (lower)",
    "sector": "FRONTSIDE",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Leeway (upper)",
    "sector": "FRONTSIDE",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Little Canyon",
    "sector": "FRONTSIDE",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Old Skyliner",
    "sector": "FRONTSIDE",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Olympian",
    "sector": "FRONTSIDE",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Olympian Shuttle",
@@ -258,25 +258,25 @@
    "name": "Outback Way",
    "sector": "FRONTSIDE",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Red Liftline",
    "sector": "FRONTSIDE",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Red Shuttle",
    "sector": "FRONTSIDE",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Shorty",
    "sector": "FRONTSIDE",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Skyliner Liftline",
@@ -288,7 +288,7 @@
    "name": "Summit Crossover",
    "sector": "FRONTSIDE",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sunshine",
@@ -300,25 +300,25 @@
    "name": "Thunderbird",
    "sector": "FRONTSIDE",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tippy Toe",
    "sector": "FRONTSIDE",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "West Boundary",
    "sector": "FRONTSIDE",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "West Village Getback",
    "sector": "FRONTSIDE",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Alpenglow",
@@ -1245,5 +1245,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-29T17:47:19+00:00"
+ "checked": "2026-12-29T18:07:23+00:00"
 }
