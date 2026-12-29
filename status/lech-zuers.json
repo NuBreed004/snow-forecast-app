@@ -36,6 +36,12 @@
    "status": "UNKNOWN"
   },
   {
+   "name": "Auenfeldjet",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Babylift Zürs",
    "sector": null,
    "kind": "Drag lift",
@@ -180,22 +186,16 @@
    "status": "OPEN"
   },
   {
+   "name": "Weibermahdbahn",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Zugerbergbahn",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
-  },
-  {
-   "name": "Auenfeldjet",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Weibermahdbahn",
-   "sector": null,
-   "kind": "Lift",
-   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T11:27:36+00:00"
+ "checked": "2026-12-29T11:47:20+00:00"
 }
