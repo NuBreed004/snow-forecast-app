@@ -6,12 +6,6 @@
  "station": null,
  "lifts": [
   {
-   "name": "Madlochbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Rüfikopfbahn I",
    "sector": null,
    "kind": "Gondola",
@@ -21,18 +15,6 @@
    "name": "Rüfikopfbahn II",
    "sector": null,
    "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Seekopfbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Zürserseebahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "UNKNOWN"
   },
   {
@@ -90,6 +72,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Madlochbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Muggengratbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -135,6 +123,12 @@
    "name": "Schüttbodenlift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Seekopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -195,6 +189,12 @@
    "name": "Zugerbergbahn",
    "sector": null,
    "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zürserseebahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "OPEN"
   }
  ],
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T11:47:20+00:00"
+ "checked": "2026-12-29T13:07:20+00:00"
 }

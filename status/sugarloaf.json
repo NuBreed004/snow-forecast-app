@@ -2,7 +2,7 @@
  "resort": "Sugarloaf",
  "operator": "Sugarloaf (Boyne Resorts)",
  "source": "https://www.sugarloaf.com/mountain-report",
- "updated": "2026-12-29T12:30:01Z",
+ "updated": "2026-12-29T13:00:01Z",
  "station": {
   "open": true,
   "hours": "08:30–14:50"
@@ -18,13 +18,13 @@
    "name": "Sawduster",
    "sector": "Base Area",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Snubber",
    "sector": "Base Area",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Skidway",
@@ -1158,5 +1158,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T12:47:40+00:00"
+ "checked": "2026-12-29T13:07:20+00:00"
 }
