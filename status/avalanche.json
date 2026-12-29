@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-29T17:09:02+00:00",
- "read": "2026-12-29T19:07:57+00:00",
+ "checked": "2026-12-29T20:07:58+00:00",
+ "read": "2026-12-29T20:07:58+00:00",
  "regions": {
   "FR:\"FR-03\"": {
    "level": 2,
@@ -2202,28 +2202,28 @@
    "region": null
   },
   "JAN:4": {
-   "level": 1,
+   "level": 3,
    "ratings": [],
    "bands": [
     {
      "name": "Alpine",
-     "level": 1
+     "level": 3
     },
     {
      "name": "Treeline",
-     "level": 1
+     "level": 2
     },
     {
      "name": "Below treeline",
-     "level": 0
+     "level": 1
     }
    ],
    "problems": [],
-   "published": "2026-12-29T05:00:00+09:00",
-   "from": "2026-12-29T05:00:00+09:00",
-   "until": "2026-12-30T05:00:00+09:00",
+   "published": "2026-12-30T05:00:00+09:00",
+   "from": "2026-12-30T05:00:00+09:00",
+   "until": "2026-12-31T05:00:00+09:00",
    "provider": "Japan Avalanche Network",
-   "link": "https://data.nadare.jp/avalanche_informations/11794",
+   "link": "https://data.nadare.jp/avalanche_informations/11827",
    "kind": "current",
    "region": null
   },
