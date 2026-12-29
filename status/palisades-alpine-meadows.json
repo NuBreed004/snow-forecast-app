@@ -2,7 +2,7 @@
  "resort": "Palisades Tahoe Alpine Meadows",
  "operator": "Palisades Tahoe",
  "source": "https://www.palisadestahoe.com/mountain-information/mountain-report",
- "updated": "2026-12-28T11:49:18-08:00",
+ "updated": "2026-12-28T16:11:17-08:00",
  "station": {
   "open": true
  },
@@ -11,7 +11,7 @@
    "name": "Alpine Bowl Chair",
    "sector": "Summit Peak",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Base to Base Gondola to Palisades",
@@ -35,19 +35,19 @@
    "name": "Roundhouse",
    "sector": "Summit Peak",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Summit Express",
    "sector": "Summit Peak",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Yellow",
    "sector": "Summit Peak",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Lakeview",
@@ -65,7 +65,7 @@
    "name": "Scott",
    "sector": "Scott/Lakeview Peak",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Subway",
@@ -92,13 +92,13 @@
    "name": "Alpine Bowl",
    "sector": "Summit Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Banana Chute",
    "sector": "Summit Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Beaver Bowl",
@@ -128,7 +128,7 @@
    "name": "Boomerang",
    "sector": "Summit Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "CB Chute",
@@ -140,7 +140,7 @@
    "name": "Charity",
    "sector": "Summit Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "CK Bench",
@@ -152,31 +152,31 @@
    "name": "D5",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "D6",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "D7",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "D8",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Dance Floor",
    "sector": "Summit Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "East Runout",
@@ -194,7 +194,7 @@
    "name": "Fall Line",
    "sector": "Summit Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Grouse Rock",
@@ -212,7 +212,7 @@
    "name": "Gunner's Knob",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "High Traverse",
@@ -224,13 +224,13 @@
    "name": "High Yellow Face",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "High Yellow Gully",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Hot Wheels Gully",
@@ -272,19 +272,19 @@
    "name": "Loop Road",
    "sector": "Summit Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Lower Beaver Entrance",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Lower Saddle",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Nick's Run",
@@ -296,49 +296,49 @@
    "name": "North Peril",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Palisades",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Peril Ridge",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Pete's Peril",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Poma Rocks",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Pond Slope",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Rock Garden",
    "sector": "Summit Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Sandy's Corner",
    "sector": "Summit Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Sherwood Creek",
@@ -368,19 +368,19 @@
    "name": "Sunspot",
    "sector": "Summit Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Sympathy Face",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Terry's Return",
    "sector": "Summit Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "The Buttress",
@@ -392,31 +392,31 @@
    "name": "The Face",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "The Face Cliffs",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "The Keyhole",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Three Sisters",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Top Alpine Bowl",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Upper Saddle",
@@ -434,13 +434,13 @@
    "name": "Waterfall",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Werner's Schuss",
    "sector": "Summit Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "West Runout",
@@ -452,25 +452,25 @@
    "name": "Wolverine",
    "sector": "Summit Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Wolverine Bowl",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Wolverine Saddle",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Yellow Trail",
    "sector": "Summit Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Art's Knob",
@@ -482,7 +482,7 @@
    "name": "Bobby's Run",
    "sector": "Scott/Lakeview Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Chute That Seldom Slides",
@@ -512,7 +512,7 @@
    "name": "Expert Shortcut",
    "sector": "Scott/Lakeview Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Gentian Gully",
@@ -524,7 +524,7 @@
    "name": "Hidden Knolls",
    "sector": "Scott/Lakeview Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Lakeview to Weasel",
@@ -566,7 +566,7 @@
    "name": "Our Father",
    "sector": "Scott/Lakeview Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Outer Limits",
@@ -602,13 +602,13 @@
    "name": "Scott Ridge",
    "sector": "Scott/Lakeview Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Scotty's Beam",
    "sector": "Scott/Lakeview Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Sherwood Cliffs",
@@ -743,5 +743,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T00:07:24+00:00"
+ "checked": "2026-12-29T00:27:21+00:00"
 }
