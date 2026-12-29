@@ -6,7 +6,13 @@
  "station": null,
  "lifts": [
   {
-   "name": "Tottomandl",
+   "name": "Bernhard Glück",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Family-Funpark | Leni",
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
@@ -18,9 +24,9 @@
    "status": "OPEN"
   },
   {
-   "name": "Family-Funpark | Toni",
+   "name": "Seenock",
    "sector": null,
-   "kind": "Magic carpet",
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -30,15 +36,15 @@
    "status": "OPEN"
   },
   {
-   "name": "Family-Funpark | Leni",
+   "name": "Tottomandl",
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
   },
   {
-   "name": "Seenock",
+   "name": "Family-Funpark | Toni",
    "sector": null,
-   "kind": "Chairlift",
+   "kind": "Magic carpet",
    "status": "OPEN"
   },
   {
@@ -46,22 +52,10 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
-  },
-  {
-   "name": "Bernhard Glück",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
   }
  ],
  "tz": "Europe/Rome",
  "runs": [
-  {
-   "name": "Sonnklar",
-   "sector": null,
-   "status": "CLOSED",
-   "level": "black"
-  },
   {
    "name": "Tobogganing + ski route | Luttach",
    "sector": null,
@@ -75,37 +69,13 @@
    "level": "red"
   },
   {
-   "name": "Family-Funpark | Leni",
+   "name": "Smiley | Alm-Express",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
-  },
-  {
-   "name": "Family-Funpark | Toni",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Sonnenpiste | Seenock",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Bernhard Glück",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
   },
   {
    "name": "Speiky | Alm-Express",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Tottomandl 2",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
@@ -117,43 +87,13 @@
    "level": "red"
   },
   {
-   "name": "Smiley | Alm-Express",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
    "name": "Tobogganing + ski route | Weißenbach",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
   },
   {
-   "name": "Gamslaiten | Sonnklar",
-   "sector": null,
-   "status": "CLOSED",
-   "level": "black"
-  },
-  {
-   "name": "Speedy | Seenock",
-   "sector": null,
-   "status": "OPEN",
-   "level": "black"
-  },
-  {
-   "name": "Skimovie",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Tottomandl 1",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Alm",
+   "name": "Tottomandl 2",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
@@ -171,11 +111,71 @@
    "level": "red"
   },
   {
+   "name": "Tottomandl 1",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
    "name": "Speedline - Speedcheck",
    "sector": null,
    "status": "CLOSED",
    "level": "red"
+  },
+  {
+   "name": "Gamslaiten | Sonnklar",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Family-Funpark | Toni",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Skimovie",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Speedy | Seenock",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Sonnenpiste | Seenock",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Bernhard Glück",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Sonnklar",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
+   "name": "Family-Funpark | Leni",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Alm",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
   }
  ],
- "checked": "2026-12-28T20:07:19+00:00"
+ "checked": "2026-12-29T06:07:40+00:00"
 }

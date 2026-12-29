@@ -194,7 +194,7 @@
   {
    "name": "Télémetro",
    "sector": "Plagne Aime 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Cable car"
   },
   {
@@ -248,7 +248,7 @@
   {
    "name": "Belle Plagne.",
    "sector": "Plagne Bellecote",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -344,7 +344,7 @@
   {
    "name": "Télébus",
    "sector": "Plagne Centre",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -470,7 +470,7 @@
   {
    "name": "Funiculaire",
    "sector": "Arc 1600",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Train"
   },
   {
@@ -530,7 +530,7 @@
   {
    "name": "Dahu",
    "sector": "Arc 1800",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Cable car"
   },
   {
@@ -692,7 +692,7 @@
   {
    "name": "Cabriolet",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
@@ -2307,5 +2307,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-28T19:47:38+00:00"
+ "checked": "2026-12-29T06:07:40+00:00"
 }

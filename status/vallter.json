@@ -2,17 +2,11 @@
  "resort": "Vallter",
  "operator": "FGC",
  "source": "https://pirineu365.cat/vallter/en-directe/infoneu/",
- "updated": "2026-12-28T08:00:00+01:00",
+ "updated": "2026-12-29T08:00:00+01:00",
  "station": {
   "open": true
  },
  "lifts": [
-  {
-   "name": "Cinta Morens",
-   "sector": "Vallter",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
   {
    "name": "Cinta Marmota",
    "sector": "Vallter",
@@ -26,28 +20,16 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "Telecadira J.Pujol Planella",
-   "sector": "Vallter",
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Bac de Barquins I",
-   "sector": "Vallter",
-   "status": "CLOSED",
-   "kind": "Drag lift"
-  },
-  {
-   "name": "Morens II",
-   "sector": "Vallter",
-   "status": "CLOSED",
-   "kind": "Drag lift"
-  },
-  {
-   "name": "Morens I",
+   "name": "Cinta Morens",
    "sector": "Vallter",
    "status": "OPEN",
-   "kind": "Drag lift"
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Telecadira J.Pujol Planella",
+   "sector": "Vallter",
+   "status": "OPEN",
+   "kind": "Chairlift"
   },
   {
    "name": "Xemeneies",
@@ -59,6 +41,24 @@
    "name": "Bac de Barquins II",
    "sector": "Vallter",
    "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Bac de Barquins I",
+   "sector": "Vallter",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Morens II",
+   "sector": "Vallter",
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Morens I",
+   "sector": "Vallter",
+   "status": "OPEN",
    "kind": "Drag lift"
   }
  ],
@@ -149,5 +149,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-28T18:27:20+00:00"
+ "checked": "2026-12-29T06:07:40+00:00"
 }
