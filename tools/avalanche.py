@@ -93,13 +93,17 @@ def fetch(url):
     if host in DOWN:
         raise urllib.error.URLError(f"{host} did not answer earlier in this run")
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "gzip"})
-    try:
-        r = urllib.request.urlopen(req, timeout=20)
-    except urllib.error.HTTPError:
-        raise
-    except (urllib.error.URLError, TimeoutError, ConnectionError):
-        DOWN.add(host)
-        raise
+    for attempt in (1, 2):  # a slow answer to GitHub's runners is common: one more try before giving up on the host
+        try:
+            r = urllib.request.urlopen(req, timeout=40)
+            break
+        except urllib.error.HTTPError:
+            raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if attempt == 2:
+                DOWN.add(host)
+                raise
+            time.sleep(10)
     with r:
         body = r.read()
         if body[:2] == b"\x1f\x8b":

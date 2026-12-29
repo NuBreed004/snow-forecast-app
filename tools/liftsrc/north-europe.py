@@ -551,11 +551,12 @@ MON3 = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun"
 
 def p_glenshee(src):
     page = fetch(src["url"])
-    i = page.find("<h4>Lifts</h4>")
+    i = page.find("<h4>Lifts</h4>")  # the lift table (the "LIFTS" box above it is a summary)
     if i < 0:
         return [], [], None, None
+    j = page.find("<h5>", i)  # labels carry a class since 29 Dec 2026
     lifts = []
-    for name, cls, text in re.findall(r'<label>([^<]+)</label><div>\s*<span class="tag (\w+)">\s*([^<]*)</span>', page[i:]):
+    for name, cls, text in re.findall(r'<label[^>]*>([^<]+)</label><div>\s*<span class="tag (\w+)">\s*([^<]*)</span>', page[i:j if j > 0 else None]):
         t = text.strip().lower()
         st = ("OPEN" if cls == "open" or t == "open" else "IN_PREVISION" if "expected" in t or cls == "opening"
               else "HOLD" if "hold" in t or "wind" in t else "CLOSED")
