@@ -6,6 +6,18 @@
  "station": null,
  "lifts": [
   {
+   "name": "Schlossalmbahn I",
+   "sector": "Schlossalm",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schlossalmbahn II",
+   "sector": "Schlossalm",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Sendleitenbahn",
    "sector": "Schlossalm",
    "kind": "Drag lift",
@@ -60,18 +72,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Schlossalmbahn I",
-   "sector": "Schlossalm",
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Schlossalmbahn II",
-   "sector": "Schlossalm",
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
    "name": "Schlosshochalmlift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
@@ -81,19 +81,25 @@
    "name": "Übungslift Judau",
    "sector": "Angertal",
    "kind": "Rope tow",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Übungslift Wolfstall",
    "sector": "Angertal",
    "kind": "Rope tow",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Förderbänder Angertal",
    "sector": "Angertal",
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
+  },
+  {
+   "name": "Übungsbereich Bucheben",
+   "sector": "Stubnerkogel",
+   "kind": "Magic carpet",
+   "status": "OPEN"
   },
   {
    "name": "Stubnerkogelbahn I",
@@ -108,18 +114,12 @@
    "status": "OPEN"
   },
   {
-   "name": "Übungsbereich Bucheben",
-   "sector": "Stubnerkogel",
-   "kind": "Magic carpet",
-   "status": "CLOSED"
-  },
-  {
    "name": "Buchebenlift",
    "sector": "Stubnerkogel",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-29T15:07:20+00:00"
+ "checked": "2026-12-29T15:27:20+00:00"
 }
