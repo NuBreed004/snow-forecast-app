@@ -18,7 +18,7 @@
    "status": "OPEN"
   },
   {
-   "name": "Zirbenbahn",
+   "name": "Panoramabahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -42,32 +42,26 @@
    "status": "OPEN"
   },
   {
-   "name": "Wiesenlift",
+   "name": "Lisslift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
-   "name": "Panoramabahn",
+   "name": "Zirbenbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
-   "name": "Lisslift",
+   "name": "Wiesenlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
  "runs": [
-  {
-   "name": "1 Familien-Abfahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
   {
    "name": "1a Familien-Abfahrt",
    "sector": null,
@@ -81,13 +75,13 @@
    "status": "OPEN"
   },
   {
-   "name": "2 FIS-Abfahrt",
+   "name": "1c Tal-Abfahrt",
    "sector": null,
-   "level": "red",
-   "status": "OPEN"
+   "level": "blue",
+   "status": "CLOSED"
   },
   {
-   "name": "2a Tal-Abfahrt",
+   "name": "2 FIS-Abfahrt",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -105,7 +99,7 @@
    "status": "OPEN"
   },
   {
-   "name": "7 Sechszeiger-Abfahrt",
+   "name": "6a Zollberg-Abfahrt",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -129,7 +123,7 @@
    "status": "CLOSED"
   },
   {
-   "name": "10a Panorama-Abfahrt",
+   "name": "10 Panorama-Abfahrt",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -153,7 +147,7 @@
    "status": "OPEN"
   },
   {
-   "name": "12 Zirbenfall-Abfahrt",
+   "name": "5 Kanonenrohr",
    "sector": null,
    "level": "black",
    "status": "OPEN"
@@ -177,35 +171,41 @@
    "status": "OPEN"
   },
   {
-   "name": "1c Tal-Abfahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "6a Zollberg-Abfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "10 Panorama-Abfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "5 Kanonenrohr",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "C Narrenkopf",
    "sector": null,
    "level": "route",
    "status": "OPEN"
+  },
+  {
+   "name": "1 Familien-Abfahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "2a Tal-Abfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Sechszeiger-Abfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "10a Panorama-Abfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "12 Zirbenfall-Abfahrt",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
   }
  ],
- "checked": "2026-12-29T12:07:30+00:00"
+ "checked": "2026-12-29T12:27:19+00:00"
 }
