@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-29T16:09:02+00:00",
- "read": "2026-12-29T16:09:02+00:00",
+ "checked": "2026-12-29T17:09:02+00:00",
+ "read": "2026-12-29T17:09:02+00:00",
  "regions": {
   "FR:\"FR-03\"": {
    "level": 2,
@@ -611,6 +611,143 @@
    "link": "https://www.meteo.ad/en/snowstate",
    "kind": "forecast",
    "region": "AD-02"
+  },
+  "ES-AR:\"ES-AR-05\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": 2400,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": 2400,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2400,
+     "below": null,
+     "aspects": [
+      "NE",
+      "E",
+      "NW",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-29T16:00:00+00:00",
+   "from": "2026-12-29T16:00:00+00:00",
+   "until": "2026-12-30T16:00:00+00:00",
+   "provider": "Aludes Aragón, Gobierno Aragón",
+   "link": "https://aludes.aragon.es/",
+   "kind": "forecast",
+   "region": "ES-AR-05"
+  },
+  "ES-AR:\"ES-AR-08\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": 2400,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": 2400,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2400,
+     "below": null,
+     "aspects": [
+      "NE",
+      "E",
+      "NW",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-29T16:00:00+00:00",
+   "from": "2026-12-29T16:00:00+00:00",
+   "until": "2026-12-30T16:00:00+00:00",
+   "provider": "Aludes Aragón, Gobierno Aragón",
+   "link": "https://aludes.aragon.es/",
+   "kind": "forecast",
+   "region": "ES-AR-08"
+  },
+  "ES-AR:\"ES-AR-19\"": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2400,
+     "below": null,
+     "aspects": [
+      "NE",
+      "E",
+      "NW",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-29T16:00:00+00:00",
+   "from": "2026-12-29T16:00:00+00:00",
+   "until": "2026-12-30T16:00:00+00:00",
+   "provider": "Aludes Aragón, Gobierno Aragón",
+   "link": "https://aludes.aragon.es/",
+   "kind": "forecast",
+   "region": "ES-AR-19"
+  },
+  "ES-AR:\"ES-AR-03\"": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wet_snow",
+     "above": null,
+     "below": 2200,
+     "aspects": [
+      "W",
+      "E",
+      "SE",
+      "S",
+      "SW"
+     ]
+    }
+   ],
+   "published": "2026-12-29T16:00:00+00:00",
+   "from": "2026-12-29T16:00:00+00:00",
+   "until": "2026-12-30T16:00:00+00:00",
+   "provider": "Aludes Aragón, Gobierno Aragón",
+   "link": "https://aludes.aragon.es/",
+   "kind": "forecast",
+   "region": "ES-AR-03"
   },
   "SLF:\"CH-4222\"": {
    "level": 2,
@@ -4186,208 +4323,6 @@
    "link": "https://lauegi.report/en",
    "kind": "forecast",
    "region": "ES-CT-L-01"
-  },
-  "ES-AR:\"ES-AR-05\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": 2200,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": 2200,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "N",
-      "E",
-      "NW",
-      "SE",
-      "SW",
-      "NE",
-      "S",
-      "W"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "N",
-      "NW",
-      "NE"
-     ]
-    }
-   ],
-   "published": "2026-12-28T17:03:30+00:00",
-   "from": "2026-12-28T16:00:00+00:00",
-   "until": "2026-12-29T16:00:00+00:00",
-   "provider": "Aludes Aragón, Gobierno Aragón",
-   "link": "https://aludes.aragon.es/",
-   "kind": "forecast",
-   "region": "ES-AR-05"
-  },
-  "ES-AR:\"ES-AR-08\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": 2200,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": 2200,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "N",
-      "E",
-      "NW",
-      "SE",
-      "SW",
-      "NE",
-      "S",
-      "W"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "N",
-      "NW",
-      "NE"
-     ]
-    }
-   ],
-   "published": "2026-12-28T17:03:30+00:00",
-   "from": "2026-12-28T16:00:00+00:00",
-   "until": "2026-12-29T16:00:00+00:00",
-   "provider": "Aludes Aragón, Gobierno Aragón",
-   "link": "https://aludes.aragon.es/",
-   "kind": "forecast",
-   "region": "ES-AR-08"
-  },
-  "ES-AR:\"ES-AR-19\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": 2200,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": 2200,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "N",
-      "E",
-      "NW",
-      "NE"
-     ]
-    },
-    {
-     "type": "wet_snow",
-     "above": null,
-     "below": 2200,
-     "aspects": [
-      "E",
-      "SE",
-      "SW",
-      "S",
-      "W"
-     ]
-    }
-   ],
-   "published": "2026-12-28T17:03:30+00:00",
-   "from": "2026-12-28T16:00:00+00:00",
-   "until": "2026-12-29T16:00:00+00:00",
-   "provider": "Aludes Aragón, Gobierno Aragón",
-   "link": "https://aludes.aragon.es/",
-   "kind": "forecast",
-   "region": "ES-AR-19"
-  },
-  "ES-AR:\"ES-AR-03\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": 2200,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": 2200,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "N",
-      "E",
-      "NW",
-      "SE",
-      "SW",
-      "NE",
-      "S",
-      "W"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "N",
-      "NW",
-      "NE"
-     ]
-    }
-   ],
-   "published": "2026-12-28T17:03:30+00:00",
-   "from": "2026-12-28T16:00:00+00:00",
-   "until": "2026-12-29T16:00:00+00:00",
-   "provider": "Aludes Aragón, Gobierno Aragón",
-   "link": "https://aludes.aragon.es/",
-   "kind": "forecast",
-   "region": "ES-AR-03"
   },
   "ES-CT:\"ES-CT-VN\"": {
    "level": 2,
@@ -10296,6 +10231,11 @@
   "Grandvalira": "AD:\"AD-01\"",
   "Ordino Arcalís": "AD:\"AD-01\"",
   "Pal Arinsal": "AD:\"AD-02\"",
+  "Formigal": "ES-AR:\"ES-AR-05\"",
+  "Panticosa": "ES-AR:\"ES-AR-08\"",
+  "Cerler": "ES-AR:\"ES-AR-19\"",
+  "Candanchú": "ES-AR:\"ES-AR-03\"",
+  "Astún": "ES-AR:\"ES-AR-03\"",
   "Zermatt": "SLF:\"CH-4222\"",
   "Verbier (4 Vallées)": "SLF:\"CH-4115\"",
   "Saas-Fee": "SLF:\"CH-4223\"",
@@ -10543,11 +10483,6 @@
   "Yuzawa Nakazato Ski Resort": "JAN:4",
   "Zinal / Grimentz": "SLF:\"CH-4124\"",
   "Baqueira Beret": "ES-CT-L:\"ES-CT-L-01\"",
-  "Formigal": "ES-AR:\"ES-AR-05\"",
-  "Panticosa": "ES-AR:\"ES-AR-08\"",
-  "Cerler": "ES-AR:\"ES-AR-19\"",
-  "Candanchú": "ES-AR:\"ES-AR-03\"",
-  "Astún": "ES-AR:\"ES-AR-03\"",
   "La Molina": "ES-CT:\"ES-CT-VN\"",
   "Masella": "ES-CT:\"ES-CT-VN\"",
   "Vall de Núria": "ES-CT:\"ES-CT-TF\"",

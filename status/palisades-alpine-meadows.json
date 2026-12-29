@@ -2,7 +2,7 @@
  "resort": "Palisades Tahoe Alpine Meadows",
  "operator": "Palisades Tahoe",
  "source": "https://www.palisadestahoe.com/mountain-information/mountain-report",
- "updated": "2026-12-29T08:36:15-08:00",
+ "updated": "2026-12-29T09:06:39-08:00",
  "station": {
   "open": true
  },
@@ -23,25 +23,25 @@
    "name": "Big Carpet",
    "sector": "Summit Peak",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Kangaroo",
    "sector": "Summit Peak",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Roundhouse",
    "sector": "Summit Peak",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Summit Express",
    "sector": "Summit Peak",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Yellow",
@@ -59,7 +59,7 @@
    "name": "Meadow",
    "sector": "Scott/Lakeview Peak",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Scott",
@@ -71,13 +71,13 @@
    "name": "Subway",
    "sector": "Scott/Lakeview Peak",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Treeline Cirque",
    "sector": "Scott/Lakeview Peak",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Sherwood Express",
@@ -482,7 +482,7 @@
    "name": "Bobby's Run",
    "sector": "Scott/Lakeview Peak",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Chute That Seldom Slides",
@@ -512,7 +512,7 @@
    "name": "Expert Shortcut",
    "sector": "Scott/Lakeview Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gentian Gully",
@@ -743,5 +743,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T16:47:21+00:00"
+ "checked": "2026-12-29T17:07:21+00:00"
 }
