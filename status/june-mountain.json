@@ -2,7 +2,7 @@
  "resort": "June Mountain",
  "operator": "June Mountain",
  "source": "https://www.junemountain.com/mountain-information/mountain-report",
- "updated": "2026-12-29T12:58:08-08:00",
+ "updated": "2026-12-29T14:05:36-08:00",
  "station": {
   "open": true
  },
@@ -41,13 +41,13 @@
    "name": "J7",
    "sector": "June Mountain",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Public Carpet",
    "sector": "June Mountain",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   }
  ],
  "tz": "America/Los_Angeles",
@@ -293,5 +293,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T21:07:22+00:00"
+ "checked": "2026-12-29T22:07:21+00:00"
 }

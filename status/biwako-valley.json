@@ -9,13 +9,13 @@
    "name": "ロープウェイ",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "打見ペアリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "ジャイアントリフト",
@@ -27,7 +27,7 @@
    "name": "ホーライリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "チャンピオン第1ペアリフト",
@@ -99,5 +99,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T08:07:20+00:00"
+ "checked": "2026-12-29T22:07:21+00:00"
 }
