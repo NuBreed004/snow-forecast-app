@@ -69,49 +69,13 @@
  "tz": "Europe/Vienna",
  "runs": [
   {
+   "name": "21 Rehkogel",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
    "name": "12 Egglgrube",
-   "sector": null,
-   "level": null,
-   "status": "OPEN"
-  },
-  {
-   "name": "10 Skiweg Augstsee",
-   "sector": null,
-   "level": null,
-   "status": "OPEN"
-  },
-  {
-   "name": "9 Sonnleiten",
-   "sector": null,
-   "level": null,
-   "status": "OPEN"
-  },
-  {
-   "name": "8 Sonnenhang",
-   "sector": null,
-   "level": null,
-   "status": "OPEN"
-  },
-  {
-   "name": "26 Skikinderland",
-   "sector": null,
-   "level": null,
-   "status": "OPEN"
-  },
-  {
-   "name": "6 Loserfenster",
-   "sector": null,
-   "level": null,
-   "status": "OPEN"
-  },
-  {
-   "name": "7 Schafkirche",
-   "sector": null,
-   "level": null,
-   "status": "OPEN"
-  },
-  {
-   "name": "L6 Ramsau",
    "sector": null,
    "level": null,
    "status": "OPEN"
@@ -123,64 +87,10 @@
    "status": "OPEN"
   },
   {
-   "name": "1a FIS Abfahrt ab Zwischenstation Panoramabahn",
-   "sector": null,
-   "level": null,
-   "status": "OPEN"
-  },
-  {
-   "name": "20 Sandling",
-   "sector": null,
-   "level": null,
-   "status": "OPEN"
-  },
-  {
-   "name": "21 Rehkogel",
-   "sector": null,
-   "level": null,
-   "status": "OPEN"
-  },
-  {
-   "name": "22 Salzberg",
-   "sector": null,
-   "level": null,
-   "status": "CLOSED"
-  },
-  {
-   "name": "24 Sandling Alm",
-   "sector": null,
-   "level": null,
-   "status": "OPEN"
-  },
-  {
    "name": "1b FIS Abfahrt ab Loserfenster Tal",
    "sector": null,
    "level": null,
    "status": "OPEN"
-  },
-  {
-   "name": "13a Familien-Abfahrt",
-   "sector": null,
-   "level": null,
-   "status": "OPEN"
-  },
-  {
-   "name": "13b Familien-Abfahrt",
-   "sector": null,
-   "level": null,
-   "status": "OPEN"
-  },
-  {
-   "name": "25a Skiweg Sandling Berg zu JUFA",
-   "sector": null,
-   "level": null,
-   "status": "OPEN"
-  },
-  {
-   "name": "25b Skiweg JUFA zu Skiarena",
-   "sector": null,
-   "level": null,
-   "status": "CLOSED"
   },
   {
    "name": "11 Strielerleite",
@@ -193,7 +103,97 @@
    "sector": null,
    "level": null,
    "status": "UNKNOWN"
+  },
+  {
+   "name": "1a FIS Abfahrt ab Zwischenstation Panoramabahn",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Schafkirche",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "13a Familien-Abfahrt",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "22 Salzberg",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "8 Sonnenhang",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "25a Skiweg Sandling Berg zu JUFA",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "L6 Ramsau",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "25b Skiweg JUFA zu Skiarena",
+   "sector": null,
+   "level": null,
+   "status": "CLOSED"
+  },
+  {
+   "name": "26 Skikinderland",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "20 Sandling",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "13b Familien-Abfahrt",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "10 Skiweg Augstsee",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "24 Sandling Alm",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "9 Sonnleiten",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Loserfenster",
+   "sector": null,
+   "level": null,
+   "status": "OPEN"
   }
  ],
- "checked": "2026-12-29T08:07:20+00:00"
+ "checked": "2026-12-29T17:47:19+00:00"
 }

@@ -6,6 +6,12 @@
  "station": null,
  "lifts": [
   {
+   "name": "Mt. Judah Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Jerome Hill Express",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -28,6 +34,12 @@
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
+  },
+  {
+   "name": "Mt. Lincoln Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "HOLD"
   },
   {
    "name": "Christmas Tree Express",
@@ -61,5 +73,5 @@
   }
  ],
  "tz": "America/Los_Angeles",
- "checked": "2026-12-29T17:27:22+00:00"
+ "checked": "2026-12-29T17:47:19+00:00"
 }
