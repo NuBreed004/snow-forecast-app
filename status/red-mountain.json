@@ -2,14 +2,14 @@
  "resort": "Red Mountain Resort",
  "operator": "RED Mountain Resort",
  "source": "https://www.redresort.com/snow-report/report-data",
- "updated": "2026-12-30T09:23:00-07:00",
+ "updated": "2026-12-30T09:46:00-07:00",
  "station": null,
  "lifts": [
   {
    "name": "Magic Carpet",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "T-Bar",
@@ -33,13 +33,13 @@
    "name": "Topping Creek Chair (triple)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Motherlode Chair (triple)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Paradise Chair (triple)",
@@ -51,7 +51,7 @@
    "name": "Grey Chair (quad)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Kirkup Cat (opens Jan 15)",
@@ -699,5 +699,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T16:27:23+00:00"
+ "checked": "2026-12-30T16:47:25+00:00"
 }

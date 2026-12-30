@@ -2,7 +2,7 @@
  "resort": "Peyragudes",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
- "updated": "2026-12-30T16:20:00+01:00",
+ "updated": "2026-12-30T16:40:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -243,7 +243,7 @@
    "name": "Grande Traverse Haut",
    "sector": "Peyresourde Bas",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "007",
@@ -291,13 +291,13 @@
    "name": "Faucon Bas",
    "sector": "Peyresourde Bas",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Stade de Slalom",
    "sector": "Peyresourde Bas",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Val des Lumieres",
@@ -315,7 +315,7 @@
    "name": "Courbes Serre Doum",
    "sector": "Serre Doumenge",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Crete de Boum",
@@ -393,7 +393,7 @@
    "name": "Val de Montsegu 1",
    "sector": "Serre Doumenge",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Vallee Blanche",
@@ -402,5 +402,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T16:27:23+00:00"
+ "checked": "2026-12-30T16:47:25+00:00"
 }

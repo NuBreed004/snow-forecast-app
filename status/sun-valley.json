@@ -33,31 +33,31 @@
    "name": "Roundhouse Express",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Christmas",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Lookout Express",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "River Run",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Kinderspielplatz",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Seattle Ridge",
@@ -69,13 +69,13 @@
    "name": "Challenger",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Flying Squirrel",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   }
  ],
  "tz": "America/Denver",
@@ -603,6 +603,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Lower Cozy",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "Lower Flying Squirrel",
    "sector": "Warm Springs",
    "level": "black",
@@ -612,6 +618,12 @@
    "name": "Lower Greyhawk",
    "sector": "Warm Springs",
    "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Hemingway",
+   "sector": "Warm Springs",
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -633,13 +645,31 @@
    "status": "OPEN"
   },
   {
+   "name": "Machine RD",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "Maiden Lane",
    "sector": "Warm Springs",
    "level": "green",
    "status": "OPEN"
   },
   {
+   "name": "Mid Cozy",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "Mid Greyhawk",
+   "sector": "Warm Springs",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mid Hemingway",
    "sector": "Warm Springs",
    "level": "blue",
    "status": "OPEN"
@@ -711,36 +741,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Lower Cozy",
-   "sector": "Warm Springs",
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Lower Hemingway",
-   "sector": "Warm Springs",
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Machine RD",
-   "sector": "Warm Springs",
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Mid Cozy",
-   "sector": "Warm Springs",
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Mid Hemingway",
-   "sector": "Warm Springs",
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "Upper Cozy",
    "sector": "Warm Springs",
    "level": "black",
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T16:07:39+00:00"
+ "checked": "2026-12-30T16:47:25+00:00"
 }

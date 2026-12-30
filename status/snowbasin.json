@@ -87,12 +87,6 @@
  "tz": "America/Denver",
  "runs": [
   {
-   "name": "Flank Gate",
-   "sector": "Access Gates",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "Lower Demoisy Gate",
    "sector": "Access Gates",
    "level": "black",
@@ -124,6 +118,12 @@
   },
   {
    "name": "Easter Bowl Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Flank Gate",
    "sector": "Access Gates",
    "level": "black",
    "status": "CLOSED"
@@ -699,13 +699,13 @@
    "status": "OPEN"
   },
   {
-   "name": "The Flank",
+   "name": "Surprise",
    "sector": "Porcupine",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
-   "name": "Surprise",
+   "name": "The Flank",
    "sector": "Porcupine",
    "level": "black",
    "status": "CLOSED"
@@ -921,5 +921,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T16:27:23+00:00"
+ "checked": "2026-12-30T16:47:25+00:00"
 }
