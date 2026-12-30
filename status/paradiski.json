@@ -50,25 +50,25 @@
   {
    "name": "GLACIERS 1 - Retour Roche de Mio",
    "sector": "Live 3000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "GLACIERS 1 - Vers Live3000",
    "sector": "Live 3000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "Glaciers 2",
    "sector": "Live 3000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "Chalet de Bellecôte",
    "sector": "Live 3000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -368,7 +368,7 @@
   {
    "name": "Boulevard.",
    "sector": "Plagne Centre",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -905,19 +905,19 @@
   {
    "name": "Frete",
    "sector": "Live 3000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Combe",
    "sector": "Live 3000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Lanche Ronde",
    "sector": "Live 3000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -2219,7 +2219,7 @@
   {
    "name": "Combe",
    "sector": "Peisey-Vallandry",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -2307,5 +2307,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-30T08:47:19+00:00"
+ "checked": "2026-12-30T09:07:21+00:00"
 }

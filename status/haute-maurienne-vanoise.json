@@ -47,7 +47,7 @@
   {
    "name": "TK Plan Sec",
    "sector": "Aussois",
-   "status": "DELAYED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -326,7 +326,7 @@
   {
    "name": "La Cochette",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -350,7 +350,7 @@
   {
    "name": "Plan Sec",
    "sector": "Aussois",
-   "status": "DELAYED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -656,7 +656,7 @@
   {
    "name": "Jeu",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -698,7 +698,7 @@
   {
    "name": "Stade du Col",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -894,5 +894,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-30T08:47:19+00:00"
+ "checked": "2026-12-30T09:07:21+00:00"
 }
