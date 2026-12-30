@@ -2,7 +2,7 @@
  "resort": "Sugarloaf",
  "operator": "Sugarloaf (Boyne Resorts)",
  "source": "https://www.sugarloaf.com/mountain-report",
- "updated": "2026-12-30T17:14:23Z",
+ "updated": "2026-12-30T19:19:58Z",
  "station": {
   "open": true,
   "hours": "08:30–14:50"
@@ -135,7 +135,7 @@
    "name": "Lower Winter's Way",
    "sector": "Double Runner",
    "level": "green",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Middle Narrow Gauge",
@@ -189,7 +189,7 @@
    "name": "Double Bitter",
    "sector": "SuperQuad",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Gin Pole",
@@ -351,7 +351,7 @@
    "name": "Lower Spillway",
    "sector": "Skyline",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Midstation X-Cut",
@@ -381,7 +381,7 @@
    "name": "Sluice",
    "sector": "Skyline",
    "level": "blue",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Spillway X-Cut",
@@ -417,7 +417,7 @@
    "name": "Upper Double Bitter",
    "sector": "Skyline",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Upper Gondola Line",
@@ -429,7 +429,7 @@
    "name": "Upper Narrow Gauge",
    "sector": "Skyline",
    "level": "black",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Upper Spillway",
@@ -1158,5 +1158,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T17:27:31+00:00"
+ "checked": "2026-12-30T19:27:18+00:00"
 }
