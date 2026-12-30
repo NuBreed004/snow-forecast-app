@@ -11,19 +11,19 @@
   {
    "name": "TK Baby",
    "sector": "Eyne",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK Bois d'Eyne",
    "sector": "Eyne",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK Coulée",
    "sector": "Eyne",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -35,13 +35,13 @@
   {
    "name": "TK Liaison",
    "sector": "Eyne",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK Roc",
    "sector": "Eyne",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -53,7 +53,7 @@
   {
    "name": "TK Pla",
    "sector": "Le Pla du Cambre",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -65,13 +65,13 @@
   {
    "name": "TK Font Frède",
    "sector": "Saint Pierre",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK Font Petite",
    "sector": "Saint Pierre",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "kind": "Drag lift"
   }
  ],
@@ -98,49 +98,49 @@
   {
    "name": "Levant",
    "sector": "Eyne",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "La Liaison",
    "sector": "Eyne",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Les Marmottes",
    "sector": "Eyne",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Jacques Solère",
    "sector": "Eyne",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "La Coulée d'Eyne",
    "sector": "Eyne",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "La Noire d'Eyne",
    "sector": "Eyne",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "Roc Rouge",
    "sector": "Le Pla du Cambre",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Petite fontaine",
    "sector": "Le Pla du Cambre",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -164,31 +164,37 @@
   {
    "name": "Le Mur électrique",
    "sector": "Saint Pierre",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Plan école",
+   "sector": "Saint Pierre",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Le Record",
    "sector": "Saint Pierre",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Les Rhodos",
    "sector": "Saint Pierre",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Paul Ribeil",
    "sector": "Saint Pierre",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Retour Pla",
    "sector": "Saint Pierre",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -200,15 +206,15 @@
   {
    "name": "La Coulée de Font Frède",
    "sector": "Saint Pierre",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "La Petite Noire",
    "sector": "Saint Pierre",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "black"
   }
  ],
- "checked": "2026-12-26T10:47:25+00:00"
+ "checked": "2026-12-30T10:47:18+00:00"
 }
