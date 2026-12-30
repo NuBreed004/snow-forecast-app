@@ -6,22 +6,52 @@
  "station": null,
  "lifts": [
   {
-   "name": "Base Lift (ベースリフト) 8:15~17:00 2. Red chair (レッドチェア)",
+   "name": "Base Lift (ベースリフト)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
-   "name": "Mid chair (ミッドチェア) 8:30~17:00 4. Green chair (グリーンチェア) 9:00〜16:00 5. Blue chair (ブルーチェア)",
+   "name": "Red chair (レッドチェア)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
-   "name": "Seventh heaven (セブンス ヘブン) 9:15~15:45 7. Crystal chair (クリスタル チェア)",
+   "name": "Mid chair (ミッドチェア)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
+  },
+  {
+   "name": "Green chair (グリーンチェア)",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blue chair (ブルーチェア)",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Seventh heaven (セブンス ヘブン)",
+   "sector": null,
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crystal chair (クリスタル チェア)",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rw.ロープウェイ",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
   }
  ],
  "tz": "Asia/Tokyo",
@@ -111,5 +141,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T00:27:17+00:00"
+ "checked": "2026-12-30T10:27:20+00:00"
 }

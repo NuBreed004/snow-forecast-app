@@ -11,7 +11,7 @@
   {
    "name": "TK Fontfrede 1",
    "sector": "Fontfrede",
-   "status": "OUT_OF_PERIOD",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -92,25 +92,25 @@
   {
    "name": "Le stade de Font-Frede",
    "sector": "Fontfrede",
-   "status": "OUT_OF_PERIOD",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Le Nid d'Aigle",
    "sector": "Fontfrede",
-   "status": "OUT_OF_PERIOD",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "La Cheminée",
    "sector": "Fontfrede",
-   "status": "OUT_OF_PERIOD",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "Le Trou Sans Fond",
    "sector": "Fontfrede",
-   "status": "OUT_OF_PERIOD",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -146,7 +146,7 @@
   {
    "name": "Les Baillettes",
    "sector": "La Mine",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -162,6 +162,12 @@
    "level": "black"
   },
   {
+   "name": "Bambino",
+   "sector": "La Vignole",
+   "status": "OPEN",
+   "level": "green"
+  },
+  {
    "name": "Half Pipe",
    "sector": "La Vignole",
    "status": "OPEN",
@@ -170,7 +176,7 @@
   {
    "name": "La Chronopiste",
    "sector": "La Vignole",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -194,19 +200,19 @@
   {
    "name": "Les Crêtes",
    "sector": "La Vignole",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Les Crêtes",
    "sector": "La Vignole",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Le Planeil",
    "sector": "La Vignole",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -230,7 +236,7 @@
   {
    "name": "La Coulée",
    "sector": "Le village",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -240,5 +246,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-30T10:07:36+00:00"
+ "checked": "2026-12-30T10:27:20+00:00"
 }
