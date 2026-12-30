@@ -50,25 +50,25 @@
   {
    "name": "GLACIERS 1 - Retour Roche de Mio",
    "sector": "Live 3000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
    "name": "GLACIERS 1 - Vers Live3000",
    "sector": "Live 3000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
    "name": "Glaciers 2",
    "sector": "Live 3000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
    "name": "Chalet de Bellecôte",
    "sector": "Live 3000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -224,7 +224,7 @@
   {
    "name": "Cretes",
    "sector": "Plagne Aime 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -512,7 +512,7 @@
   {
    "name": "Snowpark",
    "sector": "Arc 1600",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
@@ -905,19 +905,19 @@
   {
    "name": "Frete",
    "sector": "Live 3000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Combe",
    "sector": "Live 3000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Lanche Ronde",
    "sector": "Live 3000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -2307,5 +2307,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-30T13:27:24+00:00"
+ "checked": "2026-12-30T14:27:20+00:00"
 }
