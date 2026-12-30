@@ -2,7 +2,7 @@
  "resort": "Deer Valley Resort",
  "operator": "Deer Valley Resort",
  "source": "https://www.deervalley.com/explore-the-mountain/mountain-report",
- "updated": "2026-12-30T08:21:35-07:00",
+ "updated": "2026-12-30T09:53:53-07:00",
  "station": {
   "open": true
  },
@@ -125,13 +125,13 @@
    "name": "Revelator Express",
    "sector": "Park Peak",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Vulcan Express",
    "sector": "Park Peak",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Neptune Express",
@@ -374,13 +374,13 @@
    "name": "Northern Light (Lower)",
    "sector": "Bald Mountain",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Northern Light (Upper)",
    "sector": "Bald Mountain",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "North Star",
@@ -1613,5 +1613,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T15:47:19+00:00"
+ "checked": "2026-12-30T17:07:19+00:00"
 }
