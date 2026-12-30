@@ -2,7 +2,7 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-30T08:07:00+01:00",
+ "updated": "2026-12-30T08:27:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -508,12 +508,6 @@
   },
   {
    "name": "Run 110",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "Run 110a",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -1185,6 +1179,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Run 110a",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "Run 168",
    "sector": null,
    "level": "blue",
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T07:07:34+00:00"
+ "checked": "2026-12-30T07:27:20+00:00"
 }

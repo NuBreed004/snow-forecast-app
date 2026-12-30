@@ -6,12 +6,6 @@
  "station": null,
  "lifts": [
   {
-   "name": "Seggiovia biposto Abetone - Selletta",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Seggiovia campo scuola Abetone",
    "sector": null,
    "status": "OPEN",
@@ -84,6 +78,12 @@
    "kind": "Magic carpet"
   },
   {
+   "name": "Seggiovia biposto Abetone - Selletta",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Seggiovia biposto Villa Imperatori - Selletta",
    "sector": null,
    "status": "CLOSED",
@@ -110,12 +110,6 @@
  ],
  "tz": "Europe/Rome",
  "runs": [
-  {
-   "name": "Selletta",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
   {
    "name": "Giulio Ferrari",
    "sector": null,
@@ -171,12 +165,6 @@
    "level": "red"
   },
   {
-   "name": "Celina Seghi",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
    "name": "Abetina",
    "sector": null,
    "status": "OPEN",
@@ -196,6 +184,12 @@
   },
   {
    "name": "Chierroni",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
+   "name": "Selletta",
    "sector": null,
    "status": "CLOSED",
    "level": "blue"
@@ -271,7 +265,13 @@
    "sector": null,
    "status": "CLOSED",
    "level": "red"
+  },
+  {
+   "name": "Celina Seghi",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
   }
  ],
- "checked": "2026-12-28T20:07:19+00:00"
+ "checked": "2026-12-30T07:27:20+00:00"
 }

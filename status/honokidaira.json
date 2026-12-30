@@ -2,7 +2,7 @@
  "resort": "Honokidaira Ski Area",
  "operator": "Hida Honokidaira",
  "source": "https://hounoki-daira.com/gelande/",
- "updated": "2026-12-30T08:39:00+09:00",
+ "updated": "2026-12-30T16:12:00+09:00",
  "station": null,
  "lifts": [
   {
@@ -15,7 +15,7 @@
    "name": "第3クワッドリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "第5リフト",
@@ -42,13 +42,13 @@
    "name": "パノラマコース",
    "sector": null,
    "level": null,
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "エアターンコース",
    "sector": null,
    "level": null,
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "じゃぼるてコース",
@@ -72,19 +72,19 @@
    "name": "パウダーコース",
    "sector": null,
    "level": null,
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "白樺コース",
    "sector": null,
    "level": null,
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "ダウンヒルコース",
    "sector": null,
    "level": null,
-   "status": "IN_PREVISION"
+   "status": "UNKNOWN"
   },
   {
    "name": "蛇堀コース",
@@ -96,7 +96,7 @@
    "name": "デコルテコース",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "ポール練習コース",
@@ -120,7 +120,7 @@
    "name": "マウントコース",
    "sector": null,
    "level": null,
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "チャンピオンコース",
@@ -141,5 +141,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-29T23:47:19+00:00"
+ "checked": "2026-12-30T07:27:20+00:00"
 }
