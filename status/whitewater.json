@@ -9,13 +9,13 @@
    "name": "Raven",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Summit",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Glory",
@@ -27,7 +27,7 @@
    "name": "Nordic",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "America/Vancouver",
@@ -339,5 +339,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-30T22:27:19+00:00"
+ "checked": "2026-12-30T23:07:19+00:00"
 }

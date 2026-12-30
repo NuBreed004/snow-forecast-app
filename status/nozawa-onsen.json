@@ -6,15 +6,9 @@
  "station": null,
  "lifts": [
   {
-   "name": "長坂ゴンドラ",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Gondola"
-  },
-  {
    "name": "日影ゴンドラ",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -26,19 +20,19 @@
   {
    "name": "日影フォーリフト",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "長坂トリプル",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "長坂ゴンドラ連絡ペア",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -74,7 +68,7 @@
   {
    "name": "スカイライン連絡ペア",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -86,7 +80,7 @@
   {
    "name": "やまびこフォー",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -351,5 +345,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-30T07:47:18+00:00"
+ "checked": "2026-12-30T23:07:19+00:00"
 }
