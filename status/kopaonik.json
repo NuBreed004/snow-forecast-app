@@ -2,7 +2,7 @@
  "resort": "Kopaonik",
  "operator": "Skijališta Srbije",
  "source": "https://www.skijalistasrbije.rs/en/lifts-and-slopes-kopaonik",
- "updated": "2026-12-28T12:01:00+01:00",
+ "updated": "2026-12-30T17:52:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -60,16 +60,16 @@
    "status": "CLOSED"
   },
   {
-   "name": "Marine vode A",
-   "sector": "Kopaonik",
-   "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Marine vode",
    "sector": "Kopaonik",
    "kind": "Drag lift",
    "status": "CLOSED"
+  },
+  {
+   "name": "Marine vode A",
+   "sector": "Kopaonik",
+   "kind": "Lift",
+   "status": "OPEN"
   },
   {
    "name": "Karaman",
@@ -495,5 +495,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T15:27:20+00:00"
+ "checked": "2026-12-30T17:47:17+00:00"
 }

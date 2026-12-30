@@ -6,6 +6,48 @@
  "station": null,
  "lifts": [
   {
+   "name": "Gipfelbahn Fulseck I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gipfelbahn Fulseck II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Wengerhochalmbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gipfelexpress Fulseck",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Brandlalm",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kühageralm",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rauchleiten",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Kieserlbahn I",
    "sector": null,
    "kind": "Gondola",
@@ -64,48 +106,6 @@
    "sector": null,
    "kind": "Magic carpet",
    "status": "CLOSED"
-  },
-  {
-   "name": "Gipfelbahn Fulseck I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Gipfelbahn Fulseck II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Wengerhochalmbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Gipfelexpress Fulseck",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Brandlalm",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Kühageralm",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Rauchleiten",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
   }
  ],
  "tz": "Europe/Vienna",
@@ -333,5 +333,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T16:27:23+00:00"
+ "checked": "2026-12-30T17:47:17+00:00"
 }

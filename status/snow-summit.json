@@ -2,7 +2,7 @@
  "resort": "Snow Summit",
  "operator": "Big Bear Mountain Resort",
  "source": "https://www.bigbearmountainresort.com/mountain-information",
- "updated": "2026-12-30T09:00:19-08:00",
+ "updated": "2026-12-30T09:30:22-08:00",
  "station": {
   "open": true
  },
@@ -65,13 +65,13 @@
    "name": "Chair 9",
    "sector": "Snow Summit",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Chair 10",
    "sector": "Snow Summit",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   }
  ],
  "tz": "America/Los_Angeles",
@@ -275,5 +275,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-30T17:07:19+00:00"
+ "checked": "2026-12-30T17:47:17+00:00"
 }

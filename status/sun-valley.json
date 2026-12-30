@@ -735,25 +735,25 @@
    "status": "OPEN"
   },
   {
-   "name": "Little Scorpion",
-   "sector": "Warm Springs",
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "Upper Cozy",
    "sector": "Warm Springs",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Upper Greyhawk",
    "sector": "Warm Springs",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Upper Hemingway",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Little Scorpion",
    "sector": "Warm Springs",
    "level": "black",
    "status": "CLOSED"
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T16:47:25+00:00"
+ "checked": "2026-12-30T17:47:17+00:00"
 }
