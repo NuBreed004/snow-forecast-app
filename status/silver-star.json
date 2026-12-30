@@ -2,32 +2,32 @@
  "resort": "Silver Star Mountain Resort",
  "operator": "SilverStar Mountain Resort",
  "source": "https://www.skisilverstar.com/the-mountain/weather-conditions/lift-trail-status/",
- "updated": "2026-12-30T07:13:35-07:00",
+ "updated": "2026-12-30T09:05:02-07:00",
  "station": null,
  "lifts": [
   {
    "name": "Attridge Chair",
    "sector": "Attridge - Alpine Trails",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Comet Express",
    "sector": "Comet - Alpine Trails",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Des Schumann Summit Express",
    "sector": "Comet - Alpine Trails",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Silver Woods Express",
    "sector": "Silver Woods - Alpine Trails",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Home Run Tee Bar",
@@ -45,7 +45,7 @@
    "name": "Silver Queen",
    "sector": "Silver Queen - Beginner Area",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Tube Town Carpet",
@@ -63,7 +63,7 @@
    "name": "Discovery Carpet",
    "sector": "Discovery Zone - Beginner Area",
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   }
  ],
  "tz": "America/Vancouver",
@@ -867,5 +867,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-30T14:27:20+00:00"
+ "checked": "2026-12-30T16:07:39+00:00"
 }

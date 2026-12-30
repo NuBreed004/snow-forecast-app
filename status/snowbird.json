@@ -9,85 +9,85 @@
    "name": "Aerial Tram",
    "sector": "Peruvian Gulch",
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Peruvian",
    "sector": "Peruvian Gulch",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Peruvian Tunnel",
    "sector": "Mineral Basin",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Chickadee",
    "sector": "Peruvian Gulch",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Little Cloud",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Mineral Basin",
    "sector": "Mineral Basin",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Baldy",
    "sector": "Mineral Basin",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Chickadee Conveyor",
    "sector": "Peruvian Gulch",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Gad 2",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Gadzoom",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Mid-Gad",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Wilbere",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Baby Thunder",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Baby Thunder Conveyor",
    "sector": "Gad Valley",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
  "tz": "America/Denver",
@@ -96,7 +96,7 @@
    "name": "49er Gully",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Adager",
@@ -114,13 +114,13 @@
    "name": "Alimony Chutes",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Altar Bowl",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Bananas",
@@ -138,7 +138,7 @@
    "name": "Bass Benches",
    "sector": "Gad Valley",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Bass Highway",
@@ -150,7 +150,7 @@
    "name": "Bassanova",
    "sector": "Mineral Basin",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Bicarbonate Gully",
@@ -330,7 +330,7 @@
    "name": "Bird's Nest",
    "sector": "Mineral Basin",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Black Forest",
@@ -348,7 +348,7 @@
    "name": "Blackjack Traverse",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Blue Angel",
@@ -360,7 +360,7 @@
    "name": "Blue By You",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Bluebell",
@@ -372,7 +372,7 @@
    "name": "Bonar's Pass",
    "sector": "Gad Valley",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tiny Tiger",
@@ -450,7 +450,7 @@
    "name": "Upper Bassackwards",
    "sector": "Gad Valley",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gad Gully",
@@ -516,7 +516,7 @@
    "name": "Defiance Ledge",
    "sector": "Gad Valley",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Figure 8 Bowl",
@@ -552,7 +552,7 @@
    "name": "Middle Tiger Tail",
    "sector": "Gad Valley",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mozzarella Bowl",
@@ -588,43 +588,43 @@
    "name": "Road to Provo",
    "sector": "Gad Valley",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Old Ladies",
    "sector": "Gad Valley",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Shireen",
    "sector": "Gad Valley",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mark Malu Fork",
    "sector": "Gad Valley",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Rasta Chutes",
    "sector": "Gad Valley",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Knucklehead Traverse",
    "sector": "Gad Valley",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Hoop's",
    "sector": "Gad Valley",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Come From Behind Gully",
@@ -636,7 +636,7 @@
    "name": "Goblin Gully",
    "sector": "Gad Valley",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Fields Cutoff",
@@ -1038,103 +1038,103 @@
    "name": "Richie's Run",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "The Endoras",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Bookmark Gully",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Bookends Bowl",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Path to Paradise",
    "sector": "Mineral Basin",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Junior's Powder Paradise",
    "sector": "Mineral Basin",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Nash Flora Lode",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Lone Star",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "High Stakes",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Not Quite Corn",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Double Down",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Lupine Loop",
    "sector": "Mineral Basin",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Niagra",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gheen Gully",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Limber Pines",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Fossil Chutes",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Chamonix Bowl",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Chamonix Chutes",
@@ -1146,19 +1146,19 @@
    "name": "Claim Jumper",
    "sector": "Mineral Basin",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Luckey Boy",
    "sector": "Mineral Basin",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Split Rock Gully",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ski Patrol Gully",
@@ -1176,49 +1176,49 @@
    "name": "Center of Gravity",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Fields of Glory",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "West Baldy",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "High Baldy Traverse",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Keyhole Chute",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Venus Line",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Silver Dipper",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Thanks for the Memories",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Willows",
@@ -1230,13 +1230,13 @@
    "name": "The Keyhole",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gun Towers",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Westward Ho (from Alta)",
@@ -1260,19 +1260,19 @@
    "name": "Lower White Diamonds",
    "sector": "Mineral Basin",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Bookends Traverse",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Upper White Diamonds",
    "sector": "Mineral Basin",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Cliff Access",
@@ -1299,5 +1299,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-30T00:07:18+00:00"
+ "checked": "2026-12-30T16:07:39+00:00"
 }
