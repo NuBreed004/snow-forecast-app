@@ -11,19 +11,19 @@
   {
    "name": "TC Le Mélezet",
    "sector": "Mélezet",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "TS Le Carrelet",
    "sector": "Mélezet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "TS Norma 2",
    "sector": "Mélezet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -35,25 +35,25 @@
   {
    "name": "TK Fontaine aux oiseaux",
    "sector": "Pra Pied de pistes",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Les Avenières",
    "sector": "Pra Pied de pistes",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TSD La Repose",
    "sector": "Repose",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS L'Arlette",
    "sector": "Repose",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -65,7 +65,7 @@
   {
    "name": "TK Les Granges",
    "sector": "Repose",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -77,7 +77,7 @@
   {
    "name": "TK St Joseph",
    "sector": "Repose",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -92,37 +92,37 @@
   {
    "name": "La Combe",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Route de la Repose",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Les Gentianes",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Les Marmottes",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Adrenaline",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Carrelet",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -140,13 +140,13 @@
   {
    "name": "Le Stade",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Le Tétras",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -194,55 +194,55 @@
   {
    "name": "Grange 1",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Les Blanchons",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Retour des Granges",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Ste Anne",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Grange 2",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Les Myrtilles",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Les Piniers",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Mélèzes",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "L'Arlette",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -254,7 +254,7 @@
   {
    "name": "Les Cerfs",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -270,5 +270,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-30T06:07:20+00:00"
+ "checked": "2026-12-30T08:07:19+00:00"
 }

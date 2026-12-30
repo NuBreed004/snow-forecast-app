@@ -18,7 +18,7 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Fellhornbahn I",
+   "name": "Fellhorn-Gipfelbahn",
    "sector": null,
    "status": "OPEN",
    "kind": "Gondola"
@@ -28,6 +28,12 @@
    "sector": null,
    "status": "OPEN",
    "kind": "Cable car"
+  },
+  {
+   "name": "Förderband Rodelpark",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Rope tow"
   },
   {
    "name": "Förderband Schützabühl",
@@ -90,10 +96,22 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Koblat",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Mooslift",
    "sector": null,
    "status": "OPEN",
    "kind": "Drag lift"
+  },
+  {
+   "name": "Möserbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
   },
   {
    "name": "Muttelberg",
@@ -180,6 +198,18 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Sonngehren",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Swisscord",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
    "name": "Walmendingerhornbahn",
    "sector": null,
    "status": "OPEN",
@@ -198,28 +228,10 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Fellhorn-Gipfelbahn",
+   "name": "Fellhornbahn I",
    "sector": null,
    "status": "IN_PREVISION",
    "kind": "Gondola"
-  },
-  {
-   "name": "Förderband Rodelpark",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Rope tow"
-  },
-  {
-   "name": "Koblat",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Möserbahn",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Chairlift"
   },
   {
    "name": "Nebelhorn Gipfelbahn",
@@ -232,18 +244,6 @@
    "sector": null,
    "status": "IN_PREVISION",
    "kind": "Chairlift"
-  },
-  {
-   "name": "Sonngehren",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Swisscord",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Lift"
   },
   {
    "name": "Hubertuslift",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-30T07:47:18+00:00"
+ "checked": "2026-12-30T08:07:19+00:00"
 }

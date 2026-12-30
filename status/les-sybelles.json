@@ -20,7 +20,7 @@
   {
    "name": "42-Tapis Petite Ourse",
    "sector": "Espace des Etoiles - le Corbier Zone Débutant",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Magic carpet"
   },
   {
@@ -356,7 +356,7 @@
   {
    "name": "4-TS Ormet",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -392,7 +392,7 @@
   {
    "name": "1-Tapis Ourson",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   }
  ],
@@ -551,7 +551,7 @@
   {
    "name": "Frite Haut",
    "sector": "Le Corbier",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1181,7 +1181,7 @@
   {
    "name": "Liaison Coin",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1193,7 +1193,7 @@
   {
    "name": "Ormet Inferieur B",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1245,5 +1245,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-30T07:27:20+00:00"
+ "checked": "2026-12-30T08:07:19+00:00"
 }

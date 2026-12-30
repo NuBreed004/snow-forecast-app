@@ -35,13 +35,13 @@
   {
    "name": "Sapins",
    "sector": "Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "Trounquet",
    "sector": "Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -92,55 +92,55 @@
   {
    "name": "Laquette",
    "sector": "Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Sapins 1",
    "sector": "Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Sapins 2",
    "sector": "Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Sapins 3",
    "sector": "Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Sapins 4",
    "sector": "Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Trounquet 1",
    "sector": "Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Trounquet 2",
    "sector": "Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Rochers",
    "sector": "Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Arrouyettes",
    "sector": "Sommet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -152,25 +152,25 @@
   {
    "name": "Sarrouyes",
    "sector": "Sommet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Tuco",
    "sector": "Sommet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Bassias",
    "sector": "Sommet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Combe de Courret",
    "sector": "Sommet",
-   "status": "IN_PREVISION",
+   "status": "DELAYED",
    "level": "red"
   },
   {
@@ -198,5 +198,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-29T16:47:21+00:00"
+ "checked": "2026-12-30T08:07:19+00:00"
 }

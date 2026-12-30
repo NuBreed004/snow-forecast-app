@@ -198,6 +198,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Flimsattelbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Visnitzbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -267,12 +273,6 @@
    "name": "Piz Val Grondabahn",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Flimsattelbahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -603,13 +603,13 @@
    "status": "OPEN"
   },
   {
-   "name": "65a Visnitzbahn Berg - Alp Trida",
+   "name": "65 Visnitzbahn Berg - Alp Trida",
    "sector": null,
    "level": "red",
    "status": "OPEN"
   },
   {
-   "name": "65 Visnitzbahn Berg - Alp Trida",
+   "name": "65a Visnitzbahn Berg - Alp Trida",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T07:47:18+00:00"
+ "checked": "2026-12-30T08:07:19+00:00"
 }

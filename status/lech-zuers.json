@@ -6,6 +6,18 @@
  "station": null,
  "lifts": [
   {
+   "name": "Rüfikopfbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Rüfikopfbahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "UNKNOWN"
+  },
+  {
    "name": "Auenfeldjet",
    "sector": null,
    "kind": "Gondola",
@@ -81,18 +93,6 @@
    "name": "Rotschrofenbahn",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Rüfikopfbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Rüfikopfbahn II",
-   "sector": null,
-   "kind": "Gondola",
    "status": "OPEN"
   },
   {
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T07:27:20+00:00"
+ "checked": "2026-12-30T08:07:19+00:00"
 }
