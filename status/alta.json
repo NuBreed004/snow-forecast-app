@@ -2,7 +2,7 @@
  "resort": "Alta Ski Area",
  "operator": "Alta Ski Area",
  "source": "https://www.alta.com/lift-terrain-status",
- "updated": "2026-12-30T09:20:00-07:00",
+ "updated": "2026-12-30T13:43:00-07:00",
  "station": null,
  "lifts": [
   {
@@ -21,13 +21,13 @@
    "name": "Sugarloaf",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Collins",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Wildcat",
@@ -252,31 +252,31 @@
    "name": "Devil's Elbow",
    "sector": "Sugarloaf",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Rollercoaster",
    "sector": "Sugarloaf",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Razor Back",
    "sector": "Sugarloaf",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sugar Bowl",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gravy Boat",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "East Baldy Traverse (EBT)",
@@ -288,19 +288,19 @@
    "name": "Extrovert",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Amen",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Supreme Access",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Cecret Chutes",
@@ -324,7 +324,7 @@
    "name": "Chartreuse",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Glory Gulch",
@@ -378,7 +378,7 @@
    "name": "Devil's Way",
    "sector": "Collins",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Collin's Face",
@@ -414,13 +414,13 @@
    "name": "Spring Valley",
    "sector": "Collins",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Strawberry",
    "sector": "Collins",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sunspot",
@@ -432,13 +432,13 @@
    "name": "Race Course Saddle",
    "sector": "Collins",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Saddle Traverse",
    "sector": "Collins",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Corkscrew",
@@ -468,13 +468,13 @@
    "name": "Nordic Ski Track - 3km",
    "sector": "Collins",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Lower Sunspot",
    "sector": "Collins",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Eddie's High Nowhere",
@@ -528,7 +528,7 @@
    "name": "Spruces",
    "sector": "Collins",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Columbine",
@@ -630,7 +630,7 @@
    "name": "180 Bend",
    "sector": "Collins",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "West Rustler",
@@ -642,7 +642,7 @@
    "name": "Fred's Slot",
    "sector": "Collins",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ballroom",
@@ -747,5 +747,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-30T16:27:23+00:00"
+ "checked": "2026-12-30T20:47:19+00:00"
 }
