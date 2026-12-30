@@ -120,12 +120,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Kogelalm Lift",
-   "sector": "Zauchensee-Flachauwinkl",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Highliner II",
    "sector": "Zauchensee-Flachauwinkl",
    "kind": "Drag lift",
@@ -136,6 +130,12 @@
    "sector": "Zauchensee-Flachauwinkl",
    "kind": "Gondola",
    "status": "OPEN"
+  },
+  {
+   "name": "Kogelalm Lift",
+   "sector": "Zauchensee-Flachauwinkl",
+   "kind": "Drag lift",
+   "status": "UNKNOWN"
   },
   {
    "name": "Weltcup Express",
@@ -583,5 +583,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-29T10:47:21+00:00"
+ "checked": "2026-12-30T09:27:19+00:00"
 }

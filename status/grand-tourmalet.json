@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2026-12-30T08:55:00+01:00",
+ "updated": "2026-12-30T09:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -42,7 +42,7 @@
    "name": "TK Campana",
    "sector": "Barèges",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TK Etoile 1 - 2",
@@ -423,7 +423,7 @@
    "name": "Coume",
    "sector": "Mongie",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Coume Lounque",
@@ -480,5 +480,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T09:07:21+00:00"
+ "checked": "2026-12-30T09:27:19+00:00"
 }
