@@ -2,12 +2,103 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2026-12-30T06:25:00+01:00",
+ "updated": "2026-12-30T06:40:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
  },
- "lifts": null,
+ "lifts": [
+  {
+   "name": "Lys",
+   "sector": "Cirque du Lys",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Crêtes",
+   "sector": "Cirque du Lys",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Breche",
+   "sector": "Cirque du Lys",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grand-Barbat",
+   "sector": "Cirque du Lys",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Touyarolles",
+   "sector": "Cirque du Lys",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Baumes",
+   "sector": "Cirque du Lys",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Source",
+   "sector": "Cirque du Lys",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Big Foot",
+   "sector": "Cirque du Lys",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Grand Yéti",
+   "sector": "Cirque du Lys",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jonction",
+   "sector": "Cirque du Lys",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "T'Kids",
+   "sector": "Cirque du Lys",
+   "kind": "Rope tow",
+   "status": "OPEN"
+  },
+  {
+   "name": "Puntas",
+   "sector": "Pont d'Espagne",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gaube",
+   "sector": "Pont d'Espagne",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Clot Court",
+   "sector": "Pont d'Espagne",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Clot Long",
+   "sector": "Pont d'Espagne",
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  }
+ ],
  "tz": "Europe/Paris",
  "runs": [
   {
@@ -147,7 +238,25 @@
    "sector": "Cirque du Lys",
    "level": "green",
    "status": "OPEN"
+  },
+  {
+   "name": "Clot",
+   "sector": "Pont d'Espagne",
+   "level": "green",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gaube",
+   "sector": "Pont d'Espagne",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tremplin",
+   "sector": "Pont d'Espagne",
+   "level": "red",
+   "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-30T06:27:20+00:00"
+ "checked": "2026-12-30T06:47:20+00:00"
 }
