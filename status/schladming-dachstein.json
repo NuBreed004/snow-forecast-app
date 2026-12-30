@@ -108,6 +108,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Hochwurzen I",
+   "sector": "Hochwurzen",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Hochwurzen II",
    "sector": "Hochwurzen",
    "kind": "Drag lift",
@@ -124,12 +130,6 @@
    "sector": "Hochwurzen",
    "kind": "Drag lift",
    "status": "OPEN"
-  },
-  {
-   "name": "Hochwurzen I",
-   "sector": "Hochwurzen",
-   "kind": "Gondola",
-   "status": "CLOSED"
   },
   {
    "name": "Schütterlift",
@@ -409,5 +409,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-30T11:27:22+00:00"
+ "checked": "2026-12-30T11:47:23+00:00"
 }

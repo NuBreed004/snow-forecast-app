@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-30T12:25:00+01:00",
+ "updated": "2026-12-30T12:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -48,12 +48,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Furgg - Sandiger Boden",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Hirli",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
@@ -64,6 +58,12 @@
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
    "status": "OPEN"
+  },
+  {
+   "name": "Furgg - Sandiger Boden",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Chairlift",
+   "status": "CLOSED"
   },
   {
    "name": "Zermatt - Sunnegga",
@@ -849,5 +849,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-30T11:27:22+00:00"
+ "checked": "2026-12-30T11:47:23+00:00"
 }

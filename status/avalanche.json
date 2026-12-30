@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-30T08:35:57+00:00",
- "read": "2026-12-30T10:49:08+00:00",
+ "checked": "2026-12-30T11:49:16+00:00",
+ "read": "2026-12-30T11:49:16+00:00",
  "regions": {
   "FR:\"FR-03\"": {
    "level": 2,
@@ -2112,8 +2112,8 @@
    ],
    "problems": [],
    "published": null,
-   "from": "2026-12-28T00:00:00+01:00",
-   "until": "2026-12-29T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-30T00:00:00+01:00",
    "provider": "METEOMONT Carabinieri",
    "link": "https://meteomont.carabinieri.it/home?lang=en",
    "kind": "forecast",
@@ -3078,15 +3078,15 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
+     "type": "no_distinct_avalanche_problem",
      "above": null,
      "below": null,
      "aspects": null
     }
    ],
    "published": null,
-   "from": "2026-12-28T00:00:00+01:00",
-   "until": "2026-12-29T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-30T00:00:00+01:00",
    "provider": "METEOMONT Carabinieri",
    "link": "https://meteomont.carabinieri.it/home?lang=en",
    "kind": "forecast",
@@ -3303,7 +3303,7 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
+     "type": "persistent_weak_layers",
      "above": 1800,
      "below": null,
      "aspects": null
@@ -3316,8 +3316,8 @@
     }
    ],
    "published": null,
-   "from": "2026-12-28T00:00:00+01:00",
-   "until": "2026-12-29T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-30T00:00:00+01:00",
    "provider": "METEOMONT Carabinieri",
    "link": "https://meteomont.carabinieri.it/home?lang=en",
    "kind": "forecast",
@@ -7680,15 +7680,15 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
+     "type": "no_distinct_avalanche_problem",
      "above": null,
      "below": null,
      "aspects": null
     }
    ],
    "published": null,
-   "from": "2026-12-28T00:00:00+01:00",
-   "until": "2026-12-29T00:00:00+01:00",
+   "from": "2026-12-29T00:00:00+01:00",
+   "until": "2026-12-30T00:00:00+01:00",
    "provider": "METEOMONT Carabinieri",
    "link": "https://meteomont.carabinieri.it/home?lang=en",
    "kind": "forecast",
@@ -9092,19 +9092,19 @@
    "region": null
   },
   "AVORG:2905": {
-   "level": 2,
+   "level": 0,
    "ratings": [
     {
-     "level": 2,
+     "level": 0,
      "above": null,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-29T14:00:00-07:00",
-   "from": "2026-12-29T14:00:00-07:00",
-   "until": "2026-12-30T11:00:00-07:00",
+   "published": null,
+   "from": null,
+   "until": null,
    "provider": "Sawtooth Avalanche Center",
    "link": "https://www.sawtoothavalanche.com/forecasts/avalanche/soldier-&-wood-river-valley-mtns",
    "kind": "forecast",
