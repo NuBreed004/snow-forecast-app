@@ -2,7 +2,7 @@
  "resort": "Skigebiet Steinplatte Winklmoosalm",
  "operator": "Bergbahnen Steinplatte",
  "source": "https://www.steinplatte.tirol/de/liftstatus.html",
- "updated": "2026-12-29T17:30:00+01:00",
+ "updated": "2026-12-30T07:01:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -141,6 +141,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Skiroute Nordhang (Nr. 8)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
    "name": "Steinberg (Nr. 9)",
    "sector": "Bergbahnen Steinplatte-Waidring",
    "level": "red",
@@ -219,17 +225,11 @@
    "status": "OPEN"
   },
   {
-   "name": "Skiroute Nordhang (Nr. 8)",
-   "sector": "Bergbahnen Steinplatte-Waidring",
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
    "name": "Skiroute Seegatterl (Nr. 21)",
    "sector": "Skigebiet Winklmoosalm",
    "level": "route",
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T16:47:21+00:00"
+ "checked": "2026-12-30T06:07:20+00:00"
 }

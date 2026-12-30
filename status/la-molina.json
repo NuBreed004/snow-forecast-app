@@ -2,23 +2,11 @@
  "resort": "La Molina",
  "operator": "FGC",
  "source": "https://pirineu365.cat/lamolina/en-directe/infoneu/",
- "updated": "2026-12-29T08:00:00+01:00",
+ "updated": "2026-12-30T08:00:00+01:00",
  "station": {
   "open": true
  },
  "lifts": [
-  {
-   "name": "TSC Torrent Negre",
-   "sector": "La Molina",
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "TSC El Llac",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
   {
    "name": "TS Roc Blanc",
    "sector": "La Molina",
@@ -44,10 +32,16 @@
    "kind": "Chairlift"
   },
   {
-   "name": "CT Johan Cruyff",
+   "name": "TSC Torrent Negre",
    "sector": "La Molina",
    "status": "OPEN",
-   "kind": "Magic carpet"
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSC El Llac",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
   },
   {
    "name": "CT Debutants",
@@ -68,15 +62,21 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "TSD Alabau",
+   "name": "CT Johan Cruyff",
    "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Detachable chairlift"
+   "status": "OPEN",
+   "kind": "Magic carpet"
   },
   {
    "name": "TSD Cap de Comella",
    "sector": "La Molina",
    "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Alabau",
+   "sector": "La Molina",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-29T18:27:20+00:00"
+ "checked": "2026-12-30T06:07:20+00:00"
 }

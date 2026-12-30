@@ -171,7 +171,205 @@
  "tz": "Europe/Vienna",
  "runs": [
   {
+   "name": "1 Breiteckpiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "1 Breiteckpiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "2 Hirschkogelpiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "2 Hirschkogelpiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "3 Glocknerwiese",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "3a Skiweg Glocknerwiese",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "4 Schüttabfahrt",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "4a Skiweg Schüttabfahrt",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "4b Skiweg Schüttabfahrt",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "4c Skiweg Schüttabfahrt",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "5a Skiweg Nord",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "5 Nordabfahrt",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "5 Nordabfahrt",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "6 Rennstrecke",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "8 Kapellenpiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "8 Kapellenpiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Hahnkopf-Piste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "9 Kettingpiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "9a Skiweg Kapellen",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "9b Skiweg Ketting",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "9 Kettingpiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "10 Hochzellerpiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "11 Skiweg Sonnengrat",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "12 Sonnengratpiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "13 Standard Abfahrt",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "14 Trass Abfahrt",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "15 Sonnkogelpiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "15 Sonnkogelpiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "16 Alte Hochmaispiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
    "name": "17 Osthangpiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "18 Schmiedhofpiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "19 Neue Hochmaispiste",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "20 Südabfahrt",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "21 Tannwaldabfahrt",
    "sector": null,
    "status": "OPEN",
    "level": "red"
@@ -207,75 +405,33 @@
    "level": "route"
   },
   {
-   "name": "1 Breiteckpiste",
+   "name": "Piste Fallegglift",
    "sector": null,
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "blue"
   },
   {
-   "name": "1 Breiteckpiste",
+   "name": "Piste Enzianlift",
    "sector": null,
-   "status": "UNKNOWN",
-   "level": "red"
-  },
-  {
-   "name": "2 Hirschkogelpiste",
-   "sector": null,
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "blue"
   },
   {
-   "name": "2 Hirschkogelpiste",
+   "name": "Piste Drachentunnel",
    "sector": null,
-   "status": "UNKNOWN",
-   "level": "red"
-  },
-  {
-   "name": "3 Glocknerwiese",
-   "sector": null,
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "blue"
   },
   {
-   "name": "3a Skiweg Glocknerwiese",
+   "name": "Piste Zauberteppich",
    "sector": null,
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "blue"
   },
   {
-   "name": "4 Schüttabfahrt",
+   "name": "Piste Bambilift",
    "sector": null,
-   "status": "UNKNOWN",
-   "level": "red"
-  },
-  {
-   "name": "4a Skiweg Schüttabfahrt",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "red"
-  },
-  {
-   "name": "4b Skiweg Schüttabfahrt",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "red"
-  },
-  {
-   "name": "4c Skiweg Schüttabfahrt",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "red"
-  },
-  {
-   "name": "5 Nordabfahrt",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "blue"
-  },
-  {
-   "name": "5a Skiweg Nord",
-   "sector": null,
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -283,18 +439,6 @@
    "sector": null,
    "status": "UNKNOWN",
    "level": "blue"
-  },
-  {
-   "name": "5 Nordabfahrt",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "black"
-  },
-  {
-   "name": "6 Rennstrecke",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "red"
   },
   {
    "name": "6 Slalomhang",
@@ -307,120 +451,6 @@
    "sector": null,
    "status": "UNKNOWN",
    "level": "blue"
-  },
-  {
-   "name": "8 Kapellenpiste",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "blue"
-  },
-  {
-   "name": "8 Kapellenpiste",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "red"
-  },
-  {
-   "name": "Hahnkopf-Piste",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "blue"
-  },
-  {
-   "name": "9 Kettingpiste",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "blue"
-  },
-  {
-   "name": "9a Skiweg Kapellen",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "blue"
-  },
-  {
-   "name": "9b Skiweg Ketting",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "blue"
-  },
-  {
-   "name": "9 Kettingpiste",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "black"
-  },
-  {
-   "name": "10 Hochzellerpiste",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "blue"
-  },
-  {
-   "name": "11 Skiweg Sonnengrat",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "red"
-  },
-  {
-   "name": "12 Sonnengratpiste",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "red"
-  },
-  {
-   "name": "13 Standard Abfahrt",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "black"
-  },
-  {
-   "name": "14 Trass Abfahrt",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "black"
-  },
-  {
-   "name": "15 Sonnkogelpiste",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "red"
-  },
-  {
-   "name": "15 Sonnkogelpiste",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "black"
-  },
-  {
-   "name": "16 Alte Hochmaispiste",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "red"
-  },
-  {
-   "name": "18 Schmiedhofpiste",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "red"
-  },
-  {
-   "name": "19 Neue Hochmaispiste",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "red"
-  },
-  {
-   "name": "20 Südabfahrt",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "red"
-  },
-  {
-   "name": "21 Tannwaldabfahrt",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "red"
   },
   {
    "name": "X4 Viehhofen-Abfahrt",
@@ -441,36 +471,6 @@
    "level": "route"
   },
   {
-   "name": "Piste Fallegglift",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "blue"
-  },
-  {
-   "name": "Piste Enzianlift",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "blue"
-  },
-  {
-   "name": "Piste Drachentunnel",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "blue"
-  },
-  {
-   "name": "Piste Zauberteppich",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "blue"
-  },
-  {
-   "name": "Piste Bambilift",
-   "sector": null,
-   "status": "UNKNOWN",
-   "level": "blue"
-  },
-  {
    "name": "Verbindung Pinzgauer Hütte",
    "sector": null,
    "status": "UNKNOWN",
@@ -483,5 +483,5 @@
    "level": "route"
   }
  ],
- "checked": "2026-12-29T16:07:21+00:00"
+ "checked": "2026-12-30T06:07:20+00:00"
 }
