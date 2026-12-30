@@ -2,21 +2,9 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-30T13:47:00+01:00",
+ "updated": "2026-12-30T14:07:00+01:00",
  "station": null,
  "lifts": [
-  {
-   "name": "C1 Hochalmbahn",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "L1 Asitzbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
   {
    "name": "D1 Reiterkogel I",
    "sector": null,
@@ -48,13 +36,13 @@
    "status": "OPEN"
   },
   {
-   "name": "B1 12er KOGEL I",
+   "name": "H1 Kohlmaisbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "H1 Kohlmaisbahn I",
+   "name": "B1 12er KOGEL I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -72,13 +60,25 @@
    "status": "OPEN"
   },
   {
-   "name": "B2 12er KOGEL II",
+   "name": "L1 Asitzbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "C1 Hochalmbahn",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
    "name": "H2 Kohlmaisbahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "B2 12er KOGEL II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -306,13 +306,13 @@
    "status": "OPEN"
   },
   {
-   "name": "F8 Maiskopf 6er",
+   "name": "L8 Almbahn 4er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
-   "name": "L8 Almbahn 4er",
+   "name": "F8 Maiskopf 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -336,12 +336,6 @@
    "status": "OPEN"
   },
   {
-   "name": "H6 Übungslift Kreuzkapelle",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "F6 Zillstattlift",
    "sector": null,
    "kind": "Drag lift",
@@ -355,6 +349,12 @@
   },
   {
    "name": "I6 Übungslift Viehhofen",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H6 Übungslift Kreuzkapelle",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T12:47:20+00:00"
+ "checked": "2026-12-30T13:07:31+00:00"
 }

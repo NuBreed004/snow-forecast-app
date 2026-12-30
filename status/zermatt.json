@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-30T13:45:00+01:00",
+ "updated": "2026-12-30T14:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -225,12 +225,6 @@
  "tz": "Europe/Zurich",
  "runs": [
   {
-   "name": "85.2 Matterhorn Glacier Paradise",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "50 Blatten",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
@@ -255,70 +249,76 @@
    "status": "OPEN"
   },
   {
+   "name": "85.2 Matterhorn Glacier Paradise",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "UNKNOWN"
+  },
+  {
    "name": "63 Sandiger Boden",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "64 Garten",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "65 Rennstrecke/Skimovie",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "66 Theodulsee",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "73 Gandegg",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "80 Testa Grigia",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "81 Fiererpiste",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "85.1 Matterhorn Glacier Paradise",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "88 Testa II",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "blue",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "80.1 Testa Grigia",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "75 Verbindung Theodulsee",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "53 Oberer Tiefbach",
@@ -849,5 +849,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-30T12:47:20+00:00"
+ "checked": "2026-12-30T13:07:31+00:00"
 }

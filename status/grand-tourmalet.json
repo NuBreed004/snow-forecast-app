@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2026-12-30T12:40:00+01:00",
+ "updated": "2026-12-30T13:00:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -126,7 +126,7 @@
    "name": "TS Sapins",
    "sector": "Mongie",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TS Sud",
@@ -405,7 +405,7 @@
    "name": "Sapins Bleue",
    "sector": "Mongie",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Sud Bleue",
@@ -441,7 +441,7 @@
    "name": "Goni",
    "sector": "Mongie",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Panoramic Rouge",
@@ -453,7 +453,7 @@
    "name": "Sapins Rouge",
    "sector": "Mongie",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Sud Rouge",
@@ -480,5 +480,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T12:47:20+00:00"
+ "checked": "2026-12-30T13:07:31+00:00"
 }

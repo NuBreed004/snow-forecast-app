@@ -2,9 +2,9 @@
  "resort": "Sugarloaf",
  "operator": "Sugarloaf (Boyne Resorts)",
  "source": "https://www.sugarloaf.com/mountain-report",
- "updated": "2026-12-30T12:03:27Z",
+ "updated": "2026-12-30T13:00:01Z",
  "station": {
-  "open": false,
+  "open": true,
   "hours": "08:30–14:50"
  },
  "lifts": [
@@ -24,7 +24,7 @@
    "name": "Snubber",
    "sector": "Base Area",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Skidway",
@@ -189,7 +189,7 @@
    "name": "Double Bitter",
    "sector": "SuperQuad",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gin Pole",
@@ -417,7 +417,7 @@
    "name": "Upper Double Bitter",
    "sector": "Skyline",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Upper Gondola Line",
@@ -429,7 +429,7 @@
    "name": "Upper Narrow Gauge",
    "sector": "Skyline",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Upper Spillway",
@@ -1158,5 +1158,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T12:07:19+00:00"
+ "checked": "2026-12-30T13:07:31+00:00"
 }

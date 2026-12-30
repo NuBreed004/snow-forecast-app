@@ -2,7 +2,7 @@
  "resort": "Sunday River",
  "operator": "Sunday River (Boyne Resorts)",
  "source": "https://www.sundayriver.com/mountain-report",
- "updated": "2026-12-30T12:05:53Z",
+ "updated": "2026-12-30T12:57:41Z",
  "station": {
   "open": true,
   "hours": "08:00–15:30"
@@ -18,7 +18,7 @@
    "name": "White Cap Quad #9",
    "sector": "White Cap",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "White Heat Quad #10",
@@ -30,7 +30,7 @@
    "name": "Locke Mountain Triple #4",
    "sector": "Locke Mountain",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Alera Group Competition Lift #5",
@@ -42,31 +42,31 @@
    "name": "Barker 6 #1",
    "sector": "Barker Mountain",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chondola #7",
    "sector": "South Ridge",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "South Ridge Express #2",
    "sector": "South Ridge",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lower Sundance Surface Lift #16",
    "sector": "South Ridge",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Middle Sundance Surface Lift #17",
    "sector": "South Ridge",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Upper Sundance Surface Lift #18",
@@ -84,7 +84,7 @@
    "name": "Spruce Peak Triple #8",
    "sector": "Spruce Peak",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "North Peak Express #6",
@@ -96,7 +96,7 @@
    "name": "Aurora Peak Quad #12",
    "sector": "Aurora Peak",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Quantum Leap Triple #3",
@@ -114,7 +114,7 @@
    "name": "Jordan 8 Lift #14",
    "sector": "Jordan Bowl",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Jordan Mountain Double #13",
@@ -966,5 +966,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T12:07:19+00:00"
+ "checked": "2026-12-30T13:07:31+00:00"
 }

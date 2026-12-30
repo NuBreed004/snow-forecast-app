@@ -18,18 +18,6 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "Seekopfbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Zürserseebahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Auenfeldjet",
    "sector": null,
    "kind": "Gondola",
@@ -138,6 +126,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Seekopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Steinmähderbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -196,6 +190,12 @@
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
+  },
+  {
+   "name": "Zürserseebahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Vienna",
@@ -252,6 +252,12 @@
    "name": "134 Balmen",
    "sector": null,
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "135 Hübner Hang",
+   "sector": null,
+   "level": "route",
    "status": "OPEN"
   },
   {
@@ -549,12 +555,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "135 Hübner Hang",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
    "name": "136 Skiweg Trittkopf",
    "sector": null,
    "level": "route",
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T10:07:36+00:00"
+ "checked": "2026-12-30T13:07:31+00:00"
 }
