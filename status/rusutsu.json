@@ -2,7 +2,7 @@
  "resort": "Rusutsu Resort Ski Area",
  "operator": "Rusutsu Resort",
  "source": "https://rusutsu.com/lift-and-trail-status/",
- "updated": "2026-12-30T16:03:24+09:00",
+ "updated": "2026-12-30T16:44:57+09:00",
  "station": null,
  "lifts": [
   {
@@ -27,13 +27,13 @@
    "name": "ウエストタイガーペアリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "イーストゴンドラ1号線",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "イーストゴンドラ2号線",
@@ -63,7 +63,7 @@
    "name": "タワーペアリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "イゾラゴンドラ",
@@ -477,5 +477,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T07:07:34+00:00"
+ "checked": "2026-12-30T07:47:18+00:00"
 }
