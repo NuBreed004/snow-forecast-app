@@ -2,7 +2,7 @@
  "resort": "Formigal",
  "operator": "Aramón",
  "source": "https://www.aramon.com/formigal-panticosa/partes/parteNieve",
- "updated": "2026-12-30T11:51:00+01:00",
+ "updated": "2026-12-30T16:38:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -443,7 +443,7 @@
   {
    "name": "Tubo Mirador",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -575,7 +575,7 @@
   {
    "name": "Brocuso",
    "sector": "Anayet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -647,7 +647,7 @@
   {
    "name": "Garmo la Mina",
    "sector": "Anayet",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "route"
   },
   {
@@ -689,7 +689,7 @@
   {
    "name": "Bocalé",
    "sector": "Portalet",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -701,7 +701,7 @@
   {
    "name": "Cubilaret",
    "sector": "Portalet",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -713,13 +713,13 @@
   {
    "name": "El Infierno",
    "sector": "Portalet",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "El Petruso",
    "sector": "Portalet",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -731,7 +731,7 @@
   {
    "name": "La Cueva",
    "sector": "Portalet",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -747,5 +747,6 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-30T11:07:20+00:00"
+ "plan_for": "2026-12-31",
+ "checked": "2026-12-30T15:47:19+00:00"
 }
