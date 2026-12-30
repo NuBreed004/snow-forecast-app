@@ -308,7 +308,7 @@
   {
    "name": "Tyrolien",
    "sector": "Plagne Bellecote",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
@@ -512,7 +512,7 @@
   {
    "name": "Snowpark",
    "sector": "Arc 1600",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -590,7 +590,7 @@
   {
    "name": "Aiguille Rouge..",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Cable car"
   },
   {
@@ -1049,7 +1049,7 @@
   {
    "name": "Marmottes",
    "sector": "Montchavin - les Coches",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1169,7 +1169,7 @@
   {
    "name": "Gavotte",
    "sector": "Plagne Aime 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1211,7 +1211,7 @@
   {
    "name": "Etroits",
    "sector": "Plagne Aime 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -1337,7 +1337,7 @@
   {
    "name": "Inversens",
    "sector": "Plagne Bellecote",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -2307,5 +2307,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-30T14:27:20+00:00"
+ "checked": "2026-12-30T14:47:19+00:00"
 }

@@ -339,12 +339,6 @@
    "status": "OPEN"
   },
   {
-   "name": "4a Velilleckbahn Berg - Velilleckbahn Tal",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "5a Pardatschgrat",
    "sector": null,
    "level": "red",
@@ -609,13 +603,13 @@
    "status": "OPEN"
   },
   {
-   "name": "65a Visnitzbahn Berg - Alp Trida",
+   "name": "65 Visnitzbahn Berg - Alp Trida",
    "sector": null,
    "level": "red",
    "status": "OPEN"
   },
   {
-   "name": "65 Visnitzbahn Berg - Alp Trida",
+   "name": "65a Visnitzbahn Berg - Alp Trida",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -741,6 +735,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "4a Velilleckbahn Berg - Velilleckbahn Tal",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
    "name": "7a Velilltal",
    "sector": null,
    "level": "route",
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T14:27:20+00:00"
+ "checked": "2026-12-30T14:47:19+00:00"
 }
