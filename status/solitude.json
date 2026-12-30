@@ -2,7 +2,7 @@
  "resort": "Solitude Mountain Resort",
  "operator": "Solitude Mountain Resort",
  "source": "https://solitudemountain.com/mountain-and-village/conditions-and-maps",
- "updated": "2026-12-30T10:22:23-07:00",
+ "updated": "2026-12-30T13:01:43-07:00",
  "station": {
   "open": true
  },
@@ -59,13 +59,13 @@
    "name": "Summit Express",
    "sector": "Solitude Canyon",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Honeycomb Return",
    "sector": "Honeycomb Canyon",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "America/Denver",
@@ -332,55 +332,55 @@
    "name": "Alta Bird",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Back Door",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Broadway",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Cathedral Cirque",
    "sector": "Solitude Canyon",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Corner Chute",
    "sector": "Solitude Canyon",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Dynamite",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Front Door",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Headwall Forest",
    "sector": "Solitude Canyon",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Liberty",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Middle Slope",
@@ -398,13 +398,13 @@
    "name": "Mine",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "North Star",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Parachute",
@@ -416,7 +416,7 @@
    "name": "Polaris",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Powderhorn Cirque",
@@ -428,7 +428,7 @@
    "name": "Roller Coaster",
    "sector": "Solitude Canyon",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Scree Slope",
@@ -440,13 +440,13 @@
    "name": "Sensation",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Shaft",
    "sector": "Solitude Canyon",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "SolBright",
@@ -458,31 +458,31 @@
    "name": "South Star",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Summit Access East",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Summit Access West",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Timberline",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Zip-A-Dee",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Black Bess",
@@ -494,25 +494,25 @@
    "name": "Black Forest",
    "sector": "Honeycomb Canyon",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Boundary Chutes",
    "sector": "Honeycomb Canyon",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Buckeye Junior",
    "sector": "Honeycomb Canyon",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Crystal Point",
    "sector": "Honeycomb Canyon",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Here Be Dragons",
@@ -524,13 +524,13 @@
    "name": "Honeycomb Return",
    "sector": "Honeycomb Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Memorial Chutes",
    "sector": "Honeycomb Canyon",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Navarone",
@@ -542,13 +542,13 @@
    "name": "No Man's Land",
    "sector": "Honeycomb Canyon",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Prince of Wales",
    "sector": "Honeycomb Canyon",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Queen Bess",
@@ -560,13 +560,13 @@
    "name": "Voltaire",
    "sector": "Honeycomb Canyon",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Woodlawn",
    "sector": "Honeycomb Canyon",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Barrett's Glade",
@@ -596,7 +596,7 @@
    "name": "Highway to Heaven",
    "sector": "Highway to Heaven",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Black Bess Chutes",
@@ -641,5 +641,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-30T18:47:22+00:00"
+ "checked": "2026-12-30T20:07:21+00:00"
 }
