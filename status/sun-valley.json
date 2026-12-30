@@ -9,7 +9,7 @@
    "name": "Broadway",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Lookout",
@@ -63,7 +63,7 @@
    "name": "Seattle Ridge",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Challenger",
@@ -84,13 +84,67 @@
    "name": "Bowl Lane",
    "sector": "Bowls",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Broadway Face",
    "sector": "Bowls",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Easter Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Gun Tower Lane",
+   "sector": "Bowls",
+   "level": "green",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Kaitlyn's Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Lefty Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Little Easter Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Lookout Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Mayday Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Mid Inhibition",
+   "sector": "Bowls",
+   "level": "blue",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Sigi's Bowl",
+   "sector": "Bowls",
+   "level": "blue",
+   "status": "IN_PREVISION"
   },
   {
    "name": "Cold Springs Cut Off",
@@ -99,43 +153,7 @@
    "status": "CLOSED"
   },
   {
-   "name": "Easter Bowl",
-   "sector": "Bowls",
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Gun Tower Lane",
-   "sector": "Bowls",
-   "level": "green",
-   "status": "CLOSED"
-  },
-  {
    "name": "Inhibition",
-   "sector": "Bowls",
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Kaitlyn's Bowl",
-   "sector": "Bowls",
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Lefty Bowl",
-   "sector": "Bowls",
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Little Easter Bowl",
-   "sector": "Bowls",
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Lookout Bowl",
    "sector": "Bowls",
    "level": "black",
    "status": "CLOSED"
@@ -153,25 +171,7 @@
    "status": "CLOSED"
   },
   {
-   "name": "Mayday Bowl",
-   "sector": "Bowls",
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "Mid Christmas Bowl",
-   "sector": "Bowls",
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Mid Inhibition",
-   "sector": "Bowls",
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Sigi's Bowl",
    "sector": "Bowls",
    "level": "blue",
    "status": "CLOSED"
@@ -468,67 +468,67 @@
    "name": "Broadway",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Byron's Park",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Christin's Silver",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Fire Trail",
    "sector": "Seattle Ridge",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Gretchen's Gold",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Hour Glass",
    "sector": "Seattle Ridge",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Leigh Lane",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Lower Broadway",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Muffy's Medals",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Numbers",
-   "sector": "Sunrise",
-   "level": "black",
    "status": "IN_PREVISION"
   },
   {
    "name": "29 Turns",
    "sector": "Sunrise",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Numbers",
+   "sector": "Sunrise",
+   "level": "black",
+   "status": "IN_PREVISION"
   },
   {
    "name": "Cold Springs Chutes",
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T21:07:23+00:00"
+ "checked": "2026-12-30T21:47:20+00:00"
 }
