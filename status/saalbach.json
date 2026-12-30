@@ -2,7 +2,7 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-30T10:56:00+01:00",
+ "updated": "2026-12-30T11:07:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -114,6 +114,12 @@
    "status": "OPEN"
   },
   {
+   "name": "F3 Doischberg",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "B3 12er Express",
    "sector": null,
    "kind": "Gondola",
@@ -127,12 +133,6 @@
   },
   {
    "name": "L3 Steinbergbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "F3 Doischberg",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -168,13 +168,13 @@
    "status": "OPEN"
   },
   {
-   "name": "E6 TirolS II",
+   "name": "A6 Schattberg Sprinter",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "A6 Schattberg Sprinter",
+   "name": "E6 TirolS II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -186,6 +186,12 @@
    "status": "OPEN"
   },
   {
+   "name": "D2 Hasenauer 8er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "G2 Bernkogel 6er",
    "sector": null,
    "kind": "Chairlift",
@@ -193,12 +199,6 @@
   },
   {
    "name": "C2 Spieleck 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "D2 Hasenauer 8er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T09:55:55+00:00"
+ "checked": "2026-12-30T10:07:36+00:00"
 }

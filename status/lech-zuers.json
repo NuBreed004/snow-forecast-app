@@ -18,6 +18,18 @@
    "status": "UNKNOWN"
   },
   {
+   "name": "Seekopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "UNKNOWN"
+  },
+  {
+   "name": "Zürserseebahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "UNKNOWN"
+  },
+  {
    "name": "Auenfeldjet",
    "sector": null,
    "kind": "Gondola",
@@ -126,12 +138,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Seekopfbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Steinmähderbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -189,12 +195,6 @@
    "name": "Zugerbergbahn",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Zürserseebahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "OPEN"
   }
  ],
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T08:07:19+00:00"
+ "checked": "2026-12-30T10:07:36+00:00"
 }
