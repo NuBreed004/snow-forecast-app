@@ -35,13 +35,13 @@
   {
    "name": "TSD Covetan",
    "sector": "Remontées Mécaniques",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD Douce",
    "sector": "Remontées Mécaniques",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -53,7 +53,7 @@
   {
    "name": "TSF Brichou",
    "sector": "Remontées Mécaniques",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -83,7 +83,7 @@
   {
    "name": "TSF Grattary",
    "sector": "Remontées Mécaniques",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -266,7 +266,7 @@
   {
    "name": "Plan Corbet",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -278,7 +278,7 @@
   {
    "name": "Acces Grattary-Brichou",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -302,7 +302,7 @@
   {
    "name": "Bellevue",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -320,13 +320,13 @@
   {
    "name": "Bolchu",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Borlat",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -344,7 +344,7 @@
   {
    "name": "Chapelle",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -374,13 +374,13 @@
   {
    "name": "Coudray",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Coudray Variante Facile",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -434,7 +434,7 @@
   {
    "name": "Grattary",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -482,7 +482,7 @@
   {
    "name": "Liaison Periots-Covetan",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -506,7 +506,7 @@
   {
    "name": "Marie Bochet",
    "sector": "Domaine Alpin",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -530,7 +530,7 @@
   {
    "name": "Ruine",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -560,7 +560,7 @@
   {
    "name": "Trolliers - Acces Brichou",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -584,7 +584,7 @@
   {
    "name": "Arcosses",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -614,7 +614,7 @@
   {
    "name": "Daoust",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -626,7 +626,7 @@
   {
    "name": "Franck Piccard",
    "sector": "Domaine Alpin",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -662,7 +662,7 @@
   {
    "name": "Pechette",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -680,13 +680,13 @@
   {
    "name": "Sangliers",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Stade Eterlou",
    "sector": "Domaine Alpin",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -698,7 +698,7 @@
   {
    "name": "Belier",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -726,5 +726,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-30T08:07:19+00:00"
+ "checked": "2026-12-30T08:27:29+00:00"
 }

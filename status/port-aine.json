@@ -32,15 +32,15 @@
    "kind": "Chairlift"
   },
   {
-   "name": "TK L'Olla",
-   "sector": "Port Ainé",
-   "status": "CLOSED",
-   "kind": "Drag lift"
-  },
-  {
    "name": "TK Pla de l'Olla",
    "sector": "Port Ainé",
    "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK L'Olla",
+   "sector": "Port Ainé",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -121,7 +121,7 @@
   {
    "name": "Carena",
    "sector": "Port Ainé",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -203,5 +203,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-30T08:07:19+00:00"
+ "checked": "2026-12-30T08:27:29+00:00"
 }

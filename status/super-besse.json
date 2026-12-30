@@ -8,7 +8,7 @@
   {
    "name": "TPH Perdrix",
    "sector": "Tout Domaine",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Cable car"
   },
   {
@@ -143,7 +143,7 @@
   {
    "name": "Bois Joli Station",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -179,7 +179,7 @@
   {
    "name": "Bergerie",
    "sector": "Tout Domaine",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -233,7 +233,7 @@
   {
    "name": "Source",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -275,7 +275,7 @@
   {
    "name": "Lys Martagon",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -287,7 +287,7 @@
   {
    "name": "Rene Chibret",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -305,7 +305,7 @@
   {
    "name": "Ancolie",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -339,5 +339,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-30T08:07:19+00:00"
+ "checked": "2026-12-30T08:27:29+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2026-12-30T08:52:00+01:00",
+ "updated": "2026-12-30T09:26:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -768,25 +768,25 @@
    "name": "Greppon Blanc piste de liaison",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Greppon Blanc piste de téléskis, partie inférieure (III)",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Greppon Blanc, piste des téléskis, partie supérieure (I et II)",
    "sector": "4 Vallées",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Greppon Blanc, piste du télésiège (III)",
    "sector": "4 Vallées",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Inalpe",
@@ -816,7 +816,7 @@
    "name": "L'Eteygeon",
    "sector": "4 Vallées",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La Dent",
@@ -834,7 +834,7 @@
    "name": "La Meina",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La Nationale",
@@ -852,7 +852,7 @@
    "name": "Les Chottes",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Crêtes",
@@ -864,7 +864,7 @@
    "name": "Les Drus",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Masses",
@@ -876,7 +876,7 @@
    "name": "Les Mayens",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Matze",
@@ -1038,7 +1038,7 @@
    "name": "Tsa",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Variante Pracondu",
@@ -1047,5 +1047,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-30T08:07:19+00:00"
+ "checked": "2026-12-30T08:27:29+00:00"
 }

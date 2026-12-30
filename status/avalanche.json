@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-30T07:16:03+00:00",
- "read": "2026-12-30T07:16:03+00:00",
+ "checked": "2026-12-30T08:35:57+00:00",
+ "read": "2026-12-30T08:35:57+00:00",
  "regions": {
   "FR:\"FR-03\"": {
    "level": 2,
@@ -3424,6 +3424,37 @@
    "link": "https://avalanche.ca/forecasts/7666eb12-0077-424a-97fd-2f3cab906fc9_39a9fd37d02fb36e5487fda903b80cfdfafc82c855f2c4fc815541c911c0e0ab",
    "kind": "forecast",
    "region": null
+  },
+  "CZ:\"CZ-06\"": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "NE",
+      "E",
+      "SE",
+      "S"
+     ]
+    }
+   ],
+   "published": "2026-12-30T08:20:00+01:00",
+   "from": "2026-12-30T08:20:00+01:00",
+   "until": "2026-12-31T08:20:00+01:00",
+   "provider": "HS CR",
+   "link": "https://www.horskasluzba.cz/cz/pocasi-na-horach/lavinova-predpoved",
+   "kind": "forecast",
+   "region": "CZ-06"
   },
   "FR:\"FR-14\"": {
    "level": 2,
@@ -9741,37 +9772,6 @@
    "kind": "forecast",
    "region": "SE-03"
   },
-  "CZ:\"CZ-06\"": {
-   "level": 1,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "NE",
-      "E",
-      "SE",
-      "S"
-     ]
-    }
-   ],
-   "published": "2026-12-29T08:50:01+01:00",
-   "from": "2026-12-29T08:50:01+01:00",
-   "until": "2026-12-30T08:50:01+01:00",
-   "provider": "HS CR",
-   "link": "https://www.horskasluzba.cz/cz/pocasi-na-horach/lavinova-predpoved",
-   "kind": "forecast",
-   "region": "CZ-06"
-  },
   "SE:\"SE-07\"": {
    "level": 2,
    "ratings": [
@@ -9975,6 +9975,8 @@
   "Crested Butte Mountain Resort": "AVORG:2752",
   "Crystal Mountain": "AVORG:3023",
   "Cypress Mountain": "AVCAN:[49.39, -123.19]",
+  "Czarna Góra Resort": "CZ:\"CZ-06\"",
+  "Dolní Morava sport & relax resort": "CZ:\"CZ-06\"",
   "Dolomiti Superski": "IT-32-BZ:\"IT-32-BZ-18\"",
   "Domaine Autrans - Méaudre": "FR:\"FR-14\"",
   "Domaine Skiable Saint-Léger-Les-Mélèzes": "FR:\"FR-19\"",
@@ -10326,8 +10328,6 @@
   "Špindlerův Mlýn": "CZ:\"CZ-04\"",
   "Baqueira Beret": "ES-CT-L:\"ES-CT-L-01\"",
   "Bydalsfjällen": "SE:\"SE-03\"",
-  "Czarna Góra Resort": "CZ:\"CZ-06\"",
-  "Dolní Morava sport & relax resort": "CZ:\"CZ-06\"",
   "Ramundberget": "SE:\"SE-07\"",
   "Tänndalen": "SE:\"SE-07\"",
   "Åre": "SE:\"SE-03\""

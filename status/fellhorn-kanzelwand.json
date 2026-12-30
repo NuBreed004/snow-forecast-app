@@ -24,6 +24,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Scheidtobel",
+   "sector": "Fellhorn",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Möserbahn",
    "sector": "Fellhorn",
    "kind": "Lift",
@@ -37,12 +43,6 @@
   },
   {
    "name": "Fellhornbahn I",
-   "sector": "Fellhorn",
-   "kind": "Lift",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "Scheidtobel",
    "sector": "Fellhorn",
    "kind": "Lift",
    "status": "IN_PREVISION"
@@ -255,5 +255,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T08:07:19+00:00"
+ "checked": "2026-12-30T08:27:29+00:00"
 }
