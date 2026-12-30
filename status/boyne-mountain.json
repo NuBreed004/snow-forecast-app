@@ -2,7 +2,7 @@
  "resort": "Boyne Mountain",
  "operator": "Boyne Mountain (Boyne Resorts)",
  "source": "https://www.boynemountain.com/mountain-report",
- "updated": "2026-12-30T12:16:37Z",
+ "updated": "2026-12-30T13:41:53Z",
  "station": {
   "open": true,
   "hours": "08:30–21:00"
@@ -18,7 +18,7 @@
    "name": "Boyneland",
    "sector": "Boyne Mountain",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Disciples 8",
@@ -36,7 +36,7 @@
    "name": "Estelle's Way",
    "sector": "Boyne Mountain",
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Meadows",
@@ -48,7 +48,7 @@
    "name": "Mountain Express",
    "sector": "Boyne Mountain",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Ramshead",
@@ -66,7 +66,7 @@
    "name": "Victor",
    "sector": "Boyne Mountain",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "HOLD"
   }
  ],
  "tz": "America/Detroit",
@@ -462,5 +462,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T12:27:21+00:00"
+ "checked": "2026-12-30T13:47:20+00:00"
 }

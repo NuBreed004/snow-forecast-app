@@ -2,7 +2,7 @@
  "resort": "Sugarloaf",
  "operator": "Sugarloaf (Boyne Resorts)",
  "source": "https://www.sugarloaf.com/mountain-report",
- "updated": "2026-12-30T13:00:01Z",
+ "updated": "2026-12-30T13:40:25Z",
  "station": {
   "open": true,
   "hours": "08:30–14:50"
@@ -12,13 +12,13 @@
    "name": "Moose-calator",
    "sector": "Base Area",
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sawduster",
    "sector": "Base Area",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Snubber",
@@ -30,13 +30,13 @@
    "name": "Skidway",
    "sector": "Base Area",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Double Runner East",
    "sector": "Double Runner",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Double Runner West",
@@ -48,7 +48,7 @@
    "name": "SuperQuad",
    "sector": "SuperQuad",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "CVA/Colby T-Bar",
@@ -60,7 +60,7 @@
    "name": "Skyline",
    "sector": "Skyline",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "#3 T-Bar/Bateau",
@@ -90,7 +90,7 @@
    "name": "Bucksaw Express",
    "sector": "West Mountain",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "West Mountain",
@@ -141,7 +141,7 @@
    "name": "Middle Narrow Gauge",
    "sector": "Double Runner",
    "level": "blue",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Picaroon",
@@ -381,7 +381,7 @@
    "name": "Sluice",
    "sector": "Skyline",
    "level": "blue",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Spillway X-Cut",
@@ -1158,5 +1158,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T13:27:24+00:00"
+ "checked": "2026-12-30T13:47:20+00:00"
 }
