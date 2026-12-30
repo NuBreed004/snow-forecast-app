@@ -2,7 +2,7 @@
  "resort": "Red Mountain Resort",
  "operator": "RED Mountain Resort",
  "source": "https://www.redresort.com/snow-report/report-data",
- "updated": "2026-12-30T10:46:00-07:00",
+ "updated": "2026-12-30T10:48:00-07:00",
  "station": null,
  "lifts": [
   {
@@ -15,19 +15,19 @@
    "name": "T-Bar",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Red Chair (2)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Silverlode Chair (quad)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Topping Creek Chair (triple)",
@@ -45,7 +45,7 @@
    "name": "Paradise Chair (triple)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Grey Chair (quad)",
@@ -588,7 +588,7 @@
    "name": "Ruby Tuesday",
    "sector": "Paradise Basin",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Long May You Run",
@@ -699,5 +699,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T17:47:17+00:00"
+ "checked": "2026-12-30T18:07:21+00:00"
 }
