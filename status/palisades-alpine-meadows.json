@@ -2,7 +2,7 @@
  "resort": "Palisades Tahoe Alpine Meadows",
  "operator": "Palisades Tahoe",
  "source": "https://www.palisadestahoe.com/mountain-information/mountain-report",
- "updated": "2026-12-29T12:55:57-08:00",
+ "updated": "2026-12-29T16:08:36-08:00",
  "station": {
   "open": true
  },
@@ -23,7 +23,7 @@
    "name": "Big Carpet",
    "sector": "Summit Peak",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Kangaroo",
@@ -59,7 +59,7 @@
    "name": "Meadow",
    "sector": "Scott/Lakeview Peak",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Scott",
@@ -71,13 +71,13 @@
    "name": "Subway",
    "sector": "Scott/Lakeview Peak",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Treeline Cirque",
    "sector": "Scott/Lakeview Peak",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Sherwood Express",
@@ -182,7 +182,7 @@
    "name": "East Runout",
    "sector": "Summit Peak",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Estelle Bowl",
@@ -236,7 +236,7 @@
    "name": "Hot Wheels Gully",
    "sector": "Summit Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Idiot's Delight",
@@ -446,7 +446,7 @@
    "name": "West Runout",
    "sector": "Summit Peak",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Wolverine",
@@ -500,7 +500,7 @@
    "name": "East Creek",
    "sector": "Scott/Lakeview Peak",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Easy Return Road",
@@ -554,7 +554,7 @@
    "name": "Meadow Beginner Area",
    "sector": "Scott/Lakeview Peak",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mountain View",
@@ -620,7 +620,7 @@
    "name": "Skateboard Alley",
    "sector": "Scott/Lakeview Peak",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Standard Run",
@@ -632,7 +632,7 @@
    "name": "Subway Beginner Area",
    "sector": "Scott/Lakeview Peak",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Subway Cirque",
@@ -650,7 +650,7 @@
    "name": "Tiegel",
    "sector": "Scott/Lakeview Peak",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "To Lakeview",
@@ -668,7 +668,7 @@
    "name": "Weasel Run",
    "sector": "Scott/Lakeview Peak",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Winter Road",
@@ -743,5 +743,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T00:07:18+00:00"
+ "checked": "2026-12-30T00:27:17+00:00"
 }

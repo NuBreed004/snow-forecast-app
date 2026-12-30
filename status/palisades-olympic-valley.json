@@ -2,7 +2,7 @@
  "resort": "Palisades Tahoe Olympic Valley",
  "operator": "Palisades Tahoe",
  "source": "https://www.palisadestahoe.com/mountain-information/mountain-report",
- "updated": "2026-12-29T14:27:13-08:00",
+ "updated": "2026-12-29T16:10:44-08:00",
  "station": {
   "open": true
  },
@@ -113,31 +113,31 @@
    "name": "Ahsoka",
    "sector": "Snow King Peak",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Far East Express",
    "sector": "Snow King Peak",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "First Venture",
    "sector": "Snow King Peak",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Red Dog",
    "sector": "Snow King Peak",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Resort Chair",
    "sector": "Snow King Peak",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Base to Base Gondola to Alpine",
@@ -149,7 +149,7 @@
    "name": "Exhibition",
    "sector": "KT Peak",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "KT-22 Express",
@@ -536,7 +536,7 @@
    "name": "Home Run",
    "sector": "High Camp",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Jake's",
@@ -608,7 +608,7 @@
    "name": "Mountain Run",
    "sector": "High Camp",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mules Ear",
@@ -680,7 +680,7 @@
    "name": "Sunnyside",
    "sector": "High Camp",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Swale",
@@ -968,55 +968,55 @@
    "name": "Champs Elysees",
    "sector": "Snow King Peak",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Christmas Tree",
    "sector": "Snow King Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Costello's",
    "sector": "Snow King Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Cushman's",
    "sector": "Snow King Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Knob Hill",
    "sector": "Snow King Peak",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Lake View",
    "sector": "Snow King Peak",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Lower Champs Elysees",
    "sector": "Snow King Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Lower Dog Leg",
    "sector": "Snow King Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Montezuma's",
    "sector": "Snow King Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Paris Glades",
@@ -1028,55 +1028,55 @@
    "name": "Pioneer",
    "sector": "Snow King Peak",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Poulsen's Gully",
    "sector": "Snow King Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Red Dog Face",
    "sector": "Snow King Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Red Dog Glades",
    "sector": "Snow King Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Secret Garden",
    "sector": "Snow King Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Start Me Up",
    "sector": "Snow King Peak",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Strainer",
    "sector": "Snow King Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Upper Dog Leg",
    "sector": "Snow King Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Valley View",
    "sector": "Snow King Peak",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "2nd West Face",
@@ -1148,7 +1148,7 @@
    "name": "Easy Street",
    "sector": "KT Peak",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Enchanted Forest",
@@ -1190,7 +1190,7 @@
    "name": "Julia's Gold",
    "sector": "KT Peak",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "McConkey's",
@@ -1319,5 +1319,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T00:07:18+00:00"
+ "checked": "2026-12-30T00:27:17+00:00"
 }

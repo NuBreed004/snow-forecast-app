@@ -12,33 +12,15 @@
    "status": "IN_PREVISION"
   },
   {
-   "name": "Mid chair (ミッドチェア) 8:30~17:00 4. Green chair (グリーンチェア)",
+   "name": "Mid chair (ミッドチェア) 8:30~17:00 4. Green chair (グリーンチェア) 9:00〜16:00 5. Blue chair (ブルーチェア)",
    "sector": null,
    "kind": "Chairlift",
    "status": "IN_PREVISION"
   },
   {
-   "name": "Blue chair (ブルーチェア)",
+   "name": "Seventh heaven (セブンス ヘブン) 9:15~15:45 7. Crystal chair (クリスタル チェア)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "Seventh heaven (セブンス ヘブン)",
-   "sector": null,
-   "kind": "Lift",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "Crystal chair (クリスタル チェア)",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "Rw.ロープウェイ",
-   "sector": null,
-   "kind": "Cable car",
    "status": "IN_PREVISION"
   }
  ],
@@ -54,7 +36,7 @@
    "name": "Red ゲレンデ",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Mid ゲレンデ",
@@ -66,13 +48,13 @@
    "name": "Green ゲレンデ",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Blue ゲレンデ",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "スノボデビューエリア",
@@ -84,25 +66,25 @@
    "name": "Aコース",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Bコース",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Cコース",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Crystal コース",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "木落しBowl a",
@@ -129,5 +111,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T23:47:19+00:00"
+ "checked": "2026-12-30T00:27:17+00:00"
 }
