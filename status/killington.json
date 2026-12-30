@@ -9,37 +9,37 @@
    "name": "North Ridge Quad",
    "sector": "North Ridge Area",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Learn To Carpet",
    "sector": "Snowshed",
    "kind": "Magic carpet",
-   "status": "HOLD"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Snowshed Double",
    "sector": "Snowshed",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Snowshed Express Quad",
    "sector": "Snowshed",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Progression Carpet I",
    "sector": "Ramshead",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Ramshead Express Quad",
    "sector": "Ramshead",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Bear Mountain Quad",
@@ -57,19 +57,19 @@
    "name": "K-1 Express Gondola",
    "sector": "Killington Peak",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Needle's Eye Express Quad",
    "sector": "Skye Peak",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Northbrook Quad",
    "sector": "Skye Peak",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Skye Peak Express Quad",
@@ -87,13 +87,13 @@
    "name": "Skyeship Express Gondola Stage II",
    "sector": "Skye Peak",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Superstar Six",
    "sector": "Skye Peak",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sunrise Village Triple",
@@ -111,13 +111,13 @@
    "name": "Snowdon Quad",
    "sector": "Snowdon",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Snowdon Six Express",
    "sector": "Snowdon",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   }
  ],
  "tz": "America/New_York",
@@ -1167,5 +1167,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T20:07:21+00:00"
+ "checked": "2026-12-30T21:07:23+00:00"
 }
