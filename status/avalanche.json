@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-30T16:55:41+00:00",
- "read": "2026-12-30T17:58:20+00:00",
+ "checked": "2026-12-30T19:08:08+00:00",
+ "read": "2026-12-30T19:08:08+00:00",
  "regions": {
   "FR:\"FR-03\"": {
    "level": 3,
@@ -3217,6 +3217,37 @@
    "kind": "forecast",
    "region": "CH-8211"
   },
+  "SE:\"SE-03\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-30T00:00:00",
+   "from": "2026-12-30T18:00:00",
+   "until": "2026-12-31T18:00:00",
+   "provider": "Naturvårdsverket",
+   "link": "https://lavinprognoser.se/en/",
+   "kind": "forecast",
+   "region": "SE-03"
+  },
   "AT-08:\"AT-08-01\"": {
    "level": 2,
    "ratings": [
@@ -4433,13 +4464,25 @@
       "N",
       "NE",
       "E",
+      "SE",
       "NW"
+     ]
+    },
+    {
+     "type": "cornices",
+     "above": 800,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE"
      ]
     }
    ],
-   "published": "2026-12-29T00:00:00",
-   "from": "2026-12-29T18:00:00",
-   "until": "2026-12-30T18:00:00",
+   "published": "2026-12-30T00:00:00",
+   "from": "2026-12-30T18:00:00",
+   "until": "2026-12-31T18:00:00",
    "provider": "SAIS",
    "link": "https://www.sais.gov.uk",
    "kind": "forecast",
@@ -6949,23 +6992,35 @@
    "region": "AT-02-15-02"
   },
   "GB:\"GB-SCT-3\"": {
-   "level": 2,
+   "level": 3,
    "ratings": [
     {
      "level": 1,
      "above": 600,
-     "below": 800,
+     "below": 1000,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": 600,
+     "below": 1000,
      "period": "all_day"
     },
     {
      "level": 1,
-     "above": 800,
+     "above": 1000,
      "below": 1300,
      "period": "all_day"
     },
     {
      "level": 2,
-     "above": 800,
+     "above": 1000,
+     "below": 1300,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": 1000,
      "below": 1300,
      "period": "all_day"
     }
@@ -6973,7 +7028,19 @@
    "problems": [
     {
      "type": "wind_slab",
-     "above": 850,
+     "above": 600,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "NW"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 950,
      "below": null,
      "aspects": [
       "N",
@@ -6985,18 +7052,20 @@
     },
     {
      "type": "cornices",
-     "above": 850,
+     "above": 950,
      "below": null,
      "aspects": [
       "N",
       "NE",
-      "E"
+      "E",
+      "SE",
+      "NW"
      ]
     }
    ],
-   "published": "2026-12-29T00:00:00",
-   "from": "2026-12-29T18:00:00",
-   "until": "2026-12-30T18:00:00",
+   "published": "2026-12-30T00:00:00",
+   "from": "2026-12-30T18:00:00",
+   "until": "2026-12-31T18:00:00",
    "provider": "SAIS",
    "link": "https://www.sais.gov.uk",
    "kind": "forecast",
@@ -7217,8 +7286,23 @@
    "problems": [
     {
      "type": "wind_slab",
-     "above": null,
+     "above": 1700,
      "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "wet_snow",
+     "above": null,
+     "below": 1700,
      "aspects": [
       "N",
       "NE",
@@ -7231,9 +7315,9 @@
      ]
     }
    ],
-   "published": "2026-12-29T17:40:04+01:00",
-   "from": "2026-12-29T17:00:00+01:00",
-   "until": "2026-12-30T20:00:00+01:00",
+   "published": "2026-12-30T17:56:13+01:00",
+   "from": "2026-12-30T17:00:00+01:00",
+   "until": "2026-12-31T20:00:00+01:00",
    "provider": "Tatrzańskie OPR",
    "link": "https://lawiny.topr.pl/en/home-english/",
    "kind": "forecast",
@@ -7723,6 +7807,37 @@
    "link": "https://www.lawine-steiermark.at",
    "kind": "forecast",
    "region": "AT-06-01"
+  },
+  "SE:\"SE-07\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-30T00:00:00",
+   "from": "2026-12-30T18:00:00",
+   "until": "2026-12-31T18:00:00",
+   "provider": "Naturvårdsverket",
+   "link": "https://lavinprognoser.se/en/",
+   "kind": "forecast",
+   "region": "SE-07"
   },
   "IT-32-BZ:\"IT-32-BZ-04\"": {
    "level": 2,
@@ -10106,68 +10221,6 @@
    "link": "https://lauegi.report/en",
    "kind": "forecast",
    "region": "ES-CT-L-01"
-  },
-  "SE:\"SE-03\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE"
-     ]
-    }
-   ],
-   "published": "2026-12-27T00:00:00",
-   "from": "2026-12-27T18:00:00",
-   "until": "2026-12-28T18:00:00",
-   "provider": "Naturvårdsverket",
-   "link": "https://lavinprognoser.se/en/",
-   "kind": "forecast",
-   "region": "SE-03"
-  },
-  "SE:\"SE-07\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE"
-     ]
-    }
-   ],
-   "published": "2026-12-27T00:00:00",
-   "from": "2026-12-27T18:00:00",
-   "until": "2026-12-28T18:00:00",
-   "provider": "Naturvårdsverket",
-   "link": "https://lavinprognoser.se/en/",
-   "kind": "forecast",
-   "region": "SE-07"
   }
  },
  "resorts": {
@@ -10322,6 +10375,7 @@
   "Buffaure - Ciampac": "IT-32-TN:\"IT-32-TN-16\"",
   "Bugnenets-Savagnières": "SLF:\"CH-8211\"",
   "Buttermilk": "AVORG:2752",
+  "Bydalsfjällen": "SE:\"SE-03\"",
   "Bödele": "AT-08:\"AT-08-01\"",
   "Campo Felice": "IT-MeteoMont:\"IT-MeteoMont-11-5\"",
   "Carezza": "IT-32-BZ:\"IT-32-BZ-18\"",
@@ -10544,6 +10598,7 @@
   "Queyras - Haut-Guil (Abriès)": "FR:\"FR-17\"",
   "Queyras - Molines/Saint-Véran": "FR:\"FR-17\"",
   "Ramsau am Dachstein": "AT-06:\"AT-06-01\"",
+  "Ramundberget": "SE:\"SE-07\"",
   "Ratschings-Jaufen": "IT-32-BZ:\"IT-32-BZ-04\"",
   "Raurisertal": "AT-05:\"AT-05-09\"",
   "Red Mountain Resort": "AVCAN:[49.11, -117.84]",
@@ -10655,6 +10710,7 @@
   "Torgon": "SLF:\"CH-1311\"",
   "Tsugaike Kogen": "JAN:2",
   "Turracher Höhe": "AT-06:\"AT-06-18-03\"",
+  "Tänndalen": "SE:\"SE-07\"",
   "Unterbäch - Eischoll": "SLF:\"CH-4221\"",
   "Vail": "AVORG:2738",
   "Val Cenis": "FR:\"FR-11\"",
@@ -10691,11 +10747,8 @@
   "Zillertal Arena": "AT-07:\"AT-07-17-01\"",
   "Zinal / Grimentz": "SLF:\"CH-4124\"",
   "Zoncolan": "IT-36:\"IT-36-UD-02\"",
+  "Åre": "SE:\"SE-03\"",
   "Špindlerův Mlýn": "CZ:\"CZ-04\"",
-  "Baqueira Beret": "ES-CT-L:\"ES-CT-L-01\"",
-  "Bydalsfjällen": "SE:\"SE-03\"",
-  "Ramundberget": "SE:\"SE-07\"",
-  "Tänndalen": "SE:\"SE-07\"",
-  "Åre": "SE:\"SE-03\""
+  "Baqueira Beret": "ES-CT-L:\"ES-CT-L-01\""
  }
 }
