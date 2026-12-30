@@ -137,7 +137,7 @@
   {
    "name": "TK Challe",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -498,12 +498,6 @@
    "level": "red"
   },
   {
-   "name": "Pinson",
-   "sector": "Bonneval-sur-Arc",
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
    "name": "Tétras Lyre",
    "sector": "Bonneval-sur-Arc",
    "status": "OPEN",
@@ -517,6 +511,12 @@
   },
   {
    "name": "Gypaète",
+   "sector": "Bonneval-sur-Arc",
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Pinson",
    "sector": "Bonneval-sur-Arc",
    "status": "OPEN",
    "level": "black"
@@ -894,5 +894,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-30T09:27:19+00:00"
+ "checked": "2026-12-30T09:47:19+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Glacier 3000",
  "operator": "Glacier 3000",
  "source": "https://www.glacier3000.ch/de/live-offnungen/",
- "updated": "2026-12-30T09:05:00+01:00",
+ "updated": "2026-12-30T09:32:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -27,13 +27,13 @@
    "name": "Oldenalp - Oldenegg",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Oldenegg - Cabane",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Dôme",
@@ -102,19 +102,19 @@
    "name": "Oldenpiste",
    "sector": null,
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Red Run",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Martisberg",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Espace débutant",
@@ -129,5 +129,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-30T09:07:21+00:00"
+ "checked": "2026-12-30T09:47:19+00:00"
 }

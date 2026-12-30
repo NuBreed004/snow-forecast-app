@@ -366,6 +366,12 @@
    "kind": "Magic carpet"
   },
   {
+   "name": "Kogelalm Lift",
+   "sector": "Zauchensee",
+   "status": "IN_PREVISION",
+   "kind": "Lift"
+  },
+  {
    "name": "Schwarzwandbahn",
    "sector": "Zauchensee",
    "status": "OPEN",
@@ -409,12 +415,6 @@
   },
   {
    "name": "Unterbergbahn I",
-   "sector": "Zauchensee",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
-   "name": "Kogelalm Lift",
    "sector": "Zauchensee",
    "status": "OPEN",
    "kind": "Lift"
@@ -1197,6 +1197,12 @@
    "level": "red"
   },
   {
+   "name": "Gamskogel World Cup Piste Kälberloch",
+   "sector": "Zauchensee",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
    "name": "Gamskogel World Cup Route Start",
    "sector": "Zauchensee",
    "status": "OPEN",
@@ -1281,12 +1287,6 @@
    "level": "red"
   },
   {
-   "name": "Gamskogel World Cup Piste Kälberloch",
-   "sector": "Zauchensee",
-   "status": "CLOSED",
-   "level": "red"
-  },
-  {
    "name": "Kogelalm Medium",
    "sector": "Zauchensee",
    "status": "CLOSED",
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-30T07:47:18+00:00"
+ "checked": "2026-12-30T09:47:19+00:00"
 }
