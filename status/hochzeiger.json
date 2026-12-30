@@ -6,12 +6,6 @@
  "station": null,
  "lifts": [
   {
-   "name": "Hochzeiger Gondelbahn",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Hochzeiger 2.5",
    "sector": null,
    "kind": "Chairlift",
@@ -24,7 +18,7 @@
    "status": "OPEN"
   },
   {
-   "name": "Sechszeigerbahn",
+   "name": "Zirbenbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -48,16 +42,22 @@
    "status": "OPEN"
   },
   {
-   "name": "Zirbenbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Wiesenlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "CLOSED"
+  },
+  {
+   "name": "Hochzeiger Gondelbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sechszeigerbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Vienna",
@@ -207,5 +207,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-30T13:27:24+00:00"
+ "checked": "2026-12-30T15:07:40+00:00"
 }

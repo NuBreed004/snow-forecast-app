@@ -138,12 +138,6 @@
    "kind": "Chairlift"
   },
   {
-   "name": "23 Bambilift",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Drag lift"
-  },
-  {
    "name": "24 Schmidolins Zauberteppich",
    "sector": null,
    "status": "OPEN",
@@ -166,6 +160,12 @@
    "sector": null,
    "status": "OPEN",
    "kind": "Magic carpet"
+  },
+  {
+   "name": "23 Bambilift",
+   "sector": null,
+   "status": "UNKNOWN",
+   "kind": "Drag lift"
   }
  ],
  "tz": "Europe/Vienna",
@@ -483,5 +483,5 @@
    "level": "route"
   }
  ],
- "checked": "2026-12-30T06:07:20+00:00"
+ "checked": "2026-12-30T15:07:40+00:00"
 }
