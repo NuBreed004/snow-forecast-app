@@ -206,7 +206,7 @@ SOURCES.update({
                          "item": r'<td class="title">(?P<name>.*?)</td>\s*<td>(?P<level>.*?)</td>\s*<td>(?P<st>.*?)</td>'}},
     "ryuoo": {**_JP, "resort": "Ryuoo Ski Park", "provider": "jp_html", "operator": "Ryuoo Ski Park", "url": "https://ryuoo.com/winter/gelande/",
               "lifts": {"from": r'<ol class="list-lift">', "to": r"</ol>",
-                        "item": r'b-name">\s*<span>(?P<name>.*?)</span>\s*</div>\s*<div class="b-time">\s*<span>(?P<st>.*?)</span>'},
+                        "item": r'b-name">\s*<span>(?:<span class="number">[^<]*</span>)?(?P<name>[^<]*)</span>\s*</div>\s*<div class="b-time">\s*<span[^>]*>(?P<st>[^<]*)</span>'},  # number span and status class since 29 Dec 2026
               "runs": {"from": r'id="lnk_status_course"', "to": r"</table>",
                        "item": r'<tr>\s*<th><span>(?P<name>[^<]*)</span></th>\s*<td>(?P<level>[^<]*)</td>\s*<td>[^<]*</td>\s*<td>(?P<st>[^<]*)</td>'}},
     "kusatsu": {**_JP, "resort": "Kusatsu Onsen Ski Resort", "provider": "jp_html", "operator": "Kusatsu Onsen Ski Resort", "url": "https://www.932-onsen.com/winter/course/",
