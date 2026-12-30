@@ -24,12 +24,6 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "Telecabina 8 posti Casa cantoniera - M.Gomito",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Gondola"
-  },
-  {
    "name": "Seggiovia quadriposto Cà del Cucco - Pulicchio",
    "sector": null,
    "status": "OPEN",
@@ -96,6 +90,12 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Telecabina 8 posti Casa cantoniera - M.Gomito",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
    "name": "Sciovia Zeno 3",
    "sector": null,
    "status": "CLOSED",
@@ -129,31 +129,7 @@
    "level": "blue"
   },
   {
-   "name": "Zeno 3",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Stadio da Slalom",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Raccordo Pulicchio / Zeno3",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
    "name": "Seghi (Zona Pulicchio)",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Raccordo Zeno3 / Pulicchio",
    "sector": null,
    "status": "OPEN",
    "level": "red"
@@ -243,6 +219,24 @@
    "level": "red"
   },
   {
+   "name": "Zeno 3",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Stadio da Slalom",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Raccordo Pulicchio / Zeno3",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
    "name": "Coppi 1",
    "sector": null,
    "status": "CLOSED",
@@ -250,6 +244,12 @@
   },
   {
    "name": "Coppi 2",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Raccordo Zeno3 / Pulicchio",
    "sector": null,
    "status": "CLOSED",
    "level": "red"
@@ -273,5 +273,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-30T07:27:20+00:00"
+ "checked": "2026-12-30T11:07:20+00:00"
 }
