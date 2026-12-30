@@ -141,6 +141,12 @@
    "status": "OPEN"
   },
   {
+   "name": "10a Breitspitzabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "10 Breitspitzabfahrt",
    "sector": null,
    "level": "red",
@@ -150,6 +156,12 @@
    "name": "11 Sonnenabfahrt",
    "sector": null,
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "12a Saggratabfahrt",
+   "sector": null,
+   "level": "black",
    "status": "OPEN"
   },
   {
@@ -201,18 +213,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "10a Breitspitzabfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "12a Saggratabfahrt",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "12 Saggratabfahrt",
    "sector": null,
    "level": "black",
@@ -225,5 +225,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T07:47:18+00:00"
+ "checked": "2026-12-30T09:55:55+00:00"
 }
