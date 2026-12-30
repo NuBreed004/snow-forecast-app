@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-30T09:25:00+01:00",
+ "updated": "2026-12-30T09:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -186,6 +186,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Cime Bianche Laghi - Plateau Rosa",
+   "sector": "Breuil-Cervinia",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
    "name": "Fornet",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -208,12 +214,6 @@
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "OPEN"
-  },
-  {
-   "name": "Cime Bianche Laghi - Plateau Rosa",
-   "sector": "Breuil-Cervinia",
-   "kind": "Cable car",
-   "status": "UNKNOWN"
   },
   {
    "name": "Gran Sometta",
@@ -525,9 +525,21 @@
    "status": "OPEN"
   },
   {
+   "name": "6a Testa-Bontadini",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "27 Snowpark",
    "sector": "Breuil-Cervinia",
    "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "7a Ventina Alto",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -735,18 +747,6 @@
    "status": "OPEN"
   },
   {
-   "name": "6a Testa-Bontadini",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "7a Ventina Alto",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "1m Raine Blanche Media",
    "sector": "Valtournenche",
    "level": "red",
@@ -849,5 +849,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-30T08:27:29+00:00"
+ "checked": "2026-12-30T08:47:19+00:00"
 }

@@ -2,20 +2,20 @@
  "resort": "Aletsch Arena",
  "operator": "Aletsch Bahnen",
  "source": "https://www.aletscharena.ch/hier-jetzt/live/statusbericht/statusbericht-winter",
- "updated": "2026-12-30T09:28:00+01:00",
+ "updated": "2026-12-30T09:48:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Mörel – Ried-Mörel",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Ried-Mörel – Riederalp West",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Mörel – Greich – Riederalp Mitte",
@@ -816,7 +816,7 @@
    "name": "Silberschuss",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Wartbiel",
@@ -846,7 +846,7 @@
    "name": "Heimatt",
    "sector": null,
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Abfahrt Lax ab Galvera Tal",
@@ -894,7 +894,7 @@
    "name": "Stafel",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Brunnegga Grat",
@@ -927,5 +927,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-30T08:27:29+00:00"
+ "checked": "2026-12-30T08:47:19+00:00"
 }

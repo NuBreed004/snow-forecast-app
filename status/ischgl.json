@@ -381,6 +381,12 @@
    "status": "OPEN"
   },
   {
+   "name": "9 Flimjoch Berg - Idalp",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
    "name": "10 Flimjoch - Idalp",
    "sector": null,
    "level": "red",
@@ -579,15 +585,15 @@
    "status": "OPEN"
   },
   {
-   "name": "62a Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "62b Viderjoch - Alp Trida",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "62a Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -603,13 +609,13 @@
    "status": "OPEN"
   },
   {
-   "name": "65 Visnitzbahn Berg - Alp Trida",
+   "name": "65a Visnitzbahn Berg - Alp Trida",
    "sector": null,
    "level": "red",
    "status": "OPEN"
   },
   {
-   "name": "65a Visnitzbahn Berg - Alp Trida",
+   "name": "65 Visnitzbahn Berg - Alp Trida",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -741,12 +747,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "9 Flimjoch Berg - Idalp",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
    "name": "12a Idjoch - Höllkar",
    "sector": null,
    "level": "route",
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T08:27:29+00:00"
+ "checked": "2026-12-30T08:47:19+00:00"
 }
