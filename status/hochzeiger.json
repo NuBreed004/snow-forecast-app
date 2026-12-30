@@ -18,7 +18,7 @@
    "status": "OPEN"
   },
   {
-   "name": "Panoramabahn",
+   "name": "Zirbenbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -42,22 +42,22 @@
    "status": "OPEN"
   },
   {
-   "name": "Lisslift",
+   "name": "Wiesenlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
-   "name": "Zirbenbahn",
+   "name": "Panoramabahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
-   "name": "Wiesenlift",
+   "name": "Lisslift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Vienna",
@@ -207,5 +207,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-30T11:47:23+00:00"
+ "checked": "2026-12-30T12:27:21+00:00"
 }
