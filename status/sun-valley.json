@@ -363,6 +363,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Ridge S. Slopes",
+   "sector": "River Run",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "Rock Garden",
    "sector": "River Run",
    "level": "black",
@@ -450,12 +456,6 @@
    "name": "Pioneer Bowl",
    "sector": "River Run",
    "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Ridge S. Slopes",
-   "sector": "River Run",
-   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -705,9 +705,27 @@
    "status": "OPEN"
   },
   {
+   "name": "Upper Cozy",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "Upper Flying Squirrel",
    "sector": "Warm Springs",
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Greyhawk",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Upper Hemingway",
+   "sector": "Warm Springs",
+   "level": "black",
    "status": "OPEN"
   },
   {
@@ -733,24 +751,6 @@
    "sector": "Warm Springs",
    "level": "blue",
    "status": "OPEN"
-  },
-  {
-   "name": "Upper Cozy",
-   "sector": "Warm Springs",
-   "level": "black",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "Upper Greyhawk",
-   "sector": "Warm Springs",
-   "level": "black",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "Upper Hemingway",
-   "sector": "Warm Springs",
-   "level": "black",
-   "status": "IN_PREVISION"
   },
   {
    "name": "Little Scorpion",
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T17:47:17+00:00"
+ "checked": "2026-12-30T18:47:22+00:00"
 }
