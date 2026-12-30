@@ -2,7 +2,7 @@
  "resort": "Rusutsu Resort Ski Area",
  "operator": "Rusutsu Resort",
  "source": "https://rusutsu.com/lift-and-trail-status/",
- "updated": "2026-12-30T08:46:35+09:00",
+ "updated": "2026-12-30T09:00:14+09:00",
  "station": null,
  "lifts": [
   {
@@ -15,19 +15,19 @@
    "name": "ウエスト第1クワッド",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "ウエスト第2クワッド",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "ウエストタイガーペアリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "イーストゴンドラ1号線",
@@ -39,19 +39,19 @@
    "name": "イーストゴンドラ2号線",
    "sector": null,
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "イーストクワッド",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "イースト第1ペアリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "イースト第2ペアリフト",
@@ -246,7 +246,7 @@
    "name": "スーパーイーストコース",
    "sector": "East Mt.",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "アクロスaコース",
@@ -477,5 +477,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T23:47:19+00:00"
+ "checked": "2026-12-30T00:07:18+00:00"
 }

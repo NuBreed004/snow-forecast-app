@@ -8,13 +8,13 @@
   {
    "name": "サンライズエクスプレス (チェア/ゴンドラ)",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Gondola"
   },
   {
    "name": "中央ファミリーリフト",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -56,13 +56,13 @@
   {
    "name": "観光第3エクスプレス",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Lift"
   },
   {
    "name": "グリーンリフト",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "ハツカ石ファミリートリプルリフト/ペアリフト",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
@@ -89,13 +89,13 @@
   {
    "name": "メルヘンコース",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "山頂ゲレンデ",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -107,7 +107,7 @@
   {
    "name": "尾根コース",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -143,7 +143,7 @@
   {
    "name": "銀座ゲレンデ",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -255,5 +255,5 @@
    "level": "green"
   }
  ],
- "checked": "2026-12-29T23:47:19+00:00"
+ "checked": "2026-12-30T00:07:18+00:00"
 }
