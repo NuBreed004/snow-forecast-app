@@ -111,12 +111,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Corkscrew",
-   "sector": "Chair 1 - Big Mountain Express",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "Easy Out",
    "sector": "Chair 1 - Big Mountain Express",
    "level": "green",
@@ -126,12 +120,6 @@
    "name": "Inspiration",
    "sector": "Chair 1 - Big Mountain Express",
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "No Name",
-   "sector": "Chair 1 - Big Mountain Express",
-   "level": "black",
    "status": "OPEN"
   },
   {
@@ -192,6 +180,12 @@
    "name": "Chute",
    "sector": "Chair 1 - Big Mountain Express",
    "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Corkscrew",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -267,6 +261,12 @@
    "status": "OPEN"
   },
   {
+   "name": "No Name",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "North Bowl Face",
    "sector": "Chair 1 - Big Mountain Express",
    "level": "black",
@@ -309,12 +309,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Hibernation",
-   "sector": "Chair 2 - Swift Creek Express",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "Home Again",
    "sector": "Chair 2 - Swift Creek Express",
    "level": "green",
@@ -352,6 +346,12 @@
   },
   {
    "name": "Heaven",
+   "sector": "Chair 2 - Swift Creek Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hibernation",
    "sector": "Chair 2 - Swift Creek Express",
    "level": "blue",
    "status": "OPEN"
@@ -585,13 +585,13 @@
    "status": "OPEN"
   },
   {
-   "name": "Glory Hole",
+   "name": "Hell Fire",
    "sector": "Chair 8 - Hellroaring",
-   "level": "black",
+   "level": "blue",
    "status": "OPEN"
   },
   {
-   "name": "Hell Fire",
+   "name": "Lacy Lane",
    "sector": "Chair 8 - Hellroaring",
    "level": "blue",
    "status": "OPEN"
@@ -609,15 +609,15 @@
    "status": "OPEN"
   },
   {
-   "name": "Gray's Golf Course",
+   "name": "Glory Hole",
    "sector": "Chair 8 - Hellroaring",
    "level": "black",
    "status": "OPEN"
   },
   {
-   "name": "Lacy Lane",
+   "name": "Gray's Golf Course",
    "sector": "Chair 8 - Hellroaring",
-   "level": "blue",
+   "level": "black",
    "status": "OPEN"
   },
   {
@@ -693,9 +693,15 @@
    "status": "OPEN"
   },
   {
-   "name": "One Grand Parade",
+   "name": "North Fork",
    "sector": "Chair 11 - Flower Point",
-   "level": "blue",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Outside Road",
+   "sector": "Chair 11 - Flower Point",
+   "level": "black",
    "status": "OPEN"
   },
   {
@@ -711,15 +717,9 @@
    "status": "OPEN"
   },
   {
-   "name": "North Fork",
+   "name": "One Grand Parade",
    "sector": "Chair 11 - Flower Point",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "Outside Road",
-   "sector": "Chair 11 - Flower Point",
-   "level": "black",
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T17:27:22+00:00"
+ "checked": "2026-12-30T14:07:19+00:00"
 }
