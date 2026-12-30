@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-30T17:05:00+01:00",
+ "updated": "2026-12-30T17:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -363,54 +363,42 @@
    "status": "CLOSED"
   },
   {
-   "name": "1 Untere National",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "2 Ried",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "2a Riedweg",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "4 Brunnjeschbord",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "5 Eisfluh",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "7 Standard",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "9 Tuftern",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "6a Adlerpiste",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
    "status": "CLOSED"
   },
   {
+   "name": "1 Untere National",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "2 Ried",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "2a Riedweg",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "4 Brunnjeschbord",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5 Eisfluh",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "6 Easy run",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
@@ -418,6 +406,18 @@
   },
   {
    "name": "6 Easy run",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7 Standard",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "9 Tuftern",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "CLOSED"
@@ -849,5 +849,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T16:07:39+00:00"
+ "checked": "2026-12-30T16:27:23+00:00"
 }

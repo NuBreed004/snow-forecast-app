@@ -117,12 +117,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Surprise Gate",
-   "sector": "Access Gates",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "Tram Gate",
    "sector": "Access Gates",
    "level": "black",
@@ -166,6 +160,12 @@
   },
   {
    "name": "Sister's Ridge Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Surprise Gate",
    "sector": "Access Gates",
    "level": "black",
    "status": "CLOSED"
@@ -699,16 +699,16 @@
    "status": "OPEN"
   },
   {
-   "name": "Surprise",
+   "name": "The Flank",
    "sector": "Porcupine",
    "level": "black",
    "status": "OPEN"
   },
   {
-   "name": "The Flank",
+   "name": "Surprise",
    "sector": "Porcupine",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Coyote Bowl",
@@ -921,5 +921,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T16:07:39+00:00"
+ "checked": "2026-12-30T16:27:23+00:00"
 }

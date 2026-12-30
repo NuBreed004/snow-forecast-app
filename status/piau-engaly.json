@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-30T16:00:00+01:00",
+ "updated": "2026-12-30T16:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -12,13 +12,13 @@
    "name": "Campbielh",
    "sector": "Remontees Mecaniques",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tapis école",
    "sector": "Remontees Mecaniques",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Engaly",
@@ -36,31 +36,31 @@
    "name": "Mouscades",
    "sector": "Remontees Mecaniques",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Lac",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Telecorde Mouscades",
    "sector": "Remontees Mecaniques",
    "kind": "Rope tow",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Marmottes 1",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Marmottes 2",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Paris",
@@ -105,7 +105,7 @@
    "name": "Badet",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Boulevard Skieurs",
@@ -117,25 +117,25 @@
    "name": "Canyon",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Chardons",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Col",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Combe du Piau",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Combe Engaly",
@@ -159,7 +159,7 @@
    "name": "Grande Bleue Haut",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Grives",
@@ -171,13 +171,13 @@
    "name": "Laquette",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Liaison Cantoural",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ludette",
@@ -201,13 +201,13 @@
    "name": "Tours",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Crêtes",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Arnica",
@@ -219,7 +219,7 @@
    "name": "Auroise",
    "sector": "Pistes",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Coume Longue",
@@ -237,13 +237,13 @@
    "name": "Lucifer",
    "sector": "Pistes",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Parc",
    "sector": "Pistes",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ramondia",
@@ -255,7 +255,7 @@
    "name": "Rhodos",
    "sector": "Pistes",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sarrous",
@@ -279,13 +279,13 @@
    "name": "Perdreaux",
    "sector": "Pistes",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Piau",
    "sector": "Pistes",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Samba",
@@ -312,5 +312,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-30T16:07:39+00:00"
+ "checked": "2026-12-30T16:27:23+00:00"
 }

@@ -20,7 +20,7 @@
   {
    "name": "42-Tapis Petite Ourse",
    "sector": "Espace des Etoiles - le Corbier Zone Débutant",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -44,7 +44,7 @@
   {
    "name": "50-TSD Gaston Express",
    "sector": "Le Corbier",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "51-TK les Nieblais",
    "sector": "Le Corbier",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -296,7 +296,7 @@
   {
    "name": "73-TSF 3 Lacs",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -431,7 +431,7 @@
   {
    "name": "Plan de la Guerre",
    "sector": "Le Corbier",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -467,7 +467,7 @@
   {
    "name": "Ouillon 2",
    "sector": "Le Corbier",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -965,13 +965,13 @@
   {
    "name": "Bellard",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Blanchons",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -995,7 +995,7 @@
   {
    "name": "Col des Lacs",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -1013,7 +1013,7 @@
   {
    "name": "Longe Combe",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -1025,31 +1025,31 @@
   {
    "name": "Myrtilles",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Panoramique Bas",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Panoramique Haut",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Vallons",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Aiguille",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -1061,7 +1061,7 @@
   {
    "name": "Edelweiss",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -1073,7 +1073,7 @@
   {
    "name": "Ouillon 1",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -1091,7 +1091,7 @@
   {
    "name": "Tufs",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -1103,7 +1103,7 @@
   {
    "name": "Etendard",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -1245,5 +1245,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-30T16:07:39+00:00"
+ "checked": "2026-12-30T16:27:23+00:00"
 }
