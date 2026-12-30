@@ -2,7 +2,7 @@
  "resort": "Naeba Ski Resort",
  "operator": "Naeba (Prince Snow Resorts)",
  "source": "https://yukiyamap.com/naeba/anm_map_en.php",
- "updated": "2026-12-30T09:04:00+09:00",
+ "updated": "2026-12-30T10:04:00+09:00",
  "station": null,
  "lifts": [
   {
@@ -26,7 +26,7 @@
   {
    "name": "DG Dragondola",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -38,7 +38,7 @@
   {
    "name": "E High-Speed Lift # 5",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -50,7 +50,7 @@
   {
    "name": "G High-Speed Lift # 3",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -89,13 +89,13 @@
   {
    "name": "E1 Top of High-Speed Lift No.5",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": null
   },
   {
    "name": "E1 Base of High-Speed Lift No.5",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": null
   },
   {
@@ -119,7 +119,7 @@
   {
    "name": "G3 South side of High-Speed Lift No.3",
    "sector": null,
-   "status": "CLOSED",
+   "status": "UNKNOWN",
    "level": null
   },
   {
@@ -149,13 +149,13 @@
   {
    "name": "G1 Top of High-Speed Lift No.3",
    "sector": null,
-   "status": "CLOSED",
+   "status": "UNKNOWN",
    "level": null
   },
   {
    "name": "G1 Base of High-Speed Lift No.3",
    "sector": null,
-   "status": "CLOSED",
+   "status": "UNKNOWN",
    "level": null
   },
   {
@@ -267,5 +267,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-30T00:47:18+00:00"
+ "checked": "2026-12-30T01:07:18+00:00"
 }
