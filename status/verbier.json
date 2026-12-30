@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2026-12-30T15:52:00+01:00",
+ "updated": "2026-12-30T16:26:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -33,7 +33,7 @@
    "name": "Mont-Gelé",
    "sector": "Verbier",
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Mayentzet",
@@ -369,25 +369,25 @@
    "name": "Tortin-Gentianes",
    "sector": "4 Vallées",
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Mont-Fort",
    "sector": "4 Vallées",
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Jumbo",
    "sector": "4 Vallées",
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Gentianes",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tapis du lac",
@@ -420,7 +420,7 @@
    "name": "Chassoure-Tortin",
    "sector": "Verbier",
    "level": "route",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Chaux",
@@ -528,13 +528,13 @@
    "name": "Mont-Gelé-Chaux",
    "sector": "Verbier",
    "level": "route",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Mont-Gelé-Tortin (Grande Journée)",
    "sector": "Verbier",
    "level": "route",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Moulins",
@@ -720,7 +720,7 @@
    "name": "Cabane",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Cheminée",
@@ -750,19 +750,19 @@
    "name": "Gentianes",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Gentianes téléski",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Gentianes-Tortin",
    "sector": "4 Vallées",
    "level": "route",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Greppon Blanc piste de liaison",
@@ -888,7 +888,7 @@
    "name": "Mont-Fort",
    "sector": "4 Vallées",
    "level": "black",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Muraz",
@@ -918,7 +918,7 @@
    "name": "Patiefray",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Petit Vallon",
@@ -972,7 +972,7 @@
    "name": "Siviez - Verbier (via Mont-Fort)",
    "sector": "4 Vallées",
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Siviez-Veysonnaz/Thyon (via Greppon blanc)",
@@ -1047,5 +1047,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-30T15:07:40+00:00"
+ "checked": "2026-12-30T15:27:20+00:00"
 }

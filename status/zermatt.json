@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-30T16:05:00+01:00",
+ "updated": "2026-12-30T16:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -69,7 +69,7 @@
    "name": "Zermatt - Sunnegga",
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sunnegga - Blauherd",
@@ -219,7 +219,7 @@
    "name": "Gran Sometta",
    "sector": "Valtournenche",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Zurich",
@@ -537,12 +537,6 @@
    "status": "OPEN"
   },
   {
-   "name": "34 Raccordo Cielalto-Bardoney",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "5a Plan Maison - Plan Torrette",
    "sector": "Breuil-Cervinia",
    "level": "blue",
@@ -562,12 +556,6 @@
   },
   {
    "name": "8bis Baby la Vieille 2",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "10 Alpe Giomein 2",
    "sector": "Breuil-Cervinia",
    "level": "blue",
    "status": "OPEN"
@@ -657,12 +645,6 @@
    "status": "OPEN"
   },
   {
-   "name": "13 Ventina - Cieloalto",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "14 Baby Cretaz",
    "sector": "Breuil-Cervinia",
    "level": "blue",
@@ -672,12 +654,6 @@
    "name": "16 Cieloalto - Cervinia",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "21 Cieloalto 1",
-   "sector": "Breuil-Cervinia",
-   "level": "black",
    "status": "OPEN"
   },
   {
@@ -723,9 +699,33 @@
    "status": "CLOSED"
   },
   {
+   "name": "34 Raccordo Cielalto-Bardoney",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "10 Alpe Giomein 2",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "29bis Alpe Giomein 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "13 Ventina - Cieloalto",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "21 Cieloalto 1",
+   "sector": "Breuil-Cervinia",
+   "level": "black",
    "status": "CLOSED"
   },
   {
@@ -795,21 +795,9 @@
    "status": "OPEN"
   },
   {
-   "name": "8a Becca d'Aran",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "8b Salette",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "9 Baracon",
-   "sector": "Valtournenche",
-   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -831,12 +819,6 @@
    "status": "OPEN"
   },
   {
-   "name": "14 Tunnel",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "15 E. Noussan",
    "sector": "Valtournenche",
    "level": "red",
@@ -847,7 +829,25 @@
    "sector": "Valtournenche",
    "level": "red",
    "status": "OPEN"
+  },
+  {
+   "name": "8a Becca d'Aran",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "9 Baracon",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14 Tunnel",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T15:07:40+00:00"
+ "checked": "2026-12-30T15:27:20+00:00"
 }

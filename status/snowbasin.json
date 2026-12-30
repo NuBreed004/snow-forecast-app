@@ -9,19 +9,19 @@
    "name": "Allen Peak Tram",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "HOLD"
   },
   {
    "name": "Needles Gondola",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Strawberry Gondola",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "DeMoisy Express",
@@ -33,7 +33,7 @@
    "name": "John Paul Express",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Littlecat Express",
@@ -921,5 +921,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T23:47:19+00:00"
+ "checked": "2026-12-30T15:27:20+00:00"
 }
