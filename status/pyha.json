@@ -2,7 +2,7 @@
  "resort": "Pyhätunturi - Luosto",
  "operator": "Pyhä (Panoraama)",
  "source": "https://www.pyha.fi/fi/hiihtokeskus/rinteet",
- "updated": "2026-12-29T10:12:00+02:00",
+ "updated": "2026-12-30T08:18:00+02:00",
  "station": null,
  "lifts": [
   {
@@ -57,26 +57,26 @@
    "name": "I Huttuhissi",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Helsinki",
  "runs": [
   {
    "name": "1 Kultakeron rinteet",
-   "sector": null,
+   "sector": "0",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "2 Huttu-ukko",
    "sector": null,
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "3 Piste Palander",
-   "sector": null,
+   "sector": "90",
    "level": "black",
    "status": "OPEN"
   },
@@ -118,7 +118,7 @@
   },
   {
    "name": "7 Pohjoisrinne Sininen",
-   "sector": null,
+   "sector": "40",
    "level": "blue",
    "status": "OPEN"
   },
@@ -148,7 +148,7 @@
   },
   {
    "name": "13 Perherinne",
-   "sector": null,
+   "sector": "60",
    "level": "green",
    "status": "OPEN"
   },
@@ -160,7 +160,7 @@
   },
   {
    "name": "15 Polar Madness",
-   "sector": "15",
+   "sector": "10",
    "level": "red",
    "status": "CLOSED"
   },
@@ -243,5 +243,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-29T08:27:19+00:00"
+ "checked": "2026-12-30T06:27:20+00:00"
 }
