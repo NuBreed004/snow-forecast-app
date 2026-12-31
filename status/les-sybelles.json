@@ -284,13 +284,13 @@
   {
    "name": "68-TSF Blanchards",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
    "name": "69-TSF Balme",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
@@ -356,25 +356,25 @@
   {
    "name": "4-TS Ormet",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "6-TS Charmette",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "8-TS Bellard",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "2-TK Epinette",
    "sector": "Saint Colomban des Villards",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -386,7 +386,7 @@
   {
    "name": "7-TK Cuinat",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -1139,7 +1139,7 @@
   {
    "name": "Epinette",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -1151,7 +1151,7 @@
   {
    "name": "Bouyans",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1163,7 +1163,7 @@
   {
    "name": "Grand Creux",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1175,25 +1175,25 @@
   {
    "name": "Liaison Bellard",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Liaison Coin",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Liaison Techette",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Ormet Inferieur B",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1205,19 +1205,19 @@
   {
    "name": "Plan Fin",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Techette",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Col de Bellard",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1229,7 +1229,7 @@
   {
    "name": "La Culaz",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1245,5 +1245,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:47:19+00:00"
+ "checked": "2026-12-31T09:07:19+00:00"
 }

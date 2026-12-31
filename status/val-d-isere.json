@@ -44,7 +44,7 @@
   {
    "name": "TSD Loyes",
    "sector": "Bellevarde",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "TS Mont Blanc",
    "sector": "Bellevarde",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -110,7 +110,7 @@
   {
    "name": "TK Signal",
    "sector": "Fornet/Iseran",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -305,13 +305,13 @@
   {
    "name": "Les Tines",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Moutons",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -347,7 +347,7 @@
   {
    "name": "OK haut",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -359,7 +359,7 @@
   {
    "name": "ORANGE haut",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -705,5 +705,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:47:19+00:00"
+ "checked": "2026-12-31T09:07:19+00:00"
 }

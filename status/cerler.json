@@ -2,7 +2,7 @@
  "resort": "Cerler",
  "operator": "Aramón",
  "source": "https://www.aramon.com/cerler/partes/parteNieve",
- "updated": "2026-12-31T09:19:00+01:00",
+ "updated": "2026-12-31T09:58:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "Cogulla",
    "sector": "Sector Cerler",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -215,7 +215,7 @@
   {
    "name": "Les Abelles",
    "sector": "Sector Cerler",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -573,5 +573,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:27:19+00:00"
+ "checked": "2026-12-31T09:07:19+00:00"
 }

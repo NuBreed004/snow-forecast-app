@@ -26,7 +26,7 @@
   {
    "name": "TSD Pertuis",
    "sector": "Portes du Mont-Blanc Remontées Mécaniques",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -56,7 +56,7 @@
   {
    "name": "TSF Tete Torraz",
    "sector": "Portes du Mont-Blanc Remontées Mécaniques",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -239,7 +239,7 @@
   {
    "name": "Papa",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "blue"
   },
   {
@@ -281,7 +281,7 @@
   {
    "name": "Boenet",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
@@ -507,5 +507,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:47:19+00:00"
+ "checked": "2026-12-31T09:07:19+00:00"
 }

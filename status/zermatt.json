@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-31T09:45:00+01:00",
+ "updated": "2026-12-31T10:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -48,12 +48,6 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "Matterhorn Glacier Ride II",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Cable car",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Furgg - Sandiger Boden",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
@@ -64,6 +58,12 @@
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
    "status": "UNKNOWN"
+  },
+  {
+   "name": "Matterhorn Glacier Ride II",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Cable car",
+   "status": "CLOSED"
   },
   {
    "name": "Zermatt - Sunnegga",
@@ -159,7 +159,7 @@
    "name": "Gifthittli",
    "sector": "Gornergrat",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Gant - Hohtälli",
@@ -855,5 +855,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T08:47:19+00:00"
+ "checked": "2026-12-31T09:07:19+00:00"
 }

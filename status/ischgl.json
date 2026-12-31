@@ -102,6 +102,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Lange Wandbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Paznauner Thayabahn",
    "sector": null,
    "kind": "Chairlift",
@@ -231,12 +237,6 @@
    "name": "Greitspitzlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Lange Wandbahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -417,6 +417,42 @@
    "status": "OPEN"
   },
   {
+   "name": "14 Greitspitze - Idjoch",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "14a Greitspitz - Höllkar",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "14b Greitspitze - Höllkar",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "14c Greitspitze - Höllkar",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "15 Greitspitze - Höllkar",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "22 Palinkopf - Palinkopfbahn Tal",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "23 Palinkopf Tal - Höllboden",
    "sector": null,
    "level": "blue",
@@ -471,15 +507,15 @@
    "status": "OPEN"
   },
   {
-   "name": "62b Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "62a Viderjoch - Alp Trida",
    "sector": null,
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "62b Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -627,36 +663,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "14 Greitspitze - Idjoch",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "14a Greitspitz - Höllkar",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "14b Greitspitze - Höllkar",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "14c Greitspitze - Höllkar",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "15 Greitspitze - Höllkar",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "20 Palinkopf - Palinkopfbahn Tal",
    "sector": null,
    "level": "black",
@@ -666,12 +672,6 @@
    "name": "21 Zeblasbahn Berg - Zeblasbahn Tal",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "22 Palinkopf - Palinkopfbahn Tal",
-   "sector": null,
-   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T08:47:19+00:00"
+ "checked": "2026-12-31T09:07:19+00:00"
 }

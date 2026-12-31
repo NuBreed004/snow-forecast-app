@@ -26,7 +26,7 @@
   {
    "name": "Mont Blanc.",
    "sector": "Arc 1600",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Detachable chairlift"
   },
   {
@@ -140,7 +140,7 @@
   {
    "name": "Arcabulle",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -170,7 +170,7 @@
   {
    "name": "Plagnettes.",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -182,7 +182,7 @@
   {
    "name": "Lanchettes",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -296,7 +296,7 @@
   {
    "name": "Villaroger.",
    "sector": "Villaroger",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -623,7 +623,7 @@
   {
    "name": "Edelweiss",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -719,7 +719,7 @@
   {
    "name": "LAC",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -767,7 +767,7 @@
   {
    "name": "Combes",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -1011,5 +1011,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:47:19+00:00"
+ "checked": "2026-12-31T09:07:19+00:00"
 }
