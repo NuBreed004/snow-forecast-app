@@ -6,31 +6,13 @@
  "station": null,
  "lifts": [
   {
-   "name": "Bernhard Glück",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Family-Funpark | Toni",
-   "sector": null,
-   "kind": "Magic carpet",
-   "status": "OPEN"
-  },
-  {
    "name": "Seenock",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
-   "name": "Tottomandl",
-   "sector": null,
-   "kind": "Magic carpet",
-   "status": "OPEN"
-  },
-  {
-   "name": "Sonnklar",
+   "name": "Bernhard Glück",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -42,40 +24,40 @@
    "status": "OPEN"
   },
   {
-   "name": "Family-Funpark | Leni",
+   "name": "Speikboden",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sonnklar",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tottomandl",
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
   },
   {
-   "name": "Speikboden",
+   "name": "Family-Funpark | Toni",
    "sector": null,
-   "kind": "Gondola",
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Family-Funpark | Leni",
+   "sector": null,
+   "kind": "Magic carpet",
    "status": "OPEN"
   }
  ],
  "tz": "Europe/Rome",
  "runs": [
   {
-   "name": "Skimovie",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Speedline - Speedcheck",
-   "sector": null,
-   "status": "CLOSED",
-   "level": "red"
-  },
-  {
-   "name": "Family-Funpark | Leni",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Speiky | Alm-Express",
+   "name": "Alm",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
@@ -87,43 +69,13 @@
    "level": "blue"
   },
   {
-   "name": "Smiley | Alm-Express",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
    "name": "Tottomandl 1",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
   },
   {
-   "name": "Family-Funpark | Toni",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Seenock",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Gamslaiten | Sonnklar",
-   "sector": null,
-   "status": "OPEN",
-   "level": "black"
-  },
-  {
-   "name": "Bernhard Glück",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Alm",
+   "name": "Tottomandl 2",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
@@ -135,19 +87,61 @@
    "level": "red"
   },
   {
-   "name": "Sonnklar",
-   "sector": null,
-   "status": "OPEN",
-   "level": "black"
-  },
-  {
    "name": "Slope to the valley | Speikboden",
    "sector": null,
    "status": "OPEN",
    "level": "red"
   },
   {
+   "name": "Bernhard Glück",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Smiley | Alm-Express",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Gamslaiten | Sonnklar",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Snowpark | Seenock",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Speedline - Speedcheck",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Speiky | Alm-Express",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
    "name": "Speedy | Seenock",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Seenock",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Sonnklar",
    "sector": null,
    "status": "OPEN",
    "level": "black"
@@ -159,23 +153,29 @@
    "level": "blue"
   },
   {
+   "name": "Family-Funpark | Toni",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Skimovie",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Family-Funpark | Leni",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
    "name": "Zirm | Bernhard Glück",
    "sector": null,
    "status": "OPEN",
    "level": "red"
-  },
-  {
-   "name": "Tottomandl 2",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Snowpark | Seenock",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
   }
  ],
- "checked": "2026-12-30T18:27:21+00:00"
+ "checked": "2026-12-31T06:07:18+00:00"
 }

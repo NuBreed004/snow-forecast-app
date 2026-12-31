@@ -194,7 +194,7 @@
   {
    "name": "Télémetro",
    "sector": "Plagne Aime 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Cable car"
   },
   {
@@ -248,7 +248,7 @@
   {
    "name": "Belle Plagne.",
    "sector": "Plagne Bellecote",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -344,7 +344,7 @@
   {
    "name": "Télébus",
    "sector": "Plagne Centre",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -470,7 +470,7 @@
   {
    "name": "Funiculaire",
    "sector": "Arc 1600",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Train"
   },
   {
@@ -530,7 +530,7 @@
   {
    "name": "Dahu",
    "sector": "Arc 1800",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Cable car"
   },
   {
@@ -548,7 +548,7 @@
   {
    "name": "Villards",
    "sector": "Arc 1800",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
@@ -584,7 +584,7 @@
   {
    "name": "1ers VIRAGES 1800",
    "sector": "Arc 1800",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Rope tow"
   },
   {
@@ -692,13 +692,13 @@
   {
    "name": "Cabriolet",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
    "name": "Televillage",
    "sector": "Peisey-Vallandry",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
@@ -1757,7 +1757,7 @@
   {
    "name": "Piste des Minis",
    "sector": "Arc 1800",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -2307,5 +2307,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-30T16:47:25+00:00"
+ "checked": "2026-12-31T06:07:18+00:00"
 }

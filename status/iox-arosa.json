@@ -9,7 +9,7 @@
    "name": "ゴンドラ",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "第１リフト",
@@ -27,19 +27,19 @@
    "name": "第３リフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "第４リフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "第５リフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "スノーエスカレーター",
@@ -54,37 +54,37 @@
    "name": "シャクナゲコ－ス（初級）",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "アサギリコ－ス（初級・中級）",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "ユウギリコース（中級）",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "シラハギコース（中級）",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "エンジェルコ－ス（上級・中級）",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "ハミングコース（初級・中級）",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "ハイジコ－ス（初心者・初級者）",
@@ -105,5 +105,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-29T22:07:21+00:00"
+ "checked": "2026-12-31T06:07:18+00:00"
 }
