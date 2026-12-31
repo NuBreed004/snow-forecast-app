@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2026-12-31T07:39:00+01:00",
+ "updated": "2026-12-31T07:52:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -15,19 +15,19 @@
    "name": "Barnes Line",
    "sector": "Verbier",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Médran 2",
    "sector": "Verbier",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Funispace",
    "sector": "Verbier",
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Mont-Gelé",
@@ -39,31 +39,31 @@
    "name": "Mayentzet",
    "sector": "Verbier",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Attelas",
    "sector": "Verbier",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chaux-Express",
    "sector": "Verbier",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chaux 2",
    "sector": "Verbier",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lac des Vaux 1",
    "sector": "Verbier",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lac des Vaux 2",
@@ -87,25 +87,25 @@
    "name": "Rouge",
    "sector": "Verbier",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Esserts",
    "sector": "Verbier",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tapis Esserts",
    "sector": "Verbier",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tapis Rouge",
    "sector": "Verbier",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tapis Tzoumaz",
@@ -576,37 +576,37 @@
    "name": "Combe du Nord",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Croix de coeur - Planards",
    "sector": "La Tzoumaz",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Cœur inférieur",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Cœur supérieur",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Etablons",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Planards",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Planards-Carrefour",
@@ -618,13 +618,13 @@
    "name": "Planards-Esserts",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Route du Marteau",
    "sector": "La Tzoumaz",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Saxon",
@@ -636,19 +636,19 @@
    "name": "Sud",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Taillay",
    "sector": "La Tzoumaz",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tournelle",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Grand-Tsai",
@@ -1047,5 +1047,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-31T06:47:14+00:00"
+ "checked": "2026-12-31T07:07:18+00:00"
 }

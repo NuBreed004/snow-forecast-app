@@ -2,7 +2,7 @@
  "resort": "Les Orres",
  "operator": "Les Orres",
  "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes",
- "updated": "2026-12-31T06:55:00+01:00",
+ "updated": "2026-12-31T07:55:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -99,7 +99,7 @@
    "name": "Génépi",
    "sector": "Pousterle",
    "kind": "Drag lift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Paris",
@@ -287,13 +287,13 @@
   {
    "name": "Faucon",
    "sector": "Pousterle",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Génépi",
    "sector": "Pousterle",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -327,5 +327,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T06:07:18+00:00"
+ "checked": "2026-12-31T07:07:18+00:00"
 }

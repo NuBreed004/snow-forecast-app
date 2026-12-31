@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2026-12-31T06:45:00+01:00",
+ "updated": "2026-12-31T07:00:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -12,7 +12,8 @@
    "name": "Lys",
    "sector": "Cirque du Lys",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "OPEN",
+   "wait": 3
   },
   {
    "name": "Crêtes",
@@ -141,7 +142,7 @@
    "name": "Dryade",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Gentiane",
@@ -207,7 +208,7 @@
    "name": "Stade de Slalom",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Combe du Barbat",
@@ -258,5 +259,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-31T06:47:14+00:00"
+ "checked": "2026-12-31T07:07:18+00:00"
 }
