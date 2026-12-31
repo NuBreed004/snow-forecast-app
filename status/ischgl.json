@@ -132,12 +132,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Höllspitzbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Bodenalpbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -234,12 +228,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Greitspitzbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Blais Grondalift",
    "sector": null,
    "kind": "Drag lift",
@@ -270,6 +258,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Höllspitzbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Piz Val Grondabahn",
    "sector": null,
    "kind": "Cable car",
@@ -279,6 +273,12 @@
    "name": "Alp Trider Ecklift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Greitspitzbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   }
  ],
@@ -336,6 +336,12 @@
    "name": "5 Pardatschgrat Westabf. - Talstation Pardoramabahn",
    "sector": null,
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "4a Velilleckbahn Berg - Velilleckbahn Tal",
+   "sector": null,
+   "level": "black",
    "status": "OPEN"
   },
   {
@@ -489,12 +495,6 @@
    "status": "OPEN"
   },
   {
-   "name": "32 Höllspitz - Restaurant Schwarzwand",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "33 Palinkopf - Paznauner Thaya",
    "sector": null,
    "level": "black",
@@ -508,12 +508,6 @@
   },
   {
    "name": "34 Höllspitz - Bodenalpbahn Bergstation",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "35 Höllspitz - Paznauner Thaya",
    "sector": null,
    "level": "black",
    "status": "OPEN"
@@ -579,15 +573,15 @@
    "status": "OPEN"
   },
   {
-   "name": "62a Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "62b Viderjoch - Alp Trida",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "62a Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -735,12 +729,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "4a Velilleckbahn Berg - Velilleckbahn Tal",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "7a Velilltal",
    "sector": null,
    "level": "route",
@@ -762,6 +750,18 @@
    "name": "26a Höllkar",
    "sector": null,
    "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "32 Höllspitz - Restaurant Schwarzwand",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "35 Höllspitz - Paznauner Thaya",
+   "sector": null,
+   "level": "black",
    "status": "CLOSED"
   },
   {
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T06:47:14+00:00"
+ "checked": "2026-12-31T07:27:32+00:00"
 }

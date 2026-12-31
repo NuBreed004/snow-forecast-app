@@ -42,12 +42,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Fastenberg 6er",
-   "sector": "Planai",
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Weitmooslift",
    "sector": "Planai",
    "kind": "Drag lift",
@@ -82,6 +76,12 @@
    "sector": "Planai",
    "kind": "Magic carpet",
    "status": "OPEN"
+  },
+  {
+   "name": "Fastenberg 6er",
+   "sector": "Planai",
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
   },
   {
    "name": "Märchenwiesebahn",
@@ -139,5 +139,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T07:16:46+00:00"
+ "checked": "2026-12-31T07:27:32+00:00"
 }

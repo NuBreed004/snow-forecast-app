@@ -6,6 +6,24 @@
  "station": null,
  "lifts": [
   {
+   "name": "Bernhard Glück",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Seenock",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Family-Funpark | Leni",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
    "name": "Family-Funpark | Toni",
    "sector": null,
    "kind": "Magic carpet",
@@ -18,37 +36,19 @@
    "status": "OPEN"
   },
   {
+   "name": "Alm-Express",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Tottomandl",
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
   },
   {
-   "name": "Bernhard Glück",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Family-Funpark | Leni",
-   "sector": null,
-   "kind": "Magic carpet",
-   "status": "OPEN"
-  },
-  {
    "name": "Speikboden",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Seenock",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Alm-Express",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -63,13 +63,49 @@
    "level": "blue"
   },
   {
+   "name": "Family-Funpark | Leni",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Speiky | Alm-Express",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Tottomandl 2",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sonnenpiste | Seenock",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Slope to the valley | Speikboden",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
    "name": "Gamslaiten | Sonnklar",
    "sector": null,
    "status": "OPEN",
    "level": "black"
   },
   {
-   "name": "Skimovie",
+   "name": "Tobogganing + ski route | Weißenbach",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Family-Funpark | Toni",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
@@ -81,31 +117,7 @@
    "level": "blue"
   },
   {
-   "name": "Zirm | Bernhard Glück",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Family-Funpark | Toni",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Tobogganing + ski route | Weißenbach",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Bernhard Glück",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Speiky | Alm-Express",
+   "name": "Skimovie",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
@@ -117,34 +129,10 @@
    "level": "red"
   },
   {
-   "name": "Family-Funpark | Leni",
+   "name": "Tobogganing + ski route | Luttach",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
-  },
-  {
-   "name": "Slope to the valley | Speikboden",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Speedy | Seenock",
-   "sector": null,
-   "status": "OPEN",
-   "level": "black"
-  },
-  {
-   "name": "Snowpark | Seenock",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Sonnenpiste | Seenock",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
   },
   {
    "name": "Sonnklar",
@@ -159,10 +147,16 @@
    "level": "blue"
   },
   {
-   "name": "Tottomandl 2",
+   "name": "Speedy | Seenock",
    "sector": null,
    "status": "OPEN",
-   "level": "blue"
+   "level": "black"
+  },
+  {
+   "name": "Zirm | Bernhard Glück",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
   },
   {
    "name": "Speedline - Speedcheck",
@@ -171,11 +165,17 @@
    "level": "red"
   },
   {
-   "name": "Tobogganing + ski route | Luttach",
+   "name": "Snowpark | Seenock",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
+  },
+  {
+   "name": "Bernhard Glück",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
   }
  ],
- "checked": "2026-12-31T07:16:46+00:00"
+ "checked": "2026-12-31T07:27:32+00:00"
 }

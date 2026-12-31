@@ -11,7 +11,7 @@
   {
    "name": "TSD Armoise",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "DELAYED",
    "kind": "Detachable chairlift"
   },
   {
@@ -29,7 +29,7 @@
   {
    "name": "TS Fournache",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "DELAYED",
    "kind": "Chairlift"
   },
   {
@@ -278,7 +278,7 @@
   {
    "name": "Chamois",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "DELAYED",
    "level": "blue"
   },
   {
@@ -326,13 +326,13 @@
   {
    "name": "La Cochette",
    "sector": "Aussois",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "La Fournache",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "DELAYED",
    "level": "red"
   },
   {
@@ -894,5 +894,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-30T17:07:19+00:00"
+ "checked": "2026-12-31T07:27:32+00:00"
 }
