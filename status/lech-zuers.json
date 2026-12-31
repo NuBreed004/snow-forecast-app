@@ -12,6 +12,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Babylift Zürs",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Balmengratlift",
    "sector": null,
    "kind": "Drag lift",
@@ -19,12 +25,6 @@
   },
   {
    "name": "Bergbahn Lech-Oberlech",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Flexenbahn",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -45,18 +45,6 @@
    "name": "Hinterwieslift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Kriegerhornbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Muggengratbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
    "status": "OPEN"
   },
   {
@@ -90,27 +78,9 @@
    "status": "OPEN"
   },
   {
-   "name": "Steinmähderbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Superbabylift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Trittkopfbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Trittkopfbahn II",
-   "sector": null,
-   "kind": "Gondola",
    "status": "OPEN"
   },
   {
@@ -138,19 +108,25 @@
    "status": "OPEN"
   },
   {
-   "name": "Zugerbergbahn",
+   "name": "Flexenbahn",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
-   "name": "Babylift Zürs",
+   "name": "Kriegerhornbahn",
    "sector": null,
-   "kind": "Drag lift",
+   "kind": "Detachable chairlift",
    "status": "CLOSED"
   },
   {
    "name": "Madlochbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Muggengratbahn",
    "sector": null,
    "kind": "Detachable chairlift",
    "status": "CLOSED"
@@ -186,9 +162,33 @@
    "status": "CLOSED"
   },
   {
+   "name": "Steinmähderbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Trittalpbahn",
    "sector": null,
    "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Trittkopfbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Trittkopfbahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zugerbergbahn",
+   "sector": null,
+   "kind": "Gondola",
    "status": "CLOSED"
   },
   {
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T12:47:14+00:00"
+ "checked": "2026-12-31T13:07:18+00:00"
 }

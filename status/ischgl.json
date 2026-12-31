@@ -72,12 +72,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Nachtweidebahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Zeblasbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -199,6 +193,12 @@
   },
   {
    "name": "Gratbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Nachtweidebahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -387,24 +387,6 @@
    "status": "OPEN"
   },
   {
-   "name": "14b Greitspitze - Höllkar",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "14c Greitspitze - Höllkar",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "15 Greitspitze - Höllkar",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "20 Palinkopf - Palinkopfbahn Tal",
    "sector": null,
    "level": "black",
@@ -531,15 +513,15 @@
    "status": "OPEN"
   },
   {
-   "name": "62a Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "62b Viderjoch - Alp Trida",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "62a Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -579,19 +561,7 @@
    "status": "OPEN"
   },
   {
-   "name": "72 Greitspitze - 72a",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "72a Idjoch - Salaas",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "80 Schipiste nach Samnaun Dorf",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -606,12 +576,6 @@
    "name": "80b Samnaun Dorf – Talstation Ravaisch",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "80c Zeblasbahn Bergstation - Samnaun",
-   "sector": null,
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -682,6 +646,24 @@
   },
   {
    "name": "14a Greitspitz - Höllkar",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14b Greitspitze - Höllkar",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14c Greitspitze - Höllkar",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "15 Greitspitze - Höllkar",
    "sector": null,
    "level": "black",
    "status": "CLOSED"
@@ -801,7 +783,25 @@
    "status": "CLOSED"
   },
   {
+   "name": "72 Greitspitze - 72a",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
    "name": "76 Grivaleabahn Berg - Grivaleabahn Tal",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "80 Schipiste nach Samnaun Dorf",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "80c Zeblasbahn Bergstation - Samnaun",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T12:47:14+00:00"
+ "checked": "2026-12-31T13:07:18+00:00"
 }

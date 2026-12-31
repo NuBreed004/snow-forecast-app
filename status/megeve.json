@@ -20,7 +20,7 @@
   {
    "name": "TC Caboche",
    "sector": "Rochebrune",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -38,7 +38,7 @@
   {
    "name": "TSD Petite Fontaine",
    "sector": "Rochebrune",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "TSF Jardin",
    "sector": "Rochebrune",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -281,7 +281,7 @@
   {
    "name": "Jardin",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -401,13 +401,13 @@
   {
    "name": "Scion",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Stade Slalom",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -615,5 +615,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T12:47:14+00:00"
+ "checked": "2026-12-31T13:07:18+00:00"
 }

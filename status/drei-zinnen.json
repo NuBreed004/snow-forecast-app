@@ -66,6 +66,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Hawaii",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Helmissimo",
    "sector": null,
    "kind": "Gondola",
@@ -79,6 +85,12 @@
   },
   {
    "name": "Übungslift",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hasenköpfl",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -172,18 +184,6 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
-  },
-  {
-   "name": "Hawaii",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Hasenköpfl",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Rome",
@@ -675,5 +675,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T08:27:19+00:00"
+ "checked": "2026-12-31T13:07:18+00:00"
 }

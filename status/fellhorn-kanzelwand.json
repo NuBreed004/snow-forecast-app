@@ -6,12 +6,6 @@
  "station": null,
  "lifts": [
   {
-   "name": "Fellhornbahn II",
-   "sector": "Fellhorn",
-   "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
    "name": "See-Eck Bahn",
    "sector": "Fellhorn",
    "kind": "Lift",
@@ -31,6 +25,12 @@
   },
   {
    "name": "Fellhornbahn I",
+   "sector": "Fellhorn",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fellhornbahn II",
    "sector": "Fellhorn",
    "kind": "Lift",
    "status": "CLOSED"
@@ -255,5 +255,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T12:27:20+00:00"
+ "checked": "2026-12-31T13:07:18+00:00"
 }
