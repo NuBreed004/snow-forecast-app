@@ -8,7 +8,7 @@
   {
    "name": "Funiculaire",
    "sector": "Grande Motte",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Train"
   },
   {
@@ -56,13 +56,13 @@
   {
    "name": "TSD du Bollin",
    "sector": "Toviere",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD du Paquis",
    "sector": "Toviere",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "TS du Rosset",
    "sector": "Toviere",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -92,19 +92,19 @@
   {
    "name": "TK du Lavachet",
    "sector": "Toviere",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Tapis du Centre",
    "sector": "Toviere",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "Tapis du Claret",
    "sector": "Toviere",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -116,7 +116,7 @@
   {
    "name": "TSD du Tichot",
    "sector": "Palet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -128,7 +128,7 @@
   {
    "name": "TK du Chardonnet",
    "sector": "Palet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -146,13 +146,13 @@
   {
    "name": "TC Brevieres",
    "sector": "Aiguille Percee",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "TC des Boisses",
    "sector": "Aiguille Percee",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -164,7 +164,7 @@
   {
    "name": "TSD Aiguille Rouge",
    "sector": "Aiguille Percee",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -176,25 +176,25 @@
   {
    "name": "TSD de Chaudannes",
    "sector": "Aiguille Percee",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD du Marais",
    "sector": "Aiguille Percee",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD Palafour",
    "sector": "Aiguille Percee",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS des Almes",
    "sector": "Aiguille Percee",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -206,25 +206,25 @@
   {
    "name": "TK Parei",
    "sector": "Aiguille Percee",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Tapis 1 Tignes 1800",
    "sector": "Aiguille Percee",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "Tapis 2 Tignes 1800",
    "sector": "Aiguille Percee",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "Fil Neige Replat",
    "sector": "Aiguille Percee",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Rope tow"
   },
   {
@@ -293,19 +293,19 @@
   {
    "name": "Genepy.",
    "sector": "Grande Motte",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Isolee",
    "sector": "Grande Motte",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Prariond",
    "sector": "Grande Motte",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -317,31 +317,31 @@
   {
    "name": "Cirse",
    "sector": "Grande Motte",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Dahu",
    "sector": "Grande Motte",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Double M",
    "sector": "Grande Motte",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Epena",
    "sector": "Grande Motte",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Face.",
    "sector": "Grande Motte",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -353,7 +353,7 @@
   {
    "name": "Rabotch",
    "sector": "Grande Motte",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -497,49 +497,49 @@
   {
    "name": "Balmes",
    "sector": "Palet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Carline",
    "sector": "Palet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Grattalu",
    "sector": "Palet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "LAC",
    "sector": "Palet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Premou",
    "sector": "Palet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Signal",
    "sector": "Palet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Le Mur",
    "sector": "Palet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Merles",
    "sector": "Palet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -551,7 +551,7 @@
   {
    "name": "Golf",
    "sector": "Palet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -771,5 +771,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T07:07:18+00:00"
+ "checked": "2026-12-31T08:07:17+00:00"
 }

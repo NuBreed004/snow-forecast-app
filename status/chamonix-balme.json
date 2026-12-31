@@ -62,49 +62,49 @@
   {
    "name": "TK Mini Vormaine",
    "sector": "La Vormaine",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Vormaine 1",
    "sector": "La Vormaine",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Vormaine 2",
    "sector": "La Vormaine",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK Vormaine 3",
    "sector": "La Vormaine",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK Poya 1",
    "sector": "Poya",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Poya 2",
    "sector": "Poya",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Fil Neige Poya",
    "sector": "Poya",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Rope tow"
   },
   {
    "name": "Tlc Poya",
    "sector": "Poya",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Rope tow"
   }
  ],
@@ -251,7 +251,7 @@
   {
    "name": "Grands Champs",
    "sector": "La Vormaine",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -269,7 +269,7 @@
   {
    "name": "La Moraine",
    "sector": "La Vormaine",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -303,5 +303,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T07:47:16+00:00"
+ "checked": "2026-12-31T08:07:17+00:00"
 }

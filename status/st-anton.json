@@ -48,12 +48,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Gampbergbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Gampenbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -232,6 +226,12 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
+  },
+  {
+   "name": "Gampbergbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T07:07:18+00:00"
+ "checked": "2026-12-31T08:07:17+00:00"
 }

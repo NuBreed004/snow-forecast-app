@@ -8,7 +8,7 @@
   {
    "name": "TC Brive 1",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -20,79 +20,79 @@
   {
    "name": "TSD Montissot",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSF Lac Vieille",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "TK Chateau Ripaille",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK Crete",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Gd Plateau",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK Séa",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TC Setaz",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "TSD Cornafond",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD Verneys",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSF Moulin Benjamin",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "TSF Thimel",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "TK Verneys",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Tapis Debutant Thimel",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   }
  ],
@@ -137,7 +137,7 @@
   {
    "name": "Selles",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -167,19 +167,19 @@
   {
    "name": "Chamois",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Edelweiss",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Eterlou",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -215,7 +215,7 @@
   {
    "name": "Stade",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -305,7 +305,7 @@
   {
    "name": "Campanule",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -329,7 +329,7 @@
   {
    "name": "Silene",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -341,13 +341,13 @@
   {
    "name": "Cascade",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "Dahu",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -381,5 +381,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-31T07:47:16+00:00"
+ "checked": "2026-12-31T08:07:17+00:00"
 }

@@ -38,13 +38,13 @@
   {
    "name": "TK Pres-midi 1",
    "sector": "Métabief",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Pres-midi 2",
    "sector": "Métabief",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -107,7 +107,7 @@
   {
    "name": "Pre-midi",
    "sector": "Métabief",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -243,5 +243,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-31T07:47:16+00:00"
+ "checked": "2026-12-31T08:07:17+00:00"
 }

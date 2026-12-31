@@ -38,7 +38,7 @@
   {
    "name": "TK Stade de Slalom",
    "sector": "Flaine - Aup de Veran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "TSD Tete des Verds",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -80,31 +80,31 @@
   {
    "name": "TK Balacha",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Telebenne",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "TSD de Vernant",
    "sector": "Flaine - Combe de Vernant",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD du Lac",
    "sector": "Flaine - Combe de Vernant",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS Corbalanche",
    "sector": "Flaine - Combe de Vernant",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "Tapis Bissac",
    "sector": "Flaine - Grands Vans",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -149,13 +149,13 @@
   {
    "name": "Erable",
    "sector": "Flaine - Aup de Veran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "PIN",
    "sector": "Flaine - Aup de Veran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "Calcite",
    "sector": "Flaine - Aup de Veran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -275,13 +275,13 @@
   {
    "name": "Epicea",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Meleze",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -293,7 +293,7 @@
   {
    "name": "Emeraude",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -323,13 +323,13 @@
   {
    "name": "Turquoise",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Almandine",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -341,7 +341,7 @@
   {
    "name": "Azurite",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -359,7 +359,7 @@
   {
    "name": "Faust",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -389,37 +389,37 @@
   {
    "name": "Arolle",
    "sector": "Flaine - Combe de Vernant",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Dolomie",
    "sector": "Flaine - Combe de Vernant",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Grenat",
    "sector": "Flaine - Combe de Vernant",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Malice",
    "sector": "Flaine - Combe de Vernant",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Silice",
    "sector": "Flaine - Combe de Vernant",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Bissac",
    "sector": "Flaine - Grands Vans",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -507,5 +507,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T07:47:16+00:00"
+ "checked": "2026-12-31T08:07:17+00:00"
 }

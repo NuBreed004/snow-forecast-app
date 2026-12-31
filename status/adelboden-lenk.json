@@ -15,7 +15,7 @@
    "name": "Bergläger - Sillerenbühl",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Stand-Xpress I",
@@ -45,7 +45,7 @@
    "name": "Aebi - Sillerenbühl",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Boden - Chuenisbärgli",
@@ -63,7 +63,7 @@
    "name": "Geils - Lavey",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Geils - Luegli",
@@ -93,13 +93,13 @@
    "name": "Stand",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tanzboden",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Kleinskilift Lurnigegge",
@@ -501,5 +501,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T07:47:16+00:00"
+ "checked": "2026-12-31T08:07:17+00:00"
 }
