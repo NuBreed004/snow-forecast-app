@@ -87,6 +87,18 @@
  "tz": "America/Denver",
  "runs": [
   {
+   "name": "Easter Bowl Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lower Demoisy Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "Mt Ogden Road Gate",
    "sector": "Access Gates",
    "level": "black",
@@ -99,16 +111,16 @@
    "status": "OPEN"
   },
   {
-   "name": "Tram Gate",
+   "name": "The Burn Gate",
    "sector": "Access Gates",
    "level": "black",
    "status": "OPEN"
   },
   {
-   "name": "Easter Bowl Gate",
+   "name": "Tram Gate",
    "sector": "Access Gates",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Flank Gate",
@@ -118,12 +130,6 @@
   },
   {
    "name": "Lone Tree Gate",
-   "sector": "Access Gates",
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Lower Demoisy Gate",
    "sector": "Access Gates",
    "level": "black",
    "status": "CLOSED"
@@ -166,12 +172,6 @@
   },
   {
    "name": "Surprise Gate",
-   "sector": "Access Gates",
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "The Burn Gate",
    "sector": "Access Gates",
    "level": "black",
    "status": "CLOSED"
@@ -921,5 +921,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T16:27:14+00:00"
+ "checked": "2026-12-31T16:47:19+00:00"
 }

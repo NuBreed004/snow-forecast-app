@@ -2,7 +2,7 @@
  "resort": "Snow Valley Mountain Resort",
  "operator": "Big Bear Mountain Resort",
  "source": "https://www.bigbearmountainresort.com/mountain-information",
- "updated": "2026-12-30T20:35:58-08:00",
+ "updated": "2026-12-31T08:42:19-08:00",
  "station": {
   "open": true
  },
@@ -11,13 +11,13 @@
    "name": "Chair 1",
    "sector": "Snow Valley",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Chair 2",
    "sector": "Snow Valley",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Chair 3",
@@ -29,7 +29,7 @@
    "name": "Chair 6",
    "sector": "Snow Valley",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Chair 8",
@@ -59,13 +59,13 @@
    "name": "Chair 13",
    "sector": "Snow Valley",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Mc 16",
    "sector": "Snow Valley",
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   }
  ],
  "tz": "America/Los_Angeles",
@@ -263,5 +263,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T15:07:20+00:00"
+ "checked": "2026-12-31T16:47:19+00:00"
 }
