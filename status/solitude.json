@@ -2,7 +2,7 @@
  "resort": "Solitude Mountain Resort",
  "operator": "Solitude Mountain Resort",
  "source": "https://solitudemountain.com/mountain-and-village/conditions-and-maps",
- "updated": "2026-12-31T08:32:35-07:00",
+ "updated": "2026-12-31T09:54:19-07:00",
  "station": {
   "open": true
  },
@@ -59,13 +59,13 @@
    "name": "Summit Express",
    "sector": "Solitude Canyon",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Honeycomb Return",
    "sector": "Honeycomb Canyon",
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   }
  ],
  "tz": "America/Denver",
@@ -494,7 +494,7 @@
    "name": "Black Forest",
    "sector": "Honeycomb Canyon",
    "level": "black",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Boundary Chutes",
@@ -506,7 +506,7 @@
    "name": "Buckeye Junior",
    "sector": "Honeycomb Canyon",
    "level": "black",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Crystal Point",
@@ -530,7 +530,7 @@
    "name": "Memorial Chutes",
    "sector": "Honeycomb Canyon",
    "level": "black",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Navarone",
@@ -566,7 +566,7 @@
    "name": "Woodlawn",
    "sector": "Honeycomb Canyon",
    "level": "black",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Barrett's Glade",
@@ -641,5 +641,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T16:47:19+00:00"
+ "checked": "2026-12-31T17:07:16+00:00"
 }
