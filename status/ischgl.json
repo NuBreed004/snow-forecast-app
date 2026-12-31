@@ -204,6 +204,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Greitspitzbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Blais Grondalift",
    "sector": null,
    "kind": "Drag lift",
@@ -273,12 +279,6 @@
    "name": "Alp Trider Ecklift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Greitspitzbahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "CLOSED"
   }
  ],
@@ -609,6 +609,12 @@
    "status": "OPEN"
   },
   {
+   "name": "72 Greitspitze - 72a",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "72a Idjoch - Salaas",
    "sector": null,
    "level": "red",
@@ -789,12 +795,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "72 Greitspitze - 72a",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "80 Schipiste nach Samnaun Dorf",
    "sector": null,
    "level": "red",
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T09:07:19+00:00"
+ "checked": "2026-12-31T09:27:18+00:00"
 }

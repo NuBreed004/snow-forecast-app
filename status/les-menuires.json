@@ -443,7 +443,7 @@
   {
    "name": "Fémaz",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -455,7 +455,7 @@
   {
    "name": "Grand Lac",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -479,7 +479,7 @@
   {
    "name": "Jerusalem",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -539,13 +539,13 @@
   {
    "name": "Léo Lacroix Bas",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OUT_OF_PERIOD",
    "level": "black"
   },
   {
    "name": "Léo Lacroix Haut",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OUT_OF_PERIOD",
    "level": "black"
   },
   {
@@ -575,7 +575,7 @@
   {
    "name": "Mur Rouge",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OUT_OF_PERIOD",
    "level": "red"
   },
   {
@@ -629,7 +629,7 @@
   {
    "name": "Planes",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OUT_OF_PERIOD",
    "level": "red"
   },
   {
@@ -671,7 +671,7 @@
   {
    "name": "Reberty",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -749,9 +749,9 @@
   {
    "name": "accès Chasse",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OUT_OF_PERIOD",
    "level": "red"
   }
  ],
- "checked": "2026-12-31T09:07:19+00:00"
+ "checked": "2026-12-31T09:27:18+00:00"
 }

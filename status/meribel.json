@@ -44,7 +44,7 @@
   {
    "name": "Caves",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -80,7 +80,7 @@
   {
    "name": "Cote Brune",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -347,7 +347,7 @@
   {
    "name": "Chamois - 2",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -807,5 +807,5 @@
    "level": "green"
   }
  ],
- "checked": "2026-12-31T09:07:19+00:00"
+ "checked": "2026-12-31T09:27:18+00:00"
 }

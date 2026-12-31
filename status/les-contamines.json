@@ -32,7 +32,7 @@
   {
    "name": "TC du Signal",
    "sector": "Montjoie",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -152,7 +152,7 @@
   {
    "name": "TK du Plan",
    "sector": "Hauteluce",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   }
  ],
@@ -239,37 +239,37 @@
   {
    "name": "Boulevard",
    "sector": "Roselette",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "La Combe",
    "sector": "Roselette",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Les Chamois",
    "sector": "Roselette",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Fredze",
    "sector": "Roselette",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Gentianes",
    "sector": "Roselette",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "La Bretelle",
    "sector": "Roselette",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -281,19 +281,19 @@
   {
    "name": "La Buche",
    "sector": "Roselette",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Olympique",
    "sector": "Roselette",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "Tobogan",
    "sector": "Roselette",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -383,7 +383,7 @@
   {
    "name": "Route Col Ruelle",
    "sector": "Hauteluce",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -395,7 +395,7 @@
   {
    "name": "La Croix",
    "sector": "Hauteluce",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -425,13 +425,13 @@
   {
    "name": "Les Marmottes",
    "sector": "Hauteluce",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Les Plans",
    "sector": "Hauteluce",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -447,5 +447,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T09:07:19+00:00"
+ "checked": "2026-12-31T09:27:18+00:00"
 }

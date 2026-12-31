@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2026-12-31T09:52:00+01:00",
+ "updated": "2026-12-31T10:26:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -69,13 +69,13 @@
    "name": "Lac des Vaux 2",
    "sector": "Verbier",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Chassoure",
    "sector": "Verbier",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Moulins",
@@ -219,13 +219,13 @@
    "name": "Greppon Blanc 1",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Inalpe",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Jean-Pierre",
@@ -333,7 +333,7 @@
    "name": "Thyon 2000",
    "sector": "4 Vallées",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tortin",
@@ -357,7 +357,7 @@
    "name": "Tsa",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Veysonnaz",
@@ -369,25 +369,25 @@
    "name": "Tortin-Gentianes",
    "sector": "4 Vallées",
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Mont-Fort",
    "sector": "4 Vallées",
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Jumbo",
    "sector": "4 Vallées",
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Gentianes",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Tapis du lac",
@@ -399,7 +399,7 @@
    "name": "Télécorde du snowtubbing",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Zurich",
@@ -420,7 +420,7 @@
    "name": "Chassoure-Tortin",
    "sector": "Verbier",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Chaux",
@@ -522,7 +522,7 @@
    "name": "Lacs II",
    "sector": "Verbier",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Mont-Gelé-Chaux",
@@ -720,7 +720,7 @@
    "name": "Cabane",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Cheminée",
@@ -750,37 +750,37 @@
    "name": "Gentianes",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Gentianes téléski",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Gentianes-Tortin",
    "sector": "4 Vallées",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Greppon Blanc piste de liaison",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Greppon Blanc piste de téléskis, partie inférieure (III)",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Greppon Blanc, piste des téléskis, partie supérieure (I et II)",
    "sector": "4 Vallées",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Greppon Blanc, piste du télésiège (III)",
@@ -792,7 +792,7 @@
    "name": "Inalpe",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Jean-Pierre-rouge",
@@ -888,7 +888,7 @@
    "name": "Mont-Fort",
    "sector": "4 Vallées",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Muraz",
@@ -918,7 +918,7 @@
    "name": "Patiefray",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Petit Vallon",
@@ -1032,13 +1032,13 @@
    "name": "Tracouet - Prarion",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tsa",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Variante Pracondu",
@@ -1047,5 +1047,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-31T09:07:19+00:00"
+ "checked": "2026-12-31T09:27:18+00:00"
 }

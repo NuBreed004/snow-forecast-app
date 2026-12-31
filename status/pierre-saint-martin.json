@@ -2,7 +2,7 @@
  "resort": "La Pierre Saint-Martin",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/pierre-saint-martin/infos-neige",
- "updated": "2026-12-31T09:00:00+01:00",
+ "updated": "2026-12-31T09:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -117,7 +117,7 @@
    "name": "Face Nord",
    "sector": "Contrebandiers",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Gypaete",
@@ -231,8 +231,8 @@
    "name": "La Combe",
    "sector": "Pescamou",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   }
  ],
- "checked": "2026-12-31T09:07:19+00:00"
+ "checked": "2026-12-31T09:27:18+00:00"
 }

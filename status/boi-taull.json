@@ -8,6 +8,12 @@
  },
  "lifts": [
   {
+   "name": "Cinta Irgo",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
    "name": "Cinta Viuet",
    "sector": "Boí Taüll",
    "status": "OPEN",
@@ -20,10 +26,10 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "Cinta Irgo",
+   "name": "Telecadira Roies",
    "sector": "Boí Taüll",
    "status": "OPEN",
-   "kind": "Magic carpet"
+   "kind": "Chairlift"
   },
   {
    "name": "Telecadira Vaques",
@@ -47,12 +53,6 @@
    "name": "Telecadira Junior",
    "sector": "Boí Taüll",
    "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Telecadira Roies",
-   "sector": "Boí Taüll",
-   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -329,5 +329,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:47:19+00:00"
+ "checked": "2026-12-31T09:27:18+00:00"
 }
