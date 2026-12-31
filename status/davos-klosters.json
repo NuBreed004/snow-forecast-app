@@ -18,49 +18,13 @@
    "status": "OPEN"
   },
   {
-   "name": "Weissfluhjoch – Weissfluhgipfel",
-   "sector": "Parsenn Davos",
-   "kind": "Cable car",
-   "status": "OPEN"
-  },
-  {
    "name": "Parsennhütte – Weissfluhjoch",
    "sector": "Parsenn Davos",
    "kind": "Cable car",
    "status": "OPEN"
   },
   {
-   "name": "Schifer – Obersäss",
-   "sector": "Parsenn Davos",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Obersäss – Weissfluhjoch",
-   "sector": "Parsenn Davos",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Furka-Zipper",
-   "sector": "Parsenn Davos",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Rapid (Dorftäli)",
-   "sector": "Parsenn Davos",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Totalp",
-   "sector": "Parsenn Davos",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Meierhoftälli",
    "sector": "Parsenn Davos",
    "kind": "Chairlift",
    "status": "OPEN"
@@ -72,16 +36,52 @@
    "status": "OPEN"
   },
   {
-   "name": "Hauptertäli",
+   "name": "Seetäli",
    "sector": "Parsenn Davos",
    "kind": "Drag lift",
    "status": "OPEN"
   },
   {
-   "name": "Seetäli",
+   "name": "Weissfluhjoch – Weissfluhgipfel",
+   "sector": "Parsenn Davos",
+   "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Schifer – Obersäss",
+   "sector": "Parsenn Davos",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Obersäss – Weissfluhjoch",
+   "sector": "Parsenn Davos",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rapid (Dorftäli)",
+   "sector": "Parsenn Davos",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Totalp",
+   "sector": "Parsenn Davos",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Meierhoftälli",
+   "sector": "Parsenn Davos",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hauptertäli",
    "sector": "Parsenn Davos",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Klosters – Gotschnaboden",
@@ -139,12 +139,6 @@
   },
   {
    "name": "Jatz Quattro",
-   "sector": "Jakobshorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Usser Isch-Express",
    "sector": "Jakobshorn",
    "kind": "Chairlift",
    "status": "OPEN"
@@ -319,5 +313,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2026-12-31T11:07:20+00:00"
+ "checked": "2026-12-31T11:47:20+00:00"
 }

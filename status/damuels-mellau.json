@@ -2,7 +2,7 @@
  "resort": "Skigebiet Damüls-Mellau-Faschina",
  "operator": "Seilbahnen Damüls-Mellau",
  "source": "https://www.damuels-mellau.at/de/liftstatus.html",
- "updated": "2026-12-31T10:25:00+01:00",
+ "updated": "2026-12-31T12:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -21,13 +21,13 @@
    "name": "Gipfelbahn",
    "sector": "Mellau",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mellaubahn",
    "sector": "Mellau",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Furka",
@@ -81,13 +81,13 @@
    "name": "Suttis",
    "sector": "Mellau",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Wildgunten",
    "sector": "Mellau",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Rossstelle",
@@ -127,5 +127,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T09:27:18+00:00"
+ "checked": "2026-12-31T11:47:20+00:00"
 }

@@ -114,12 +114,6 @@
    "kind": "Cable car"
   },
   {
-   "name": "Nebelhornbahn II",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Cable car"
-  },
-  {
    "name": "Ochsenhöflelift",
    "sector": null,
    "status": "OPEN",
@@ -240,6 +234,12 @@
    "kind": "Gondola"
   },
   {
+   "name": "Nebelhornbahn II",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Cable car"
+  },
+  {
    "name": "Olympiabahn",
    "sector": null,
    "status": "CLOSED",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T11:27:30+00:00"
+ "checked": "2026-12-31T11:47:20+00:00"
 }
