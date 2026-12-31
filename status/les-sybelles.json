@@ -26,7 +26,7 @@
   {
    "name": "40-TSD Voie Lactee",
    "sector": "Le Corbier",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Detachable chairlift"
   },
   {
@@ -386,7 +386,7 @@
   {
    "name": "7-TK Cuinat",
    "sector": "Saint Colomban des Villards",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -413,7 +413,7 @@
   {
    "name": "Jardins",
    "sector": "Le Corbier",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "green"
   },
   {
@@ -563,7 +563,7 @@
   {
    "name": "Va Doucement",
    "sector": "Le Corbier",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1205,7 +1205,7 @@
   {
    "name": "Plan Fin",
    "sector": "Saint Colomban des Villards",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -1229,7 +1229,7 @@
   {
    "name": "La Culaz",
    "sector": "Saint Colomban des Villards",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -1245,5 +1245,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T15:07:20+00:00"
+ "checked": "2026-12-31T15:27:34+00:00"
 }

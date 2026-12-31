@@ -8,7 +8,7 @@
   {
    "name": "TC Aup de Veran",
    "sector": "Flaine - Aup de Veran",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -20,7 +20,7 @@
   {
    "name": "TK Aujon",
    "sector": "Flaine - Aup de Veran",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -38,7 +38,7 @@
   {
    "name": "TK Stade de Slalom",
    "sector": "Flaine - Aup de Veran",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -50,79 +50,79 @@
   {
    "name": "Tapis Pre",
    "sector": "Flaine - Aup de Veran",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Magic carpet"
   },
   {
    "name": "TC des Grandes Platieres",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
    "name": "TSD Tete des Verds",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS Desert Blanc",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "TS Diamant Noir",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "TK Balacha",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "Telebenne",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
    "name": "TSD de Vernant",
    "sector": "Flaine - Combe de Vernant",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD du Lac",
    "sector": "Flaine - Combe de Vernant",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS Corbalanche",
    "sector": "Flaine - Combe de Vernant",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "TSD Grands Vans",
    "sector": "Flaine - Grands Vans",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS Gerats",
    "sector": "Flaine - Grands Vans",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "TK la Foret",
    "sector": "Flaine - Grands Vans",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "Tapis Bissac",
    "sector": "Flaine - Grands Vans",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Magic carpet"
   },
   {
@@ -149,13 +149,13 @@
   {
    "name": "Erable",
    "sector": "Flaine - Aup de Veran",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "PIN",
    "sector": "Flaine - Aup de Veran",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -275,31 +275,31 @@
   {
    "name": "Epicea",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Meleze",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Cristal",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Emeraude",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Iolite",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -311,25 +311,25 @@
   {
    "name": "Serpentine",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Tanzanite",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Turquoise",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Almandine",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -341,13 +341,13 @@
   {
    "name": "Azurite",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Belzebuth",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -359,7 +359,7 @@
   {
    "name": "Faust",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -419,31 +419,31 @@
   {
    "name": "Bissac",
    "sector": "Flaine - Grands Vans",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Malachite",
    "sector": "Flaine - Grands Vans",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Opale",
    "sector": "Flaine - Grands Vans",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Aigue Marine",
    "sector": "Flaine - Grands Vans",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Baudroie",
    "sector": "Flaine - Grands Vans",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -507,5 +507,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T15:07:20+00:00"
+ "checked": "2026-12-31T15:27:34+00:00"
 }
