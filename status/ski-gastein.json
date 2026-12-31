@@ -21,60 +21,60 @@
    "name": "Sendleitenbahn",
    "sector": "Schlossalm",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Weitmoserlift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Hohe Scharte Lift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Schlosshochalmlift",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Angertalbahn",
    "sector": "Schlossalm",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Kaserebenbahn",
    "sector": "Schlossalm",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Jungeralmbahn",
    "sector": "Schlossalm",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Burgstalllift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Senderbahn I",
    "sector": "Schlossalm",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Senderbahn II",
    "sector": "Schlossalm",
    "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schlosshochalmlift",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
    "status": "CLOSED"
   },
   {
@@ -102,24 +102,24 @@
    "status": "OPEN"
   },
   {
-   "name": "Buchebenlift",
-   "sector": "Stubnerkogel",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Stubnerkogelbahn I",
    "sector": "Stubnerkogel",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Stubnerkogelbahn II",
    "sector": "Stubnerkogel",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
+  },
+  {
+   "name": "Buchebenlift",
+   "sector": "Stubnerkogel",
+   "kind": "Drag lift",
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T14:47:21+00:00"
+ "checked": "2026-12-31T15:07:20+00:00"
 }

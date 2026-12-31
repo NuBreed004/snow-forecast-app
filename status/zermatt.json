@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-31T15:45:00+01:00",
+ "updated": "2026-12-31T16:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -30,22 +30,16 @@
    "status": "OPEN"
   },
   {
-   "name": "Furi - Riffelberg",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Furgg - Sandiger Boden",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
-   "name": "Hirli",
+   "name": "Furi - Riffelberg",
    "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Chairlift",
-   "status": "OPEN"
+   "kind": "Gondola",
+   "status": "CLOSED"
   },
   {
    "name": "Matterhorn Glacier Ride I",
@@ -57,6 +51,12 @@
    "name": "Matterhorn Glacier Ride II",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hirli",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -72,25 +72,7 @@
    "status": "OPEN"
   },
   {
-   "name": "Sunnegga - Blauherd",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Hublot-Express: Gant - Blauherd",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Eisfluh",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Eja - Sunnegga",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
    "status": "OPEN"
@@ -102,16 +84,10 @@
    "status": "OPEN"
   },
   {
-   "name": "Patrullarve",
+   "name": "Sunnegga - Blauherd",
    "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Leisee-Shuttle",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Train",
-   "status": "OPEN"
+   "kind": "Gondola",
+   "status": "CLOSED"
   },
   {
    "name": "Blauherd - Rothorn",
@@ -129,6 +105,30 @@
    "name": "Tufternkumme - Rothorn",
    "sector": "Sunnegga – Rothorn",
    "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eisfluh",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eja - Sunnegga",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Patrullarve",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Leisee-Shuttle",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Train",
    "status": "CLOSED"
   },
   {
@@ -168,12 +168,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Plan Maison",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Breuil-Cervinia - Plan Maison",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -192,22 +186,16 @@
    "status": "OPEN"
   },
   {
+   "name": "Plan Maison",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
    "name": "Fornet",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Cretaz",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Pancheron",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Bontadini",
@@ -216,10 +204,22 @@
    "status": "CLOSED"
   },
   {
+   "name": "Cretaz",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pancheron",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
    "name": "Gran Sometta",
    "sector": "Valtournenche",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Zurich",
@@ -363,12 +363,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "6a Adlerpiste",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "1 Untere National",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
@@ -396,18 +390,6 @@
    "name": "5 Eisfluh",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "6 Easy run",
-   "sector": "Sunnegga – Rothorn",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "6 Easy run",
-   "sector": "Sunnegga – Rothorn",
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -457,6 +439,24 @@
    "sector": "Sunnegga – Rothorn",
    "level": "red",
    "status": "OPEN"
+  },
+  {
+   "name": "6a Adlerpiste",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6 Easy run",
+   "sector": "Sunnegga – Rothorn",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6 Easy run",
+   "sector": "Sunnegga – Rothorn",
+   "level": "red",
+   "status": "CLOSED"
   },
   {
    "name": "25 Berter",
@@ -531,12 +531,6 @@
    "status": "OPEN"
   },
   {
-   "name": "27 Snowpark",
-   "sector": "Breuil-Cervinia",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "7a Ventina Alto",
    "sector": "Breuil-Cervinia",
    "level": "red",
@@ -580,12 +574,6 @@
   },
   {
    "name": "11 Gran Roc - Pre de Veau",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "29bis Alpe Giomein 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "OPEN"
@@ -687,48 +675,6 @@
    "status": "OPEN"
   },
   {
-   "name": "24 Pancheron",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "26 Rocce Nere 1",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "29 Rocce Bianche",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "36 Gran Sometta 1",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "37 Gran Sometta 3",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "38 Gran Sometta 2",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "39 Gaspard",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "47 Fornet 2",
    "sector": "Breuil-Cervinia",
    "level": "red",
@@ -741,7 +687,61 @@
    "status": "CLOSED"
   },
   {
+   "name": "27 Snowpark",
+   "sector": "Breuil-Cervinia",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "29bis Alpe Giomein 1",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "6 Plateau Rosa - Bontadini",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "24 Pancheron",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "26 Rocce Nere 1",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "29 Rocce Bianche",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "36 Gran Sometta 1",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "37 Gran Sometta 3",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "38 Gran Sometta 2",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "39 Gaspard",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "CLOSED"
@@ -825,18 +825,6 @@
    "status": "OPEN"
   },
   {
-   "name": "11 Gran Sometta",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "12 Gran Lago",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "14 Tunnel",
    "sector": "Valtournenche",
    "level": "blue",
@@ -853,7 +841,19 @@
    "sector": "Valtournenche",
    "level": "red",
    "status": "OPEN"
+  },
+  {
+   "name": "11 Gran Sometta",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "12 Gran Lago",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T14:47:21+00:00"
+ "checked": "2026-12-31T15:07:20+00:00"
 }

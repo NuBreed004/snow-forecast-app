@@ -134,7 +134,7 @@
   {
    "name": "Bauches.",
    "sector": "Montchavin - les Coches",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -236,7 +236,7 @@
   {
    "name": "Praconduit.",
    "sector": "Plagne Aime 2000",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -572,7 +572,7 @@
   {
    "name": "Jardin Alpin",
    "sector": "Arc 1800",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -596,7 +596,7 @@
   {
    "name": "Varet",
    "sector": "Arc 2000",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
@@ -638,7 +638,7 @@
   {
    "name": "Grand Col.",
    "sector": "Arc 2000",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -758,7 +758,7 @@
   {
    "name": "Villaroger.",
    "sector": "Villaroger",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
@@ -770,13 +770,13 @@
   {
    "name": "Rhonaz.",
    "sector": "Villaroger",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "Azure",
    "sector": "Villaroger",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Rope tow"
   }
  ],
@@ -791,7 +791,7 @@
   {
    "name": "Bouquetins",
    "sector": "Champagny en Vanoise",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -893,7 +893,7 @@
   {
    "name": "Bosses",
    "sector": "Champagny en Vanoise",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -947,7 +947,7 @@
   {
    "name": "Bauches",
    "sector": "Montchavin - les Coches",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1307,7 +1307,7 @@
   {
    "name": "Quillis",
    "sector": "Plagne Bellecote",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -2307,5 +2307,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T14:47:21+00:00"
+ "checked": "2026-12-31T15:07:20+00:00"
 }
