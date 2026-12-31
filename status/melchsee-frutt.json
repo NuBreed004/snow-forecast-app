@@ -45,7 +45,7 @@
    "name": "Balmeregg",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Erzegg",
@@ -75,7 +75,7 @@
    "name": "Zauberteppich Fruttli-Land",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Kinderlift Fruttli-Land",
@@ -186,19 +186,19 @@
    "name": "Täli (3.5 km)",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Balmeregg (3.2 km)",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Balmeregg Steilhang (0.5 km)",
    "sector": null,
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Vogelbüel (3.0 km)",
@@ -207,5 +207,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-31T12:07:27+00:00"
+ "checked": "2026-12-31T12:27:20+00:00"
 }

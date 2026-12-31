@@ -83,13 +83,13 @@
   {
    "name": "Lac 1",
    "sector": "Bonneval-sur-Arc",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "Lac 2",
    "sector": "Bonneval-sur-Arc",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -215,7 +215,7 @@
   {
    "name": "TS Le Clot",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -410,7 +410,7 @@
   {
    "name": "Accenteur",
    "sector": "Bonneval-sur-Arc",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -500,7 +500,7 @@
   {
    "name": "Tétras Lyre",
    "sector": "Bonneval-sur-Arc",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -638,7 +638,7 @@
   {
    "name": "Combe",
    "sector": "Punta Bagna",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -680,7 +680,7 @@
   {
    "name": "Lac",
    "sector": "Punta Bagna",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -710,7 +710,7 @@
   {
    "name": "Punta Bagna",
    "sector": "Punta Bagna",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -894,5 +894,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T12:07:27+00:00"
+ "checked": "2026-12-31T12:27:20+00:00"
 }

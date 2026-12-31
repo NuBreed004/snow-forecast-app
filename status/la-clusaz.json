@@ -8,7 +8,7 @@
   {
    "name": "Fernuy",
    "sector": "Aiguille",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
@@ -188,13 +188,13 @@
   {
    "name": "Belvedere",
    "sector": "Etale",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "Grands Laquais",
    "sector": "Etale",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -503,13 +503,13 @@
   {
    "name": "Coverie",
    "sector": "Etale",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Grand Montagne",
    "sector": "Etale",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -521,7 +521,7 @@
   {
    "name": "Les Laquais",
    "sector": "Etale",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -537,5 +537,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T12:07:27+00:00"
+ "checked": "2026-12-31T12:27:20+00:00"
 }

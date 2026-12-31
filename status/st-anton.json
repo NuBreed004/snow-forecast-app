@@ -120,12 +120,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Osthangbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Rauzlift",
    "sector": null,
    "kind": "Drag lift",
@@ -162,18 +156,6 @@
    "status": "OPEN"
   },
   {
-   "name": "St. Christophbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Tanzbödenbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Übungslift Gampen I",
    "sector": null,
    "kind": "Drag lift",
@@ -204,15 +186,27 @@
    "status": "OPEN"
   },
   {
-   "name": "Zammermoosbahn",
+   "name": "Osthangbahn",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Schindlergratbahn",
    "sector": null,
    "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "St. Christophbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tanzbödenbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
    "status": "CLOSED"
   },
   {
@@ -231,6 +225,12 @@
    "name": "Vallugalift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zammermoosbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   }
  ],
@@ -411,12 +411,6 @@
    "status": "OPEN"
   },
   {
-   "name": "53 Seichböden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "54 Oberloch",
    "sector": null,
    "level": "route",
@@ -447,12 +441,6 @@
    "status": "OPEN"
   },
   {
-   "name": "59 Schwarze Wand",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "60 Skiweg Tanzböden",
    "sector": null,
    "level": "blue",
@@ -468,12 +456,6 @@
    "name": "62 Tanzböden Direkte",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "63 Osthang Einfahrt",
-   "sector": null,
-   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -657,6 +639,24 @@
    "status": "CLOSED"
   },
   {
+   "name": "53 Seichböden",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "59 Schwarze Wand",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "63 Osthang Einfahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "85 Valfagehrjoch",
    "sector": null,
    "level": "red",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T12:07:27+00:00"
+ "checked": "2026-12-31T12:27:20+00:00"
 }

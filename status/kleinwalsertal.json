@@ -180,18 +180,6 @@
    "kind": "Gondola"
   },
   {
-   "name": "Zweiländerbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Zwerenalpbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Fellhorn-Gipfelbahn",
    "sector": null,
    "status": "CLOSED",
@@ -262,8 +250,20 @@
    "sector": null,
    "status": "CLOSED",
    "kind": "Drag lift"
+  },
+  {
+   "name": "Zweiländerbahn",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Zwerenalpbahn",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T12:07:27+00:00"
+ "checked": "2026-12-31T12:27:20+00:00"
 }

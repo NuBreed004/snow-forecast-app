@@ -9,19 +9,19 @@
    "name": "SB 6 Alp Dado - Crest La Siala",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "GB 10 Sogn Martin - La Siala",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "SB 6 Lavadinas - Fuorcla Da Sagogn",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "GB 8 Flims - Plaun (1.Sektion)",
@@ -33,7 +33,7 @@
    "name": "GB 8 Scansinas - Nagens (3.Sektion)",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "FlemX Foppa - Startgels",
@@ -51,25 +51,25 @@
    "name": "GB 8 Plaun - Scansinas (2.Sektion)",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "SL Nagens",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "GB 8 Fuorcla - Crap Masegn",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "SB 6 Treis Palas - Crap Masegn",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "SL Spaligna",
@@ -99,7 +99,7 @@
    "name": "FlemX Startgels - Segnes",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "SL Vorab",
@@ -123,7 +123,7 @@
    "name": "GB 8 Fuorcla - Vorab",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "GB 12 Larnags - Curnius (2.Sektion)",
@@ -141,7 +141,7 @@
    "name": "LSB 2 Crap Sogn Gion - Crap Masegn",
    "sector": null,
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "SL Ils Plauns 1",
@@ -159,7 +159,7 @@
    "name": "FlemX Segnes - Nagens Sura",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "SL Mughelslift",
@@ -222,7 +222,7 @@
    "name": "Crap Masegn - Treis Palas",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Muladera",
@@ -528,7 +528,7 @@
    "name": "Treis Palas - Alp Dado",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Fuorcla da Sagogn - Sogn Martin",
@@ -624,7 +624,7 @@
    "name": "Crest la Siala - Alp Dado",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Panoramakurve Vorabgletscher Rechts",
@@ -846,7 +846,7 @@
    "name": "Crap Masegn - Lavadinas",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Vorab Gletscher",
@@ -1056,7 +1056,7 @@
    "name": "Crest la Siala - Treis Palas",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Punt Gronda - Flims Waldhaus",
@@ -1089,5 +1089,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T11:47:20+00:00"
+ "checked": "2026-12-31T12:27:20+00:00"
 }

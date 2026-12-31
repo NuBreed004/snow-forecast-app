@@ -30,6 +30,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Schifer – Obersäss",
+   "sector": "Parsenn Davos",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Obersäss – Weissfluhjoch",
+   "sector": "Parsenn Davos",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Furka-Zipper",
    "sector": "Parsenn Davos",
    "kind": "Chairlift",
@@ -58,18 +70,6 @@
    "sector": "Parsenn Davos",
    "kind": "Drag lift",
    "status": "OPEN"
-  },
-  {
-   "name": "Schifer – Obersäss",
-   "sector": "Parsenn Davos",
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Obersäss – Weissfluhjoch",
-   "sector": "Parsenn Davos",
-   "kind": "Gondola",
-   "status": "CLOSED"
   },
   {
    "name": "Rapid (Dorftäli)",
@@ -129,6 +129,12 @@
    "name": "Güggel – Jakobshorn",
    "sector": "Jakobshorn",
    "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Clavadeler Bubble",
+   "sector": "Jakobshorn",
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -307,5 +313,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2026-12-31T12:07:27+00:00"
+ "checked": "2026-12-31T12:27:20+00:00"
 }

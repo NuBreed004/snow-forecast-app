@@ -60,12 +60,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Madlochbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Muggengratbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -84,24 +78,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Rüfikopfbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Rüfikopfbahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Schafalplift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Schlegelkopfbahn I",
    "sector": null,
    "kind": "Chairlift",
@@ -117,12 +93,6 @@
    "name": "Schlosskopfbahn",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Schüttbodenlift",
-   "sector": null,
-   "kind": "Drag lift",
    "status": "OPEN"
   },
   {
@@ -196,6 +166,36 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
+  },
+  {
+   "name": "Madlochbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rüfikopfbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rüfikopfbahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Schafalplift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Schüttbodenlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
@@ -226,12 +226,6 @@
   },
   {
    "name": "126 Obere Familienabfahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "127 Trittalp",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -561,6 +555,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "127 Trittalp",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "137 Zwischenabfahrt",
    "sector": null,
    "level": "red",
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T07:27:32+00:00"
+ "checked": "2026-12-31T12:27:20+00:00"
 }

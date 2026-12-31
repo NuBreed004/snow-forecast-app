@@ -74,7 +74,7 @@
   {
    "name": "Masse",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -158,7 +158,7 @@
   {
    "name": "Saint Martin Express",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -753,5 +753,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-31T11:47:20+00:00"
+ "checked": "2026-12-31T12:27:20+00:00"
 }

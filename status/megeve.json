@@ -14,7 +14,7 @@
   {
    "name": "TPH Rochebrune",
    "sector": "Rochebrune",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Cable car"
   },
   {
@@ -32,7 +32,7 @@
   {
    "name": "TSD Alpette",
    "sector": "Rochebrune",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -359,7 +359,7 @@
   {
    "name": "Lanchettes",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -371,7 +371,7 @@
   {
    "name": "Olympique",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -389,13 +389,13 @@
   {
    "name": "Rochefort",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Sallanglaz",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -615,5 +615,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T12:07:27+00:00"
+ "checked": "2026-12-31T12:27:20+00:00"
 }

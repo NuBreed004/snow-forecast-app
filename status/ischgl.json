@@ -66,12 +66,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Gratbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Förderband Übungsareal",
    "sector": null,
    "kind": "Magic carpet",
@@ -153,12 +147,6 @@
    "name": "Velilleckbahn",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Pardoramabahn",
-   "sector": null,
-   "kind": "Gondola",
    "status": "OPEN"
   },
   {
@@ -270,9 +258,21 @@
    "status": "OPEN"
   },
   {
+   "name": "Gratbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Piz Val Grondabahn",
    "sector": null,
    "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pardoramabahn",
+   "sector": null,
+   "kind": "Gondola",
    "status": "CLOSED"
   },
   {
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T12:07:27+00:00"
+ "checked": "2026-12-31T12:27:20+00:00"
 }
