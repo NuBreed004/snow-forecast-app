@@ -210,12 +210,6 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Sonngehren",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Swisscord",
    "sector": null,
    "status": "OPEN",
@@ -258,6 +252,12 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Sonngehren",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Wannenköpflelift",
    "sector": null,
    "status": "CLOSED",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T08:47:19+00:00"
+ "checked": "2026-12-31T10:47:25+00:00"
 }
