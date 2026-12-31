@@ -2,7 +2,7 @@
  "resort": "Grandvalira",
  "operator": "Grandvalira",
  "source": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
- "updated": "2026-12-31T11:34:00+01:00",
+ "updated": "2026-12-31T12:06:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -122,7 +122,7 @@
   {
    "name": "TK Font Roges",
    "sector": "El Tarter",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -467,7 +467,7 @@
   {
    "name": "Cortalets",
    "sector": "Encamp",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1287,5 +1287,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T10:47:25+00:00"
+ "checked": "2026-12-31T11:07:20+00:00"
 }

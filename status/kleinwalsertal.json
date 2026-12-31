@@ -96,12 +96,6 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Koblat",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Mooslift",
    "sector": null,
    "status": "OPEN",
@@ -118,12 +112,6 @@
    "sector": null,
    "status": "OPEN",
    "kind": "Chairlift"
-  },
-  {
-   "name": "Nebelhorn Gipfelbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Gondola"
   },
   {
    "name": "Nebelhornbahn I",
@@ -246,6 +234,18 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Koblat",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Nebelhorn Gipfelbahn",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
    "name": "Schlößlelift",
    "sector": null,
    "status": "CLOSED",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T10:47:25+00:00"
+ "checked": "2026-12-31T11:07:20+00:00"
 }

@@ -15,7 +15,7 @@
    "name": "TITLIS Xpress Trübsee – Stand",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TITLIS Connect Stand – Titlis",
@@ -36,10 +36,16 @@
    "status": "OPEN"
   },
   {
+   "name": "Trübsee – Stand",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
    "name": "Ice Flyer",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Älplerseil Untertrübsee – Trübsee",
@@ -234,25 +240,25 @@
    "name": "1a Ice Flyer",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "1b Gletscher",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "1c Galti",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "1 Marco Odermatt-Piste Rotegg",
    "sector": null,
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "2 Stand - Rindertitlis (Zubringer)",
@@ -288,7 +294,7 @@
    "name": "3a Laubersgrat - Rindertitlis",
    "sector": null,
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "3b Laubersgrat - Rindertitlis",
@@ -300,7 +306,7 @@
    "name": "4a Erika: Laubersgrat - Rindertitlis",
    "sector": null,
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "4b Erika: Laubersgrat - Rindertitlis",
@@ -336,7 +342,7 @@
    "name": "10 Jochstock - Jochpass",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "11 Jochstock - Jochpass",
@@ -348,7 +354,7 @@
    "name": "12 Jochpass - Engstlenalp",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "13 Jochpass - Engstlenalp",
@@ -441,5 +447,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T10:47:25+00:00"
+ "checked": "2026-12-31T11:07:20+00:00"
 }

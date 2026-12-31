@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-31T11:45:00+01:00",
+ "updated": "2026-12-31T12:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -213,7 +213,7 @@
    "name": "Bontadini",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Gran Sometta",
@@ -735,19 +735,19 @@
    "status": "OPEN"
   },
   {
+   "name": "6a Testa-Bontadini",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "6 Plateau Rosa - Bontadini",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "46 Bontadini 2",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "6a Testa-Bontadini",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "CLOSED"
@@ -855,5 +855,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T10:47:25+00:00"
+ "checked": "2026-12-31T11:07:20+00:00"
 }
