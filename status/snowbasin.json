@@ -87,12 +87,6 @@
  "tz": "America/Denver",
  "runs": [
   {
-   "name": "Easter Bowl Gate",
-   "sector": "Access Gates",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "Lower Demoisy Gate",
    "sector": "Access Gates",
    "level": "black",
@@ -111,16 +105,10 @@
    "status": "OPEN"
   },
   {
-   "name": "The Burn Gate",
+   "name": "Easter Bowl Gate",
    "sector": "Access Gates",
    "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "Tram Gate",
-   "sector": "Access Gates",
-   "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Flank Gate",
@@ -177,7 +165,19 @@
    "status": "CLOSED"
   },
   {
+   "name": "The Burn Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
    "name": "The Wallow",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tram Gate",
    "sector": "Access Gates",
    "level": "black",
    "status": "CLOSED"
@@ -921,5 +921,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T16:47:19+00:00"
+ "checked": "2026-12-31T22:47:19+00:00"
 }

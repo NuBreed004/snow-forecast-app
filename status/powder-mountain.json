@@ -15,7 +15,7 @@
    "name": "Paradise Express",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Hidden Lake Express",
@@ -168,25 +168,25 @@
    "name": "Gateway",
    "sector": "Paradise Express",
    "level": "green",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Meadow's Express",
    "sector": "Paradise Express",
    "level": "green",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Rendezvous",
    "sector": "Paradise Express",
    "level": "green",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Sun Catcher",
    "sector": "Paradise Express",
    "level": "green",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Eureka",
@@ -210,25 +210,25 @@
    "name": "Lake View 1",
    "sector": "Paradise Express",
    "level": "black",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Lake View 2",
    "sector": "Paradise Express",
    "level": "black",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Lake View 3",
    "sector": "Paradise Express",
    "level": "black",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Lake View 4",
    "sector": "Paradise Express",
    "level": "black",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Lower Snowchaser",
@@ -240,7 +240,7 @@
    "name": "Medicine Man",
    "sector": "Paradise Express",
    "level": "black",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Miller Time",
@@ -258,19 +258,19 @@
    "name": "Powder Chamber 1",
    "sector": "Paradise Express",
    "level": "black",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Powder Chamber 2",
    "sector": "Paradise Express",
    "level": "black",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Powder Chamber 3",
    "sector": "Paradise Express",
    "level": "black",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Powder Horn",
@@ -294,7 +294,7 @@
    "name": "Snowchaser",
    "sector": "Paradise Express",
    "level": "black",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Straight Shot",
@@ -306,7 +306,7 @@
    "name": "Sun Slope",
    "sector": "Paradise Express",
    "level": "black",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Amy's 3 Mile",
@@ -396,7 +396,7 @@
    "name": "Hidden Lake Terrain Park",
    "sector": "Hidden Lake Express",
    "level": null,
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Confidence",
@@ -963,5 +963,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T22:27:19+00:00"
+ "checked": "2026-12-31T22:47:19+00:00"
 }

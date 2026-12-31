@@ -2,7 +2,7 @@
  "resort": "Deer Valley Resort",
  "operator": "Deer Valley Resort",
  "source": "https://www.deervalley.com/explore-the-mountain/mountain-report",
- "updated": "2026-12-31T12:26:50-07:00",
+ "updated": "2026-12-31T15:36:40-07:00",
  "station": {
   "open": true
  },
@@ -17,19 +17,19 @@
    "name": "Sterling Express",
    "sector": "Bald Mountain",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sultan Express",
    "sector": "Bald Mountain",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Wasatch Express",
    "sector": "Bald Mountain",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Aurora",
@@ -41,7 +41,7 @@
    "name": "Galena Express",
    "sector": "Keetley Point",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Hoodoo Express",
@@ -71,31 +71,31 @@
    "name": "Northside Express",
    "sector": "Flagstaff Mountain",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Quincy Express",
    "sector": "Flagstaff Mountain",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Red Cloud",
    "sector": "Flagstaff Mountain",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Ruby Express",
    "sector": "Flagstaff Mountain",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Silver Strike Express",
    "sector": "Flagstaff Mountain",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Viking",
@@ -113,25 +113,25 @@
    "name": "East Village Gondola Mid Station",
    "sector": "Park Peak",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pinyon Express",
    "sector": "Park Peak",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Revelator Express",
    "sector": "Park Peak",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Vulcan Express",
    "sector": "Park Peak",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Neptune Express",
@@ -1613,5 +1613,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T22:07:24+00:00"
+ "checked": "2026-12-31T22:47:19+00:00"
 }
