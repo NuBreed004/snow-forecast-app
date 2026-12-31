@@ -2,7 +2,7 @@
  "resort": "Sugarloaf",
  "operator": "Sugarloaf (Boyne Resorts)",
  "source": "https://www.sugarloaf.com/mountain-report",
- "updated": "2026-12-31T13:30:01Z",
+ "updated": "2026-12-31T16:21:25Z",
  "station": {
   "open": true,
   "hours": "08:30–14:50"
@@ -12,7 +12,7 @@
    "name": "Moose-calator",
    "sector": "Base Area",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Sawduster",
@@ -363,7 +363,7 @@
    "name": "Pick Pole",
    "sector": "Skyline",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Sluice Chute",
@@ -405,7 +405,7 @@
    "name": "Upper Binder",
    "sector": "Skyline",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Upper Bubblecuffer",
@@ -429,7 +429,7 @@
    "name": "Upper Narrow Gauge",
    "sector": "Skyline",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Upper Spillway",
@@ -813,13 +813,13 @@
    "name": "Buckskin",
    "sector": "Timberline",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Cinder Hoe",
    "sector": "Timberline",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Lower Timberline",
@@ -969,7 +969,7 @@
    "name": "Middle Scoot",
    "sector": "West Mountain",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Pulaski",
@@ -1005,7 +1005,7 @@
    "name": "Upper Scoot",
    "sector": "West Mountain",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Upper West Mountain",
@@ -1158,5 +1158,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T13:47:15+00:00"
+ "checked": "2026-12-31T16:27:14+00:00"
 }

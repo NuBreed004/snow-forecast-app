@@ -35,13 +35,13 @@
   {
    "name": "TK Fontaine aux oiseaux",
    "sector": "Pra Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Les Avenières",
    "sector": "Pra Pied de pistes",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -92,19 +92,19 @@
   {
    "name": "La Combe",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Route de la Repose",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Les Gentianes",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -116,7 +116,7 @@
   {
    "name": "Adrenaline",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -128,7 +128,7 @@
   {
    "name": "La Forêt",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -140,13 +140,13 @@
   {
    "name": "Le Stade",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Le Tétras",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -176,19 +176,19 @@
   {
    "name": "Avenières",
    "sector": "Pra Pied de pistes",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Fontaine aux oiseaux",
    "sector": "Pra Pied de pistes",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Stade Fontaine",
    "sector": "Pra Pied de pistes",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -270,5 +270,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T16:07:17+00:00"
+ "checked": "2026-12-31T16:27:14+00:00"
 }

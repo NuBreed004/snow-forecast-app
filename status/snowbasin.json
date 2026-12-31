@@ -87,18 +87,6 @@
  "tz": "America/Denver",
  "runs": [
   {
-   "name": "Lower Demoisy Gate",
-   "sector": "Access Gates",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "Lower Mt Ogden Bowl Gate",
-   "sector": "Access Gates",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "Mt Ogden Road Gate",
    "sector": "Access Gates",
    "level": "black",
@@ -130,6 +118,18 @@
   },
   {
    "name": "Lone Tree Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Demoisy Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lower Mt Ogden Bowl Gate",
    "sector": "Access Gates",
    "level": "black",
    "status": "CLOSED"
@@ -921,5 +921,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T16:07:17+00:00"
+ "checked": "2026-12-31T16:27:14+00:00"
 }
