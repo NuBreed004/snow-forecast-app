@@ -8,12 +8,6 @@
  },
  "lifts": [
   {
-   "name": "Cinta Irgo",
-   "sector": "Boí Taüll",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
    "name": "Cinta Viuet",
    "sector": "Boí Taüll",
    "status": "OPEN",
@@ -26,16 +20,10 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "Telecadira Junior",
-   "sector": "Boí Taüll",
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Telecadira Roies",
+   "name": "Cinta Irgo",
    "sector": "Boí Taüll",
    "status": "OPEN",
-   "kind": "Chairlift"
+   "kind": "Magic carpet"
   },
   {
    "name": "Telecadira Vaques",
@@ -56,15 +44,27 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Teleesqui Edelweiss",
+   "name": "Telecadira Junior",
+   "sector": "Boí Taüll",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Telecadira Roies",
    "sector": "Boí Taüll",
    "status": "OPEN",
-   "kind": "Drag lift"
+   "kind": "Chairlift"
   },
   {
    "name": "Telesquí Puig Falcó",
    "sector": "Boí Taüll",
    "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Teleesqui Edelweiss",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
    "kind": "Drag lift"
   }
  ],
@@ -329,5 +329,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T06:27:20+00:00"
+ "checked": "2026-12-31T06:47:14+00:00"
 }

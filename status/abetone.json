@@ -30,12 +30,6 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Seggiovia Quadriposto Val di Luce - M.Gomito",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Seggiovia Triposto Passo d'Annibale",
    "sector": null,
    "status": "OPEN",
@@ -103,6 +97,12 @@
   },
   {
    "name": "Seggiovia Quadriposto Tre potenze",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Seggiovia Quadriposto Val di Luce - M.Gomito",
    "sector": null,
    "status": "CLOSED",
    "kind": "Chairlift"
@@ -273,5 +273,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-30T11:27:22+00:00"
+ "checked": "2026-12-31T06:47:14+00:00"
 }
