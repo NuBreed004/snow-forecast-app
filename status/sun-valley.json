@@ -387,12 +387,6 @@
    "status": "IN_PREVISION"
   },
   {
-   "name": "Sleeping Bear",
-   "sector": "River Run",
-   "level": "black",
-   "status": "IN_PREVISION"
-  },
-  {
    "name": "Sunny Side Bowl",
    "sector": "River Run",
    "level": "black",
@@ -462,6 +456,12 @@
    "name": "Sheep Camp",
    "sector": "River Run",
    "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sleeping Bear",
+   "sector": "River Run",
+   "level": "black",
    "status": "CLOSED"
   },
   {
@@ -645,12 +645,6 @@
    "status": "IN_PREVISION"
   },
   {
-   "name": "Machine RD",
-   "sector": "Warm Springs",
-   "level": "black",
-   "status": "IN_PREVISION"
-  },
-  {
    "name": "Maiden Lane",
    "sector": "Warm Springs",
    "level": "green",
@@ -759,6 +753,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Machine RD",
+   "sector": "Warm Springs",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
    "name": "Mineshaft",
    "sector": "Terrain Park",
    "level": null,
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T14:27:15+00:00"
+ "checked": "2026-12-31T14:47:21+00:00"
 }

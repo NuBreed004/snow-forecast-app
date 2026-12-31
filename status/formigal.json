@@ -2,7 +2,7 @@
  "resort": "Formigal",
  "operator": "Aramón",
  "source": "https://www.aramon.com/formigal-panticosa/partes/parteNieve",
- "updated": "2026-12-31T12:45:00+01:00",
+ "updated": "2026-12-31T15:34:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -509,7 +509,7 @@
   {
    "name": "El Garmet",
    "sector": "Anayet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -665,7 +665,7 @@
   {
    "name": "Rododendros",
    "sector": "Portalet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -747,5 +747,6 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T11:47:20+00:00"
+ "plan_for": "2027-01-01",
+ "checked": "2026-12-31T14:47:21+00:00"
 }

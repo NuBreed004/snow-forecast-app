@@ -21,60 +21,60 @@
    "name": "Sendleitenbahn",
    "sector": "Schlossalm",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Weitmoserlift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Hohe Scharte Lift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Angertalbahn",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Kaserebenbahn",
-   "sector": "Schlossalm",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Jungeralmbahn",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Burgstalllift",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Senderbahn I",
-   "sector": "Schlossalm",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Senderbahn II",
-   "sector": "Schlossalm",
-   "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Schlosshochalmlift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Angertalbahn",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kaserebenbahn",
+   "sector": "Schlossalm",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jungeralmbahn",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Burgstalllift",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Senderbahn I",
+   "sector": "Schlossalm",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Senderbahn II",
+   "sector": "Schlossalm",
+   "kind": "Gondola",
    "status": "CLOSED"
   },
   {
@@ -102,24 +102,24 @@
    "status": "OPEN"
   },
   {
+   "name": "Buchebenlift",
+   "sector": "Stubnerkogel",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Stubnerkogelbahn I",
    "sector": "Stubnerkogel",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Stubnerkogelbahn II",
    "sector": "Stubnerkogel",
    "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Buchebenlift",
-   "sector": "Stubnerkogel",
-   "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T08:27:19+00:00"
+ "checked": "2026-12-31T14:47:21+00:00"
 }

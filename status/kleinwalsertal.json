@@ -18,10 +18,22 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Fellhornbahn I",
+   "name": "Fellhorn-Gipfelbahn",
    "sector": null,
    "status": "OPEN",
    "kind": "Gondola"
+  },
+  {
+   "name": "Fellhornbahn II",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Förderband Rodelpark",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Rope tow"
   },
   {
    "name": "Förderband Schützabühl",
@@ -48,10 +60,34 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Höllwieslift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Ifen I",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Ifen II",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
    "name": "Jedermannlift",
    "sector": null,
    "status": "OPEN",
    "kind": "Drag lift"
+  },
+  {
+   "name": "Kanzelwandbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Cable car"
   },
   {
    "name": "Kesslerlift",
@@ -60,10 +96,22 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Koblat",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Mooslift",
    "sector": null,
    "status": "OPEN",
    "kind": "Drag lift"
+  },
+  {
+   "name": "Möserbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
   },
   {
    "name": "Muttelberg",
@@ -72,10 +120,34 @@
    "kind": "Chairlift"
   },
   {
+   "name": "Nebelhorn Gipfelbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
    "name": "Nebelhornbahn I",
    "sector": null,
    "status": "OPEN",
    "kind": "Cable car"
+  },
+  {
+   "name": "Nebelhornbahn II",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Ochsenhöflelift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "Olympiabahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
   },
   {
    "name": "Parsennbahn",
@@ -84,10 +156,22 @@
    "kind": "Cable car"
   },
   {
+   "name": "Scheidtobel",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Schöntallift",
    "sector": null,
    "status": "OPEN",
    "kind": "Drag lift"
+  },
+  {
+   "name": "Schrattenwangbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
   },
   {
    "name": "See-Eck Bahn",
@@ -96,10 +180,22 @@
    "kind": "Chairlift"
   },
   {
+   "name": "Seealp-Lift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
    "name": "Skikuli Parsenn",
    "sector": null,
    "status": "OPEN",
    "kind": "Drag lift"
+  },
+  {
+   "name": "Söllereckbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Cable car"
   },
   {
    "name": "Söllis Winterwelt 1",
@@ -114,34 +210,40 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Sonngehren",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Swisscord",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
    "name": "Walmendingerhornbahn",
    "sector": null,
    "status": "OPEN",
    "kind": "Gondola"
   },
   {
-   "name": "Fellhorn-Gipfelbahn",
+   "name": "Zweiländerbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Zwerenalpbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Fellhornbahn I",
    "sector": null,
    "status": "CLOSED",
    "kind": "Gondola"
-  },
-  {
-   "name": "Fellhornbahn II",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Cable car"
-  },
-  {
-   "name": "Förderband Rodelpark",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Rope tow"
-  },
-  {
-   "name": "Höllwieslift",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Drag lift"
   },
   {
    "name": "Hubertuslift",
@@ -150,120 +252,18 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Ifen I",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Cable car"
-  },
-  {
-   "name": "Ifen II",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Cable car"
-  },
-  {
-   "name": "Kanzelwandbahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Cable car"
-  },
-  {
-   "name": "Koblat",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Möserbahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Nebelhorn Gipfelbahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Gondola"
-  },
-  {
-   "name": "Nebelhornbahn II",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Cable car"
-  },
-  {
-   "name": "Ochsenhöflelift",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Drag lift"
-  },
-  {
-   "name": "Olympiabahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Scheidtobel",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Schlößlelift",
    "sector": null,
    "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
-   "name": "Schrattenwangbahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Seealp-Lift",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Drag lift"
-  },
-  {
-   "name": "Söllereckbahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Cable car"
-  },
-  {
-   "name": "Sonngehren",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Swisscord",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Lift"
-  },
-  {
    "name": "Wannenköpflelift",
    "sector": null,
    "status": "CLOSED",
    "kind": "Drag lift"
-  },
-  {
-   "name": "Zweiländerbahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Zwerenalpbahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T14:27:15+00:00"
+ "checked": "2026-12-31T14:47:21+00:00"
 }

@@ -9,7 +9,7 @@
    "name": "Oey - Bergläger",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Bergläger - Sillerenbühl",
@@ -21,13 +21,13 @@
    "name": "Stand-Xpress I",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Stand-Xpress II",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Adelboden - Oey",
@@ -57,7 +57,7 @@
    "name": "Bühlberg",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Geils - Lavey",
@@ -81,13 +81,13 @@
    "name": "Metschstand",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Brenggen",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Stand",
@@ -111,7 +111,7 @@
    "name": "Förderband Bühlberg",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Förderband Geils",
@@ -144,7 +144,7 @@
    "name": "Wolfspiste, No. 54",
    "sector": null,
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Lavey Schwarz, No. 51",
@@ -156,7 +156,7 @@
    "name": "Sillerenbühl -Bergläger, No. 56a",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sandige Boden - Aebi, No. 63b",
@@ -192,7 +192,7 @@
    "name": "Brenggen - Hahnenmoosläger, No. 47",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Bühlberg - Metschmaad, No. 34",
@@ -246,7 +246,7 @@
    "name": "Hahnenmoos - Geils, No. 48",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Laveygrat-Bühlberg, No. 37",
@@ -282,13 +282,13 @@
    "name": "Sillerenbühl - Bergläger, No. 60a",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sillerenbühl - Geils, No. 60",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sonnenhang, No. 25",
@@ -318,13 +318,13 @@
    "name": "Chummi, No. 42",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Chummi - Geils, No. 44",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "FIS, No. 26",
@@ -501,5 +501,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T11:07:20+00:00"
+ "checked": "2026-12-31T14:47:21+00:00"
 }

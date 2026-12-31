@@ -6,6 +6,30 @@
  "station": null,
  "lifts": [
   {
+   "name": "Söllereckbahn",
+   "sector": "Söllereck",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Höllwieslift",
+   "sector": "Söllereck",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schrattenwangbahn",
+   "sector": "Söllereck",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Ochsenhöflelift",
+   "sector": "Söllereck",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Söllis Winterwelt 1",
    "sector": "Söllereck",
    "kind": "Lift",
@@ -16,30 +40,6 @@
    "sector": "Söllereck",
    "kind": "Lift",
    "status": "OPEN"
-  },
-  {
-   "name": "Söllereckbahn",
-   "sector": "Söllereck",
-   "kind": "Lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Höllwieslift",
-   "sector": "Söllereck",
-   "kind": "Lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Schrattenwangbahn",
-   "sector": "Söllereck",
-   "kind": "Lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Ochsenhöflelift",
-   "sector": "Söllereck",
-   "kind": "Lift",
-   "status": "CLOSED"
   },
   {
    "name": "Wannenköpflelift",
@@ -129,5 +129,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T13:27:15+00:00"
+ "checked": "2026-12-31T14:47:21+00:00"
 }

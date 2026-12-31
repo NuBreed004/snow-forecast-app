@@ -2,7 +2,7 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-31T15:27:00+01:00",
+ "updated": "2026-12-31T15:47:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -144,12 +144,6 @@
    "status": "OPEN"
   },
   {
-   "name": "B4 12er NORD",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "A4 Westgipfelbahn II",
    "sector": null,
    "kind": "Gondola",
@@ -186,6 +180,12 @@
    "status": "OPEN"
   },
   {
+   "name": "B4 12er NORD",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
    "name": "D2 Hasenauer 8er",
    "sector": null,
    "kind": "Chairlift",
@@ -193,12 +193,6 @@
   },
   {
    "name": "G2 Bernkogel 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "C2 Spieleck 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -217,12 +211,6 @@
   },
   {
    "name": "G3 Wetterkreuz 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "C3 Hochalm 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -253,12 +241,6 @@
   },
   {
    "name": "F4 Lärchfilzen 4er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "B5 Zehner 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -318,6 +300,24 @@
    "status": "OPEN"
   },
   {
+   "name": "C2 Spieleck 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "C3 Hochalm 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "B5 Zehner 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "D4 Filzenlift",
    "sector": null,
    "kind": "Drag lift",
@@ -343,12 +343,6 @@
   },
   {
    "name": "F6 Zillstattlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "B6 Seekarlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -418,6 +412,12 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
+  },
+  {
+   "name": "B6 Seekarlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
   },
   {
    "name": "F7 Gatterllift",
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T14:27:15+00:00"
+ "checked": "2026-12-31T14:47:21+00:00"
 }

@@ -42,6 +42,12 @@
    "kind": "Detachable chairlift"
   },
   {
+   "name": "S.Antonio",
+   "sector": "Andalo / Fai",
+   "status": "CLOSED",
+   "kind": "Detachable chairlift"
+  },
+  {
    "name": "Salare Conca",
    "sector": "Andalo / Fai",
    "status": "OPEN",
@@ -165,6 +171,12 @@
    "level": "red"
   },
   {
+   "name": "Tre-tre (Selletta)",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
    "name": "Olimpionica 2",
    "sector": "Andalo / Fai",
    "status": "OPEN",
@@ -174,6 +186,12 @@
    "name": "Olimpionica 1",
    "sector": "Andalo / Fai",
    "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "San Antonio 2",
+   "sector": "Andalo / Fai",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -255,18 +273,6 @@
    "level": "blue"
   },
   {
-   "name": "Nuvola Rossa",
-   "sector": "Andalo / Fai",
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Skiweg Nuvola Rossa",
-   "sector": "Andalo / Fai",
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
    "name": "Salare",
    "sector": "Andalo / Fai",
    "status": "OPEN",
@@ -333,5 +339,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-31T12:47:14+00:00"
+ "checked": "2026-12-31T14:47:21+00:00"
 }
