@@ -8,25 +8,25 @@
   {
    "name": "Funival",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Train"
   },
   {
    "name": "TPH Olympique",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Cable car"
   },
   {
    "name": "TC Daille",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
    "name": "TSD Bellevarde",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -92,7 +92,7 @@
   {
    "name": "TPH Fornet",
    "sector": "Fornet/Iseran",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Cable car"
   },
   {
@@ -140,7 +140,7 @@
   {
    "name": "TC Solaise",
    "sector": "Solaise",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -182,7 +182,7 @@
   {
    "name": "TS Datcha",
    "sector": "Solaise",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -206,7 +206,7 @@
   {
    "name": "TK Legettaz",
    "sector": "Solaise",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -705,5 +705,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T15:27:34+00:00"
+ "checked": "2026-12-31T15:39:48+00:00"
 }

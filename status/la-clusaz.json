@@ -8,7 +8,7 @@
   {
    "name": "Fernuy",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
@@ -26,7 +26,7 @@
   {
    "name": "Combe des Juments",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
@@ -56,7 +56,7 @@
   {
    "name": "P'tit Loup",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "Louveteau",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -92,25 +92,25 @@
   {
    "name": "Stade",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "Mélèzes",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Magic carpet"
   },
   {
    "name": "Balme",
    "sector": "Balme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
    "name": "Bergerie",
    "sector": "Balme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -122,7 +122,7 @@
   {
    "name": "Etrivaz",
    "sector": "Balme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "Beauregard",
    "sector": "Beauregard",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
@@ -182,7 +182,7 @@
   {
    "name": "Etale",
    "sector": "Etale",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -194,13 +194,13 @@
   {
    "name": "Grands Laquais",
    "sector": "Etale",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "U'Fredy",
    "sector": "Etale",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   }
  ],
@@ -221,7 +221,7 @@
   {
    "name": "Les Ecureuils",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -245,7 +245,7 @@
   {
    "name": "Juments 2000",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -263,7 +263,7 @@
   {
    "name": "Le Dahu",
    "sector": "Aiguille",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -299,13 +299,13 @@
   {
    "name": "L'Aiguille",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Le Loup",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -329,7 +329,7 @@
   {
    "name": "Le Mur Edgar",
    "sector": "Aiguille",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -365,7 +365,7 @@
   {
    "name": "Blanchot",
    "sector": "Balme",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -377,7 +377,7 @@
   {
    "name": "Crintiaux",
    "sector": "Balme",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -401,7 +401,7 @@
   {
    "name": "Candide Thovex",
    "sector": "Balme",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -425,19 +425,19 @@
   {
    "name": "Etoile des Neiges",
    "sector": "Beauregard",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "La Source",
    "sector": "Beauregard",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Le Plateau",
    "sector": "Beauregard",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -461,7 +461,7 @@
   {
    "name": "Les Aiglons",
    "sector": "Beauregard",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -479,7 +479,7 @@
   {
    "name": "Le Neve",
    "sector": "Beauregard",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -527,15 +527,15 @@
   {
    "name": "Régine Cavagnoud",
    "sector": "Etale",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Le Tétras",
    "sector": "Etale",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   }
  ],
- "checked": "2026-12-31T15:27:34+00:00"
+ "checked": "2026-12-31T15:39:48+00:00"
 }

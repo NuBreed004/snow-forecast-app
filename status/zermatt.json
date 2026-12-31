@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-31T16:25:00+01:00",
+ "updated": "2026-12-31T16:35:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -15,19 +15,19 @@
    "name": "Furi - Schwarzsee",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Schwarzsee - Furgg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Furgg - Trockener Steg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Furi - Riffelberg",
@@ -66,18 +66,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Hublot-Express: Gant - Blauherd",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Eja - Breitenboden",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Zermatt - Sunnegga",
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
@@ -108,6 +96,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Hublot-Express: Gant - Blauherd",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Eisfluh",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
@@ -115,6 +109,12 @@
   },
   {
    "name": "Eja - Sunnegga",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Eja - Breitenboden",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -537,27 +537,9 @@
    "status": "OPEN"
   },
   {
-   "name": "8bis Baby la Vieille 2",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "10 Alpe Giomein 2",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "11 Gran Roc - Pre de Veau",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "2 Cretaz",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -586,18 +568,6 @@
   },
   {
    "name": "5 Plan Maison - Cervinia",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "8 Baby la Vieille 1",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "14 Baby Cretaz",
    "sector": "Breuil-Cervinia",
    "level": "blue",
    "status": "OPEN"
@@ -639,9 +609,27 @@
    "status": "CLOSED"
   },
   {
+   "name": "8bis Baby la Vieille 2",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "10 Alpe Giomein 2",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "29bis Alpe Giomein 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "2 Cretaz",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -681,9 +669,21 @@
    "status": "CLOSED"
   },
   {
+   "name": "8 Baby la Vieille 1",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "13 Ventina - Cieloalto",
    "sector": "Breuil-Cervinia",
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14 Baby Cretaz",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -753,45 +753,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "1m Raine Blanche Media",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "1 Raine Blanche - Pistone",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "1 Reine Blanche",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "1a Chateau",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "4 Motta",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "5 S. Canestrini",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "7 Rientro 1",
-   "sector": "Valtournenche",
-   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -801,25 +765,43 @@
    "status": "OPEN"
   },
   {
-   "name": "10 Du Col",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "15 E. Noussan",
+   "name": "1m Raine Blanche Media",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
-   "name": "6 Canalino",
+   "name": "1 Reine Blanche",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
+  },
+  {
+   "name": "1a Chateau",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "CLOSED"
   },
   {
    "name": "2 Campetto",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "4 Motta",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5 S. Canestrini",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7 Rientro 1",
    "sector": "Valtournenche",
    "level": "blue",
    "status": "CLOSED"
@@ -832,6 +814,12 @@
   },
   {
    "name": "9 Baracon",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "10 Du Col",
    "sector": "Valtournenche",
    "level": "blue",
    "status": "CLOSED"
@@ -853,7 +841,19 @@
    "sector": "Valtournenche",
    "level": "blue",
    "status": "CLOSED"
+  },
+  {
+   "name": "15 E. Noussan",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6 Canalino",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T15:27:34+00:00"
+ "checked": "2026-12-31T15:39:48+00:00"
 }
