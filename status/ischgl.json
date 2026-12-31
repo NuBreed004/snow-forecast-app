@@ -30,30 +30,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Flimjochbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Idjochbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Greitspitzlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Sonnenbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Übungslift Velill",
    "sector": null,
    "kind": "Drag lift",
@@ -102,18 +78,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Lange Wandbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Palinkopfbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Zeblasbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -126,25 +90,7 @@
    "status": "OPEN"
   },
   {
-   "name": "Höllspitzbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Bodenalpbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Gampenbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Velilleckbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -174,30 +120,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Grivaleabahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Mullerbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Flimsattelbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Visnitzbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Milolift (Übungslift)",
    "sector": null,
    "kind": "Drag lift",
@@ -219,12 +141,6 @@
    "name": "Alp Trida Förderband",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "OPEN"
-  },
-  {
-   "name": "Greitspitzbahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -258,7 +174,55 @@
    "status": "OPEN"
   },
   {
+   "name": "Flimjochbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Idjochbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Greitspitzlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sonnenbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Gratbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lange Wandbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Palinkopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Höllspitzbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gampenbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -270,15 +234,51 @@
    "status": "CLOSED"
   },
   {
+   "name": "Velilleckbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Pardoramabahn",
    "sector": null,
    "kind": "Gondola",
    "status": "CLOSED"
   },
   {
+   "name": "Grivaleabahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mullerbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Flimsattelbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Visnitzbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Alp Trider Ecklift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Greitspitzbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   }
  ],
@@ -387,48 +387,6 @@
    "status": "OPEN"
   },
   {
-   "name": "10 Flimjoch - Idalp",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "11 Idjoch - Idalp",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "12 Idjoch - Höllboden",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "13 Greitspitze - Idalp",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "13 Beginn Piste Eleven",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "14 Greitspitze - Idjoch",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "14a Greitspitz - Höllkar",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "14b Greitspitze - Höllkar",
    "sector": null,
    "level": "black",
@@ -495,12 +453,6 @@
    "status": "OPEN"
   },
   {
-   "name": "32 Höllspitz - Restaurant Schwarzwand",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "33 Palinkopf - Paznauner Thaya",
    "sector": null,
    "level": "black",
@@ -514,12 +466,6 @@
   },
   {
    "name": "34 Höllspitz - Bodenalpbahn Bergstation",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "35 Höllspitz - Paznauner Thaya",
    "sector": null,
    "level": "black",
    "status": "OPEN"
@@ -585,15 +531,15 @@
    "status": "OPEN"
   },
   {
-   "name": "62b Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "62a Viderjoch - Alp Trida",
    "sector": null,
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "62b Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -606,48 +552,6 @@
    "name": "64 Idjoch - Salaas",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "65 Visnitzbahn Berg - Alp Trida",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "65a Visnitzbahn Berg - Alp Trida",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "66 Visnitzbahn Berg - Alp Bella",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "67 Mullerbahn Berg - Alp Trida",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "68 Muller Berg - Muller Tal",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "68a Muller Berg - Muller Tal",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "68b Muller Bergstation - Alp Trida",
-   "sector": null,
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -669,18 +573,6 @@
    "status": "OPEN"
   },
   {
-   "name": "70 Greitspitze - Salaas",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "70a Greitspitze - Salaas",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "71 Viderjochbahn Berg - Salaas",
    "sector": null,
    "level": "blue",
@@ -694,12 +586,6 @@
   },
   {
    "name": "72a Idjoch - Salaas",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "76 Grivaleabahn Berg - Grivaleabahn Tal",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -753,9 +639,51 @@
    "status": "CLOSED"
   },
   {
+   "name": "10 Flimjoch - Idalp",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "11 Idjoch - Idalp",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "12 Idjoch - Höllboden",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "12a Idjoch - Höllkar",
    "sector": null,
    "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "13 Greitspitze - Idalp",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "13 Beginn Piste Eleven",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14 Greitspitze - Idjoch",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14a Greitspitz - Höllkar",
+   "sector": null,
+   "level": "black",
    "status": "CLOSED"
   },
   {
@@ -768,6 +696,18 @@
    "name": "26a Höllkar",
    "sector": null,
    "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "32 Höllspitz - Restaurant Schwarzwand",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "35 Höllspitz - Paznauner Thaya",
+   "sector": null,
+   "level": "black",
    "status": "CLOSED"
   },
   {
@@ -807,11 +747,71 @@
    "status": "CLOSED"
   },
   {
+   "name": "65 Visnitzbahn Berg - Alp Trida",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "65a Visnitzbahn Berg - Alp Trida",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "66 Visnitzbahn Berg - Alp Bella",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "67 Mullerbahn Berg - Alp Trida",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "68 Muller Berg - Muller Tal",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "68a Muller Berg - Muller Tal",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "68b Muller Bergstation - Alp Trida",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "70 Greitspitze - Salaas",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "70a Greitspitze - Salaas",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "76 Grivaleabahn Berg - Grivaleabahn Tal",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "81 Zeblasbahn Berg - Samnaun",
    "sector": null,
    "level": "black",
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T12:27:20+00:00"
+ "checked": "2026-12-31T12:47:14+00:00"
 }

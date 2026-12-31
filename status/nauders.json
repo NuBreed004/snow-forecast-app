@@ -30,12 +30,6 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Panoramalift",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Drag lift"
-  },
-  {
    "name": "Ganderbildlift",
    "sector": null,
    "status": "OPEN",
@@ -66,19 +60,13 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Gaislochbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Zirmbahn",
    "sector": null,
    "status": "OPEN",
    "kind": "Chairlift"
   },
   {
-   "name": "Tscheyeckbahn",
+   "name": "Gaislochbahn",
    "sector": null,
    "status": "OPEN",
    "kind": "Chairlift"
@@ -94,6 +82,18 @@
    "sector": null,
    "status": "OPEN",
    "kind": "Chairlift"
+  },
+  {
+   "name": "Tscheyeckbahn",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Panoramalift",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Drag lift"
   }
  ],
  "tz": "Europe/Vienna",
@@ -123,5 +123,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-28T20:07:19+00:00"
+ "checked": "2026-12-31T12:47:14+00:00"
 }

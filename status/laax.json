@@ -27,7 +27,7 @@
    "name": "GB 8 Flims - Plaun (1.Sektion)",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "GB 8 Scansinas - Nagens (3.Sektion)",
@@ -39,13 +39,13 @@
    "name": "FlemX Foppa - Startgels",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "SL Pipelift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "GB 8 Plaun - Scansinas (2.Sektion)",
@@ -87,7 +87,7 @@
    "name": "SB 6 Plaun - Crap Sogn Gion",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "SB 4 Falera - Curnius",
@@ -99,7 +99,7 @@
    "name": "FlemX Startgels - Segnes",
    "sector": null,
    "kind": "Lift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "SL Vorab",
@@ -111,13 +111,13 @@
    "name": "SB 6 Scansinas - Mutta Rodunda",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "SB 4 Curnius - Crap Sogn Gion",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "GB 8 Fuorcla - Vorab",
@@ -129,13 +129,13 @@
    "name": "GB 12 Larnags - Curnius (2.Sektion)",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "GB 12 Laax Murschetg - Larnags (1.Sektion)",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "LSB 2 Crap Sogn Gion - Crap Masegn",
@@ -147,31 +147,31 @@
    "name": "SL Ils Plauns 1",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "SL Crap Lift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "FlemX Segnes - Nagens Sura",
    "sector": null,
    "kind": "Lift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "SL Mughelslift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "LSB 1 Laax Murschetg - Crap Sogn Gion",
    "sector": null,
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "FlemX Segnes - Cassons",
@@ -183,7 +183,7 @@
    "name": "SL Ils Plauns 2",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "FlemX Flims - Foppa",
@@ -198,7 +198,7 @@
    "name": "Crest la Siala - Crap Sogn Gion",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ils Plauns - Alp Dado",
@@ -210,13 +210,13 @@
    "name": "La Siala - Vorab",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Vorab - Sogn Martin",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Crap Masegn - Treis Palas",
@@ -240,13 +240,13 @@
    "name": "Crest la Siala - Fuorcla",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "La Siala - Nagens/Segnes",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Natur Pipe",
@@ -258,13 +258,13 @@
    "name": "Vorab - Sogn Martin",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Verbindung Vorab - Scansinas",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Baywatch",
@@ -330,13 +330,13 @@
    "name": "La Siala - Vorab",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "La Siala West",
    "sector": null,
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Crap Masegn - Plaun",
@@ -420,7 +420,7 @@
    "name": "La Siala - Nagens/Segnes",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Crest La Siala - Alp Dado",
@@ -444,7 +444,7 @@
    "name": "Crap Masegn - Fuorcla",
    "sector": null,
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Snowpark Ils Plauns",
@@ -510,7 +510,7 @@
    "name": "Vorab - Fuorcla",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mutta Rodunda - Scansinas",
@@ -564,13 +564,13 @@
    "name": "Fuorcla da Sagogn - Sogn Martin",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mutta Rodunda - Sogn Martin",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Crap Sogn Gion - Curnius",
@@ -636,7 +636,7 @@
    "name": "Fuorcla da Sagogn - Fuorcla",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Nagens - Sogn Martin/Plaun",
@@ -702,7 +702,7 @@
    "name": "Vorab - Sogn Martin",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Minipipe",
@@ -750,7 +750,7 @@
    "name": "Vorab - Fuorcla",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "La Siala West - Fuorcla",
@@ -816,7 +816,7 @@
    "name": "Fuorcla da Sagogn - Sogn Martin",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ofen",
@@ -828,7 +828,7 @@
    "name": "Fuorcla da Sagogn - Sogn Martin",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Pro Kicker Line",
@@ -858,7 +858,7 @@
    "name": "Altes Trasse",
    "sector": null,
    "level": "route",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Curnius - Falera",
@@ -978,7 +978,7 @@
    "name": "Verbindung Vorab - Scansinas",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ils Plauns - Alp Dado",
@@ -1002,7 +1002,7 @@
    "name": "Crest la Siala - Fuorcla",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ils Plauns - Treis Palas",
@@ -1026,7 +1026,7 @@
    "name": "La Siala West",
    "sector": null,
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Nagens - Sogn Martin/Plaun",
@@ -1050,7 +1050,7 @@
    "name": "Fuorcla da Sagogn - Sogn Martin",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Crest la Siala - Treis Palas",
@@ -1068,7 +1068,7 @@
    "name": "La Siala - Mutta Rodunda",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sogn Martin - Plaun",
@@ -1089,5 +1089,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T12:27:20+00:00"
+ "checked": "2026-12-31T12:47:14+00:00"
 }

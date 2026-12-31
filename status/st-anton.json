@@ -12,27 +12,9 @@
    "status": "OPEN"
   },
   {
-   "name": "Albonabahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Albonagratbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Angerlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Arlenmähderbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
    "status": "OPEN"
   },
   {
@@ -174,16 +156,28 @@
    "status": "OPEN"
   },
   {
-   "name": "Valfagehrbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Walchlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Albonabahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Albonagratbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Arlenmähderbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
   },
   {
    "name": "Osthangbahn",
@@ -205,6 +199,12 @@
   },
   {
    "name": "Tanzbödenbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Valfagehrbahn",
    "sector": null,
    "kind": "Detachable chairlift",
    "status": "CLOSED"
@@ -417,48 +417,6 @@
    "status": "OPEN"
   },
   {
-   "name": "55 Steissbachtal",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "56 Steissbachtal Zufahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "57 Steissbachtal Arlenrain",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "58 Arlensattel",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "60 Skiweg Tanzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "61 Tanzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "62 Tanzböden Direkte",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "64 St. Christoph",
    "sector": null,
    "level": "blue",
@@ -466,54 +424,6 @@
   },
   {
    "name": "65 Maiensee",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "66 Arlbergpassroute",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "75 Arlbergfilmrinne",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "76 Arlenmähder",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "77 Pfannenbach",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "78 Ulmerhütte",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "79 Schindlerhänge",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "80 Innere Schweinströge",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "100 Valfagehr",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -543,18 +453,6 @@
    "status": "OPEN"
   },
   {
-   "name": "106 Albona",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "107 Sonnleiten",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "Piste Angerlift",
    "sector": null,
    "level": "blue",
@@ -568,12 +466,6 @@
   },
   {
    "name": "Piste Rauzlift",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "Piste Fun Slope",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -600,12 +492,6 @@
    "name": "Piste Übungslifte Gampen I + II",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "67 Bachseite",
-   "sector": null,
-   "level": "route",
    "status": "OPEN"
   },
   {
@@ -645,13 +531,97 @@
    "status": "CLOSED"
   },
   {
+   "name": "55 Steissbachtal",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "56 Steissbachtal Zufahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "57 Steissbachtal Arlenrain",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "58 Arlensattel",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
    "name": "59 Schwarze Wand",
    "sector": null,
    "level": "blue",
    "status": "CLOSED"
   },
   {
+   "name": "60 Skiweg Tanzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "61 Tanzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "62 Tanzböden Direkte",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "63 Osthang Einfahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "66 Arlbergpassroute",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "75 Arlbergfilmrinne",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "76 Arlenmähder",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "77 Pfannenbach",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "78 Ulmerhütte",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "79 Schindlerhänge",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "80 Innere Schweinströge",
    "sector": null,
    "level": "blue",
    "status": "CLOSED"
@@ -699,6 +669,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "100 Valfagehr",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "101 Pfannenköpfe",
    "sector": null,
    "level": "route",
@@ -708,6 +684,24 @@
    "name": "105 Seelehang",
    "sector": null,
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "106 Albona",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "107 Sonnleiten",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piste Fun Slope",
+   "sector": null,
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -721,7 +715,13 @@
    "sector": null,
    "level": "red",
    "status": "CLOSED"
+  },
+  {
+   "name": "67 Bachseite",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T12:27:20+00:00"
+ "checked": "2026-12-31T12:47:14+00:00"
 }

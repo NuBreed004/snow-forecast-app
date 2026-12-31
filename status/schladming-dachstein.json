@@ -162,6 +162,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Gipfelbahn",
+   "sector": "Hauser Kaibling",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Alm 6er",
    "sector": "Hauser Kaibling",
    "kind": "Detachable chairlift",
@@ -214,12 +220,6 @@
    "sector": "Hauser Kaibling",
    "kind": "Rope tow",
    "status": "OPEN"
-  },
-  {
-   "name": "Gipfelbahn",
-   "sector": "Hauser Kaibling",
-   "kind": "Drag lift",
-   "status": "CLOSED"
   },
   {
    "name": "Preunegg Jet, 8er Gondelbahn",
@@ -409,5 +409,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T10:27:14+00:00"
+ "checked": "2026-12-31T12:47:14+00:00"
 }

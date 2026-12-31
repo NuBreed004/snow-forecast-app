@@ -2,9 +2,9 @@
  "resort": "Sugarloaf",
  "operator": "Sugarloaf (Boyne Resorts)",
  "source": "https://www.sugarloaf.com/mountain-report",
- "updated": "2026-12-31T12:15:31Z",
+ "updated": "2026-12-31T12:30:01Z",
  "station": {
-  "open": false,
+  "open": true,
   "hours": "08:30–14:50"
  },
  "lifts": [
@@ -48,7 +48,7 @@
    "name": "SuperQuad",
    "sector": "SuperQuad",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "CVA/Colby T-Bar",
@@ -60,7 +60,7 @@
    "name": "Skyline",
    "sector": "Skyline",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "#3 T-Bar/Bateau",
@@ -1158,5 +1158,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T12:27:20+00:00"
+ "checked": "2026-12-31T12:47:14+00:00"
 }
