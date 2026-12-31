@@ -44,7 +44,7 @@
   {
    "name": "Aretu",
    "sector": "Courmayeur",
-   "status": "OPEN",
+   "status": "HOLD",
    "kind": "Chairlift"
   },
   {
@@ -68,25 +68,25 @@
   {
    "name": "Bertolini",
    "sector": "Courmayeur",
-   "status": "OPEN",
+   "status": "HOLD",
    "kind": "Chairlift"
   },
   {
    "name": "Gabba",
    "sector": "Courmayeur",
-   "status": "OPEN",
+   "status": "HOLD",
    "kind": "Chairlift"
   },
   {
    "name": "Youla",
    "sector": "Courmayeur",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Cable car"
   },
   {
    "name": "Arp",
    "sector": "Courmayeur",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Cable car"
   },
   {
@@ -369,5 +369,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-30T12:07:19+00:00"
+ "checked": "2026-12-31T07:16:46+00:00"
 }
