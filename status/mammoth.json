@@ -2,7 +2,7 @@
  "resort": "Mammoth Mountain",
  "operator": "Mammoth Mountain",
  "source": "https://www.mammothmountain.com/on-the-mountain/mountain-report",
- "updated": "2026-12-31T13:33:26-08:00",
+ "updated": "2026-12-31T13:55:36-08:00",
  "station": {
   "open": true
  },
@@ -29,7 +29,7 @@
    "name": "Unbound Express 6",
    "sector": "Main Lodge",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Gold Rush Express 10",
@@ -71,7 +71,7 @@
    "name": "Panorama Lower",
    "sector": "Main Lodge",
    "kind": "Gondola",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Panorama Upper",
@@ -1265,5 +1265,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T21:47:25+00:00"
+ "checked": "2026-12-31T22:07:24+00:00"
 }

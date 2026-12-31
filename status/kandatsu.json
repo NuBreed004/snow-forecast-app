@@ -2,32 +2,32 @@
  "resort": "Kandatsu Kogen Ski Resort",
  "operator": "Kandatsu Kogen (yukiyama)",
  "source": "https://www.kandatsu.com/today/",
- "updated": "2026-12-31T07:28:43+00:00",
+ "updated": "2026-12-31T21:32:39+00:00",
  "station": null,
  "lifts": [
   {
    "name": "Aリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Bリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Cリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Dリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Eリフト",
@@ -66,25 +66,25 @@
    "name": "ヘラクレス①",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "ヘラクレス②",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "ペルセウス①",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "ペルセウス②",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "スバル",
@@ -96,19 +96,19 @@
    "name": "ペガサス",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "シリウス①",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "シリウス②",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "レグルス",
@@ -120,7 +120,7 @@
    "name": "カストル",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "アンドロメダ",
@@ -165,5 +165,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T07:47:16+00:00"
+ "checked": "2026-12-31T22:07:24+00:00"
 }
