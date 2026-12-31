@@ -32,7 +32,7 @@
   {
    "name": "TSD Borsat",
    "sector": "Bellevarde",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "TK Pays Desert",
    "sector": "Pisaillas",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
@@ -377,7 +377,7 @@
   {
    "name": "Epaule Charvet",
    "sector": "Bellevarde",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -503,7 +503,7 @@
   {
    "name": "Pays Desert",
    "sector": "Pisaillas",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -705,5 +705,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T09:27:18+00:00"
+ "checked": "2026-12-31T10:07:26+00:00"
 }

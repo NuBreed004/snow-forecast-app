@@ -59,7 +59,7 @@
   {
    "name": "TS Le Clot",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "Le Pracara",
    "sector": "Mélezet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -158,19 +158,19 @@
   {
    "name": "Les Perdrix",
    "sector": "Mélezet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Norma 1",
    "sector": "Mélezet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Norma 2",
    "sector": "Mélezet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -248,7 +248,7 @@
   {
    "name": "Le Clot",
    "sector": "Repose",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -270,5 +270,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T09:27:18+00:00"
+ "checked": "2026-12-31T10:07:26+00:00"
 }

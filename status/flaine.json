@@ -8,7 +8,7 @@
   {
    "name": "TC Aup de Veran",
    "sector": "Flaine - Aup de Veran",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -20,7 +20,7 @@
   {
    "name": "TK Aujon",
    "sector": "Flaine - Aup de Veran",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -38,7 +38,7 @@
   {
    "name": "TK Stade de Slalom",
    "sector": "Flaine - Aup de Veran",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -56,19 +56,19 @@
   {
    "name": "TC des Grandes Platieres",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
    "name": "TSD Tete des Verds",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS Desert Blanc",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -80,13 +80,13 @@
   {
    "name": "TK Balacha",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "Telebenne",
    "sector": "Flaine - Grandes Platieres",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -110,19 +110,19 @@
   {
    "name": "TSD Grands Vans",
    "sector": "Flaine - Grands Vans",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS Gerats",
    "sector": "Flaine - Grands Vans",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "TK la Foret",
    "sector": "Flaine - Grands Vans",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -507,5 +507,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T09:27:18+00:00"
+ "checked": "2026-12-31T10:07:26+00:00"
 }

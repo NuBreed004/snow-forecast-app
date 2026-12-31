@@ -42,6 +42,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Greitspitzlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Sonnenbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -103,6 +109,18 @@
   },
   {
    "name": "Lange Wandbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Palinkopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zeblasbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -238,24 +256,6 @@
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
-  },
-  {
-   "name": "Greitspitzlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Palinkopfbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Zeblasbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
   },
   {
    "name": "Höllspitzbahn",
@@ -447,6 +447,18 @@
    "status": "OPEN"
   },
   {
+   "name": "20 Palinkopf - Palinkopfbahn Tal",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "21 Zeblasbahn Berg - Zeblasbahn Tal",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "22 Palinkopf - Palinkopfbahn Tal",
    "sector": null,
    "level": "blue",
@@ -483,6 +495,24 @@
    "status": "OPEN"
   },
   {
+   "name": "33 Palinkopf - Paznauner Thaya",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "34 Bodenalpbahn Bergstation - Paznauner Thaya",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "34 Höllspitz - Bodenalpbahn Bergstation",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "36 Paznauner Thaya - Bodenalp",
    "sector": null,
    "level": "red",
@@ -492,6 +522,42 @@
    "name": "37 Bodenalpbahn Berg - Fimbamitte",
    "sector": null,
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "38 Höllspitzbahn Berg - Gampen",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "40 Palinkopf - Gampenalp",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "40a Palinkopf - Gampenalp",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "40b Gampenbahn Tal - Bodenalpe",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "40c Gampenalp",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "41 Palinkopf - Piz Val Gronda Tal",
+   "sector": null,
+   "level": "route",
    "status": "OPEN"
   },
   {
@@ -507,15 +573,15 @@
    "status": "OPEN"
   },
   {
-   "name": "62a Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "62b Viderjoch - Alp Trida",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "62a Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -669,18 +735,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "20 Palinkopf - Palinkopfbahn Tal",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "21 Zeblasbahn Berg - Zeblasbahn Tal",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "26 Höllkar",
    "sector": null,
    "level": "route",
@@ -699,33 +753,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "33 Palinkopf - Paznauner Thaya",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "34 Bodenalpbahn Bergstation - Paznauner Thaya",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "34 Höllspitz - Bodenalpbahn Bergstation",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "35 Höllspitz - Paznauner Thaya",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "38 Höllspitzbahn Berg - Gampen",
-   "sector": null,
-   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -735,45 +765,15 @@
    "status": "CLOSED"
   },
   {
-   "name": "40 Palinkopf - Gampenalp",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "40a Palinkopf - Gampenalp",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "40a Gampenalp",
    "sector": null,
    "level": "route",
    "status": "CLOSED"
   },
   {
-   "name": "40b Gampenbahn Tal - Bodenalpe",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "40c Gampenalp",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "41 Palinkopf - Piz Val Gronda Tal",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "41 Palinkopf - Piz Val Gronda Tal",
-   "sector": null,
-   "level": "route",
    "status": "CLOSED"
   },
   {
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T09:27:18+00:00"
+ "checked": "2026-12-31T10:07:26+00:00"
 }

@@ -48,21 +48,15 @@
    "status": "OPEN"
   },
   {
-   "name": "Piz Cartas I",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Piz Cartas II",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Zauberteppich La Nars",
    "sector": null,
    "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kleinskilift La Nars",
+   "sector": null,
+   "kind": "Drag lift",
    "status": "OPEN"
   },
   {
@@ -72,10 +66,16 @@
    "status": "OPEN"
   },
   {
-   "name": "Kleinskilift La Nars",
+   "name": "Piz Cartas I",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piz Cartas II",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
   },
   {
    "name": "Camon",
@@ -351,5 +351,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T09:07:19+00:00"
+ "checked": "2026-12-31T10:07:26+00:00"
 }

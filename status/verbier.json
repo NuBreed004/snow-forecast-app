@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2026-12-31T10:26:00+01:00",
+ "updated": "2026-12-31T10:52:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -105,7 +105,7 @@
    "name": "Tapis Rouge",
    "sector": "Verbier",
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Tapis Tzoumaz",
@@ -129,7 +129,7 @@
    "name": "Taillay",
    "sector": "La Tzoumaz",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Nord",
@@ -201,7 +201,7 @@
    "name": "Cheminée",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Drus",
@@ -225,7 +225,7 @@
    "name": "Inalpe",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Jean-Pierre",
@@ -261,7 +261,7 @@
    "name": "Matze",
    "sector": "4 Vallées",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Muraz",
@@ -273,7 +273,7 @@
    "name": "Novelly",
    "sector": "4 Vallées",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Petit Vallon",
@@ -297,13 +297,13 @@
    "name": "Prarion-Tracouet",
    "sector": "4 Vallées",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Siviez - Plan du fou",
    "sector": "4 Vallées",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Slow Vallon",
@@ -333,7 +333,7 @@
    "name": "Thyon 2000",
    "sector": "4 Vallées",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tortin",
@@ -726,13 +726,13 @@
    "name": "Cheminée",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Combatseline",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Ethérolla",
@@ -792,7 +792,7 @@
    "name": "Inalpe",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Jean-Pierre-rouge",
@@ -912,7 +912,7 @@
    "name": "Novelly",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Patiefray",
@@ -936,7 +936,7 @@
    "name": "Piste de l'Ours",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Plan du Fou - Les Fontaines",
@@ -948,7 +948,7 @@
    "name": "Plan du Fou - Siviez",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Plan du Fou – Fontaines",
@@ -960,7 +960,7 @@
    "name": "Siviez",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Siviez - Verbier (Via Chassoure)",
@@ -1032,7 +1032,7 @@
    "name": "Tracouet - Prarion",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tsa",
@@ -1044,8 +1044,8 @@
    "name": "Variante Pracondu",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T09:27:18+00:00"
+ "checked": "2026-12-31T10:07:26+00:00"
 }

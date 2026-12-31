@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-31T10:25:00+01:00",
+ "updated": "2026-12-31T11:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -78,6 +78,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Blauherd - Rothorn",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
    "name": "Hublot-Express: Gant - Blauherd",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
@@ -112,12 +118,6 @@
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
    "status": "OPEN"
-  },
-  {
-   "name": "Blauherd - Rothorn",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Cable car",
-   "status": "UNKNOWN"
   },
   {
    "name": "Tuftern - Tufternkumme",
@@ -159,7 +159,7 @@
    "name": "Gifthittli",
    "sector": "Gornergrat",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Gant - Hohtälli",
@@ -186,6 +186,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Cime Bianche Laghi - Plateau Rosa",
+   "sector": "Breuil-Cervinia",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
    "name": "Fornet",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -202,12 +208,6 @@
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "OPEN"
-  },
-  {
-   "name": "Cime Bianche Laghi - Plateau Rosa",
-   "sector": "Breuil-Cervinia",
-   "kind": "Cable car",
-   "status": "UNKNOWN"
   },
   {
    "name": "Bontadini",
@@ -432,31 +432,31 @@
    "name": "11 Rotweng oben",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "11 Rotweng unten",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "14 Kumme",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "15 Tufternkumme",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "19 Fluhalp",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "25 Berter",
@@ -534,6 +534,12 @@
    "name": "27 Snowpark",
    "sector": "Breuil-Cervinia",
    "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "7a Ventina Alto",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -729,18 +735,6 @@
    "status": "OPEN"
   },
   {
-   "name": "6a Testa-Bontadini",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "7a Ventina Alto",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "6 Plateau Rosa - Bontadini",
    "sector": "Breuil-Cervinia",
    "level": "red",
@@ -751,6 +745,12 @@
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "UNKNOWN"
+  },
+  {
+   "name": "6a Testa-Bontadini",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
   },
   {
    "name": "1m Raine Blanche Media",
@@ -855,5 +855,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T09:27:18+00:00"
+ "checked": "2026-12-31T10:07:26+00:00"
 }

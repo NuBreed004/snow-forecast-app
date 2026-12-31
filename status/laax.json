@@ -105,7 +105,7 @@
    "name": "SL Vorab",
    "sector": null,
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "SB 6 Scansinas - Mutta Rodunda",
@@ -123,7 +123,7 @@
    "name": "GB 8 Fuorcla - Vorab",
    "sector": null,
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "GB 12 Larnags - Curnius (2.Sektion)",
@@ -858,7 +858,7 @@
    "name": "Altes Trasse",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Curnius - Falera",
@@ -900,7 +900,7 @@
    "name": "P 60 Quickline",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "La Siala West - Fuorcla",
@@ -1089,5 +1089,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T09:07:19+00:00"
+ "checked": "2026-12-31T10:07:26+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Les Orres",
  "operator": "Les Orres",
  "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes",
- "updated": "2026-12-31T10:19:00+01:00",
+ "updated": "2026-12-31T10:48:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -215,7 +215,7 @@
   {
    "name": "Coqs",
    "sector": "Cretes",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -245,7 +245,7 @@
   {
    "name": "Le Guet",
    "sector": "Cretes",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -311,13 +311,13 @@
   {
    "name": "Vallon des Fontaines",
    "sector": "Pousterle",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Perdrix",
    "sector": "Pousterle",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -327,5 +327,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T09:27:18+00:00"
+ "checked": "2026-12-31T10:07:26+00:00"
 }

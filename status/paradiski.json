@@ -26,7 +26,7 @@
   {
    "name": "Verdons Sud",
    "sector": "Champagny en Vanoise",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Detachable chairlift"
   },
   {
@@ -776,7 +776,7 @@
   {
    "name": "Azure",
    "sector": "Villaroger",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Rope tow"
   }
  ],
@@ -1319,7 +1319,7 @@
   {
    "name": "Roc du Diable",
    "sector": "Plagne Bellecote",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1337,7 +1337,7 @@
   {
    "name": "Inversens",
    "sector": "Plagne Bellecote",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1661,7 +1661,7 @@
   {
    "name": "Clapet",
    "sector": "Arc 1600",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1709,13 +1709,13 @@
   {
    "name": "Clair Blanc",
    "sector": "Arc 1600",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Clocheret",
    "sector": "Arc 1600",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1727,7 +1727,7 @@
   {
    "name": "Fond Blanc",
    "sector": "Arc 1600",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -1769,7 +1769,7 @@
   {
    "name": "Arpette 3",
    "sector": "Arc 1800",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -1817,7 +1817,7 @@
   {
    "name": "Col des Frettes",
    "sector": "Arc 1800",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -1919,7 +1919,7 @@
   {
    "name": "Edelweiss",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -2021,7 +2021,7 @@
   {
    "name": "Muguet",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -2033,7 +2033,7 @@
   {
    "name": "Secret",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -2069,7 +2069,7 @@
   {
    "name": "Comborciere",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -2307,5 +2307,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T09:27:18+00:00"
+ "checked": "2026-12-31T10:07:26+00:00"
 }
