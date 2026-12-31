@@ -84,85 +84,85 @@
    "name": "Bowl Lane",
    "sector": "Bowls",
    "level": "green",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Broadway Face",
    "sector": "Bowls",
    "level": "green",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Easter Bowl",
    "sector": "Bowls",
    "level": "black",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Gun Tower Lane",
    "sector": "Bowls",
    "level": "green",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Inhibition",
    "sector": "Bowls",
    "level": "black",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Kaitlyn's Bowl",
    "sector": "Bowls",
    "level": "black",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Lefty Bowl",
    "sector": "Bowls",
    "level": "black",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Little Easter Bowl",
    "sector": "Bowls",
    "level": "black",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Lookout Bowl",
    "sector": "Bowls",
    "level": "black",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Lookout Lane",
    "sector": "Bowls",
    "level": "green",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Mayday Bowl",
    "sector": "Bowls",
    "level": "black",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Mid Christmas Bowl",
    "sector": "Bowls",
    "level": "blue",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Mid Inhibition",
    "sector": "Bowls",
    "level": "blue",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Sigi's Bowl",
    "sector": "Bowls",
    "level": "blue",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Cold Springs Cut Off",
@@ -294,12 +294,6 @@
    "name": "Exhibition",
    "sector": "River Run",
    "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "Kinderspielplatz",
-   "sector": "River Run",
-   "level": "green",
    "status": "OPEN"
   },
   {
@@ -465,70 +459,76 @@
    "status": "OPEN"
   },
   {
+   "name": "Kinderspielplatz",
+   "sector": "River Run",
+   "level": "green",
+   "status": "CLOSED"
+  },
+  {
    "name": "Broadway",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Byron's Park",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Christin's Silver",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Fire Trail",
    "sector": "Seattle Ridge",
    "level": "black",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Gretchen's Gold",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Hour Glass",
    "sector": "Seattle Ridge",
    "level": "blue",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Leigh Lane",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Lower Broadway",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Muffy's Medals",
    "sector": "Seattle Ridge",
    "level": "green",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "29 Turns",
    "sector": "Sunrise",
    "level": "black",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Numbers",
    "sector": "Sunrise",
    "level": "black",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Cold Springs Chutes",
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T19:47:18+00:00"
+ "checked": "2026-12-31T20:07:19+00:00"
 }
