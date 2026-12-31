@@ -2,9 +2,9 @@
  "resort": "Boyne Mountain",
  "operator": "Boyne Mountain (Boyne Resorts)",
  "source": "https://www.boynemountain.com/mountain-report",
- "updated": "2026-12-30T14:19:02Z",
+ "updated": "2026-12-31T02:01:00Z",
  "station": {
-  "open": true,
+  "open": false,
   "hours": "08:30–21:00"
  },
  "lifts": [
@@ -18,7 +18,7 @@
    "name": "Boyneland",
    "sector": "Boyne Mountain",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Disciples 8",
@@ -30,13 +30,13 @@
    "name": "Hemlock",
    "sector": "Boyne Mountain",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Estelle's Way",
    "sector": "Boyne Mountain",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Meadows",
@@ -48,7 +48,7 @@
    "name": "Mountain Express",
    "sector": "Boyne Mountain",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ramshead",
@@ -66,7 +66,7 @@
    "name": "Victor",
    "sector": "Boyne Mountain",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "America/Detroit",
@@ -93,7 +93,7 @@
    "name": "Boyneland",
    "sector": "Boyne Mountain",
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Campbell's Alley",
@@ -117,7 +117,7 @@
    "name": "Deer Run",
    "sector": "Boyne Mountain",
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Donna's Delight",
@@ -183,7 +183,7 @@
    "name": "Kircher's Corner",
    "sector": "Boyne Mountain",
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Kunkle's Cut",
@@ -315,7 +315,7 @@
    "name": "Pierson",
    "sector": "Boyne Mountain",
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "See-No-Land",
@@ -351,7 +351,7 @@
    "name": "Victor",
    "sector": "Boyne Mountain",
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Zipline",
@@ -462,5 +462,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T14:27:20+00:00"
+ "checked": "2026-12-31T12:07:27+00:00"
 }

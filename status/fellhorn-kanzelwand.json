@@ -12,12 +12,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Fellhorn-Gipfelbahn",
-   "sector": "Fellhorn",
-   "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
    "name": "See-Eck Bahn",
    "sector": "Fellhorn",
    "kind": "Lift",
@@ -30,12 +24,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Möserbahn",
-   "sector": "Fellhorn",
-   "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Swisscord",
    "sector": "Fellhorn",
    "kind": "Lift",
@@ -43,6 +31,18 @@
   },
   {
    "name": "Fellhornbahn I",
+   "sector": "Fellhorn",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fellhorn-Gipfelbahn",
+   "sector": "Fellhorn",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Möserbahn",
    "sector": "Fellhorn",
    "kind": "Lift",
    "status": "CLOSED"
@@ -255,5 +255,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T08:07:17+00:00"
+ "checked": "2026-12-31T12:07:27+00:00"
 }

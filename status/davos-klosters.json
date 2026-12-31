@@ -18,6 +18,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Weissfluhjoch – Weissfluhgipfel",
+   "sector": "Parsenn Davos",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
    "name": "Parsennhütte – Weissfluhjoch",
    "sector": "Parsenn Davos",
    "kind": "Cable car",
@@ -30,7 +36,19 @@
    "status": "OPEN"
   },
   {
+   "name": "Totalp",
+   "sector": "Parsenn Davos",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Kreuzweg",
+   "sector": "Parsenn Davos",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hauptertäli",
    "sector": "Parsenn Davos",
    "kind": "Drag lift",
    "status": "OPEN"
@@ -40,12 +58,6 @@
    "sector": "Parsenn Davos",
    "kind": "Drag lift",
    "status": "OPEN"
-  },
-  {
-   "name": "Weissfluhjoch – Weissfluhgipfel",
-   "sector": "Parsenn Davos",
-   "kind": "Cable car",
-   "status": "CLOSED"
   },
   {
    "name": "Schifer – Obersäss",
@@ -66,21 +78,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "Totalp",
-   "sector": "Parsenn Davos",
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Meierhoftälli",
    "sector": "Parsenn Davos",
    "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Hauptertäli",
-   "sector": "Parsenn Davos",
-   "kind": "Drag lift",
    "status": "CLOSED"
   },
   {
@@ -129,12 +129,6 @@
    "name": "Güggel – Jakobshorn",
    "sector": "Jakobshorn",
    "kind": "Cable car",
-   "status": "OPEN"
-  },
-  {
-   "name": "Clavadeler Bubble",
-   "sector": "Jakobshorn",
-   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -313,5 +307,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2026-12-31T11:47:20+00:00"
+ "checked": "2026-12-31T12:07:27+00:00"
 }

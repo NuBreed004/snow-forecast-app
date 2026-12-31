@@ -156,12 +156,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Schindlergratbahn",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Schöngrabenlift",
    "sector": null,
    "kind": "Drag lift",
@@ -204,24 +198,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Vallugabahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Vallugabahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Vallugalift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Walchlift",
    "sector": null,
    "kind": "Drag lift",
@@ -232,6 +208,30 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
+  },
+  {
+   "name": "Schindlergratbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vallugabahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vallugabahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Vallugalift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
@@ -531,48 +531,6 @@
    "status": "OPEN"
   },
   {
-   "name": "85 Valfagehrjoch",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "86 Schindlerkar",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "87 Schindlerkar Steilhang",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "88 Untere Schweinströge",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "90 Mattunjoch",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "91 Knoppenkar",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "92 Vallugagrat",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "100 Valfagehr",
    "sector": null,
    "level": "blue",
@@ -699,6 +657,48 @@
    "status": "CLOSED"
   },
   {
+   "name": "85 Valfagehrjoch",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "86 Schindlerkar",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "87 Schindlerkar Steilhang",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "88 Untere Schweinströge",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "90 Mattunjoch",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "91 Knoppenkar",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "92 Vallugagrat",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "101 Pfannenköpfe",
    "sector": null,
    "level": "route",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T10:07:26+00:00"
+ "checked": "2026-12-31T12:07:27+00:00"
 }

@@ -18,12 +18,6 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Fellhorn-Gipfelbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Gondola"
-  },
-  {
    "name": "Fellhornbahn II",
    "sector": null,
    "status": "OPEN",
@@ -94,12 +88,6 @@
    "sector": null,
    "status": "OPEN",
    "kind": "Drag lift"
-  },
-  {
-   "name": "Möserbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
   },
   {
    "name": "Muttelberg",
@@ -204,6 +192,12 @@
    "kind": "Chairlift"
   },
   {
+   "name": "Fellhorn-Gipfelbahn",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
    "name": "Fellhornbahn I",
    "sector": null,
    "status": "CLOSED",
@@ -223,6 +217,12 @@
   },
   {
    "name": "Koblat",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Möserbahn",
    "sector": null,
    "status": "CLOSED",
    "kind": "Chairlift"
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T11:47:20+00:00"
+ "checked": "2026-12-31T12:07:27+00:00"
 }
