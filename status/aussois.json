@@ -23,7 +23,7 @@
   {
    "name": "TS Eterlou",
    "sector": "Aussois Alpin",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -47,7 +47,7 @@
   {
    "name": "TK Plan Sec",
    "sector": "Aussois Alpin",
-   "status": "DELAYED",
+   "status": "CLOSED",
    "kind": "Drag lift"
   }
  ],
@@ -56,7 +56,7 @@
   {
    "name": "L'Eterlou",
    "sector": "Aussois Alpin",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "Chamois",
    "sector": "Aussois Alpin",
-   "status": "DELAYED",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -134,13 +134,13 @@
   {
    "name": "La Cochette",
    "sector": "Aussois Alpin",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "La Fournache",
    "sector": "Aussois Alpin",
-   "status": "DELAYED",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -158,7 +158,7 @@
   {
    "name": "Plan Sec",
    "sector": "Aussois Alpin",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -180,5 +180,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:07:17+00:00"
+ "checked": "2026-12-31T08:27:19+00:00"
 }

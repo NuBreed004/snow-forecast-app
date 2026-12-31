@@ -75,10 +75,10 @@
    "status": "OPEN"
   },
   {
-   "name": "1b Familien-Abfahrt",
+   "name": "1c Tal-Abfahrt",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "2 FIS-Abfahrt",
@@ -99,7 +99,7 @@
    "status": "OPEN"
   },
   {
-   "name": "6 Zollberg-Abfahrt",
+   "name": "6a Zollberg-Abfahrt",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -123,10 +123,10 @@
    "status": "OPEN"
   },
   {
-   "name": "9a Niederjöchl-Abfahrt",
+   "name": "10 Panorama-Abfahrt",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "10a Panorama-Abfahrt",
@@ -147,7 +147,7 @@
    "status": "OPEN"
   },
   {
-   "name": "4 Rotmoos-Abfahrt",
+   "name": "5 Kanonenrohr",
    "sector": null,
    "level": "black",
    "status": "OPEN"
@@ -171,41 +171,41 @@
    "status": "OPEN"
   },
   {
-   "name": "B Hochzeigerloch",
+   "name": "C Narrenkopf",
    "sector": null,
    "level": "route",
    "status": "OPEN"
   },
   {
-   "name": "1c Tal-Abfahrt",
+   "name": "1b Familien-Abfahrt",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Zollberg-Abfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "9a Niederjöchl-Abfahrt",
+   "sector": null,
+   "level": "red",
    "status": "CLOSED"
   },
   {
-   "name": "6a Zollberg-Abfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "10 Panorama-Abfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "5 Kanonenrohr",
+   "name": "4 Rotmoos-Abfahrt",
    "sector": null,
    "level": "black",
    "status": "OPEN"
   },
   {
-   "name": "C Narrenkopf",
+   "name": "B Hochzeigerloch",
    "sector": null,
    "level": "route",
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T06:07:18+00:00"
+ "checked": "2026-12-31T08:27:19+00:00"
 }

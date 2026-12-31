@@ -30,6 +30,12 @@
    "kind": "Cable car"
   },
   {
+   "name": "Förderband Rodelpark",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Rope tow"
+  },
+  {
    "name": "Förderband Schützabühl",
    "sector": null,
    "status": "OPEN",
@@ -88,6 +94,12 @@
    "sector": null,
    "status": "OPEN",
    "kind": "Drag lift"
+  },
+  {
+   "name": "Koblat",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
   },
   {
    "name": "Mooslift",
@@ -222,12 +234,6 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Förderband Rodelpark",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Rope tow"
-  },
-  {
    "name": "Nebelhorn Gipfelbahn",
    "sector": null,
    "status": "IN_PREVISION",
@@ -246,12 +252,6 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Koblat",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Schlößlelift",
    "sector": null,
    "status": "CLOSED",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T08:07:17+00:00"
+ "checked": "2026-12-31T08:27:19+00:00"
 }

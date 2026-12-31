@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2026-12-31T08:52:00+01:00",
+ "updated": "2026-12-31T09:26:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -129,7 +129,7 @@
    "name": "Taillay",
    "sector": "La Tzoumaz",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Nord",
@@ -201,7 +201,7 @@
    "name": "Cheminée",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Drus",
@@ -219,7 +219,7 @@
    "name": "Greppon Blanc 1",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Inalpe",
@@ -345,7 +345,7 @@
    "name": "Trabanta",
    "sector": "4 Vallées",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tracouet",
@@ -363,7 +363,7 @@
    "name": "Veysonnaz",
    "sector": "4 Vallées",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tortin-Gentianes",
@@ -726,7 +726,7 @@
    "name": "Cheminée",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Combatseline",
@@ -768,19 +768,19 @@
    "name": "Greppon Blanc piste de liaison",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Greppon Blanc piste de téléskis, partie inférieure (III)",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Greppon Blanc, piste des téléskis, partie supérieure (I et II)",
    "sector": "4 Vallées",
    "level": "black",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Greppon Blanc, piste du télésiège (III)",
@@ -876,7 +876,7 @@
    "name": "Les Mayens",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Matze",
@@ -936,7 +936,7 @@
    "name": "Piste de l'Ours",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Plan du Fou - Les Fontaines",
@@ -978,7 +978,7 @@
    "name": "Siviez-Veysonnaz/Thyon (via Greppon blanc)",
    "sector": "4 Vallées",
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tapis roulant Tracouet",
@@ -1002,7 +1002,7 @@
    "name": "Thyon 2000 - Siviez",
    "sector": "4 Vallées",
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tortin-Siviez",
@@ -1047,5 +1047,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T08:07:17+00:00"
+ "checked": "2026-12-31T08:27:19+00:00"
 }

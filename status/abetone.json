@@ -6,12 +6,6 @@
  "station": null,
  "lifts": [
   {
-   "name": "Tapis Roulant Ovovia",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
    "name": "Seggiovia Quadriposto Passo della Sprella",
    "sector": null,
    "status": "OPEN",
@@ -58,6 +52,12 @@
    "sector": null,
    "status": "CLOSED",
    "kind": "Chairlift"
+  },
+  {
+   "name": "Tapis Roulant Ovovia",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Magic carpet"
   },
   {
    "name": "Seggiovia biposto Villa Imperatori - Selletta",
@@ -110,12 +110,6 @@
  ],
  "tz": "Europe/Rome",
  "runs": [
-  {
-   "name": "Campo scuola Ovovia",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
   {
    "name": "Abetina",
    "sector": null,
@@ -213,6 +207,12 @@
    "level": "red"
   },
   {
+   "name": "Campo scuola Ovovia",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "blue"
+  },
+  {
    "name": "Stadio da Slalom",
    "sector": null,
    "status": "CLOSED",
@@ -273,5 +273,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-31T07:47:16+00:00"
+ "checked": "2026-12-31T08:27:19+00:00"
 }

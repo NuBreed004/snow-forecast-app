@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2026-12-31T08:00:00+01:00",
+ "updated": "2026-12-31T08:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -18,7 +18,7 @@
    "name": "Tapis école",
    "sector": "Remontees Mecaniques",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Engaly",
@@ -42,13 +42,13 @@
    "name": "Lac",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Telecorde Mouscades",
    "sector": "Remontees Mecaniques",
    "kind": "Rope tow",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Marmottes 1",
@@ -153,7 +153,7 @@
    "name": "Grande Bleue Bas",
    "sector": "Pistes",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Grande Bleue Haut",
@@ -312,5 +312,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T08:07:17+00:00"
+ "checked": "2026-12-31T08:27:19+00:00"
 }

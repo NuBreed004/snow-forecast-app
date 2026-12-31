@@ -125,19 +125,19 @@
   {
    "name": "Crocus",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Lutins",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Selles",
    "sector": "Crey du Quart - Valloire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -161,7 +161,7 @@
   {
    "name": "Blanchon",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -191,7 +191,7 @@
   {
    "name": "Gerboise",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -239,7 +239,7 @@
   {
    "name": "Myosotis",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -251,7 +251,7 @@
   {
    "name": "Viclouse",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -263,7 +263,7 @@
   {
    "name": "Moulin",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -275,7 +275,7 @@
   {
    "name": "Setaz Bleue",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -299,7 +299,7 @@
   {
    "name": "Bouquetin",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -317,13 +317,13 @@
   {
    "name": "Choucas",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Jb Grange",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -381,5 +381,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-31T08:07:17+00:00"
+ "checked": "2026-12-31T08:27:19+00:00"
 }

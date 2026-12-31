@@ -11,7 +11,7 @@
   {
    "name": "TC Arrondaz",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -53,7 +53,7 @@
   {
    "name": "TSD Punta Bagna",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -170,7 +170,7 @@
   {
    "name": "Col",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -206,7 +206,7 @@
   {
    "name": "Banked Slalom",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -230,7 +230,7 @@
   {
    "name": "Pas du Roc",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -242,15 +242,15 @@
   {
    "name": "Corniche",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "Punta Bagna",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:07:17+00:00"
+ "checked": "2026-12-31T08:27:19+00:00"
 }

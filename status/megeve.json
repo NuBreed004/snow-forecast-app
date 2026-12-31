@@ -32,25 +32,25 @@
   {
    "name": "TSD Alpette",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD Petite Fontaine",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD Radaz",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
    "name": "TSF Cote 2000",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "TSF Jardin",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
@@ -116,13 +116,13 @@
   {
    "name": "Tp Schuss",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "TC Mont d Arbois",
    "sector": "Mont d'Arbois",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Gondola"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "TSD Ideal",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -146,13 +146,13 @@
   {
    "name": "TK Etudiants",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "kind": "Drag lift"
   },
   {
    "name": "TK Grand Vorasset",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -197,7 +197,7 @@
   {
    "name": "Capucine",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -209,25 +209,25 @@
   {
    "name": "Flocon",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Marmots",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Papillon",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Piste A",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -455,7 +455,7 @@
   {
    "name": "Alpage",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -479,7 +479,7 @@
   {
    "name": "Lutin",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -615,5 +615,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:07:17+00:00"
+ "checked": "2026-12-31T08:27:19+00:00"
 }

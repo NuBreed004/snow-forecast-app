@@ -30,12 +30,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Greitspitzlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Sonnenbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -222,6 +216,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Greitspitzlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Lange Wandbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -381,12 +381,6 @@
    "status": "OPEN"
   },
   {
-   "name": "9 Flimjoch Berg - Idalp",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
    "name": "23 Palinkopf Tal - Höllboden",
    "sector": null,
    "level": "blue",
@@ -426,12 +420,6 @@
    "name": "37 Bodenalpbahn Berg - Fimbamitte",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "41 Palinkopf - Piz Val Gronda Tal",
-   "sector": null,
-   "level": "route",
    "status": "OPEN"
   },
   {
@@ -562,6 +550,12 @@
   },
   {
    "name": "7a Velilltal",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "9 Flimjoch Berg - Idalp",
    "sector": null,
    "level": "route",
    "status": "CLOSED"
@@ -741,6 +735,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "41 Palinkopf - Piz Val Gronda Tal",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
    "name": "42 Val Gronda Berg - Val Gronda Tal",
    "sector": null,
    "level": "red",
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T07:47:16+00:00"
+ "checked": "2026-12-31T08:27:19+00:00"
 }

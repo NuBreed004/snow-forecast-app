@@ -128,7 +128,7 @@
   {
    "name": "Torchere",
    "sector": "Balme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -182,7 +182,7 @@
   {
    "name": "Etale",
    "sector": "Etale",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -194,7 +194,7 @@
   {
    "name": "Grands Laquais",
    "sector": "Etale",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -497,7 +497,7 @@
   {
    "name": "U'Fredy",
    "sector": "Etale",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -515,27 +515,27 @@
   {
    "name": "Les Joux",
    "sector": "Etale",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Les Laquais",
    "sector": "Etale",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Régine Cavagnoud",
    "sector": "Etale",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Le Tétras",
    "sector": "Etale",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:07:17+00:00"
+ "checked": "2026-12-31T08:27:19+00:00"
 }

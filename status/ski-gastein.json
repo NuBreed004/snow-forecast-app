@@ -30,6 +30,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Hohe Scharte Lift",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Angertalbahn",
    "sector": "Schlossalm",
    "kind": "Drag lift",
@@ -39,6 +45,12 @@
    "name": "Kaserebenbahn",
    "sector": "Schlossalm",
    "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jungeralmbahn",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
    "status": "OPEN"
   },
   {
@@ -58,18 +70,6 @@
    "sector": "Schlossalm",
    "kind": "Gondola",
    "status": "OPEN"
-  },
-  {
-   "name": "Jungeralmbahn",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Hohe Scharte Lift",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "CLOSED"
   },
   {
    "name": "Schlosshochalmlift",
@@ -121,5 +121,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T08:07:17+00:00"
+ "checked": "2026-12-31T08:27:19+00:00"
 }

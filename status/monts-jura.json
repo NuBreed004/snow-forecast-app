@@ -11,7 +11,7 @@
   {
    "name": "TSCD Montrond",
    "sector": "La Faucille",
-   "status": "DELAYED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -158,19 +158,19 @@
   {
    "name": "Stade",
    "sector": "La Faucille",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Tia-Tia",
    "sector": "La Faucille",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Tiercelet",
    "sector": "La Faucille",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -278,7 +278,7 @@
   {
    "name": "Gentianes",
    "sector": "Lélex - Crozet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -290,7 +290,7 @@
   {
    "name": "Pres",
    "sector": "Lélex - Crozet",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -342,5 +342,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:07:17+00:00"
+ "checked": "2026-12-31T08:27:19+00:00"
 }

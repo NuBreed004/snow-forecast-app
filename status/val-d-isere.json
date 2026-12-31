@@ -32,7 +32,7 @@
   {
    "name": "TSD Borsat",
    "sector": "Bellevarde",
-   "status": "CLOSED",
+   "status": "HOLD",
    "kind": "Detachable chairlift"
   },
   {
@@ -116,7 +116,7 @@
   {
    "name": "TSD Cascade",
    "sector": "Pisaillas",
-   "status": "OPEN",
+   "status": "HOLD",
    "kind": "Detachable chairlift"
   },
   {
@@ -347,7 +347,7 @@
   {
    "name": "OK haut",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -359,7 +359,7 @@
   {
    "name": "ORANGE haut",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -705,5 +705,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:07:17+00:00"
+ "checked": "2026-12-31T08:27:19+00:00"
 }
