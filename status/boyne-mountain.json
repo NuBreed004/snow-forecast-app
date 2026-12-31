@@ -2,9 +2,9 @@
  "resort": "Boyne Mountain",
  "operator": "Boyne Mountain (Boyne Resorts)",
  "source": "https://www.boynemountain.com/mountain-report",
- "updated": "2026-12-31T18:24:56Z",
+ "updated": "2026-12-31T18:51:34Z",
  "station": {
-  "open": false,
+  "open": true,
   "hours": "08:30–21:00"
  },
  "lifts": [
@@ -18,7 +18,7 @@
    "name": "Boyneland",
    "sector": "Boyne Mountain",
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Disciples 8",
@@ -36,7 +36,7 @@
    "name": "Estelle's Way",
    "sector": "Boyne Mountain",
    "kind": "Magic carpet",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Meadows",
@@ -48,7 +48,7 @@
    "name": "Mountain Express",
    "sector": "Boyne Mountain",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Ramshead",
@@ -93,7 +93,7 @@
    "name": "Boyneland",
    "sector": "Boyne Mountain",
    "level": null,
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Campbell's Alley",
@@ -117,7 +117,7 @@
    "name": "Deer Run",
    "sector": "Boyne Mountain",
    "level": null,
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Donna's Delight",
@@ -183,7 +183,7 @@
    "name": "Kircher's Corner",
    "sector": "Boyne Mountain",
    "level": null,
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Kunkle's Cut",
@@ -315,7 +315,7 @@
    "name": "Pierson",
    "sector": "Boyne Mountain",
    "level": null,
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "See-No-Land",
@@ -351,7 +351,7 @@
    "name": "Victor",
    "sector": "Boyne Mountain",
    "level": null,
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Zipline",
@@ -375,7 +375,7 @@
    "name": "Center McLouth",
    "sector": "Boyne Mountain",
    "level": null,
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Crazy Mustache",
@@ -423,7 +423,7 @@
    "name": "North McLouth",
    "sector": "Boyne Mountain",
    "level": null,
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Shepard's Glade",
@@ -435,7 +435,7 @@
    "name": "South McLouth",
    "sector": "Boyne Mountain",
    "level": null,
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Superbowl",
@@ -462,5 +462,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T18:27:16+00:00"
+ "checked": "2026-12-31T19:07:36+00:00"
 }
