@@ -14,7 +14,7 @@
   {
    "name": "TPH Olympique",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Cable car"
   },
   {
@@ -32,7 +32,7 @@
   {
    "name": "TSD Borsat",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Detachable chairlift"
   },
   {
@@ -44,13 +44,13 @@
   {
    "name": "TSD Loyes",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD Marmottes",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Detachable chairlift"
   },
   {
@@ -233,7 +233,7 @@
   {
    "name": "Borsat",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -245,7 +245,7 @@
   {
    "name": "Genepy",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -705,5 +705,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T11:07:20+00:00"
+ "checked": "2026-12-31T11:27:30+00:00"
 }

@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-31T10:15:34+00:00",
- "read": "2026-12-31T10:15:34+00:00",
+ "checked": "2026-12-31T11:35:56+00:00",
+ "read": "2026-12-31T11:35:56+00:00",
  "regions": {
   "FR:\"FR-03\"": {
    "level": 3,
@@ -2360,6 +2360,25 @@
    "kind": "forecast",
    "region": "IT-21-CN-01"
   },
+  "AVORG:2751": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [],
+   "published": "2026-12-30T23:30:00-07:00",
+   "from": "2026-12-30T23:30:00-07:00",
+   "until": "2026-12-31T23:30:00-07:00",
+   "provider": "Colorado Avalanche Information Center",
+   "link": "https://avalanche.state.co.us/",
+   "kind": "forecast",
+   "region": null
+  },
   "FR:\"FR-22\"": {
    "level": 3,
    "ratings": [
@@ -2652,6 +2671,25 @@
    "until": "2026-12-31T12:00:00-08:00",
    "provider": "Sierra Avalanche Center",
    "link": "https://www.sierraavalanchecenter.org/forecasts/avalanche/central-sierra-nevada#/central-sierra-nevada/",
+   "kind": "forecast",
+   "region": null
+  },
+  "AVORG:2754": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [],
+   "published": "2026-12-30T23:30:00-07:00",
+   "from": "2026-12-30T23:30:00-07:00",
+   "until": "2026-12-31T23:30:00-07:00",
+   "provider": "Colorado Avalanche Information Center",
+   "link": "https://avalanche.state.co.us/",
    "kind": "forecast",
    "region": null
   },
@@ -3165,19 +3203,19 @@
    "region": "CH-5124"
   },
   "AVORG:3014": {
-   "level": 3,
+   "level": 0,
    "ratings": [
     {
-     "level": 3,
+     "level": 0,
      "above": null,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-30T14:03:00-07:00",
-   "from": "2026-12-30T14:03:00-07:00",
-   "until": "2026-12-31T11:00:00-07:00",
+   "published": null,
+   "from": null,
+   "until": null,
    "provider": "Payette Avalanche Center",
    "link": "https://payetteavalanche.org/forecasts/avalanche/salmon-river-mountains",
    "kind": "forecast",
@@ -6687,25 +6725,6 @@
    "kind": "forecast",
    "region": "CH-1121"
   },
-  "AVORG:2754": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [],
-   "published": "2026-12-30T23:30:00-07:00",
-   "from": "2026-12-30T23:30:00-07:00",
-   "until": "2026-12-31T23:30:00-07:00",
-   "provider": "Colorado Avalanche Information Center",
-   "link": "https://avalanche.state.co.us/",
-   "kind": "forecast",
-   "region": null
-  },
   "AVORG:3054": {
    "level": 0,
    "ratings": [
@@ -8137,10 +8156,10 @@
    "region": "AT-06-05"
   },
   "NO:\"NO-3015\"": {
-   "level": 1,
+   "level": 2,
    "ratings": [
     {
-     "level": 1,
+     "level": 2,
      "above": null,
      "below": null,
      "period": "all_day"
@@ -8148,19 +8167,22 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
-     "above": 500,
+     "type": "persistent_weak_layers",
+     "above": 1000,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
+      "W",
       "NW"
      ]
     }
    ],
-   "published": "2026-12-30T15:37:05",
+   "published": "2026-12-31T11:33:25",
    "from": "2026-12-31T00:00:00",
    "until": "2026-12-31T23:59:59",
    "provider": "NVE",
@@ -9687,19 +9709,19 @@
    "region": null
   },
   "AVORG:2905": {
-   "level": 4,
+   "level": 0,
    "ratings": [
     {
-     "level": 4,
+     "level": 0,
      "above": null,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-30T14:00:00-07:00",
-   "from": "2026-12-30T14:00:00-07:00",
-   "until": "2026-12-31T11:00:00-07:00",
+   "published": null,
+   "from": null,
+   "until": null,
    "provider": "Sawtooth Avalanche Center",
    "link": "https://www.sawtoothavalanche.com/forecasts/avalanche/soldier-&-wood-river-valley-mtns",
    "kind": "forecast",
@@ -9758,19 +9780,19 @@
    "region": "CH-2121"
   },
   "AVORG:3015": {
-   "level": 3,
+   "level": 0,
    "ratings": [
     {
-     "level": 3,
+     "level": 0,
      "above": null,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-30T14:03:00-07:00",
-   "from": "2026-12-30T14:03:00-07:00",
-   "until": "2026-12-31T11:00:00-07:00",
+   "published": null,
+   "from": null,
+   "until": null,
    "provider": "Payette Avalanche Center",
    "link": "https://payetteavalanche.org/forecasts/avalanche/west-mountains",
    "kind": "forecast",
@@ -10420,63 +10442,6 @@
    "link": "https://lauegi.report/en",
    "kind": "forecast",
    "region": "ES-CT-L-01"
-  },
-  "AVORG:2752": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [],
-   "published": "2026-12-29T23:30:00-07:00",
-   "from": "2026-12-29T23:30:00-07:00",
-   "until": "2026-12-30T23:30:00-07:00",
-   "provider": "Colorado Avalanche Information Center",
-   "link": "https://avalanche.state.co.us/",
-   "kind": "forecast",
-   "region": null
-  },
-  "AVORG:2738": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [],
-   "published": "2026-12-29T23:30:00-07:00",
-   "from": "2026-12-29T23:30:00-07:00",
-   "until": "2026-12-30T23:30:00-07:00",
-   "provider": "Colorado Avalanche Information Center",
-   "link": "https://avalanche.state.co.us/",
-   "kind": "forecast",
-   "region": null
-  },
-  "AVORG:2697": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [],
-   "published": "2026-12-29T23:30:00-07:00",
-   "from": "2026-12-29T23:30:00-07:00",
-   "until": "2026-12-30T23:30:00-07:00",
-   "provider": "Colorado Avalanche Information Center",
-   "link": "https://avalanche.state.co.us/",
-   "kind": "forecast",
-   "region": null
   }
  },
  "resorts": {
@@ -10595,6 +10560,9 @@
   "Arosa Lenzerheide": "SLF:\"CH-5122\"",
   "Artesina": "IT-21:\"IT-21-CN-01\"",
   "Arêches Beaufort": "FR:\"FR-05\"",
+  "Aspen Highlands": "AVORG:2751",
+  "Aspen Mountain": "AVORG:2751",
+  "Aspen Snowmass": "AVORG:2751",
   "Auron": "FR:\"FR-22\"",
   "Aussois": "FR:\"FR-11\"",
   "Axamer Lizum - Muttereralm": "AT-07:\"AT-07-14-04\"",
@@ -10604,6 +10572,7 @@
   "Banff Sunshine Village": "AVCAN:[51.09, -115.77]",
   "Bardonecchia": "IT-21:\"IT-21-TO-03\"",
   "Bear Valley": "AVORG:2458",
+  "Beaver Creek Resort (Arrowhead Mountain)": "AVORG:2754",
   "Beaver Mountain": "AVORG:1736",
   "Belalp": "SLF:\"CH-4214\"",
   "Belvedere - Col Rodella - Passo Pordoi": "IT-32-TN:\"IT-32-TN-16\"",
@@ -10626,6 +10595,7 @@
   "Brundage Mountain": "AVORG:3014",
   "Buffaure - Ciampac": "IT-32-TN:\"IT-32-TN-16\"",
   "Bugnenets-Savagnières": "SLF:\"CH-8211\"",
+  "Buttermilk": "AVORG:2751",
   "Bydalsfjällen": "SE:\"SE-03\"",
   "Bödele": "AT-08:\"AT-08-01\"",
   "Campo Felice": "IT-MeteoMont:\"IT-MeteoMont-11-5\"",
@@ -10643,6 +10613,7 @@
   "Cortina d'Ampezzo": "IT-34:\"IT-34-BL-02\"",
   "Corvatsch-Furtschellas": "SLF:\"CH-7114\"",
   "Crans-Montana": "SLF:\"CH-4121\"",
+  "Crested Butte Mountain Resort": "AVORG:2751",
   "Crystal Mountain": "AVORG:3023",
   "Cypress Mountain": "AVCAN:[49.39, -123.19]",
   "Czarna Góra Resort": "CZ:\"CZ-06\"",
@@ -10930,6 +10901,7 @@
   "Speikboden": "IT-32-BZ:\"IT-32-BZ-10\"",
   "Spieljoch - Fügen": "AT-07:\"AT-07-16\"",
   "St Johann in Tirol": "AT-07:\"AT-07-18\"",
+  "Steamboat Ski Resort": "AVORG:2754",
   "Stevens Pass": "AVORG:3024",
   "Stoos": "SLF:\"CH-2133\"",
   "Stubai": "AT-07:\"AT-07-22\"",
@@ -10961,6 +10933,7 @@
   "Turracher Höhe": "AT-06:\"AT-06-18-03\"",
   "Tänndalen": "SE:\"SE-07\"",
   "Unterbäch - Eischoll": "SLF:\"CH-4221\"",
+  "Vail": "AVORG:2754",
   "Val Cenis": "FR:\"FR-11\"",
   "Val Gardena": "IT-32-BZ:\"IT-32-BZ-18\"",
   "Val d'Allos - Le Seignus": "FR:\"FR-22\"",
@@ -10997,14 +10970,6 @@
   "Zoncolan": "IT-36:\"IT-36-UD-02\"",
   "Åre": "SE:\"SE-03\"",
   "Špindlerův Mlýn": "CZ:\"CZ-04\"",
-  "Baqueira Beret": "ES-CT-L:\"ES-CT-L-01\"",
-  "Aspen Highlands": "AVORG:2752",
-  "Aspen Mountain": "AVORG:2752",
-  "Aspen Snowmass": "AVORG:2752",
-  "Beaver Creek Resort (Arrowhead Mountain)": "AVORG:2738",
-  "Buttermilk": "AVORG:2752",
-  "Crested Butte Mountain Resort": "AVORG:2752",
-  "Steamboat Ski Resort": "AVORG:2697",
-  "Vail": "AVORG:2738"
+  "Baqueira Beret": "ES-CT-L:\"ES-CT-L-01\""
  }
 }

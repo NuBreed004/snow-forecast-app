@@ -72,12 +72,6 @@
    "kind": "Cable car"
   },
   {
-   "name": "Ifen II",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Cable car"
-  },
-  {
    "name": "Jedermannlift",
    "sector": null,
    "status": "OPEN",
@@ -130,12 +124,6 @@
    "sector": null,
    "status": "OPEN",
    "kind": "Drag lift"
-  },
-  {
-   "name": "Olympiabahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
   },
   {
    "name": "Parsennbahn",
@@ -234,6 +222,12 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Ifen II",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Cable car"
+  },
+  {
    "name": "Koblat",
    "sector": null,
    "status": "CLOSED",
@@ -244,6 +238,12 @@
    "sector": null,
    "status": "CLOSED",
    "kind": "Gondola"
+  },
+  {
+   "name": "Olympiabahn",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
   },
   {
    "name": "Schlößlelift",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T11:07:20+00:00"
+ "checked": "2026-12-31T11:27:30+00:00"
 }

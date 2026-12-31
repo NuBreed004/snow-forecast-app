@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2026-12-31T11:52:00+01:00",
+ "updated": "2026-12-31T12:26:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -207,7 +207,7 @@
    "name": "Drus",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Ethérolla",
@@ -249,7 +249,7 @@
    "name": "Les Chottes",
    "sector": "4 Vallées",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Les Masses",
@@ -333,7 +333,7 @@
    "name": "Thyon 2000",
    "sector": "4 Vallées",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tortin",
@@ -357,7 +357,7 @@
    "name": "Tsa",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Veysonnaz",
@@ -852,7 +852,7 @@
    "name": "Les Chottes",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Les Crêtes",
@@ -864,7 +864,7 @@
    "name": "Les Drus",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Les Masses",
@@ -1038,7 +1038,7 @@
    "name": "Tsa",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Variante Pracondu",
@@ -1047,5 +1047,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T11:07:20+00:00"
+ "checked": "2026-12-31T11:27:30+00:00"
 }

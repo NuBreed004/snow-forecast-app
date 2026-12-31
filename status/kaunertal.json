@@ -2,7 +2,7 @@
  "resort": "Kaunertaler Gletscher",
  "operator": "Kaunertaler Gletscherbahnen",
  "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html",
- "updated": "2026-12-31T10:50:00+01:00",
+ "updated": "2026-12-31T12:10:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -32,19 +32,19 @@
   {
    "name": "Ochsenalmbahn I",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "Ochsenalmbahn II",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "Weißseejochbahn",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -71,7 +71,7 @@
   {
    "name": "Funslope bei Piste Nr. 15 / Karlesjochbahn",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -89,13 +89,13 @@
   {
    "name": "Murml",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Kanonenrohr",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -203,7 +203,7 @@
   {
    "name": "Schmugglerin",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -225,5 +225,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-31T10:07:26+00:00"
+ "checked": "2026-12-31T11:27:30+00:00"
 }

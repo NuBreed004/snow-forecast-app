@@ -51,7 +51,7 @@
    "name": "Älplerseil Untertrübsee – Trübsee",
    "sector": null,
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Engstlenalp – Jochpass",
@@ -123,13 +123,13 @@
    "name": "Engelberg – Ristis",
    "sector": null,
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Ristis – Brunnihütte",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Yeti-Park Ristis – Kinderland",
@@ -141,7 +141,7 @@
    "name": "Schonegg",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Klostermatte (Tellerlift bis Stütze 3)",
@@ -264,31 +264,31 @@
    "name": "2 Stand - Rindertitlis (Zubringer)",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "2a Stand - Rindertitlis",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "2b Rindertitlis - Trübsee",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "2c Laubersgrat - Stand",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "2d Stand – Rindertitlis (Skiweg)",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "3a Laubersgrat - Rindertitlis",
@@ -300,7 +300,7 @@
    "name": "3b Laubersgrat - Rindertitlis",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "4a Erika: Laubersgrat - Rindertitlis",
@@ -312,7 +312,7 @@
    "name": "4b Erika: Laubersgrat - Rindertitlis",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "7 Jochpass - Trübsee",
@@ -447,5 +447,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T11:07:20+00:00"
+ "checked": "2026-12-31T11:27:30+00:00"
 }
