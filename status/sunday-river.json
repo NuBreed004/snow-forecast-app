@@ -2,7 +2,7 @@
  "resort": "Sunday River",
  "operator": "Sunday River (Boyne Resorts)",
  "source": "https://www.sundayriver.com/mountain-report",
- "updated": "2026-12-31T13:10:24Z",
+ "updated": "2026-12-31T13:56:21Z",
  "station": {
   "open": true,
   "hours": "08:00–15:30"
@@ -48,7 +48,7 @@
    "name": "Chondola #7",
    "sector": "South Ridge",
    "kind": "Gondola",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "South Ridge Express #2",
@@ -120,7 +120,7 @@
    "name": "Jordan Mountain Double #13",
    "sector": "Jordan Bowl",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
  "tz": "America/New_York",
@@ -966,5 +966,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T13:27:15+00:00"
+ "checked": "2026-12-31T14:07:16+00:00"
 }

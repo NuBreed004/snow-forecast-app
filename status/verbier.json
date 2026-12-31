@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2026-12-31T14:39:00+01:00",
+ "updated": "2026-12-31T14:52:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -444,7 +444,7 @@
    "name": "Col des Mines",
    "sector": "Verbier",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Combe",
@@ -570,7 +570,7 @@
    "name": "Vallon d'Arbi",
    "sector": "Verbier",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Combe du Nord",
@@ -1047,5 +1047,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T13:47:15+00:00"
+ "checked": "2026-12-31T14:07:16+00:00"
 }

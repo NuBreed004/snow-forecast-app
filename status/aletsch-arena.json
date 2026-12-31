@@ -2,7 +2,7 @@
  "resort": "Aletsch Arena",
  "operator": "Aletsch Bahnen",
  "source": "https://www.aletscharena.ch/hier-jetzt/live/statusbericht/statusbericht-winter",
- "updated": "2026-12-31T14:46:00+01:00",
+ "updated": "2026-12-31T15:08:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -195,7 +195,7 @@
    "name": "Heimatt Fiescheralp",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Fiescheralp – Eggishorn",
@@ -768,7 +768,7 @@
    "name": "Flesch",
    "sector": null,
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Speedstrecke Fiescheralp",
@@ -780,13 +780,13 @@
    "name": "Panorama-Bärgeralpa",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Verbindung Panorama",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "OUT_OF_PERIOD"
   },
   {
    "name": "Wilerriebi",
@@ -798,13 +798,13 @@
    "name": "Konkordia",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Jungfrau",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Verbindung Heimatt-Jungfrau",
@@ -816,13 +816,13 @@
    "name": "Silberschuss",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Wartbiel",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Laxeralp",
@@ -846,7 +846,7 @@
    "name": "Heimatt",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Abfahrt Lax ab Galvera Tal",
@@ -882,19 +882,19 @@
    "name": "Brunnegga",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Verbindung Brunnegga",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Stafel",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Brunnegga Grat",
@@ -927,5 +927,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T13:47:15+00:00"
+ "checked": "2026-12-31T14:07:16+00:00"
 }

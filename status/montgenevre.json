@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-31T14:44:00+01:00",
+ "updated": "2026-12-31T15:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -87,7 +87,7 @@
    "name": "TK Alp",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "TC10 Rocher de l Aigle",
@@ -135,7 +135,7 @@
    "name": "TC10 Fourneous",
    "sector": "Montgenèvre",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Paris",
@@ -210,7 +210,7 @@
    "name": "Ch. du Rocher Rouge",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Poussins",
@@ -414,7 +414,7 @@
    "name": "Trois Scies",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tetras",
@@ -435,5 +435,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T13:47:15+00:00"
+ "checked": "2026-12-31T14:07:16+00:00"
 }

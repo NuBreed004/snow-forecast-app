@@ -141,6 +141,126 @@
  "tz": "Europe/Zurich",
  "runs": [
   {
+   "name": "22 Brandegg - Grindelwald Grund",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "22 Arven - Brandegg",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "36 Allmend - Wengen Dorf",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "36 Wengernalp - Allmend",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "36 Kleine Scheidegg - Wengernalp",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "37 Wengernalp - Wixi",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "2 Wasserwendi Slow-Slope",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6 Läger",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "12 Rohr",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "22 Kleine Scheidegg - Arven",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "24 Schattwald",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "25 Phenix",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "23 Aspen - Grindelwald Grund",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "31 Schwarzen",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "16 Gummi Nord",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "36 Bumps",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3 Grindelwald Grund via Holenstein➔Aspen",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "21 Grindelwald Grund via Tschuggen➔Aspen",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "22 Grindelwald Grund via Mettlen➔Brandegg",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "36 Wengen",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "3 Holenstein - Grindelwald Grund",
    "sector": null,
    "level": "red",
@@ -327,120 +447,6 @@
    "status": "OPEN"
   },
   {
-   "name": "3 Grindelwald Grund via Holenstein➔Aspen",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "21 Grindelwald Grund via Tschuggen➔Aspen",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "22 Grindelwald Grund via Mettlen➔Brandegg",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "36 Wengen",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "22 Brandegg - Grindelwald Grund",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "22 Arven - Brandegg",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "36 Allmend - Wengen Dorf",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "36 Wengernalp - Allmend",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "36 Kleine Scheidegg - Wengernalp",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "37 Wengernalp - Wixi",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "2 Wasserwendi Slow-Slope",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "6 Läger",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "12 Rohr",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "22 Kleine Scheidegg - Arven",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "24 Schattwald",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "25 Phenix",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "23 Aspen - Grindelwald Grund",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "31 Schwarzen",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "36 Bumps",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "45 Lauberhorn-Start - Hanneggbrücke",
    "sector": null,
    "level": "black",
@@ -499,13 +505,7 @@
    "sector": null,
    "level": "black",
    "status": "OPEN"
-  },
-  {
-   "name": "16 Gummi Nord",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T13:47:15+00:00"
+ "checked": "2026-12-31T14:07:16+00:00"
 }

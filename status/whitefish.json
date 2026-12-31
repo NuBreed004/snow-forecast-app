@@ -105,6 +105,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Corkscrew",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "Easy Out",
    "sector": "Chair 1 - Big Mountain Express",
    "level": "green",
@@ -112,12 +118,6 @@
   },
   {
    "name": "Inspiration",
-   "sector": "Chair 1 - Big Mountain Express",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "Over the Hill Gang",
    "sector": "Chair 1 - Big Mountain Express",
    "level": "blue",
    "status": "OPEN"
@@ -174,12 +174,6 @@
    "name": "Chute",
    "sector": "Chair 1 - Big Mountain Express",
    "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "Corkscrew",
-   "sector": "Chair 1 - Big Mountain Express",
-   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -264,6 +258,12 @@
    "name": "North Bowl Face",
    "sector": "Chair 1 - Big Mountain Express",
    "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Over the Hill Gang",
+   "sector": "Chair 1 - Big Mountain Express",
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -399,12 +399,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Hogan's",
-   "sector": "Chair 4 - Snow Ghost Express",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "Hogan's East",
    "sector": "Chair 4 - Snow Ghost Express",
    "level": "blue",
@@ -414,6 +408,12 @@
    "name": "Friends of Langley",
    "sector": "Chair 4 - Snow Ghost Express",
    "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hogan's",
+   "sector": "Chair 4 - Snow Ghost Express",
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -579,6 +579,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Glory Hole",
+   "sector": "Chair 8 - Hellroaring",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "Hell Fire",
    "sector": "Chair 8 - Hellroaring",
    "level": "blue",
@@ -598,12 +604,6 @@
   },
   {
    "name": "Connie's Coulee",
-   "sector": "Chair 8 - Hellroaring",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "Glory Hole",
    "sector": "Chair 8 - Hellroaring",
    "level": "black",
    "status": "OPEN"
@@ -681,6 +681,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Hidden Meadow",
+   "sector": "Chair 11 - Flower Point",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "Inside Road",
    "sector": "Chair 11 - Flower Point",
    "level": "blue",
@@ -693,6 +699,12 @@
    "status": "OPEN"
   },
   {
+   "name": "One Grand Parade",
+   "sector": "Chair 11 - Flower Point",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "Outside Road",
    "sector": "Chair 11 - Flower Point",
    "level": "black",
@@ -700,18 +712,6 @@
   },
   {
    "name": "Ridge Run",
-   "sector": "Chair 11 - Flower Point",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "Hidden Meadow",
-   "sector": "Chair 11 - Flower Point",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "One Grand Parade",
    "sector": "Chair 11 - Flower Point",
    "level": "blue",
    "status": "OPEN"
@@ -735,15 +735,15 @@
    "status": "OPEN"
   },
   {
-   "name": "Whiskey Spring",
-   "sector": "Bigfoot T-Bar 2",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "Stumptown",
    "sector": "Bigfoot T-Bar 2",
    "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Whiskey Spring",
+   "sector": "Bigfoot T-Bar 2",
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -795,5 +795,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T20:07:21+00:00"
+ "checked": "2026-12-31T14:07:16+00:00"
 }

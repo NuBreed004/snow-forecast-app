@@ -27,7 +27,7 @@
    "name": "Sundown Express",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Timberline",
@@ -45,7 +45,7 @@
    "name": "Sun Tunnel",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "DMI",
@@ -402,13 +402,13 @@
    "name": "Confidence",
    "sector": "Sundown Express",
    "level": "green",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Dead Horse",
    "sector": "Sundown Express",
    "level": "green",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Slow Poke",
@@ -420,31 +420,31 @@
    "name": "Ambush",
    "sector": "Sundown Express",
    "level": "blue",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Kwickdraw",
    "sector": "Sundown Express",
    "level": "blue",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Shotgun",
    "sector": "Sundown Express",
    "level": "blue",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Winchester",
    "sector": "Sundown Express",
    "level": "blue",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Showdown",
    "sector": "Sundown Express",
    "level": "black",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Drifter",
@@ -963,5 +963,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-30T23:07:19+00:00"
+ "checked": "2026-12-31T14:07:16+00:00"
 }

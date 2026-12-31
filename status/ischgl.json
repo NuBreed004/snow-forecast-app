@@ -84,12 +84,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Zeblasbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Paznauner Thayabahn",
    "sector": null,
    "kind": "Chairlift",
@@ -211,6 +205,12 @@
   },
   {
    "name": "Palinkopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zeblasbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -387,24 +387,6 @@
    "status": "OPEN"
   },
   {
-   "name": "20 Palinkopf - Palinkopfbahn Tal",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "21 Zeblasbahn Berg - Zeblasbahn Tal",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "22 Palinkopf - Palinkopfbahn Tal",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "23 Palinkopf Tal - Höllboden",
    "sector": null,
    "level": "blue",
@@ -435,24 +417,6 @@
    "status": "OPEN"
   },
   {
-   "name": "33 Palinkopf - Paznauner Thaya",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "34 Bodenalpbahn Bergstation - Paznauner Thaya",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "34 Höllspitz - Bodenalpbahn Bergstation",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "36 Paznauner Thaya - Bodenalp",
    "sector": null,
    "level": "red",
@@ -460,36 +424,6 @@
   },
   {
    "name": "37 Bodenalpbahn Berg - Fimbamitte",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "38 Höllspitzbahn Berg - Gampen",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "40 Palinkopf - Gampenalp",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "40a Palinkopf - Gampenalp",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "40b Gampenbahn Tal - Bodenalpe",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "40c Gampenalp",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -531,12 +465,6 @@
    "status": "OPEN"
   },
   {
-   "name": "64 Idjoch - Salaas",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "69 Alp Trida Sattel - Alp Trida",
    "sector": null,
    "level": "blue",
@@ -561,18 +489,6 @@
    "status": "OPEN"
   },
   {
-   "name": "72a Idjoch - Salaas",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "80 Schipiste nach Samnaun Dorf",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "80a Samnaun Dorf – Talstation Ravaisch",
    "sector": null,
    "level": "blue",
@@ -582,12 +498,6 @@
    "name": "80b Samnaun Dorf – Talstation Ravaisch",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "80c Zeblasbahn Bergstation - Samnaun",
-   "sector": null,
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -681,6 +591,24 @@
    "status": "CLOSED"
   },
   {
+   "name": "20 Palinkopf - Palinkopfbahn Tal",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "21 Zeblasbahn Berg - Zeblasbahn Tal",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "22 Palinkopf - Palinkopfbahn Tal",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "26 Höllkar",
    "sector": null,
    "level": "route",
@@ -699,9 +627,33 @@
    "status": "CLOSED"
   },
   {
+   "name": "33 Palinkopf - Paznauner Thaya",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "34 Bodenalpbahn Bergstation - Paznauner Thaya",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "34 Höllspitz - Bodenalpbahn Bergstation",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
    "name": "35 Höllspitz - Paznauner Thaya",
    "sector": null,
    "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "38 Höllspitzbahn Berg - Gampen",
+   "sector": null,
+   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -711,9 +663,33 @@
    "status": "CLOSED"
   },
   {
+   "name": "40 Palinkopf - Gampenalp",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "40a Palinkopf - Gampenalp",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "40a Gampenalp",
    "sector": null,
    "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "40b Gampenbahn Tal - Bodenalpe",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "40c Gampenalp",
+   "sector": null,
+   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -738,6 +714,12 @@
    "name": "61 Grivaleabahn Tal - Samnaun Laret",
    "sector": null,
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "64 Idjoch - Salaas",
+   "sector": null,
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -801,7 +783,25 @@
    "status": "CLOSED"
   },
   {
+   "name": "72a Idjoch - Salaas",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "76 Grivaleabahn Berg - Grivaleabahn Tal",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "80 Schipiste nach Samnaun Dorf",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "80c Zeblasbahn Bergstation - Samnaun",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T13:47:15+00:00"
+ "checked": "2026-12-31T14:07:16+00:00"
 }

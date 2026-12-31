@@ -2,7 +2,7 @@
  "resort": "SkiWelt Wilder Kaiser - Brixental",
  "operator": "SkiWelt Wilder Kaiser - Brixental",
  "source": "https://www.skiwelt.at/de/liftstatus.html",
- "updated": "2026-12-31T12:30:00+01:00",
+ "updated": "2026-12-31T15:00:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -87,13 +87,13 @@
    "name": "8er Gondelbahn Salvenbahn II",
    "sector": "Hopfgarten - Itter",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "10er Gondelbahn Salvistabahn",
    "sector": "Hopfgarten - Itter",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Hohe Salve I",
@@ -135,7 +135,7 @@
    "name": "Kasbichlbahn",
    "sector": "Hopfgarten - Itter",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tellerschlepplift Salvista",
@@ -1845,5 +1845,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T11:47:20+00:00"
+ "checked": "2026-12-31T14:07:16+00:00"
 }

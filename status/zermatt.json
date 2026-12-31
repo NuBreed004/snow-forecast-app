@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-31T14:45:00+01:00",
+ "updated": "2026-12-31T15:05:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -204,13 +204,13 @@
    "status": "OPEN"
   },
   {
-   "name": "Pancheron",
+   "name": "Bontadini",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
-   "name": "Bontadini",
+   "name": "Pancheron",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "CLOSED"
@@ -855,5 +855,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T13:47:15+00:00"
+ "checked": "2026-12-31T14:07:16+00:00"
 }
