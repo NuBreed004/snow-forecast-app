@@ -23,7 +23,7 @@
   {
    "name": "TS Eterlou",
    "sector": "Aussois",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -47,7 +47,7 @@
   {
    "name": "TK Plan Sec",
    "sector": "Aussois",
-   "status": "CLOSED",
+   "status": "DELAYED",
    "kind": "Drag lift"
   },
   {
@@ -179,7 +179,7 @@
   {
    "name": "TS Norma 2",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -239,7 +239,7 @@
   {
    "name": "TLC Pré Pinet",
    "sector": "Repose",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Magic carpet"
   }
  ],
@@ -248,7 +248,7 @@
   {
    "name": "L'Eterlou",
    "sector": "Aussois",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -278,13 +278,13 @@
   {
    "name": "Chamois",
    "sector": "Aussois",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "L'Armoise",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -350,7 +350,7 @@
   {
    "name": "Plan Sec",
    "sector": "Aussois",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -656,7 +656,7 @@
   {
    "name": "Jeu",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -704,7 +704,7 @@
   {
    "name": "Corniche",
    "sector": "Punta Bagna",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -734,7 +734,7 @@
   {
    "name": "Les Marmottes",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -758,7 +758,7 @@
   {
    "name": "Le Pracara",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -776,25 +776,25 @@
   {
    "name": "Les Crêtes",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Les Perdrix",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Norma 1",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Norma 2",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -894,5 +894,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:27:19+00:00"
+ "checked": "2026-12-31T08:47:19+00:00"
 }

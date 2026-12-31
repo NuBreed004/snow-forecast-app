@@ -2,7 +2,7 @@
  "resort": "Font-Romeu Pyrénées 2000",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/font-romeu-pyrenees-2000/info-pistes",
- "updated": "2026-12-31T09:15:00+01:00",
+ "updated": "2026-12-31T09:30:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -98,7 +98,7 @@
   {
    "name": "TSD Carlit Express",
    "sector": "La Calme",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -263,7 +263,7 @@
   {
    "name": "Compétition",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "level": "black"
   },
   {
@@ -347,7 +347,7 @@
   {
    "name": "Stade de slalom Loïc Aribaud",
    "sector": "La Calme",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
@@ -429,5 +429,5 @@
    "level": "blue"
   }
  ],
- "checked": "2026-12-31T08:27:19+00:00"
+ "checked": "2026-12-31T08:47:19+00:00"
 }

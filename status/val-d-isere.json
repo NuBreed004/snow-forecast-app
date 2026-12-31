@@ -44,7 +44,7 @@
   {
    "name": "TSD Loyes",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Detachable chairlift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "TS Mont Blanc",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
@@ -116,7 +116,7 @@
   {
    "name": "TSD Cascade",
    "sector": "Pisaillas",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -305,13 +305,13 @@
   {
    "name": "Les Tines",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Moutons",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -371,7 +371,7 @@
   {
    "name": "Santons",
    "sector": "Bellevarde",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -467,7 +467,7 @@
   {
    "name": "Signal",
    "sector": "Fornet/Iseran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -479,7 +479,7 @@
   {
    "name": "Lac Cema",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -503,37 +503,37 @@
   {
    "name": "Pays Desert",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Pisaillas",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Trav.des Arses",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Cascade",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Combe du Geant",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Moraine",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -705,5 +705,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:27:19+00:00"
+ "checked": "2026-12-31T08:47:19+00:00"
 }

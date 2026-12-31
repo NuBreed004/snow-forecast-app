@@ -56,25 +56,25 @@
   {
    "name": "TSD Buche Croisee",
    "sector": "Roselette",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "TK du Signal",
    "sector": "Roselette",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK de Roselette",
    "sector": "Roselette",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK Pierre Blanche",
    "sector": "Roselette",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -110,7 +110,7 @@
   {
    "name": "TK de la Grevettaz",
    "sector": "Tierces",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -341,7 +341,7 @@
   {
    "name": "Les Rhodos",
    "sector": "Tierces",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -447,5 +447,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:27:19+00:00"
+ "checked": "2026-12-31T08:47:19+00:00"
 }

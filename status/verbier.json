@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2026-12-31T09:26:00+01:00",
+ "updated": "2026-12-31T09:39:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -105,7 +105,7 @@
    "name": "Tapis Rouge",
    "sector": "Verbier",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tapis Tzoumaz",
@@ -207,7 +207,7 @@
    "name": "Drus",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Ethérolla",
@@ -249,7 +249,7 @@
    "name": "Les Chottes",
    "sector": "4 Vallées",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Les Masses",
@@ -261,7 +261,7 @@
    "name": "Matze",
    "sector": "4 Vallées",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Muraz",
@@ -291,7 +291,7 @@
    "name": "Prarion - Plan du Fou",
    "sector": "4 Vallées",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Prarion-Tracouet",
@@ -303,7 +303,7 @@
    "name": "Siviez - Plan du fou",
    "sector": "4 Vallées",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Slow Vallon",
@@ -612,7 +612,7 @@
    "name": "Planards-Carrefour",
    "sector": "La Tzoumaz",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Planards-Esserts",
@@ -732,7 +732,7 @@
    "name": "Combatseline",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Ethérolla",
@@ -834,7 +834,7 @@
    "name": "La Meina",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "La Nationale",
@@ -852,7 +852,7 @@
    "name": "Les Chottes",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Les Crêtes",
@@ -864,7 +864,7 @@
    "name": "Les Drus",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Les Masses",
@@ -906,13 +906,13 @@
    "name": "Nendaz-Siviez par plan du fou",
    "sector": "4 Vallées",
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Novelly",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Patiefray",
@@ -948,19 +948,19 @@
    "name": "Plan du Fou - Siviez",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Plan du Fou – Fontaines",
    "sector": "4 Vallées",
    "level": "black",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Siviez",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Siviez - Verbier (Via Chassoure)",
@@ -1047,5 +1047,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T08:27:19+00:00"
+ "checked": "2026-12-31T08:47:19+00:00"
 }

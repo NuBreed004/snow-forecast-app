@@ -86,7 +86,7 @@
   {
    "name": "TK Poya 1",
    "sector": "Poya",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -98,7 +98,7 @@
   {
    "name": "Fil Neige Poya",
    "sector": "Poya",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Rope tow"
   },
   {
@@ -287,21 +287,21 @@
   {
    "name": "Poya 1 Rouge",
    "sector": "Poya",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Poya 2 Rouge",
    "sector": "Poya",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Poya 2 Noire",
    "sector": "Poya",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:07:17+00:00"
+ "checked": "2026-12-31T08:47:19+00:00"
 }

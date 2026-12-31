@@ -86,7 +86,7 @@
   {
    "name": "P'tit Bossonnet",
    "sector": "Aiguille",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -194,7 +194,7 @@
   {
    "name": "Grands Laquais",
    "sector": "Etale",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -281,7 +281,7 @@
   {
    "name": "Var",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -503,13 +503,13 @@
   {
    "name": "Coverie",
    "sector": "Etale",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Grand Montagne",
    "sector": "Etale",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -521,7 +521,7 @@
   {
    "name": "Les Laquais",
    "sector": "Etale",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -537,5 +537,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:27:19+00:00"
+ "checked": "2026-12-31T08:47:19+00:00"
 }

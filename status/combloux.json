@@ -38,7 +38,7 @@
   {
    "name": "TSF Jouty",
    "sector": "Portes du Mont-Blanc",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -56,7 +56,7 @@
   {
    "name": "TSF Tete Torraz",
    "sector": "Portes du Mont-Blanc",
-   "status": "HOLD",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
@@ -98,7 +98,7 @@
   {
    "name": "TK Torraz",
    "sector": "Portes du Mont-Blanc",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -251,7 +251,7 @@
   {
    "name": "Plaine Joux",
    "sector": "Portes du Mont-Blanc",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -281,7 +281,7 @@
   {
    "name": "Boenet",
    "sector": "Portes du Mont-Blanc",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -359,7 +359,7 @@
   {
    "name": "Jorace",
    "sector": "Portes du Mont-Blanc",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -377,7 +377,7 @@
   {
    "name": "Porrez",
    "sector": "Portes du Mont-Blanc",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -513,5 +513,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:27:19+00:00"
+ "checked": "2026-12-31T08:47:19+00:00"
 }

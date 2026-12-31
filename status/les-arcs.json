@@ -14,7 +14,7 @@
   {
    "name": "Arpette.",
    "sector": "Arc 1600",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -80,7 +80,7 @@
   {
    "name": "Transarc 2",
    "sector": "Arc 1800",
-   "status": "HOLD",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -92,7 +92,7 @@
   {
    "name": "Carreley.",
    "sector": "Arc 1800",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -152,7 +152,7 @@
   {
    "name": "Bois de l'Ours.",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -719,7 +719,7 @@
   {
    "name": "LAC",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -761,7 +761,7 @@
   {
    "name": "Bois de l'Ours",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -803,7 +803,7 @@
   {
    "name": "Lanches",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -1011,5 +1011,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:27:19+00:00"
+ "checked": "2026-12-31T08:47:19+00:00"
 }

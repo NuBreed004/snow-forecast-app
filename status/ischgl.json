@@ -30,6 +30,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Flimjochbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Idjochbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Sonnenbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -150,6 +162,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Flimsattelbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Visnitzbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -186,6 +204,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Viderjochbahn 2",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Musellalift",
    "sector": null,
    "kind": "Drag lift",
@@ -202,18 +226,6 @@
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
-  },
-  {
-   "name": "Flimjochbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Idjochbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
   },
   {
    "name": "Greitspitzlift",
@@ -258,12 +270,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Flimsattelbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Alp Trider Ecklift",
    "sector": null,
    "kind": "Drag lift",
@@ -271,12 +277,6 @@
   },
   {
    "name": "Greitspitzbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Viderjochbahn 2",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -381,6 +381,42 @@
    "status": "OPEN"
   },
   {
+   "name": "9 Flimjoch Berg - Idalp",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "10 Flimjoch - Idalp",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Idjoch - Idalp",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "12 Idjoch - Höllboden",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "13 Greitspitze - Idalp",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "13 Beginn Piste Eleven",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "23 Palinkopf Tal - Höllboden",
    "sector": null,
    "level": "blue",
@@ -435,6 +471,12 @@
    "status": "OPEN"
   },
   {
+   "name": "62b Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "62a Viderjoch - Alp Trida",
    "sector": null,
    "level": "red",
@@ -442,6 +484,12 @@
   },
   {
    "name": "63 Idjoch - Alp Trida",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "64 Idjoch - Salaas",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -507,9 +555,27 @@
    "status": "OPEN"
   },
   {
+   "name": "70 Greitspitze - Salaas",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "70a Greitspitze - Salaas",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "71 Viderjochbahn Berg - Salaas",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "72a Idjoch - Salaas",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -555,45 +621,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "9 Flimjoch Berg - Idalp",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "10 Flimjoch - Idalp",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "11 Idjoch - Idalp",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "12 Idjoch - Höllboden",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "12a Idjoch - Höllkar",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "13 Greitspitze - Idalp",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "13 Beginn Piste Eleven",
-   "sector": null,
-   "level": "black",
    "status": "CLOSED"
   },
   {
@@ -759,39 +789,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "62b Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "64 Idjoch - Salaas",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "70 Greitspitze - Salaas",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "70a Greitspitze - Salaas",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "72 Greitspitze - 72a",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "72a Idjoch - Salaas",
-   "sector": null,
-   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T08:27:19+00:00"
+ "checked": "2026-12-31T08:47:19+00:00"
 }

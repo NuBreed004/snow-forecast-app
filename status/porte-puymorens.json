@@ -11,19 +11,19 @@
   {
    "name": "TK Fontfrede 1",
    "sector": "Fontfrede",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Fontfrede 2",
    "sector": "Fontfrede",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TSD Le Dôme de la Mine",
    "sector": "La Mine",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "Fontfrede",
    "sector": "Fontfrede",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -122,25 +122,25 @@
   {
    "name": "Le Panoramique",
    "sector": "La Mine",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "La Mine",
    "sector": "La Mine",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "La Combe",
    "sector": "La Mine",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "La Corniche",
    "sector": "La Mine",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -246,5 +246,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:07:17+00:00"
+ "checked": "2026-12-31T08:47:19+00:00"
 }

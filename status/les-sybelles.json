@@ -368,7 +368,7 @@
   {
    "name": "8-TS Bellard",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -386,7 +386,7 @@
   {
    "name": "7-TK Cuinat",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -569,7 +569,7 @@
   {
    "name": "Chardon Haut",
    "sector": "Le Corbier",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -593,7 +593,7 @@
   {
    "name": "Escargot",
    "sector": "Saint Jean d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -671,7 +671,7 @@
   {
    "name": "Les Deux Croix",
    "sector": "L'Ouillon",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -743,7 +743,7 @@
   {
    "name": "Les Cretes du Foehn",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -779,7 +779,7 @@
   {
    "name": "Grand Truc",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -821,7 +821,7 @@
   {
    "name": "Louis Buisson",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -857,19 +857,19 @@
   {
    "name": "Stephane Laurence",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Villarine",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Couloir",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -965,7 +965,7 @@
   {
    "name": "Bellard",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1073,7 +1073,7 @@
   {
    "name": "Ouillon 1",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1139,13 +1139,13 @@
   {
    "name": "Epinette",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Ourson",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -1175,7 +1175,7 @@
   {
    "name": "Liaison Bellard",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1187,7 +1187,7 @@
   {
    "name": "Liaison Techette",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1211,13 +1211,13 @@
   {
    "name": "Techette",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Col de Bellard",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1229,7 +1229,7 @@
   {
    "name": "La Culaz",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1245,5 +1245,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T08:27:19+00:00"
+ "checked": "2026-12-31T08:47:19+00:00"
 }
