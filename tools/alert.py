@@ -24,9 +24,7 @@ def services():
     try:
         sys.path.insert(0, str(pathlib.Path(__file__).parent))
         import avalanche
-        # The EAWS services are files on one host: when it does not answer, that is one failure, not thirty.
-        own = {"SLF", "AVCAN", "JAN", "AVORG"}
-        return {name: src if src in own else "EAWS (static.avalanche.report)" for name, (src, _) in avalanche.RESORTS.items()}
+        return {name: src for name, (src, _) in avalanche.RESORTS.items()}
     except Exception:
         return {}
 
@@ -40,12 +38,26 @@ def lift_many():
         return MANY
 
 
+OWN = {"SLF", "AVCAN", "JAN", "AVORG"}  # read from their own hosts; every other service is a file on static.avalanche.report
+HOST = "EAWS (static.avalanche.report)"
+
+
 def by_service(runs, field, svc):
-    """The same runs with each avalanche failure list turned into the services that failed."""
+    """The same runs with each avalanche failure list turned into the services that failed.
+
+    The EAWS services are files on one host. When most of them failed together the host did not answer:
+    that is one failure, HOST, not twenty. A single EAWS service that failed on its own (one that has not
+    published, such as ICGC's) stays itself, so it cannot keep the host's streak going.
+    """
+    eaws = {s for s in svc.values() if s not in OWN}
     out = []
     for r in runs:
         r = dict(r)
-        r[field] = sorted({svc.get(n, n) for n in r.get(field, [])})
+        failed = {svc.get(n, n) for n in r.get(field, [])}
+        down = failed & eaws
+        if eaws and len(down) > len(eaws) / 2:
+            failed = (failed - eaws) | {HOST}
+        r[field] = sorted(failed)
         out.append(r)
     return out
 
