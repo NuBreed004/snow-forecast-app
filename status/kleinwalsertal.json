@@ -48,28 +48,10 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Höllwieslift",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Drag lift"
-  },
-  {
-   "name": "Ifen I",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Cable car"
-  },
-  {
    "name": "Jedermannlift",
    "sector": null,
    "status": "OPEN",
    "kind": "Drag lift"
-  },
-  {
-   "name": "Kanzelwandbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Cable car"
   },
   {
    "name": "Kesslerlift",
@@ -96,34 +78,16 @@
    "kind": "Cable car"
   },
   {
-   "name": "Ochsenhöflelift",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Drag lift"
-  },
-  {
    "name": "Parsennbahn",
    "sector": null,
    "status": "OPEN",
    "kind": "Cable car"
   },
   {
-   "name": "Scheidtobel",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Schöntallift",
    "sector": null,
    "status": "OPEN",
    "kind": "Drag lift"
-  },
-  {
-   "name": "Schrattenwangbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
   },
   {
    "name": "See-Eck Bahn",
@@ -144,12 +108,6 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Söllereckbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Cable car"
-  },
-  {
    "name": "Söllis Winterwelt 1",
    "sector": null,
    "status": "OPEN",
@@ -160,12 +118,6 @@
    "sector": null,
    "status": "OPEN",
    "kind": "Drag lift"
-  },
-  {
-   "name": "Swisscord",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Lift"
   },
   {
    "name": "Walmendingerhornbahn",
@@ -192,13 +144,31 @@
    "kind": "Cable car"
   },
   {
+   "name": "Höllwieslift",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
    "name": "Hubertuslift",
    "sector": null,
    "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
+   "name": "Ifen I",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Cable car"
+  },
+  {
    "name": "Ifen II",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Kanzelwandbahn",
    "sector": null,
    "status": "CLOSED",
    "kind": "Cable car"
@@ -228,7 +198,19 @@
    "kind": "Cable car"
   },
   {
+   "name": "Ochsenhöflelift",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
    "name": "Olympiabahn",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Scheidtobel",
    "sector": null,
    "status": "CLOSED",
    "kind": "Chairlift"
@@ -240,10 +222,28 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Schrattenwangbahn",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Söllereckbahn",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Cable car"
+  },
+  {
    "name": "Sonngehren",
    "sector": null,
    "status": "CLOSED",
    "kind": "Chairlift"
+  },
+  {
+   "name": "Swisscord",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
   },
   {
    "name": "Wannenköpflelift",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T13:07:18+00:00"
+ "checked": "2026-12-31T13:27:15+00:00"
 }

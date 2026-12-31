@@ -12,6 +12,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Weisshorn 2. Sektion",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
    "name": "Hörnli-Express",
    "sector": null,
    "kind": "Gondola",
@@ -54,6 +60,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Brüggerhorn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Tomeli",
    "sector": null,
    "kind": "Drag lift",
@@ -76,18 +88,6 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
-  },
-  {
-   "name": "Weisshorn 2. Sektion",
-   "sector": null,
-   "kind": "Cable car",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Brüggerhorn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
   },
   {
    "name": "Crestas",
@@ -279,6 +279,60 @@
    "status": "OPEN"
   },
   {
+   "name": "8 Weisshorn-Carmennaberg",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "8a Carmennaberg-Carmennahütte",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "9a Carmenna Mitte-Briggerhang Traverse-Ried Berg",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "9b Carmenna Mitte-Emsla",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "9c PGS",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "10 Weisshorngipfel-Sattelhütte-LAW Mitte",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "10a Traxloch-Kreuzung Hintere Hütte",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Leichte Maran Oberer Teil",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "11h Heimfahrtspiste Valsana",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "1 Hintere Piste oberer Teil",
    "sector": null,
    "level": "red",
@@ -399,30 +453,6 @@
    "status": "OPEN"
   },
   {
-   "name": "8a Carmennaberg-Carmennahütte",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "9a Carmenna Mitte-Briggerhang Traverse-Ried Berg",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "9b Carmenna Mitte-Emsla",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "9c PGS",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "13 Ried Berg-Gondelbahn Kulm Tal",
    "sector": null,
    "level": "blue",
@@ -459,40 +489,10 @@
    "status": "OPEN"
   },
   {
-   "name": "11h Heimfahrtspiste Valsana",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "16 Prätschli Pisten",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
-  },
-  {
-   "name": "8 Weisshorn-Carmennaberg",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "10 Weisshorngipfel-Sattelhütte-LAW Mitte",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "10a Traxloch-Kreuzung Hintere Hütte",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "11 Leichte Maran Oberer Teil",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
   },
   {
    "name": "46 Crestas",
@@ -945,5 +945,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T11:27:30+00:00"
+ "checked": "2026-12-31T13:27:15+00:00"
 }

@@ -12,18 +12,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Scheidtobel",
-   "sector": "Fellhorn",
-   "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Swisscord",
-   "sector": "Fellhorn",
-   "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Fellhornbahn I",
    "sector": "Fellhorn",
    "kind": "Lift",
@@ -42,16 +30,22 @@
    "status": "CLOSED"
   },
   {
+   "name": "Scheidtobel",
+   "sector": "Fellhorn",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Möserbahn",
    "sector": "Fellhorn",
    "kind": "Lift",
    "status": "CLOSED"
   },
   {
-   "name": "Kanzelwandbahn",
-   "sector": "Kanzelwand",
+   "name": "Swisscord",
+   "sector": "Fellhorn",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Kesslerlift",
@@ -64,6 +58,12 @@
    "sector": "Kanzelwand",
    "kind": "Lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Kanzelwandbahn",
+   "sector": "Kanzelwand",
+   "kind": "Lift",
+   "status": "CLOSED"
   },
   {
    "name": "Zweiländerbahn",
@@ -111,42 +111,6 @@
    "status": "OPEN"
   },
   {
-   "name": "7 Heubichl-Piste",
-   "sector": "Fellhorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "8 Möser-Piste",
-   "sector": "Fellhorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "8a Damenabfahrt",
-   "sector": "Fellhorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "10 Obere Geren-Piste",
-   "sector": "Fellhorn",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "11 Walsergund-Piste",
-   "sector": "Fellhorn",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "13 Standard-Piste",
-   "sector": "Fellhorn",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "a Buckelpiste Haushang",
    "sector": "Fellhorn",
    "level": "black",
@@ -156,24 +120,6 @@
    "name": "b Route Stieralp",
    "sector": "Fellhorn",
    "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "c Möserroute",
-   "sector": "Fellhorn",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "d Route Katzenkopf",
-   "sector": "Fellhorn",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "7a Bierenwangpiste",
-   "sector": "Fellhorn",
-   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -189,9 +135,57 @@
    "status": "CLOSED"
   },
   {
+   "name": "7 Heubichl-Piste",
+   "sector": "Fellhorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "8 Möser-Piste",
+   "sector": "Fellhorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "8a Damenabfahrt",
+   "sector": "Fellhorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "9 Katzenkopf-Piste",
    "sector": "Fellhorn",
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "10 Obere Geren-Piste",
+   "sector": "Fellhorn",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "11 Walsergund-Piste",
+   "sector": "Fellhorn",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "13 Standard-Piste",
+   "sector": "Fellhorn",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "c Möserroute",
+   "sector": "Fellhorn",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "d Route Katzenkopf",
+   "sector": "Fellhorn",
+   "level": "black",
    "status": "CLOSED"
   },
   {
@@ -207,10 +201,10 @@
    "status": "CLOSED"
   },
   {
-   "name": "12 2-Länder-Piste",
-   "sector": "Kanzelwand",
-   "level": "red",
-   "status": "OPEN"
+   "name": "7a Bierenwangpiste",
+   "sector": "Fellhorn",
+   "level": "blue",
+   "status": "CLOSED"
   },
   {
    "name": "14 Zwerenalp-Piste",
@@ -237,6 +231,12 @@
    "status": "OPEN"
   },
   {
+   "name": "12 2-Länder-Piste",
+   "sector": "Kanzelwand",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "e Buckelpiste Zweiländerbahn",
    "sector": "Kanzelwand",
    "level": "black",
@@ -255,5 +255,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T13:07:18+00:00"
+ "checked": "2026-12-31T13:27:15+00:00"
 }

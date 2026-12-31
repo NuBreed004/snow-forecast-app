@@ -12,12 +12,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Babylift Zürs",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Balmengratlift",
    "sector": null,
    "kind": "Drag lift",
@@ -36,12 +30,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Hexenbodenbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Hinterwieslift",
    "sector": null,
    "kind": "Drag lift",
@@ -54,12 +42,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Rotschrofenbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Schlegelkopfbahn I",
    "sector": null,
    "kind": "Chairlift",
@@ -67,12 +49,6 @@
   },
   {
    "name": "Schlegelkopfbahn II",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Schlosskopfbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -108,9 +84,21 @@
    "status": "OPEN"
   },
   {
+   "name": "Babylift Zürs",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Flexenbahn",
    "sector": null,
    "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hexenbodenbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
    "status": "CLOSED"
   },
   {
@@ -132,6 +120,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Rotschrofenbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Rüfikopfbahn I",
    "sector": null,
    "kind": "Gondola",
@@ -147,6 +141,12 @@
    "name": "Schafalplift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Schlosskopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T13:07:18+00:00"
+ "checked": "2026-12-31T13:27:15+00:00"
 }

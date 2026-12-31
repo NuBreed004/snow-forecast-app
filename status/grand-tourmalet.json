@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2026-12-31T13:00:00+01:00",
+ "updated": "2026-12-31T13:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -30,13 +30,13 @@
    "name": "TS Castillon",
    "sector": "Barèges",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "TS Piquette",
    "sector": "Barèges",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "TK Campana",
@@ -207,7 +207,7 @@
    "name": "Castillon Bleue",
    "sector": "Barèges",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Col",
@@ -243,7 +243,7 @@
    "name": "Piquette Bleue",
    "sector": "Barèges",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Toue",
@@ -480,5 +480,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T13:07:18+00:00"
+ "checked": "2026-12-31T13:27:15+00:00"
 }

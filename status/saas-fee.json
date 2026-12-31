@@ -9,7 +9,7 @@
    "name": "Metro Alpin",
    "sector": null,
    "kind": "Train",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Alpin Express I",
@@ -21,13 +21,13 @@
    "name": "Alpin Express II",
    "sector": null,
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Felskinn",
    "sector": null,
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Hannig",
@@ -69,7 +69,7 @@
    "name": "Morenia",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Allalin 2",
@@ -111,7 +111,7 @@
    "name": "Egginerjoch",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Leeboden",
@@ -123,13 +123,13 @@
    "name": "Mittaghorn",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Panoramalift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Stafelwald 1",
@@ -357,5 +357,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T08:27:19+00:00"
+ "checked": "2026-12-31T13:27:15+00:00"
 }

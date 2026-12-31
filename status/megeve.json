@@ -245,7 +245,7 @@
   {
    "name": "Slalom Geant",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -257,7 +257,7 @@
   {
    "name": "Airelles",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -299,13 +299,13 @@
   {
    "name": "Retour Alpette",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Retour Jardin",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -347,7 +347,7 @@
   {
    "name": "Chamois",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -413,7 +413,7 @@
   {
    "name": "Variante Chamois",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -431,7 +431,7 @@
   {
    "name": "Marmotte",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -615,5 +615,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T13:07:18+00:00"
+ "checked": "2026-12-31T13:27:15+00:00"
 }

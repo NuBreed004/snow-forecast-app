@@ -15,7 +15,7 @@
    "name": "Hochalmbahn",
    "sector": null,
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Kreuzeckbahn",
@@ -75,7 +75,7 @@
    "name": "Kandahar-Express (4er-Sesselbahn)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Hexenkesselbahn (2er-Sesselbahn)",
@@ -150,19 +150,19 @@
    "name": "Kandahar 5a Oben",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Kandahar 5a Unten",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Kandahar 5b Oben",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Kandahar 5b Unten",
@@ -255,5 +255,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T13:07:18+00:00"
+ "checked": "2026-12-31T13:27:15+00:00"
 }

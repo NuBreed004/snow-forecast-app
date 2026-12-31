@@ -12,36 +12,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Sesselbahn Alblitt mit Haube",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Sesselbahn Alblittkopf mit Haube",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Sesselbahn Gongall",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Mardinalift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Alblittlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Förderband Sunny I mit Galerie 200m",
    "sector": null,
    "kind": "Magic carpet",
@@ -64,6 +34,36 @@
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
+  },
+  {
+   "name": "Sesselbahn Alblitt mit Haube",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sesselbahn Alblittkopf mit Haube",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sesselbahn Gongall",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Mardinalift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Alblittlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
@@ -207,5 +207,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-29T10:47:21+00:00"
+ "checked": "2026-12-31T13:27:15+00:00"
 }

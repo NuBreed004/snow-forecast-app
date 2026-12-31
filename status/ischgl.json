@@ -30,6 +30,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Sonnenbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Übungslift Velill",
    "sector": null,
    "kind": "Drag lift",
@@ -183,12 +189,6 @@
    "name": "Greitspitzlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Sonnenbahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T13:07:18+00:00"
+ "checked": "2026-12-31T13:27:15+00:00"
 }
