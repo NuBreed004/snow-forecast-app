@@ -9,13 +9,13 @@
    "name": "ロープウェイ",
    "sector": null,
    "kind": "Cable car",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "打見ペアリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "ジャイアントリフト",
@@ -27,7 +27,7 @@
    "name": "ホーライリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "チャンピオン第1ペアリフト",
@@ -48,13 +48,13 @@
    "name": "打見ゲレンデ",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "ホーライパノラマゲレンデ",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "ホーライ北ゲレンデ",
@@ -99,5 +99,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T23:27:17+00:00"
+ "checked": "2026-12-31T23:47:18+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Schweitzer Mountain Resort",
  "operator": "Schweitzer",
  "source": "https://www.schweitzer.com/mountain-info/mountain-report",
- "updated": "2026-12-31T08:51:50-08:00",
+ "updated": "2026-12-31T15:42:13-08:00",
  "station": {
   "open": true
  },
@@ -23,13 +23,13 @@
    "name": "Great Escape Quad",
    "sector": "Schweitzer Bowl",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Lakeview Triple",
    "sector": "Schweitzer Bowl",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Musical Carpet",
@@ -41,7 +41,7 @@
    "name": "Sunnyside Double",
    "sector": "Schweitzer Bowl",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Cedar Park Express",
@@ -761,5 +761,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T23:27:17+00:00"
+ "checked": "2026-12-31T23:47:18+00:00"
 }

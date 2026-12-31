@@ -8,7 +8,7 @@
   {
    "name": "サンライズエクスプレス (チェア/ゴンドラ)",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Gondola"
   },
   {
@@ -20,7 +20,7 @@
   {
    "name": "チロルトリプルリフト",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
@@ -38,7 +38,7 @@
   {
    "name": "観光第1エクスプレス",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Lift"
   },
   {
@@ -62,19 +62,19 @@
   {
    "name": "グリーンリフト",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
    "name": "ハツカ石第１トリプルリフト",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
    "name": "ハツカ石ファミリートリプルリフト/ペアリフト",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
@@ -131,37 +131,37 @@
   {
    "name": "グリーンコース",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "エンゼルコース",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "銀座ゲレンデ",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "サンライズライン（上部）",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "サンライズライン（下部）",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "ザイラーコース",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -173,7 +173,7 @@
   {
    "name": "スポーツマンコース",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -209,7 +209,7 @@
   {
    "name": "中央バイパス",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -245,15 +245,15 @@
   {
    "name": "ハツカ石ファミリーゲレンデ",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "カモシカゲレンデ",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   }
  ],
- "checked": "2026-12-31T22:07:24+00:00"
+ "checked": "2026-12-31T23:47:18+00:00"
 }
