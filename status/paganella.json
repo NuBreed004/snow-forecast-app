@@ -12,6 +12,12 @@
    "kind": "Gondola"
   },
   {
+   "name": "Albi de Mez - Cima Paganella",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
    "name": "Dosson - Selletta",
    "sector": "Andalo / Fai",
    "status": "OPEN",
@@ -44,7 +50,7 @@
   {
    "name": "S.Antonio",
    "sector": "Andalo / Fai",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -68,7 +74,7 @@
   {
    "name": "La Selletta - Cima Paganella",
    "sector": "Andalo / Fai",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -171,7 +177,25 @@
    "level": "red"
   },
   {
+   "name": "Panoramica",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
    "name": "Tre-tre (Selletta)",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Malga Zambana (Traliccio)",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Olimpionica 3",
    "sector": "Andalo / Fai",
    "status": "OPEN",
    "level": "red"
@@ -191,7 +215,7 @@
   {
    "name": "San Antonio 2",
    "sector": "Andalo / Fai",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -273,6 +297,18 @@
    "level": "blue"
   },
   {
+   "name": "Nuvola Rossa",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Skiweg Nuvola Rossa",
+   "sector": "Andalo / Fai",
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
    "name": "Salare",
    "sector": "Andalo / Fai",
    "status": "OPEN",
@@ -339,5 +375,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-31T14:47:21+00:00"
+ "checked": "2026-12-31T15:47:19+00:00"
 }

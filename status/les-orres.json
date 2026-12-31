@@ -2,7 +2,7 @@
  "resort": "Les Orres",
  "operator": "Les Orres",
  "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes",
- "updated": "2026-12-31T11:16:00+01:00",
+ "updated": "2026-12-31T16:41:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -75,31 +75,31 @@
    "name": "Fontaines",
    "sector": "Cretes",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Crêtes",
    "sector": "Cretes",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Portette",
    "sector": "Cretes",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Pousterle",
    "sector": "Pousterle",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Génépi",
    "sector": "Pousterle",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   }
  ],
  "tz": "Europe/Paris",
@@ -209,55 +209,55 @@
   {
    "name": "Cairn",
    "sector": "Cretes",
-   "status": "CLOSED",
+   "status": "UNKNOWN",
    "level": "blue"
   },
   {
    "name": "Coqs",
    "sector": "Cretes",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "blue"
   },
   {
    "name": "Crêtes",
    "sector": "Cretes",
-   "status": "CLOSED",
+   "status": "UNKNOWN",
    "level": "blue"
   },
   {
    "name": "Bergerie",
    "sector": "Cretes",
-   "status": "CLOSED",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
    "name": "Cembros",
    "sector": "Cretes",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
    "name": "Gentianes",
    "sector": "Cretes",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
    "name": "Le Guet",
    "sector": "Cretes",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
    "name": "Portette",
    "sector": "Cretes",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
    "name": "Soldanelle",
    "sector": "Cretes",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
@@ -281,19 +281,19 @@
   {
    "name": "Clos Sereis",
    "sector": "Pousterle",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
    "name": "Faucon",
    "sector": "Pousterle",
-   "status": "CLOSED",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
    "name": "Génépi",
    "sector": "Pousterle",
-   "status": "CLOSED",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
@@ -305,19 +305,19 @@
   {
    "name": "Homme de Pierre",
    "sector": "Pousterle",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
    "name": "Vallon des Fontaines",
    "sector": "Pousterle",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
    "name": "Perdrix",
    "sector": "Pousterle",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "black"
   },
   {
@@ -327,5 +327,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T10:27:14+00:00"
+ "checked": "2026-12-31T15:47:19+00:00"
 }

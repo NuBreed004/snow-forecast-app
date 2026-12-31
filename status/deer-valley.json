@@ -2,7 +2,7 @@
  "resort": "Deer Valley Resort",
  "operator": "Deer Valley Resort",
  "source": "https://www.deervalley.com/explore-the-mountain/mountain-report",
- "updated": "2026-12-31T08:38:56-07:00",
+ "updated": "2026-12-31T08:43:00-07:00",
  "station": {
   "open": true
  },
@@ -29,7 +29,7 @@
    "name": "Wasatch Express",
    "sector": "Bald Mountain",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Aurora",
@@ -65,7 +65,7 @@
    "name": "Judge",
    "sector": "Flagstaff Mountain",
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Northside Express",
@@ -125,13 +125,13 @@
    "name": "Revelator Express",
    "sector": "Park Peak",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Vulcan Express",
    "sector": "Park Peak",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Neptune Express",
@@ -143,7 +143,7 @@
    "name": "Pioche Express",
    "sector": "Pioche Point",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "HOLD"
   },
   {
    "name": "Empire Express",
@@ -1613,5 +1613,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T15:39:48+00:00"
+ "checked": "2026-12-31T15:47:19+00:00"
 }

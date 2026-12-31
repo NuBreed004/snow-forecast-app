@@ -56,7 +56,7 @@
   {
    "name": "TSD du Bollin",
    "sector": "Toviere",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "TS du Rosset",
    "sector": "Toviere",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -92,7 +92,7 @@
   {
    "name": "TK du Lavachet",
    "sector": "Toviere",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -104,7 +104,7 @@
   {
    "name": "Tapis du Claret",
    "sector": "Toviere",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Magic carpet"
   },
   {
@@ -146,7 +146,7 @@
   {
    "name": "TC Brevieres",
    "sector": "Aiguille Percee",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -194,7 +194,7 @@
   {
    "name": "TS des Almes",
    "sector": "Aiguille Percee",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -206,19 +206,19 @@
   {
    "name": "TK Parei",
    "sector": "Aiguille Percee",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "Tapis 1 Tignes 1800",
    "sector": "Aiguille Percee",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Magic carpet"
   },
   {
    "name": "Tapis 2 Tignes 1800",
    "sector": "Aiguille Percee",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Magic carpet"
   },
   {
@@ -377,7 +377,7 @@
   {
    "name": "Depot",
    "sector": "Toviere",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -389,7 +389,7 @@
   {
    "name": "Lavachet",
    "sector": "Toviere",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -401,7 +401,7 @@
   {
    "name": "Bollin",
    "sector": "Toviere",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -563,25 +563,25 @@
   {
    "name": "Buis",
    "sector": "Aiguille Percee",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Myrtilles",
    "sector": "Aiguille Percee",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Pitots",
    "sector": "Aiguille Percee",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Airelles",
    "sector": "Aiguille Percee",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -617,7 +617,7 @@
   {
    "name": "Colchique",
    "sector": "Aiguille Percee",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -641,13 +641,13 @@
   {
    "name": "Joubarbe",
    "sector": "Aiguille Percee",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Les Almes",
    "sector": "Aiguille Percee",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -701,7 +701,7 @@
   {
    "name": "Bleuets",
    "sector": "Aiguille Percee",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -737,7 +737,7 @@
   {
    "name": "Epilobe",
    "sector": "Aiguille Percee",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -755,7 +755,7 @@
   {
    "name": "Primeveres",
    "sector": "Aiguille Percee",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -771,5 +771,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T15:39:48+00:00"
+ "checked": "2026-12-31T15:47:19+00:00"
 }

@@ -6,12 +6,6 @@
  "station": null,
  "lifts": [
   {
-   "name": "Alm-Express",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Sonnklar",
    "sector": null,
    "kind": "Chairlift",
@@ -24,21 +18,21 @@
    "status": "OPEN"
   },
   {
-   "name": "Speikboden",
+   "name": "Family-Funpark | Leni",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alm-Express",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "Bernhard Glück",
+   "name": "Speikboden",
    "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Family-Funpark | Leni",
-   "sector": null,
-   "kind": "Magic carpet",
+   "kind": "Gondola",
    "status": "OPEN"
   },
   {
@@ -52,24 +46,24 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
+  },
+  {
+   "name": "Bernhard Glück",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Rome",
  "runs": [
   {
-   "name": "Family-Funpark | Leni",
+   "name": "Sonnklar",
    "sector": null,
    "status": "OPEN",
-   "level": "blue"
+   "level": "black"
   },
   {
-   "name": "Slope to the valley | Speikboden",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Tobogganing + ski route | Weißenbach",
+   "name": "Alm",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
@@ -87,49 +81,13 @@
    "level": "blue"
   },
   {
-   "name": "Alm",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Tobogganing + ski route | Luttach",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
    "name": "Zirm | Bernhard Glück",
    "sector": null,
    "status": "OPEN",
    "level": "red"
   },
   {
-   "name": "Family-Funpark | Toni",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Skimovie",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Speedy | Seenock",
-   "sector": null,
-   "status": "OPEN",
-   "level": "black"
-  },
-  {
-   "name": "Speiky | Alm-Express",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Tottomandl 2",
+   "name": "Tobogganing + ski route | Weißenbach",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
@@ -147,7 +105,25 @@
    "level": "black"
   },
   {
-   "name": "Smiley | Alm-Express",
+   "name": "Speedline - Speedcheck",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Tobogganing + ski route | Luttach",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Family-Funpark | Leni",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Tottomandl 1",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
@@ -159,23 +135,47 @@
    "level": "red"
   },
   {
-   "name": "Sonnklar",
+   "name": "Speedy | Seenock",
    "sector": null,
    "status": "OPEN",
    "level": "black"
   },
   {
-   "name": "Speedline - Speedcheck",
+   "name": "Smiley | Alm-Express",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Slope to the valley | Speikboden",
+   "sector": null,
+   "status": "OPEN",
    "level": "red"
   },
   {
-   "name": "Tottomandl 1",
+   "name": "Family-Funpark | Toni",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Tottomandl 2",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Skimovie",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Speiky | Alm-Express",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
   }
  ],
- "checked": "2026-12-31T15:39:48+00:00"
+ "checked": "2026-12-31T15:47:19+00:00"
 }

@@ -20,7 +20,7 @@
   {
    "name": "Bossonnet",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -38,7 +38,7 @@
   {
    "name": "Cret du Merle",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "P'tit Bossonnet",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -170,7 +170,7 @@
   {
    "name": "Riffroids.",
    "sector": "Beauregard",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -227,7 +227,7 @@
   {
    "name": "Louveteau",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -293,7 +293,7 @@
   {
    "name": "Fernuy",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -335,19 +335,19 @@
   {
    "name": "Etrivaz",
    "sector": "Balme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Balme",
    "sector": "Balme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Bergerie",
    "sector": "Balme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -359,7 +359,7 @@
   {
    "name": "Bergerie Variante",
    "sector": "Balme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -371,7 +371,7 @@
   {
    "name": "Botion",
    "sector": "Balme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -383,19 +383,19 @@
   {
    "name": "Lachat",
    "sector": "Balme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Roualle",
    "sector": "Balme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Torchere",
    "sector": "Balme",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -407,7 +407,7 @@
   {
    "name": "Choucas",
    "sector": "Balme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -449,13 +449,13 @@
   {
    "name": "Guy Perillat",
    "sector": "Beauregard",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "L'Envers",
    "sector": "Beauregard",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -467,7 +467,7 @@
   {
    "name": "Les Prises",
    "sector": "Beauregard",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -491,37 +491,37 @@
   {
    "name": "Mur à Jules",
    "sector": "Beauregard",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
    "name": "U'Fredy",
    "sector": "Etale",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Coverie",
    "sector": "Etale",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Grand Montagne",
    "sector": "Etale",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Les Joux",
    "sector": "Etale",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Les Laquais",
    "sector": "Etale",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -537,5 +537,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T15:39:48+00:00"
+ "checked": "2026-12-31T15:47:19+00:00"
 }

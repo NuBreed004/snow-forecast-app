@@ -8,12 +8,6 @@
  },
  "lifts": [
   {
-   "name": "TSC Trampolí",
-   "sector": "La Molina",
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "TSC Torrent Negre",
    "sector": "La Molina",
    "status": "OPEN",
@@ -44,16 +38,10 @@
    "kind": "Chairlift"
   },
   {
-   "name": "CT Pista Llarga - Jardí de Neu",
+   "name": "TSC Trampolí",
    "sector": "La Molina",
    "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
-   "name": "CT Johan Cruyff",
-   "sector": "La Molina",
-   "status": "OPEN",
-   "kind": "Magic carpet"
+   "kind": "Chairlift"
   },
   {
    "name": "CT Debutants",
@@ -68,15 +56,27 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "TSD Alabau",
+   "name": "CT Pista Llarga - Jardí de Neu",
    "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Detachable chairlift"
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "CT Johan Cruyff",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Magic carpet"
   },
   {
    "name": "TSD Cap de Comella",
    "sector": "La Molina",
    "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Alabau",
+   "sector": "La Molina",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T15:39:48+00:00"
+ "checked": "2026-12-31T15:47:19+00:00"
 }

@@ -32,7 +32,7 @@
   {
    "name": "Aiglon",
    "sector": "Champagny en Vanoise",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -218,7 +218,7 @@
   {
    "name": "Aime la Plagne",
    "sector": "Plagne Aime 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -236,13 +236,13 @@
   {
    "name": "Praconduit.",
    "sector": "Plagne Aime 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "Stade",
    "sector": "Plagne Aime 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -308,7 +308,7 @@
   {
    "name": "Tyrolien",
    "sector": "Plagne Bellecote",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -326,7 +326,7 @@
   {
    "name": "Ourson",
    "sector": "Plagne Bellecote",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Magic carpet"
   },
   {
@@ -404,13 +404,13 @@
   {
    "name": "France",
    "sector": "Plagne Centre",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "Indiens",
    "sector": "Plagne Centre",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Magic carpet"
   },
   {
@@ -500,7 +500,7 @@
   {
    "name": "Combettes.",
    "sector": "Arc 1600",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -626,7 +626,7 @@
   {
    "name": "Marmottes.",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
@@ -668,7 +668,7 @@
   {
    "name": "Eldorador.",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Magic carpet"
   },
   {
@@ -785,7 +785,7 @@
   {
    "name": "Bergerie",
    "sector": "Champagny en Vanoise",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -1133,19 +1133,19 @@
   {
    "name": "Mont St Sauveur",
    "sector": "Plagne Aime 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Pavane",
    "sector": "Plagne Aime 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Reservoir",
    "sector": "Plagne Aime 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1373,13 +1373,13 @@
   {
    "name": "Indiens",
    "sector": "Plagne Centre",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Boulevard",
    "sector": "Plagne Centre",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1415,7 +1415,7 @@
   {
    "name": "Les Croes",
    "sector": "Plagne Centre",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1505,7 +1505,7 @@
   {
    "name": "Ecole Montalbert",
    "sector": "Plagne Montalbert",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -1523,31 +1523,31 @@
   {
    "name": "Gentil",
    "sector": "Plagne Montalbert",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Jarsey",
    "sector": "Plagne Montalbert",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Lutins",
    "sector": "Plagne Montalbert",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Montalbert Bas",
    "sector": "Plagne Montalbert",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Montalbert Haut",
    "sector": "Plagne Montalbert",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1559,7 +1559,7 @@
   {
    "name": "Pralioud",
    "sector": "Plagne Montalbert",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1583,7 +1583,7 @@
   {
    "name": "Fornelet",
    "sector": "Plagne Montalbert",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1661,7 +1661,7 @@
   {
    "name": "Clapet",
    "sector": "Arc 1600",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -1715,7 +1715,7 @@
   {
    "name": "Clocheret",
    "sector": "Arc 1600",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -1787,7 +1787,7 @@
   {
    "name": "Charmettoger",
    "sector": "Arc 1800",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -1877,13 +1877,13 @@
   {
    "name": "1ERE Glisse 2000",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "1ERS Virages (bas Kl)",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -1895,7 +1895,7 @@
   {
    "name": "St Jacques",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -1925,13 +1925,13 @@
   {
    "name": "Lac des Combes",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Marais",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -1967,7 +1967,7 @@
   {
    "name": "Reservoir",
    "sector": "Arc 2000",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -2063,7 +2063,7 @@
   {
    "name": "Combes",
    "sector": "Arc 2000",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -2135,7 +2135,7 @@
   {
    "name": "Barmont",
    "sector": "Peisey-Vallandry",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -2307,5 +2307,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T15:39:48+00:00"
+ "checked": "2026-12-31T15:47:19+00:00"
 }
