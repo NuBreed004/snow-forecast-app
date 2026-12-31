@@ -102,12 +102,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Scalottas",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Fadail 1",
    "sector": null,
    "kind": "Drag lift",
@@ -256,6 +250,12 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Scalottas",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
   },
   {
    "name": "Crappa Grossa",
@@ -537,36 +537,6 @@
    "status": "OPEN"
   },
   {
-   "name": "40 Schäfermulde",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "42 Plam da Bots",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "42a FIS",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "50a Jammeri",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "50 Nova",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "49 Fadail",
    "sector": null,
    "level": "blue",
@@ -613,6 +583,12 @@
    "sector": null,
    "level": "blue",
    "status": "OPEN"
+  },
+  {
+   "name": "50a Jammeri",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
   },
   {
    "name": "51 Danis",
@@ -939,11 +915,35 @@
    "status": "OPEN"
   },
   {
+   "name": "40 Schäfermulde",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "42 Plam da Bots",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "42a FIS",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "50 Nova",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "27 Slalomhang Crappa Grossa",
    "sector": null,
    "level": "red",
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T13:27:15+00:00"
+ "checked": "2026-12-31T13:47:15+00:00"
 }

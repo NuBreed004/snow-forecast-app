@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-31T12:48:53+00:00",
- "read": "2026-12-31T12:48:53+00:00",
+ "checked": "2026-12-31T13:49:05+00:00",
+ "read": "2026-12-31T13:49:05+00:00",
  "regions": {
   "FR:\"FR-03\"": {
    "level": 3,
@@ -1242,19 +1242,19 @@
    "region": "CH-4214"
   },
   "AVORG:1738": {
-   "level": 2,
+   "level": 0,
    "ratings": [
     {
-     "level": 2,
+     "level": 0,
      "above": null,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-30T13:40:00-07:00",
-   "from": "2026-12-30T13:40:00-07:00",
-   "until": "2026-12-31T13:40:00-07:00",
+   "published": null,
+   "from": null,
+   "until": null,
    "provider": "Utah Avalanche Center",
    "link": "https://utahavalanchecenter.org/forecast/salt-lake",
    "kind": "forecast",
@@ -1525,19 +1525,19 @@
    "region": null
   },
   "AVORG:1736": {
-   "level": 2,
+   "level": 0,
    "ratings": [
     {
-     "level": 2,
+     "level": 0,
      "above": null,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-30T13:27:00-07:00",
-   "from": "2026-12-30T13:27:00-07:00",
-   "until": "2026-12-31T13:27:00-07:00",
+   "published": null,
+   "from": null,
+   "until": null,
    "provider": "Utah Avalanche Center",
    "link": "https://utahavalanchecenter.org/forecast/logan",
    "kind": "forecast",
@@ -3619,19 +3619,19 @@
    "region": null
   },
   "AVORG:1737": {
-   "level": 2,
+   "level": 0,
    "ratings": [
     {
-     "level": 2,
+     "level": 0,
      "above": null,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-30T13:40:00-07:00",
-   "from": "2026-12-30T13:40:00-07:00",
-   "until": "2026-12-31T13:40:00-07:00",
+   "published": null,
+   "from": null,
+   "until": null,
    "provider": "Utah Avalanche Center",
    "link": "https://utahavalanchecenter.org/forecast/ogden",
    "kind": "forecast",
@@ -4111,19 +4111,19 @@
    "region": null
   },
   "AVORG:1739": {
-   "level": 2,
+   "level": 0,
    "ratings": [
     {
-     "level": 2,
+     "level": 0,
      "above": null,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-30T13:53:00-07:00",
-   "from": "2026-12-30T13:53:00-07:00",
-   "until": "2026-12-31T13:53:00-07:00",
+   "published": null,
+   "from": null,
+   "until": null,
    "provider": "Utah Avalanche Center",
    "link": "https://utahavalanchecenter.org/forecast/provo",
    "kind": "forecast",
@@ -4375,9 +4375,9 @@
     }
    ],
    "problems": [],
-   "published": "2026-12-30T13:56:00-07:00",
-   "from": "2026-12-30T13:56:00-07:00",
-   "until": "2026-12-31T13:00:00-07:00",
+   "published": "2026-12-31T13:49:00-07:00",
+   "from": "2026-12-31T13:49:00-07:00",
+   "until": "2027-01-01T13:00:00-07:00",
    "provider": "Flathead Avalanche Center",
    "link": "https://www.flatheadavalanche.org/avalanche-forecast/#/southern-whitefish-range",
    "kind": "forecast",

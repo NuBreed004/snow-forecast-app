@@ -18,6 +18,12 @@
    "kind": "Chairlift"
   },
   {
+   "name": "Fellhornbahn I",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
    "name": "Förderband Rodelpark",
    "sector": null,
    "status": "OPEN",
@@ -127,12 +133,6 @@
   },
   {
    "name": "Fellhorn-Gipfelbahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Gondola"
-  },
-  {
-   "name": "Fellhornbahn I",
    "sector": null,
    "status": "CLOSED",
    "kind": "Gondola"
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T13:27:15+00:00"
+ "checked": "2026-12-31T13:47:15+00:00"
 }

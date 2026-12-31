@@ -146,7 +146,7 @@
   {
    "name": "Mainaz",
    "sector": "La Faucille",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -158,7 +158,7 @@
   {
    "name": "Stade",
    "sector": "La Faucille",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -170,7 +170,7 @@
   {
    "name": "Tiercelet",
    "sector": "La Faucille",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -342,5 +342,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T13:27:15+00:00"
+ "checked": "2026-12-31T13:47:15+00:00"
 }

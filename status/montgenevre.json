@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2026-12-31T14:23:00+01:00",
+ "updated": "2026-12-31T14:44:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -57,7 +57,7 @@
    "name": "TSF4 Tremplin",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "TSF4 Observatoire",
@@ -135,7 +135,7 @@
    "name": "TC10 Fourneous",
    "sector": "Montgenèvre",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   }
  ],
  "tz": "Europe/Paris",
@@ -420,7 +420,7 @@
    "name": "Tetras",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Reserve",
@@ -435,5 +435,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T13:27:15+00:00"
+ "checked": "2026-12-31T13:47:15+00:00"
 }

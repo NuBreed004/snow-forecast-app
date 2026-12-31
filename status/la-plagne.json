@@ -146,13 +146,13 @@
   {
    "name": "Salla.",
    "sector": "Montchavin - les Coches",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "Ecureuils",
    "sector": "Montchavin - les Coches",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
@@ -236,7 +236,7 @@
   {
    "name": "Praconduit.",
    "sector": "Plagne Aime 2000",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -1305,5 +1305,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-31T13:27:15+00:00"
+ "checked": "2026-12-31T13:47:15+00:00"
 }

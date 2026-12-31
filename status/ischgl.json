@@ -78,6 +78,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Nachtweidebahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Zeblasbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -193,12 +199,6 @@
   },
   {
    "name": "Gratbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Nachtweidebahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -513,15 +513,15 @@
    "status": "OPEN"
   },
   {
-   "name": "62b Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "62a Viderjoch - Alp Trida",
    "sector": null,
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "62b Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -567,6 +567,12 @@
    "status": "OPEN"
   },
   {
+   "name": "80 Schipiste nach Samnaun Dorf",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "80a Samnaun Dorf – Talstation Ravaisch",
    "sector": null,
    "level": "blue",
@@ -576,6 +582,12 @@
    "name": "80b Samnaun Dorf – Talstation Ravaisch",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "80c Zeblasbahn Bergstation - Samnaun",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -795,23 +807,11 @@
    "status": "CLOSED"
   },
   {
-   "name": "80 Schipiste nach Samnaun Dorf",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "80c Zeblasbahn Bergstation - Samnaun",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "81 Zeblasbahn Berg - Samnaun",
    "sector": null,
    "level": "black",
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T13:27:15+00:00"
+ "checked": "2026-12-31T13:47:15+00:00"
 }
