@@ -21,19 +21,19 @@
    "name": "Stand-Xpress I",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Stand-Xpress II",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Adelboden - Oey",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Geils - Hahnenmoos",
@@ -51,13 +51,13 @@
    "name": "Boden - Chuenisbärgli",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Bühlberg",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Geils - Lavey",
@@ -75,19 +75,19 @@
    "name": "Höchsthorn",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Metschstand",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Brenggen",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Stand",
@@ -111,7 +111,7 @@
    "name": "Förderband Bühlberg",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Förderband Geils",
@@ -501,5 +501,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T14:47:21+00:00"
+ "checked": "2026-12-31T16:07:17+00:00"
 }

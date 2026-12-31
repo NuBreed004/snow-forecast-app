@@ -18,10 +18,10 @@
    "status": "OPEN"
   },
   {
-   "name": "3 Proca",
+   "name": "3 Efka",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "4 Baba",
@@ -52,6 +52,12 @@
    "sector": null,
    "kind": "Lift",
    "status": "OPEN"
+  },
+  {
+   "name": "10 Proca",
+   "sector": null,
+   "kind": "Lift",
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Warsaw",
@@ -141,5 +147,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T07:27:32+00:00"
+ "checked": "2026-12-31T16:07:17+00:00"
 }

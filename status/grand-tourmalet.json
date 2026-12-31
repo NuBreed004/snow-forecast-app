@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2026-12-31T15:35:00+01:00",
+ "updated": "2026-12-31T16:00:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -30,19 +30,19 @@
    "name": "TS Castillon",
    "sector": "Barèges",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "TS Piquette",
    "sector": "Barèges",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "TK Campana",
    "sector": "Barèges",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "TK Etoile 1 - 2",
@@ -207,7 +207,7 @@
    "name": "Castillon Bleue",
    "sector": "Barèges",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Col",
@@ -243,7 +243,7 @@
    "name": "Piquette Bleue",
    "sector": "Barèges",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Toue",
@@ -423,7 +423,7 @@
    "name": "Coume",
    "sector": "Mongie",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Coume Lounque",
@@ -435,7 +435,7 @@
    "name": "Gentianes",
    "sector": "Mongie",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Goni",
@@ -480,5 +480,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T15:47:19+00:00"
+ "checked": "2026-12-31T16:07:17+00:00"
 }

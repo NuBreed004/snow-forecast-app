@@ -9,85 +9,85 @@
    "name": "Aerial Tram",
    "sector": "Peruvian Gulch",
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Peruvian",
    "sector": "Peruvian Gulch",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Peruvian Tunnel",
    "sector": "Mineral Basin",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Chickadee",
    "sector": "Peruvian Gulch",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Little Cloud",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Mineral Basin",
    "sector": "Mineral Basin",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Baldy",
    "sector": "Mineral Basin",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Chickadee Conveyor",
    "sector": "Peruvian Gulch",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Gad 2",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Gadzoom",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Mid-Gad",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Wilbere",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Baby Thunder",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Baby Thunder Conveyor",
    "sector": "Gad Valley",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
  "tz": "America/Denver",
@@ -1176,37 +1176,37 @@
    "name": "Center of Gravity",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Fields of Glory",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "West Baldy",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "High Baldy Traverse",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Keyhole Chute",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Venus Line",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Silver Dipper",
@@ -1218,7 +1218,7 @@
    "name": "Thanks for the Memories",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Willows",
@@ -1230,13 +1230,13 @@
    "name": "The Keyhole",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Gun Towers",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Westward Ho (from Alta)",
@@ -1299,5 +1299,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T15:39:48+00:00"
+ "checked": "2026-12-31T16:07:17+00:00"
 }

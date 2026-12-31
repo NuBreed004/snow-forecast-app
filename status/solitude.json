@@ -35,13 +35,13 @@
    "name": "Eagle Express",
    "sector": "Eagle Ridge",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Powderhorn II",
    "sector": "Eagle Ridge",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Apex Express",
@@ -53,19 +53,19 @@
    "name": "Sunrise",
    "sector": "Solitude Canyon",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Summit Express",
    "sector": "Solitude Canyon",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Honeycomb Return",
    "sector": "Honeycomb Canyon",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   }
  ],
  "tz": "America/Denver",
@@ -641,5 +641,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T15:39:48+00:00"
+ "checked": "2026-12-31T16:07:17+00:00"
 }
