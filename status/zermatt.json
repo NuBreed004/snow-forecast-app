@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2026-12-31T11:05:00+01:00",
+ "updated": "2026-12-31T11:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -48,12 +48,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Furggsattel",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Matterhorn Glacier Ride I",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Cable car",
@@ -63,6 +57,12 @@
    "name": "Matterhorn Glacier Ride II",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Furggsattel",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -81,6 +81,18 @@
    "name": "Blauherd - Rothorn",
    "sector": "Sunnegga – Rothorn",
    "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tuftern - Tufternkumme",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tufternkumme - Rothorn",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Gondola",
    "status": "OPEN"
   },
   {
@@ -118,18 +130,6 @@
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
    "status": "OPEN"
-  },
-  {
-   "name": "Tuftern - Tufternkumme",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Tufternkumme - Rothorn",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
   },
   {
    "name": "Zermatt - Riffelalp",
@@ -855,5 +855,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T10:07:26+00:00"
+ "checked": "2026-12-31T10:27:14+00:00"
 }

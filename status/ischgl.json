@@ -138,6 +138,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Gampenbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Velilleckbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -259,12 +265,6 @@
   },
   {
    "name": "Höllspitzbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Gampenbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T10:07:26+00:00"
+ "checked": "2026-12-31T10:27:14+00:00"
 }
