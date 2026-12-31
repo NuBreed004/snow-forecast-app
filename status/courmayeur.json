@@ -44,7 +44,7 @@
   {
    "name": "Aretu",
    "sector": "Courmayeur",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "Gabba",
    "sector": "Courmayeur",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -263,13 +263,13 @@
   {
    "name": "19 - Comba Moretta",
    "sector": "Courmayeur",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "19 –> 20 - Raccordo",
    "sector": "Courmayeur",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -369,5 +369,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T07:16:46+00:00"
+ "checked": "2026-12-31T07:47:16+00:00"
 }

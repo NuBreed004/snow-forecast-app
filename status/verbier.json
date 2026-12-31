@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2026-12-31T08:26:00+01:00",
+ "updated": "2026-12-31T08:39:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -111,43 +111,43 @@
    "name": "Tapis Tzoumaz",
    "sector": "La Tzoumaz",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "La Tzoumaz-Savoleyres",
    "sector": "La Tzoumaz",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Etablons",
    "sector": "La Tzoumaz",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Taillay",
    "sector": "La Tzoumaz",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Nord",
    "sector": "La Tzoumaz",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tournelle",
    "sector": "La Tzoumaz",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Piguet Galland (Télémixte Planards-Savoleyres)",
    "sector": "La Tzoumaz",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Châble-Mayens de Bruson",
@@ -177,13 +177,13 @@
    "name": "Alpage",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Aviation",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Bambino I",
@@ -219,7 +219,7 @@
    "name": "Greppon Blanc 1",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Inalpe",
@@ -231,7 +231,7 @@
    "name": "Jean-Pierre",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "JOC",
@@ -243,7 +243,7 @@
    "name": "La Dent",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Chottes",
@@ -273,7 +273,7 @@
    "name": "Novelly",
    "sector": "4 Vallées",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Petit Vallon",
@@ -291,19 +291,19 @@
    "name": "Prarion - Plan du Fou",
    "sector": "4 Vallées",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Prarion-Tracouet",
    "sector": "4 Vallées",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Siviez - Plan du fou",
    "sector": "4 Vallées",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Slow Vallon",
@@ -315,13 +315,13 @@
    "name": "Tapis de Siviez",
    "sector": "4 Vallées",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tapis de Tracouet",
    "sector": "4 Vallées",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Theytaz 2",
@@ -339,7 +339,7 @@
    "name": "Tortin",
    "sector": "4 Vallées",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Trabanta",
@@ -351,7 +351,7 @@
    "name": "Tracouet",
    "sector": "4 Vallées",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tsa",
@@ -393,13 +393,13 @@
    "name": "Tapis du lac",
    "sector": "4 Vallées",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Télécorde du snowtubbing",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Zurich",
@@ -576,55 +576,55 @@
    "name": "Combe du Nord",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Croix de coeur - Planards",
    "sector": "La Tzoumaz",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Cœur inférieur",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Cœur supérieur",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Etablons",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Planards",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Planards-Carrefour",
    "sector": "La Tzoumaz",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Planards-Esserts",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Route du Marteau",
    "sector": "La Tzoumaz",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Saxon",
@@ -636,19 +636,19 @@
    "name": "Sud",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Taillay",
    "sector": "La Tzoumaz",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tournelle",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Grand-Tsai",
@@ -714,7 +714,7 @@
    "name": "Bambino",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Cabane",
@@ -726,7 +726,7 @@
    "name": "Cheminée",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Combatseline",
@@ -792,7 +792,7 @@
    "name": "Inalpe",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Jean-Pierre-rouge",
@@ -852,7 +852,7 @@
    "name": "Les Chottes",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Crêtes",
@@ -864,7 +864,7 @@
    "name": "Les Drus",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Masses",
@@ -876,7 +876,7 @@
    "name": "Les Mayens",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Matze",
@@ -906,7 +906,7 @@
    "name": "Nendaz-Siviez par plan du fou",
    "sector": "4 Vallées",
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Novelly",
@@ -936,7 +936,7 @@
    "name": "Piste de l'Ours",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Plan du Fou - Les Fontaines",
@@ -978,7 +978,7 @@
    "name": "Siviez-Veysonnaz/Thyon (via Greppon blanc)",
    "sector": "4 Vallées",
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Tapis roulant Tracouet",
@@ -1002,7 +1002,7 @@
    "name": "Thyon 2000 - Siviez",
    "sector": "4 Vallées",
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Tortin-Siviez",
@@ -1038,7 +1038,7 @@
    "name": "Tsa",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Variante Pracondu",
@@ -1047,5 +1047,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-31T07:27:32+00:00"
+ "checked": "2026-12-31T07:47:16+00:00"
 }

@@ -30,18 +30,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Flimjochbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Idjochbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Greitspitzlift",
    "sector": null,
    "kind": "Drag lift",
@@ -108,24 +96,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Lange Wandbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Palinkopfbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Zeblasbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Paznauner Thayabahn",
    "sector": null,
    "kind": "Chairlift",
@@ -133,12 +103,6 @@
   },
   {
    "name": "Bodenalpbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Gampenbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -192,12 +156,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Flimsattelbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Visnitzbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -234,12 +192,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Viderjochbahn 2",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Musellalift",
    "sector": null,
    "kind": "Drag lift",
@@ -258,7 +210,43 @@
    "status": "OPEN"
   },
   {
+   "name": "Flimjochbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Idjochbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lange Wandbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Palinkopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zeblasbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Höllspitzbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gampenbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -270,6 +258,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Flimsattelbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Alp Trider Ecklift",
    "sector": null,
    "kind": "Drag lift",
@@ -277,6 +271,12 @@
   },
   {
    "name": "Greitspitzbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Viderjochbahn 2",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -387,84 +387,6 @@
    "status": "OPEN"
   },
   {
-   "name": "10 Flimjoch - Idalp",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "11 Idjoch - Idalp",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "12 Idjoch - Höllboden",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "13 Greitspitze - Idalp",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "13 Beginn Piste Eleven",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "14 Greitspitze - Idjoch",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "14a Greitspitz - Höllkar",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "14b Greitspitze - Höllkar",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "14c Greitspitze - Höllkar",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "15 Greitspitze - Höllkar",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "20 Palinkopf - Palinkopfbahn Tal",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "21 Zeblasbahn Berg - Zeblasbahn Tal",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "22 Palinkopf - Palinkopfbahn Tal",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "23 Palinkopf Tal - Höllboden",
    "sector": null,
    "level": "blue",
@@ -495,24 +417,6 @@
    "status": "OPEN"
   },
   {
-   "name": "33 Palinkopf - Paznauner Thaya",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "34 Bodenalpbahn Bergstation - Paznauner Thaya",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "34 Höllspitz - Bodenalpbahn Bergstation",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "36 Paznauner Thaya - Bodenalp",
    "sector": null,
    "level": "red",
@@ -520,36 +424,6 @@
   },
   {
    "name": "37 Bodenalpbahn Berg - Fimbamitte",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "38 Höllspitzbahn Berg - Gampen",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "40 Palinkopf - Gampenalp",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "40a Palinkopf - Gampenalp",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "40b Gampenbahn Tal - Bodenalpe",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "40c Gampenalp",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -573,12 +447,6 @@
    "status": "OPEN"
   },
   {
-   "name": "62b Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "62a Viderjoch - Alp Trida",
    "sector": null,
    "level": "red",
@@ -586,12 +454,6 @@
   },
   {
    "name": "63 Idjoch - Alp Trida",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "64 Idjoch - Salaas",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -657,37 +519,13 @@
    "status": "OPEN"
   },
   {
-   "name": "70 Greitspitze - Salaas",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "71 Viderjochbahn Berg - Salaas",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
   },
   {
-   "name": "72 Greitspitze - 72a",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "72a Idjoch - Salaas",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "76 Grivaleabahn Berg - Grivaleabahn Tal",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "80 Schipiste nach Samnaun Dorf",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -702,12 +540,6 @@
    "name": "80b Samnaun Dorf – Talstation Ravaisch",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "80c Zeblasbahn Bergstation - Samnaun",
-   "sector": null,
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -735,9 +567,87 @@
    "status": "CLOSED"
   },
   {
+   "name": "10 Flimjoch - Idalp",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "11 Idjoch - Idalp",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "12 Idjoch - Höllboden",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "12a Idjoch - Höllkar",
    "sector": null,
    "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "13 Greitspitze - Idalp",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "13 Beginn Piste Eleven",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14 Greitspitze - Idjoch",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14a Greitspitz - Höllkar",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14b Greitspitze - Höllkar",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14c Greitspitze - Höllkar",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "15 Greitspitze - Höllkar",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "20 Palinkopf - Palinkopfbahn Tal",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "21 Zeblasbahn Berg - Zeblasbahn Tal",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "22 Palinkopf - Palinkopfbahn Tal",
+   "sector": null,
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -759,9 +669,33 @@
    "status": "CLOSED"
   },
   {
+   "name": "33 Palinkopf - Paznauner Thaya",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "34 Bodenalpbahn Bergstation - Paznauner Thaya",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "34 Höllspitz - Bodenalpbahn Bergstation",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
    "name": "35 Höllspitz - Paznauner Thaya",
    "sector": null,
    "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "38 Höllspitzbahn Berg - Gampen",
+   "sector": null,
+   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -771,9 +705,33 @@
    "status": "CLOSED"
   },
   {
+   "name": "40 Palinkopf - Gampenalp",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "40a Palinkopf - Gampenalp",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "40a Gampenalp",
    "sector": null,
    "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "40b Gampenbahn Tal - Bodenalpe",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "40c Gampenalp",
+   "sector": null,
+   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -801,7 +759,49 @@
    "status": "CLOSED"
   },
   {
+   "name": "62b Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "64 Idjoch - Salaas",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "70 Greitspitze - Salaas",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "70a Greitspitze - Salaas",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "72 Greitspitze - 72a",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "72a Idjoch - Salaas",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "80 Schipiste nach Samnaun Dorf",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "80c Zeblasbahn Bergstation - Samnaun",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T07:27:32+00:00"
+ "checked": "2026-12-31T07:47:16+00:00"
 }

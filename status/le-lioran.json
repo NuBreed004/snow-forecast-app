@@ -8,25 +8,25 @@
   {
    "name": "TPH Plomb Cantal",
    "sector": "Prairie",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Cable car"
   },
   {
    "name": "TSD Buron du Baguet",
    "sector": "Prairie",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS des Gardes",
    "sector": "Prairie",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "TS du Remberter",
    "sector": "Prairie",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -38,13 +38,13 @@
   {
    "name": "Tapis Debutants",
    "sector": "Prairie",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "Tapis des Mouflets",
    "sector": "Prairie",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -68,7 +68,7 @@
   {
    "name": "TS de la Combe",
    "sector": "Plomb - Prat de Bouc",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -113,19 +113,19 @@
   {
    "name": "Ch Neige Debutant",
    "sector": "Prairie",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Ch Neige Mouflets",
    "sector": "Prairie",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Familiale",
    "sector": "Prairie",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -137,13 +137,13 @@
   {
    "name": "Gentianes",
    "sector": "Prairie",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Bois de Veyriere",
    "sector": "Prairie",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -161,7 +161,7 @@
   {
    "name": "Traversee",
    "sector": "Prairie",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -173,13 +173,13 @@
   {
    "name": "Gardes",
    "sector": "Prairie",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Remberter",
    "sector": "Prairie",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -251,7 +251,7 @@
   {
    "name": "Bruyeres",
    "sector": "Plomb - Prat de Bouc",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -275,7 +275,7 @@
   {
    "name": "Pas des Alpins",
    "sector": "Plomb - Prat de Bouc",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -369,5 +369,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-31T07:27:32+00:00"
+ "checked": "2026-12-31T07:47:16+00:00"
 }

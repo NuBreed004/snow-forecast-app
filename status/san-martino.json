@@ -66,33 +66,21 @@
    "status": "OPEN"
   },
   {
-   "name": "Valcigolera",
-   "sector": "San Martino di Castrozza - Carosello delle Malghe",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Cima Tognola",
    "sector": "San Martino di Castrozza - Carosello delle Malghe",
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
+   "name": "Valcigolera",
+   "sector": "San Martino di Castrozza - Carosello delle Malghe",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
    "name": "Rolle",
    "sector": "Passo Rolle",
    "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Castellazzo",
-   "sector": "Passo Rolle",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Paradiso",
-   "sector": "Passo Rolle",
-   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -112,6 +100,18 @@
    "sector": "Passo Rolle",
    "kind": "Lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Castellazzo",
+   "sector": "Passo Rolle",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Paradiso",
+   "sector": "Passo Rolle",
+   "kind": "Chairlift",
+   "status": "CLOSED"
   },
   {
    "name": "Tappeto trasferimento segg. Castellazzo",
@@ -411,5 +411,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T08:07:20+00:00"
+ "checked": "2026-12-31T07:47:16+00:00"
 }

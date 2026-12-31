@@ -2,9 +2,27 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2026-12-31T08:27:00+01:00",
+ "updated": "2026-12-31T08:47:00+01:00",
  "station": null,
  "lifts": [
+  {
+   "name": "E1 Reckmoos Nord I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "C1 Hochalmbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "L1 Asitzbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
   {
    "name": "D1 Reiterkogel I",
    "sector": null,
@@ -54,19 +72,19 @@
    "status": "OPEN"
   },
   {
-   "name": "E1 Reckmoos Nord I",
+   "name": "B2 12er KOGEL II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "C1 Hochalmbahn",
+   "name": "H2 Kohlmaisbahn II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "L1 Asitzbahn I",
+   "name": "A2 Schattberg X-press II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -96,19 +114,7 @@
    "status": "OPEN"
   },
   {
-   "name": "B2 12er KOGEL II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "H2 Kohlmaisbahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "A2 Schattberg X-press II",
+   "name": "F3 Doischberg",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -132,7 +138,7 @@
    "status": "OPEN"
   },
   {
-   "name": "F3 Doischberg",
+   "name": "L4 Steinbergbahn II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -151,12 +157,6 @@
   },
   {
    "name": "A4 Westgipfelbahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "L4 Steinbergbahn II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -186,6 +186,12 @@
    "status": "OPEN"
   },
   {
+   "name": "D2 Hasenauer 8er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "G2 Bernkogel 6er",
    "sector": null,
    "kind": "Chairlift",
@@ -198,7 +204,7 @@
    "status": "OPEN"
   },
   {
-   "name": "D2 Hasenauer 8er",
+   "name": "H3 Turm 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -234,7 +240,7 @@
    "status": "OPEN"
   },
   {
-   "name": "H3 Turm 6er",
+   "name": "I4 Polten 8er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -252,7 +258,7 @@
    "status": "OPEN"
   },
   {
-   "name": "I4 Polten 8er",
+   "name": "B5 Zehner 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -282,7 +288,7 @@
    "status": "OPEN"
   },
   {
-   "name": "B5 Zehner 6er",
+   "name": "D6 Reiter-Ost 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -294,19 +300,7 @@
    "status": "OPEN"
   },
   {
-   "name": "D6 Reiter-Ost 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "L7 Asitzkogelbahn 8er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "L8 Almbahn 4er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -318,7 +312,19 @@
    "status": "OPEN"
   },
   {
+   "name": "L8 Almbahn 4er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "D4 Filzenlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "F5 Obingleitnlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -330,7 +336,7 @@
    "status": "OPEN"
   },
   {
-   "name": "F5 Obingleitnlift",
+   "name": "H6 Übungslift Kreuzkapelle",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -354,12 +360,6 @@
    "status": "OPEN"
   },
   {
-   "name": "H6 Übungslift Kreuzkapelle",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "A7 Oberschwarzachlifte",
    "sector": null,
    "kind": "Drag lift",
@@ -378,25 +378,25 @@
    "status": "OPEN"
   },
   {
-   "name": "A10 Bergfriedlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "L10 Riederfeldlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
   },
   {
-   "name": "L11 Übungslift Kraller",
+   "name": "A10 Bergfriedlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
   },
   {
    "name": "A11 Wieshoflift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L11 Übungslift Kraller",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T07:27:32+00:00"
+ "checked": "2026-12-31T07:47:16+00:00"
 }
