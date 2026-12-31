@@ -24,12 +24,6 @@
    "kind": "Gondola"
   },
   {
-   "name": "Förderband Rodelpark",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Rope tow"
-  },
-  {
    "name": "Förderband Schützabühl",
    "sector": null,
    "status": "OPEN",
@@ -102,12 +96,6 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Seealp-Lift",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Drag lift"
-  },
-  {
    "name": "Skikuli Parsenn",
    "sector": null,
    "status": "OPEN",
@@ -142,6 +130,12 @@
    "sector": null,
    "status": "CLOSED",
    "kind": "Cable car"
+  },
+  {
+   "name": "Förderband Rodelpark",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Rope tow"
   },
   {
    "name": "Höllwieslift",
@@ -228,6 +222,12 @@
    "kind": "Chairlift"
   },
   {
+   "name": "Seealp-Lift",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
    "name": "Söllereckbahn",
    "sector": null,
    "status": "CLOSED",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T13:47:15+00:00"
+ "checked": "2026-12-31T14:27:15+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "SkiWelt Wilder Kaiser - Brixental",
  "operator": "SkiWelt Wilder Kaiser - Brixental",
  "source": "https://www.skiwelt.at/de/liftstatus.html",
- "updated": "2026-12-31T15:00:00+01:00",
+ "updated": "2026-12-31T15:20:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -57,7 +57,7 @@
    "name": "8er- SkiWeltbahn",
    "sector": "Brixen im Thale",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sonnenlift",
@@ -105,7 +105,7 @@
    "name": "Rigibahn",
    "sector": "Hopfgarten - Itter",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Schernthannbahn",
@@ -249,7 +249,7 @@
    "name": "Vetterstätt",
    "sector": "Ellmau - Going",
    "kind": "Drag lift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Kirchbichl",
@@ -1845,5 +1845,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T14:07:16+00:00"
+ "checked": "2026-12-31T14:27:15+00:00"
 }

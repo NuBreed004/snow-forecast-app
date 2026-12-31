@@ -66,6 +66,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Schlosskopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Superbabylift",
    "sector": null,
    "kind": "Drag lift",
@@ -141,12 +147,6 @@
    "name": "Schafalplift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Schlosskopfbahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T14:07:16+00:00"
+ "checked": "2026-12-31T14:27:15+00:00"
 }
