@@ -80,7 +80,7 @@
   {
    "name": "Cote Brune",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -92,7 +92,7 @@
   {
    "name": "Dent Burgin",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -170,7 +170,7 @@
   {
    "name": "Olympic",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -188,7 +188,7 @@
   {
    "name": "Pas du Lac 2",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -807,5 +807,5 @@
    "level": "green"
   }
  ],
- "checked": "2027-01-01T11:07:15+00:00"
+ "checked": "2027-01-01T11:27:35+00:00"
 }

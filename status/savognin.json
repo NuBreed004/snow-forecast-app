@@ -42,18 +42,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Piz Cartas I",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Piz Cartas II",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Zauberteppich La Nars",
    "sector": null,
    "kind": "Magic carpet",
@@ -73,6 +61,18 @@
   },
   {
    "name": "Naladas",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piz Cartas I",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Piz Cartas II",
    "sector": null,
    "kind": "Drag lift",
    "status": "CLOSED"
@@ -351,5 +351,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T11:07:15+00:00"
+ "checked": "2027-01-01T11:27:35+00:00"
 }

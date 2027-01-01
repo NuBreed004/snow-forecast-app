@@ -132,12 +132,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Riffelbahn II",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Salzbödenlift",
    "sector": null,
    "kind": "Drag lift",
@@ -232,6 +226,12 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
+  },
+  {
+   "name": "Riffelbahn II",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
@@ -318,12 +318,6 @@
    "name": "15 Riffelkar",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "16 Riffelscharte",
-   "sector": null,
-   "level": "route",
    "status": "OPEN"
   },
   {
@@ -657,6 +651,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "16 Riffelscharte",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
    "name": "30 Platti Standard",
    "sector": null,
    "level": "black",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T10:27:15+00:00"
+ "checked": "2027-01-01T11:27:35+00:00"
 }

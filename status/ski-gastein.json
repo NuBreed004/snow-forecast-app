@@ -36,12 +36,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Angertalbahn",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Kaserebenbahn",
    "sector": "Schlossalm",
    "kind": "Gondola",
@@ -54,9 +48,9 @@
    "status": "OPEN"
   },
   {
-   "name": "Burgstalllift",
+   "name": "Senderbahn I",
    "sector": "Schlossalm",
-   "kind": "Drag lift",
+   "kind": "Gondola",
    "status": "OPEN"
   },
   {
@@ -66,9 +60,15 @@
    "status": "CLOSED"
   },
   {
-   "name": "Senderbahn I",
+   "name": "Angertalbahn",
    "sector": "Schlossalm",
-   "kind": "Gondola",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Burgstalllift",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
    "status": "CLOSED"
   },
   {
@@ -121,5 +121,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T11:07:15+00:00"
+ "checked": "2027-01-01T11:27:35+00:00"
 }

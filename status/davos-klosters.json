@@ -30,12 +30,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Meierhoftälli",
-   "sector": "Parsenn Davos",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Kreuzweg",
    "sector": "Parsenn Davos",
    "kind": "Drag lift",
@@ -73,6 +67,12 @@
   },
   {
    "name": "Totalp",
+   "sector": "Parsenn Davos",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Meierhoftälli",
    "sector": "Parsenn Davos",
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -325,5 +325,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2027-01-01T11:07:15+00:00"
+ "checked": "2027-01-01T11:27:35+00:00"
 }

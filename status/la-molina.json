@@ -8,6 +8,12 @@
  },
  "lifts": [
   {
+   "name": "TSC Trampolí",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
    "name": "TSC Torrent Negre",
    "sector": "La Molina",
    "status": "CLOSED",
@@ -33,12 +39,6 @@
   },
   {
    "name": "TSC Pista Llarga",
-   "sector": "La Molina",
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "TSC Trampolí",
    "sector": "La Molina",
    "status": "OPEN",
    "kind": "Chairlift"
@@ -373,13 +373,13 @@
   {
    "name": "Comella I",
    "sector": "La Molina",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Comella II",
    "sector": "La Molina",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T11:07:15+00:00"
+ "checked": "2027-01-01T11:27:35+00:00"
 }

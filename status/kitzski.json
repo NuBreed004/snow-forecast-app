@@ -2,7 +2,7 @@
  "resort": "KitzSki",
  "operator": "Bergbahn AG Kitzbühel",
  "source": "https://www.kitzski.at/de/aktuelle-info/kitzski-liftstatus.html",
- "updated": "2027-01-01T12:01:00+01:00",
+ "updated": "2027-01-01T12:09:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -309,7 +309,7 @@
    "name": "H4 Raintal",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "H5 Brunelle",
@@ -396,13 +396,13 @@
    "name": "4 Raintal",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "4a Raintal",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "5 Unterberg",
@@ -981,5 +981,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T11:07:15+00:00"
+ "checked": "2027-01-01T11:27:35+00:00"
 }

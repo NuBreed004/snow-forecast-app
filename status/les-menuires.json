@@ -44,7 +44,7 @@
   {
    "name": "Bruyeres 2",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "Mont de la Chambre",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -146,7 +146,7 @@
   {
    "name": "Roc 2",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -281,7 +281,7 @@
   {
    "name": "BD Tête",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -389,7 +389,7 @@
   {
    "name": "Dame Blanche",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -437,7 +437,7 @@
   {
    "name": "Friendly Natural Park",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -689,7 +689,7 @@
   {
    "name": "Rochers",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -753,5 +753,5 @@
    "level": "red"
   }
  ],
- "checked": "2027-01-01T09:47:16+00:00"
+ "checked": "2027-01-01T11:27:35+00:00"
 }

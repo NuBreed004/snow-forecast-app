@@ -48,12 +48,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Kulm",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Tschuggen Ost",
    "sector": null,
    "kind": "Chairlift",
@@ -82,6 +76,12 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Kulm",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
   },
   {
    "name": "Brüggerhorn",
@@ -126,12 +126,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Gertrud",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Lavoz",
    "sector": null,
    "kind": "Chairlift",
@@ -141,12 +135,6 @@
    "name": "Valbella",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Cumascheals",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -165,12 +153,6 @@
    "name": "Obertor",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Panoramabahn Heidbüel",
-   "sector": null,
-   "kind": "Gondola",
    "status": "OPEN"
   },
   {
@@ -240,9 +222,27 @@
    "status": "OPEN"
   },
   {
+   "name": "Gertrud",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Cumascheals",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Stätzerhorn",
    "sector": null,
    "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Panoramabahn Heidbüel",
+   "sector": null,
+   "kind": "Gondola",
    "status": "CLOSED"
   },
   {
@@ -444,7 +444,7 @@
    "name": "20 Urdenfürggli",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "7 Obersässpiste",
@@ -615,18 +615,6 @@
    "status": "OPEN"
   },
   {
-   "name": "51 Danis",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "51a Danis ↦ Lavoz",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "55 Sisseala",
    "sector": null,
    "level": "blue",
@@ -672,7 +660,7 @@
    "name": "65a Lavoz ↦ Stätz",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "68b Val Schameala",
@@ -690,36 +678,6 @@
    "name": "76 Sartons ↦ Valbella",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "52a Milchstrasse/Hochstand",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "66 Cumascheals Alter Rennhang",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "67 Cumascheals blau",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "68 Valetta",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "68a Chumascheals rot",
-   "sector": null,
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -784,18 +742,6 @@
   },
   {
    "name": "77 Obertor",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "78a Farbela ↦ Churwalden",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "79 Proschieri ↦ Churwalden",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -897,6 +843,48 @@
    "status": "OPEN"
   },
   {
+   "name": "51 Danis",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "51a Danis ↦ Lavoz",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "52a Milchstrasse/Hochstand",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "66 Cumascheals Alter Rennhang",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "67 Cumascheals blau",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "68 Valetta",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "68a Chumascheals rot",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "60 Stätzerhorn ↦ Lavoz",
    "sector": null,
    "level": "blue",
@@ -919,6 +907,18 @@
    "sector": null,
    "level": "black",
    "status": "CLOSED"
+  },
+  {
+   "name": "78a Farbela ↦ Churwalden",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "79 Proschieri ↦ Churwalden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
   },
   {
    "name": "27 Slalomhang Crappa Grossa",
@@ -945,5 +945,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T11:07:15+00:00"
+ "checked": "2027-01-01T11:27:35+00:00"
 }
