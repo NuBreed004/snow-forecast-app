@@ -14,7 +14,7 @@
   {
    "name": "Arpette.",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -32,7 +32,7 @@
   {
    "name": "Clocheret.",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -56,7 +56,7 @@
   {
    "name": "Tommelet",
    "sector": "Arc 1600",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
@@ -152,7 +152,7 @@
   {
    "name": "Bois de l'Ours.",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -224,7 +224,7 @@
   {
    "name": "Plan Vert.",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Rope tow"
   },
   {
@@ -296,7 +296,7 @@
   {
    "name": "Villaroger.",
    "sector": "Villaroger",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -308,13 +308,13 @@
   {
    "name": "Rhonaz.",
    "sector": "Villaroger",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Azure",
    "sector": "Villaroger",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Rope tow"
   }
  ],
@@ -365,7 +365,7 @@
   {
    "name": "Clapet",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -413,13 +413,13 @@
   {
    "name": "Clair Blanc",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Clocheret",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -431,7 +431,7 @@
   {
    "name": "Fond Blanc",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -725,7 +725,7 @@
   {
    "name": "Muguet",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -737,7 +737,7 @@
   {
    "name": "Secret",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -971,25 +971,25 @@
   {
    "name": "1ERE Glisse Villaroger",
    "sector": "Villaroger",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Les Lys",
    "sector": "Villaroger",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Rhonaz",
    "sector": "Villaroger",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Villaroger",
    "sector": "Villaroger",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1011,5 +1011,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T08:27:15+00:00"
+ "checked": "2027-01-01T08:47:14+00:00"
 }

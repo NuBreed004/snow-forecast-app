@@ -60,6 +60,12 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Höllwieslift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
    "name": "Ifen I",
    "sector": null,
    "status": "OPEN",
@@ -228,12 +234,6 @@
    "kind": "Gondola"
   },
   {
-   "name": "Höllwieslift",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Drag lift"
-  },
-  {
    "name": "Nebelhorn Gipfelbahn",
    "sector": null,
    "status": "IN_PREVISION",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T08:27:15+00:00"
+ "checked": "2027-01-01T08:47:14+00:00"
 }

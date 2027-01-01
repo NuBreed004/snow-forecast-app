@@ -26,7 +26,7 @@
   {
    "name": "Arolles",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -56,7 +56,7 @@
   {
    "name": "Chatelet",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -80,7 +80,7 @@
   {
    "name": "Cote Brune",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -140,7 +140,7 @@
   {
    "name": "Mont Vallon",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -152,7 +152,7 @@
   {
    "name": "Mûres Rouges",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -194,7 +194,7 @@
   {
    "name": "Plan des Mains",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -212,7 +212,7 @@
   {
    "name": "Roc de Tougne",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -236,7 +236,7 @@
   {
    "name": "Table Verte",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -269,7 +269,7 @@
   {
    "name": "Bartavelle",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -335,7 +335,7 @@
   {
    "name": "Campagnol",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -383,7 +383,7 @@
   {
    "name": "Combe du Vallon",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -395,7 +395,7 @@
   {
    "name": "Coqs",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -419,7 +419,7 @@
   {
    "name": "Dahu",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -467,7 +467,7 @@
   {
    "name": "Fouine",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -527,19 +527,19 @@
   {
    "name": "Julie",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Lac de la Chambre Bleue",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Lac de la Chambre Rouge",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -605,7 +605,7 @@
   {
    "name": "Mûres Rouges",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -617,7 +617,7 @@
   {
    "name": "Ours",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -653,7 +653,7 @@
   {
    "name": "Pouillard",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -791,7 +791,7 @@
   {
    "name": "Venturon",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -807,5 +807,5 @@
    "level": "green"
   }
  ],
- "checked": "2027-01-01T08:27:15+00:00"
+ "checked": "2027-01-01T08:47:14+00:00"
 }

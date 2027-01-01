@@ -144,9 +144,21 @@
    "status": "OPEN"
   },
   {
+   "name": "Riffelbahn II",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Salzbödenlift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schindlergratbahn",
+   "sector": null,
+   "kind": "Gondola",
    "status": "OPEN"
   },
   {
@@ -202,18 +214,6 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
-  },
-  {
-   "name": "Riffelbahn II",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Schindlergratbahn",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
   },
   {
    "name": "Vallugabahn I",
@@ -318,6 +318,12 @@
    "name": "15 Riffelkar",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "16 Riffelscharte",
+   "sector": null,
+   "level": "route",
    "status": "OPEN"
   },
   {
@@ -483,6 +489,18 @@
    "status": "OPEN"
   },
   {
+   "name": "66 Arlbergpassroute",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "75 Arlbergfilmrinne",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
    "name": "76 Arlenmähder",
    "sector": null,
    "level": "blue",
@@ -501,9 +519,45 @@
    "status": "OPEN"
   },
   {
+   "name": "79 Schindlerhänge",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
    "name": "80 Innere Schweinströge",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "85 Valfagehrjoch",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "86 Schindlerkar",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "87 Schindlerkar Steilhang",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "88 Untere Schweinströge",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "90 Mattunjoch",
+   "sector": null,
+   "level": "route",
    "status": "OPEN"
   },
   {
@@ -603,12 +657,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "16 Riffelscharte",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
    "name": "30 Platti Standard",
    "sector": null,
    "level": "black",
@@ -628,54 +676,6 @@
   },
   {
    "name": "41 Kapall",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "66 Arlbergpassroute",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "75 Arlbergfilmrinne",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "79 Schindlerhänge",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "85 Valfagehrjoch",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "86 Schindlerkar",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "87 Schindlerkar Steilhang",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "88 Untere Schweinströge",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "90 Mattunjoch",
    "sector": null,
    "level": "route",
    "status": "CLOSED"
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T08:47:14+00:00"
 }
