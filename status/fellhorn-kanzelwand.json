@@ -12,12 +12,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Fellhorn-Gipfelbahn",
-   "sector": "Fellhorn",
-   "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
    "name": "See-Eck Bahn",
    "sector": "Fellhorn",
    "kind": "Lift",
@@ -43,6 +37,12 @@
   },
   {
    "name": "Fellhornbahn I",
+   "sector": "Fellhorn",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fellhorn-Gipfelbahn",
    "sector": "Fellhorn",
    "kind": "Lift",
    "status": "CLOSED"
@@ -255,5 +255,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T10:27:15+00:00"
+ "checked": "2027-01-01T10:47:15+00:00"
 }

@@ -36,12 +36,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Furglerblick (8er Gondelbahn)",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Medrigjochbahn (6er Gondelbahn)",
    "sector": null,
    "kind": "Gondola",
@@ -64,6 +58,12 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
+  },
+  {
+   "name": "Furglerblick (8er Gondelbahn)",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
@@ -225,5 +225,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-29T08:47:20+00:00"
+ "checked": "2027-01-01T10:47:15+00:00"
 }

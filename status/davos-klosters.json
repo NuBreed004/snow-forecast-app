@@ -54,12 +54,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Seetäli",
-   "sector": "Parsenn Davos",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Schifer – Obersäss",
    "sector": "Parsenn Davos",
    "kind": "Gondola",
@@ -84,6 +78,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Seetäli",
+   "sector": "Parsenn Davos",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Klosters – Gotschnaboden",
    "sector": "Parsenn Klosters",
    "kind": "Cable car",
@@ -105,13 +105,13 @@
    "name": "Schwarzseealp",
    "sector": "Parsenn Klosters",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Parsennmäder",
    "sector": "Parsenn Klosters",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Davos - Ischalp",
@@ -325,5 +325,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2027-01-01T10:27:15+00:00"
+ "checked": "2027-01-01T10:47:15+00:00"
 }

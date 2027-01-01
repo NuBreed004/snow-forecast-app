@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2027-01-01T10:15:00+01:00",
+ "updated": "2027-01-01T10:40:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -37,7 +37,7 @@
    "name": "Touyarolles",
    "sector": "Cirque du Lys",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Baumes",
@@ -184,19 +184,19 @@
    "name": "Campanule",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Edelweiss",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Mahl Blanc",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Martagon",
@@ -259,5 +259,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T10:27:15+00:00"
+ "checked": "2027-01-01T10:47:15+00:00"
 }

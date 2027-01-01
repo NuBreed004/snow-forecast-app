@@ -467,7 +467,7 @@
   {
    "name": "Ouillon 2",
    "sector": "Le Corbier",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -683,7 +683,7 @@
   {
    "name": "Grands Lutins",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -1061,7 +1061,7 @@
   {
    "name": "Edelweiss",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1245,5 +1245,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T09:47:16+00:00"
+ "checked": "2027-01-01T10:47:15+00:00"
 }
