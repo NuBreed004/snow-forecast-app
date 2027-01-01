@@ -6,12 +6,6 @@
  "station": null,
  "lifts": [
   {
-   "name": "Familienglück",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Förderband Almwiese mit Galerie - 150m",
    "sector": null,
    "kind": "Magic carpet",
@@ -54,6 +48,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Familienglück",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Furglerblick (8er Gondelbahn)",
    "sector": null,
    "kind": "Gondola",
@@ -93,12 +93,6 @@
    "status": "OPEN"
   },
   {
-   "name": "24 Familienabfahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "15 Familienglückpiste",
    "sector": null,
    "level": "blue",
@@ -111,27 +105,9 @@
    "status": "OPEN"
   },
   {
-   "name": "23 Kanonenrohr",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "20 Medrigalmabfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "10 Panoramaabfahrt",
    "sector": null,
    "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "22 Rossmoosabfahrt",
-   "sector": null,
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -201,6 +177,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "24 Familienabfahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "40 Furglerblickabfahrt",
    "sector": null,
    "level": "blue",
@@ -210,6 +192,24 @@
    "name": "35 Hinterkopfroute",
    "sector": null,
    "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "23 Kanonenrohr",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "20 Medrigalmabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "22 Rossmoosabfahrt",
+   "sector": null,
+   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -225,5 +225,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T12:27:14+00:00"
+ "checked": "2027-01-01T13:07:14+00:00"
 }

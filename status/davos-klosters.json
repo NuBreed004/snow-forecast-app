@@ -18,25 +18,13 @@
    "status": "OPEN"
   },
   {
-   "name": "Parsennhütte – Weissfluhjoch",
+   "name": "Weissfluhjoch – Weissfluhgipfel",
    "sector": "Parsenn Davos",
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
-   "name": "Kreuzweg",
-   "sector": "Parsenn Davos",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Hauptertäli",
-   "sector": "Parsenn Davos",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Weissfluhjoch – Weissfluhgipfel",
+   "name": "Parsennhütte – Weissfluhjoch",
    "sector": "Parsenn Davos",
    "kind": "Cable car",
    "status": "CLOSED"
@@ -78,6 +66,18 @@
    "status": "CLOSED"
   },
   {
+   "name": "Kreuzweg",
+   "sector": "Parsenn Davos",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hauptertäli",
+   "sector": "Parsenn Davos",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Seetäli",
    "sector": "Parsenn Davos",
    "kind": "Drag lift",
@@ -115,12 +115,6 @@
   },
   {
    "name": "Davos - Ischalp",
-   "sector": "Jakobshorn",
-   "kind": "Cable car",
-   "status": "OPEN"
-  },
-  {
-   "name": "Jschalp - Jakobshorn",
    "sector": "Jakobshorn",
    "kind": "Cable car",
    "status": "OPEN"
@@ -325,5 +319,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2027-01-01T12:27:14+00:00"
+ "checked": "2027-01-01T13:07:14+00:00"
 }

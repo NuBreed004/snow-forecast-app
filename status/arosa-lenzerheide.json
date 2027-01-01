@@ -6,12 +6,6 @@
  "station": null,
  "lifts": [
   {
-   "name": "Weisshorn 1. Sektion",
-   "sector": null,
-   "kind": "Cable car",
-   "status": "OPEN"
-  },
-  {
    "name": "Tomeli",
    "sector": null,
    "kind": "Drag lift",
@@ -34,6 +28,12 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Weisshorn 1. Sektion",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "CLOSED"
   },
   {
    "name": "Weisshorn 2. Sektion",
@@ -267,18 +267,6 @@
  "tz": "Europe/Zurich",
  "runs": [
   {
-   "name": "15 Tomelisteilhang",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "15a LAW Mittelstation - Tomeli Tal - Vetter",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "13 Ried Berg-Gondelbahn Kulm Tal",
    "sector": null,
    "level": "blue",
@@ -310,6 +298,18 @@
   },
   {
    "name": "14h Heimfahrtspiste Tschuggen",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "15 Tomelisteilhang",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "15a LAW Mittelstation - Tomeli Tal - Vetter",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -945,5 +945,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T12:47:15+00:00"
+ "checked": "2027-01-01T13:07:14+00:00"
 }

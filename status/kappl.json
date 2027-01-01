@@ -12,12 +12,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Sesselbahn Alblitt mit Haube",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Sesselbahn Alblittkopf mit Haube",
    "sector": null,
    "kind": "Chairlift",
@@ -64,6 +58,12 @@
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
+  },
+  {
+   "name": "Sesselbahn Alblitt mit Haube",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
@@ -207,5 +207,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T08:27:15+00:00"
+ "checked": "2027-01-01T13:07:14+00:00"
 }

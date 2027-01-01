@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2027-01-01T13:36:00+01:00",
+ "updated": "2027-01-01T13:54:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -110,13 +110,13 @@
   {
    "name": "Sabourès",
    "sector": "Le Vallon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
    "name": "Tourette",
    "sector": "Le Vallon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -140,7 +140,7 @@
   {
    "name": "Télécabine Espiaube",
    "sector": "Espiaube",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2027-01-01T12:47:15+00:00"
+ "checked": "2027-01-01T13:07:14+00:00"
 }

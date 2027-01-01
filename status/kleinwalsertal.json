@@ -120,12 +120,6 @@
    "kind": "Cable car"
   },
   {
-   "name": "Scheidtobel",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Schöntallift",
    "sector": null,
    "status": "OPEN",
@@ -234,6 +228,12 @@
    "kind": "Gondola"
   },
   {
+   "name": "Scheidtobel",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Schlößlelift",
    "sector": null,
    "status": "CLOSED",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T12:47:15+00:00"
+ "checked": "2027-01-01T13:07:14+00:00"
 }

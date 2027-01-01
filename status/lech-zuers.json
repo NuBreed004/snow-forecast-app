@@ -48,12 +48,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Rotschrofenbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Schlegelkopfbahn I",
    "sector": null,
    "kind": "Chairlift",
@@ -141,6 +135,12 @@
    "name": "Muggengratbahn",
    "sector": null,
    "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rotschrofenbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T12:47:15+00:00"
+ "checked": "2027-01-01T13:07:14+00:00"
 }
