@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2027-01-01T11:05:00+01:00",
+ "updated": "2027-01-01T11:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -16,18 +16,6 @@
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
    "status": "OPEN"
-  },
-  {
-   "name": "Matterhorn Glacier Ride I",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Cable car",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Matterhorn Glacier Ride II",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Cable car",
-   "status": "UNKNOWN"
   },
   {
    "name": "Furi - Schwarzsee",
@@ -45,6 +33,18 @@
    "name": "Furgg - Trockener Steg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Matterhorn Glacier Ride I",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Matterhorn Glacier Ride II",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Cable car",
    "status": "CLOSED"
   },
   {
@@ -198,12 +198,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Bontadini",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Cretaz",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -214,6 +208,12 @@
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "OPEN"
+  },
+  {
+   "name": "Bontadini",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "CLOSED"
   },
   {
    "name": "Gran Sometta",
@@ -861,5 +861,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T10:07:31+00:00"
+ "checked": "2027-01-01T10:27:15+00:00"
 }

@@ -11,7 +11,7 @@
   {
    "name": "TSF Brésy",
    "sector": "Praz de Lys",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -29,7 +29,7 @@
   {
    "name": "TSF Roy",
    "sector": "Praz de Lys",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -176,7 +176,7 @@
   {
    "name": "Gentiane",
    "sector": "Praz de Lys",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -194,7 +194,7 @@
   {
    "name": "Le Lys Blanc",
    "sector": "Praz de Lys",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -206,7 +206,7 @@
   {
    "name": "Les Clarines",
    "sector": "Praz de Lys",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -284,13 +284,13 @@
   {
    "name": "Les Sonnailles",
    "sector": "Praz de Lys",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Roy",
    "sector": "Praz de Lys",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -302,7 +302,7 @@
   {
    "name": "la Face",
    "sector": "Praz de Lys",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -504,5 +504,5 @@
    "level": "green"
   }
  ],
- "checked": "2027-01-01T09:47:16+00:00"
+ "checked": "2027-01-01T10:27:15+00:00"
 }

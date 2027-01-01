@@ -48,12 +48,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Kanzelwandbahn",
-   "sector": "Kanzelwand",
-   "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Kesslerlift",
    "sector": "Kanzelwand",
    "kind": "Lift",
@@ -64,6 +58,12 @@
    "sector": "Kanzelwand",
    "kind": "Lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Kanzelwandbahn",
+   "sector": "Kanzelwand",
+   "kind": "Lift",
+   "status": "CLOSED"
   },
   {
    "name": "Zweiländerbahn",
@@ -255,5 +255,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T10:07:31+00:00"
+ "checked": "2027-01-01T10:27:15+00:00"
 }

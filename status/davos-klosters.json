@@ -30,12 +30,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Furka-Zipper",
-   "sector": "Parsenn Davos",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Rapid (Dorftäli)",
    "sector": "Parsenn Davos",
    "kind": "Chairlift",
@@ -75,6 +69,12 @@
    "name": "Obersäss – Weissfluhjoch",
    "sector": "Parsenn Davos",
    "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Furka-Zipper",
+   "sector": "Parsenn Davos",
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -325,5 +325,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2027-01-01T10:07:31+00:00"
+ "checked": "2027-01-01T10:27:15+00:00"
 }

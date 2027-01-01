@@ -68,7 +68,7 @@
   {
    "name": "Juments 2000",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "Beauregard",
    "sector": "Beauregard",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -176,7 +176,7 @@
   {
    "name": "Transval",
    "sector": "Etale",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "kind": "Cable car"
   },
   {
@@ -537,5 +537,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T10:07:31+00:00"
+ "checked": "2027-01-01T10:27:15+00:00"
 }

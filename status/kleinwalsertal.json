@@ -84,12 +84,6 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Kanzelwandbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Cable car"
-  },
-  {
    "name": "Kesslerlift",
    "sector": null,
    "status": "OPEN",
@@ -240,6 +234,12 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Kanzelwandbahn",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Cable car"
+  },
+  {
    "name": "Schlößlelift",
    "sector": null,
    "status": "CLOSED",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T10:07:31+00:00"
+ "checked": "2027-01-01T10:27:15+00:00"
 }
