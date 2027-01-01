@@ -2,7 +2,7 @@
  "resort": "Hakuba Happo-one",
  "operator": "Happo-one",
  "source": "https://www.happo-one.jp/en/gelande/lift-report/",
- "updated": "2027-01-01T01:45:21+00:00",
+ "updated": "2027-01-01T01:54:35+00:00",
  "station": null,
  "lifts": [
   {
@@ -39,7 +39,7 @@
    "name": "Skyline 2",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Kurobishi 3",
@@ -51,7 +51,7 @@
    "name": "Kurobishi Quad",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Kokusai 3",
@@ -87,7 +87,7 @@
    "name": "Adam Gondola",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Nakiyama 3",
@@ -129,9 +129,9 @@
    "name": "",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   }
  ],
  "tz": "Asia/Tokyo",
- "checked": "2027-01-01T01:47:17+00:00"
+ "checked": "2027-01-01T02:07:41+00:00"
 }
