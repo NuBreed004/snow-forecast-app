@@ -1,6 +1,6 @@
 {
- "checked": "2027-01-01T22:47:57+00:00",
- "read": "2027-01-01T22:47:57+00:00",
+ "checked": "2027-01-01T23:47:57+00:00",
+ "read": "2027-01-01T23:47:57+00:00",
  "regions": {
   "FR:\"FR-03\"": {
    "level": 4,
@@ -388,95 +388,47 @@
    "level": 4,
    "ratings": [
     {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "earlier"
-    },
-    {
-     "level": 3,
-     "above": null,
-     "below": null,
-     "period": "earlier"
-    },
-    {
-     "level": 3,
-     "above": null,
-     "below": null,
-     "period": "later"
-    },
-    {
      "level": 4,
      "above": null,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [
     {
      "type": "wind_slab",
-     "above": null,
+     "above": 2000,
      "below": null,
      "aspects": [
-      "S",
-      "SW",
       "NE",
       "NW",
-      "E",
+      "SE",
+      "SW",
+      "S",
       "W",
       "N",
-      "SE"
+      "E"
      ]
     },
     {
      "type": "new_snow",
-     "above": 1900,
+     "above": 1800,
      "below": null,
      "aspects": [
-      "S",
-      "SW",
       "NE",
       "NW",
-      "E",
-      "W",
-      "N",
-      "SE"
-     ]
-    },
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "S",
+      "SE",
       "SW",
-      "NE",
-      "NW",
-      "E",
-      "W",
-      "N",
-      "SE"
-     ]
-    },
-    {
-     "type": "new_snow",
-     "above": 1900,
-     "below": null,
-     "aspects": [
       "S",
-      "SW",
-      "NE",
-      "NW",
-      "E",
       "W",
       "N",
-      "SE"
+      "E"
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T23:00:00+00:00",
-   "until": "2027-01-01T23:00:00+00:00",
+   "published": "2027-01-01T16:00:00+00:00",
+   "from": "2027-01-01T23:00:00+00:00",
+   "until": "2027-01-02T23:00:00+00:00",
    "provider": "AINEVA Valle d'Aosta",
    "link": "https://bollettini-en.aineva.it",
    "kind": "forecast",
@@ -1166,6 +1118,207 @@
    "kind": "forecast",
    "region": "ES-AR-03"
   },
+  "ES-CT:\"ES-CT-VN\"": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-31T00:00:00+01:00",
+   "from": "2027-01-01T00:00:00+01:00",
+   "until": "2027-01-02T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-VN"
+  },
+  "ES-CT:\"ES-CT-TF\"": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-31T00:00:00+01:00",
+   "from": "2027-01-01T00:00:00+01:00",
+   "until": "2027-01-02T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-TF"
+  },
+  "ES-CT:\"ES-CT-PA\"": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-31T00:00:00+01:00",
+   "from": "2027-01-01T00:00:00+01:00",
+   "until": "2027-01-02T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-PA"
+  },
+  "ES-CT:\"ES-CT-RF\"": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-31T00:00:00+01:00",
+   "from": "2027-01-01T00:00:00+01:00",
+   "until": "2027-01-02T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-RF"
+  },
+  "ES-CT:\"ES-CT-PR\"": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-31T00:00:00+01:00",
+   "from": "2027-01-01T00:00:00+01:00",
+   "until": "2027-01-02T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-PR"
+  },
   "SLF:\"CH-4222\"": {
    "level": 3,
    "ratings": [
@@ -1402,12 +1555,12 @@
    "region": "CH-7114"
   },
   "AVCAN:[50.06, -122.95]": {
-   "level": 3,
+   "level": 2,
    "ratings": [],
    "bands": [
     {
      "name": "Alpine",
-     "level": 3
+     "level": 2
     },
     {
      "name": "Treeline",
@@ -1423,11 +1576,11 @@
      "type": "stormslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/53c5c6c6-dad5-4291-8864-2f0ad25ee4c0_b265b1642c6184aabe3ce5cab103bb7abeee9cfc0833e82898ecb7eca50b2ef7",
+   "link": "https://avalanche.ca/forecasts/75a9e0b9-06a0-4d09-b658-520bb7a7eecd_b265b1642c6184aabe3ce5cab103bb7abeee9cfc0833e82898ecb7eca50b2ef7",
    "kind": "forecast",
    "region": null
   },
@@ -1713,9 +1866,9 @@
     }
    ],
    "problems": [],
-   "published": "2026-12-31T23:30:00-07:00",
-   "from": "2026-12-31T23:30:00-07:00",
-   "until": "2027-01-01T23:30:00-07:00",
+   "published": "2027-01-01T23:30:00-07:00",
+   "from": "2027-01-01T23:30:00-07:00",
+   "until": "2027-01-02T23:30:00-07:00",
    "provider": "Colorado Avalanche Information Center",
    "link": "https://avalanche.state.co.us/",
    "kind": "forecast",
@@ -1767,9 +1920,9 @@
     }
    ],
    "problems": [],
-   "published": "2026-12-31T23:30:00-07:00",
-   "from": "2026-12-31T23:30:00-07:00",
-   "until": "2027-01-01T23:30:00-07:00",
+   "published": "2027-01-01T23:30:00-07:00",
+   "from": "2027-01-01T23:30:00-07:00",
+   "until": "2027-01-02T23:30:00-07:00",
    "provider": "Colorado Avalanche Information Center",
    "link": "https://avalanche.state.co.us/",
    "kind": "forecast",
@@ -1852,11 +2005,11 @@
      "type": "windslab"
     }
    ],
-   "published": "2026-12-31T23:00:00.000Z",
-   "from": "2026-12-31T23:00:00.000Z",
-   "until": "2027-01-01T23:00:00.000Z",
+   "published": "2027-01-01T23:00:00.000Z",
+   "from": "2027-01-01T23:00:00.000Z",
+   "until": "2027-01-02T23:00:00.000Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/c1525a15-9e48-4542-9ad6-85edcaf7054c_afe9ffd14c0637d10e2530857f8e7a8cba0277f33351d3b31c8f37f4111c6ecf",
+   "link": "https://avalanche.ca/forecasts/b69d275f-e1d9-46f4-a260-b6178711ed8d_afe9ffd14c0637d10e2530857f8e7a8cba0277f33351d3b31c8f37f4111c6ecf",
    "kind": "forecast",
    "region": null
   },
@@ -1890,9 +2043,9 @@
     }
    ],
    "problems": [],
-   "published": "2026-12-31T23:30:00-07:00",
-   "from": "2026-12-31T23:30:00-07:00",
-   "until": "2027-01-01T23:30:00-07:00",
+   "published": "2027-01-01T23:30:00-07:00",
+   "from": "2027-01-01T23:30:00-07:00",
+   "until": "2027-01-02T23:30:00-07:00",
    "provider": "Colorado Avalanche Information Center",
    "link": "https://avalanche.state.co.us/",
    "kind": "forecast",
@@ -2031,11 +2184,11 @@
      "type": "deeppersistentslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/7e3e9ccd-56ae-4f3b-a099-d07a3acae083_1a0634e547cd901a0e74908afaf9cf44b13f7f28cead6bd3b2feaac4c76c01df",
+   "link": "https://avalanche.ca/forecasts/f2a89d32-c6b8-435f-9c61-b55b81d42276_1a0634e547cd901a0e74908afaf9cf44b13f7f28cead6bd3b2feaac4c76c01df",
    "kind": "forecast",
    "region": null
   },
@@ -2223,11 +2376,11 @@
      "type": "deeppersistentslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/ba883b05-636a-47d6-80ce-cc9ed2cee8ce_de5c7cdbcfd6416b67c8940083bd64dcfb53ff4b7af6c650f5903d469cc79c83",
+   "link": "https://avalanche.ca/forecasts/61def5f0-6975-46c3-8b2f-0e6e5930f11f_de5c7cdbcfd6416b67c8940083bd64dcfb53ff4b7af6c650f5903d469cc79c83",
    "kind": "forecast",
    "region": null
   },
@@ -2435,11 +2588,11 @@
      "type": "stormslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/ef9bed58-e69c-448c-a2bc-df8618ed273c_39a9fd37d02fb36e5487fda903b80cfdfafc82c855f2c4fc815541c911c0e0ab",
+   "link": "https://avalanche.ca/forecasts/20ba1717-d780-48a1-aa28-d0cb4cf3fba7_39a9fd37d02fb36e5487fda903b80cfdfafc82c855f2c4fc815541c911c0e0ab",
    "kind": "forecast",
    "region": null
   },
@@ -2486,9 +2639,9 @@
     }
    ],
    "problems": [],
-   "published": "2026-12-31T23:30:00-07:00",
-   "from": "2026-12-31T23:30:00-07:00",
-   "until": "2027-01-01T23:30:00-07:00",
+   "published": "2027-01-01T23:30:00-07:00",
+   "from": "2027-01-01T23:30:00-07:00",
+   "until": "2027-01-02T23:30:00-07:00",
    "provider": "Colorado Avalanche Information Center",
    "link": "https://avalanche.state.co.us/",
    "kind": "forecast",
@@ -2615,12 +2768,12 @@
    "region": "CH-4122"
   },
   "AVCAN:[49.46, -115.11]": {
-   "level": 3,
+   "level": 2,
    "ratings": [],
    "bands": [
     {
      "name": "Alpine",
-     "level": 3
+     "level": 2
     },
     {
      "name": "Treeline",
@@ -2639,11 +2792,11 @@
      "type": "windslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/d2a5d09b-5fd7-4379-91f4-29196d087a7c_6fac60cd5ac4a045fcd025cf062ad403b7be1a1c55e440417fd47428f2d046d4",
+   "link": "https://avalanche.ca/forecasts/0b5d5dac-dd3a-4dfc-999b-7c96a0942da2_6fac60cd5ac4a045fcd025cf062ad403b7be1a1c55e440417fd47428f2d046d4",
    "kind": "forecast",
    "region": null
   },
@@ -2964,21 +3117,21 @@
      "type": "windslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/0fbc128c-b787-4007-8ca8-a15aebdf24ec_1fedc91cf84423e14f506201e8134c85e89fe8b795798e20881e70318800ce13",
+   "link": "https://avalanche.ca/forecasts/34fa8a5d-790e-48b4-bfae-c6cffba45873_1fedc91cf84423e14f506201e8134c85e89fe8b795798e20881e70318800ce13",
    "kind": "forecast",
    "region": null
   },
   "AVCAN:[49.51, -115.18]": {
-   "level": 3,
+   "level": 2,
    "ratings": [],
    "bands": [
     {
      "name": "Alpine",
-     "level": 3
+     "level": 2
     },
     {
      "name": "Treeline",
@@ -2997,11 +3150,11 @@
      "type": "windslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/d2a5d09b-5fd7-4379-91f4-29196d087a7c_6fac60cd5ac4a045fcd025cf062ad403b7be1a1c55e440417fd47428f2d046d4",
+   "link": "https://avalanche.ca/forecasts/0b5d5dac-dd3a-4dfc-999b-7c96a0942da2_6fac60cd5ac4a045fcd025cf062ad403b7be1a1c55e440417fd47428f2d046d4",
    "kind": "forecast",
    "region": null
   },
@@ -3049,21 +3202,21 @@
      "type": "windslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/a6afc54b-a857-4bd7-a624-827cf65727f5_7a5cd88aefa046aa332fbc830fcb5f3f7e422f620aa12e41f176b4b28b7f2767",
+   "link": "https://avalanche.ca/forecasts/a0964283-c11e-48dc-9bdd-f64bc3f23032_7a5cd88aefa046aa332fbc830fcb5f3f7e422f620aa12e41f176b4b28b7f2767",
    "kind": "forecast",
    "region": null
   },
   "AVCAN:[49.69, -116.03]": {
-   "level": 3,
+   "level": 2,
    "ratings": [],
    "bands": [
     {
      "name": "Alpine",
-     "level": 3
+     "level": 2
     },
     {
      "name": "Treeline",
@@ -3082,11 +3235,11 @@
      "type": "persistentslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/a9fe8f62-168d-4249-b5e5-bfa354d4db12_dc2d124f2b2796d26540b7e2c019f2cec1602ab7abf5265b5de8b9f2703088c4",
+   "link": "https://avalanche.ca/forecasts/f12ce853-1121-4373-8525-e2480dfffff7_dc2d124f2b2796d26540b7e2c019f2cec1602ab7abf5265b5de8b9f2703088c4",
    "kind": "forecast",
    "region": null
   },
@@ -3129,95 +3282,47 @@
    "level": 4,
    "ratings": [
     {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "earlier"
-    },
-    {
-     "level": 3,
-     "above": null,
-     "below": null,
-     "period": "earlier"
-    },
-    {
-     "level": 3,
-     "above": null,
-     "below": null,
-     "period": "later"
-    },
-    {
      "level": 4,
      "above": null,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [
     {
      "type": "wind_slab",
-     "above": null,
+     "above": 2000,
      "below": null,
      "aspects": [
-      "S",
-      "SW",
       "NE",
       "NW",
-      "E",
+      "SE",
+      "SW",
+      "S",
       "W",
       "N",
-      "SE"
+      "E"
      ]
     },
     {
      "type": "new_snow",
-     "above": 1900,
+     "above": 1800,
      "below": null,
      "aspects": [
-      "S",
-      "SW",
       "NE",
       "NW",
-      "E",
-      "W",
-      "N",
-      "SE"
-     ]
-    },
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "S",
+      "SE",
       "SW",
-      "NE",
-      "NW",
-      "E",
-      "W",
-      "N",
-      "SE"
-     ]
-    },
-    {
-     "type": "new_snow",
-     "above": 1900,
-     "below": null,
-     "aspects": [
       "S",
-      "SW",
-      "NE",
-      "NW",
-      "E",
       "W",
       "N",
-      "SE"
+      "E"
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T23:00:00+00:00",
-   "until": "2027-01-01T23:00:00+00:00",
+   "published": "2027-01-01T16:00:00+00:00",
+   "from": "2027-01-01T23:00:00+00:00",
+   "until": "2027-01-02T23:00:00+00:00",
    "provider": "AINEVA Valle d'Aosta",
    "link": "https://bollettini-en.aineva.it",
    "kind": "forecast",
@@ -3248,11 +3353,11 @@
      "type": "windslab"
     }
    ],
-   "published": "2026-12-31T23:00:00.000Z",
-   "from": "2026-12-31T23:00:00.000Z",
-   "until": "2027-01-01T23:00:00.000Z",
+   "published": "2027-01-01T23:00:00.000Z",
+   "from": "2027-01-01T23:00:00.000Z",
+   "until": "2027-01-02T23:00:00.000Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/c1525a15-9e48-4542-9ad6-85edcaf7054c_afe9ffd14c0637d10e2530857f8e7a8cba0277f33351d3b31c8f37f4111c6ecf",
+   "link": "https://avalanche.ca/forecasts/b69d275f-e1d9-46f4-a260-b6178711ed8d_afe9ffd14c0637d10e2530857f8e7a8cba0277f33351d3b31c8f37f4111c6ecf",
    "kind": "forecast",
    "region": null
   },
@@ -3488,11 +3593,11 @@
      "type": "windslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00.000Z",
+   "from": "2027-01-01T23:00:00.000Z",
+   "until": "2027-01-02T23:00:00.000Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/551b4633-2c06-41d7-81c9-1d7a831f7ffa_426b4bc4f761f2890921214b32ed3bf9f5de086f39b6f755296daf3a3048587e",
+   "link": "https://avalanche.ca/forecasts/da806942-beb0-4959-8e93-d610d2ffe6c4_426b4bc4f761f2890921214b32ed3bf9f5de086f39b6f755296daf3a3048587e",
    "kind": "forecast",
    "region": null
   },
@@ -3643,38 +3748,24 @@
    "level": 2,
    "ratings": [
     {
-     "level": 1,
-     "above": null,
-     "below": 2500,
-     "period": "earlier"
-    },
-    {
-     "level": 2,
-     "above": 2500,
-     "below": null,
-     "period": "earlier"
-    },
-    {
      "level": 2,
      "above": null,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [
     {
      "type": "wind_slab",
-     "above": 2500,
+     "above": 2300,
      "below": null,
      "aspects": [
-      "S",
-      "SW",
       "NE",
-      "NW",
-      "E",
-      "W",
+      "SE",
+      "SW",
+      "S",
       "N",
-      "SE"
+      "E"
      ]
     },
     {
@@ -3682,50 +3773,20 @@
      "above": 2000,
      "below": null,
      "aspects": [
-      "S",
-      "SW",
       "NE",
       "NW",
-      "E",
-      "W",
-      "N",
-      "SE"
-     ]
-    },
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "S",
+      "SE",
       "SW",
-      "NE",
-      "NW",
-      "E",
-      "W",
-      "N",
-      "SE"
-     ]
-    },
-    {
-     "type": "new_snow",
-     "above": 1900,
-     "below": null,
-     "aspects": [
       "S",
-      "SW",
-      "NE",
-      "NW",
-      "E",
       "W",
       "N",
-      "SE"
+      "E"
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T23:00:00+00:00",
-   "until": "2027-01-01T23:00:00+00:00",
+   "published": "2027-01-01T16:00:00+00:00",
+   "from": "2027-01-01T23:00:00+00:00",
+   "until": "2027-01-02T23:00:00+00:00",
    "provider": "AINEVA Valle d'Aosta",
    "link": "https://bollettini-en.aineva.it",
    "kind": "forecast",
@@ -3753,11 +3814,11 @@
      "type": "windslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/5bebc176-926a-4fbd-975b-fbdcd9828a07_76677f8b456f0efafa1e5d686775434cdc162b64d79f557880b8eefa6ed09891",
+   "link": "https://avalanche.ca/forecasts/999d8433-2618-4b2b-8fa6-47566749a73e_76677f8b456f0efafa1e5d686775434cdc162b64d79f557880b8eefa6ed09891",
    "kind": "forecast",
    "region": null
   },
@@ -3805,11 +3866,11 @@
      "type": "windslab"
     }
    ],
-   "published": "2026-12-31T23:00:00.000Z",
-   "from": "2026-12-31T23:00:00.000Z",
-   "until": "2027-01-01T23:00:00.000Z",
+   "published": "2027-01-01T23:00:00.000Z",
+   "from": "2027-01-01T23:00:00.000Z",
+   "until": "2027-01-02T23:00:00.000Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/c1525a15-9e48-4542-9ad6-85edcaf7054c_afe9ffd14c0637d10e2530857f8e7a8cba0277f33351d3b31c8f37f4111c6ecf",
+   "link": "https://avalanche.ca/forecasts/b69d275f-e1d9-46f4-a260-b6178711ed8d_afe9ffd14c0637d10e2530857f8e7a8cba0277f33351d3b31c8f37f4111c6ecf",
    "kind": "forecast",
    "region": null
   },
@@ -3857,11 +3918,11 @@
      "type": "deeppersistentslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/7e3e9ccd-56ae-4f3b-a099-d07a3acae083_1a0634e547cd901a0e74908afaf9cf44b13f7f28cead6bd3b2feaac4c76c01df",
+   "link": "https://avalanche.ca/forecasts/f2a89d32-c6b8-435f-9c61-b55b81d42276_1a0634e547cd901a0e74908afaf9cf44b13f7f28cead6bd3b2feaac4c76c01df",
    "kind": "forecast",
    "region": null
   },
@@ -4044,11 +4105,11 @@
      "type": "windslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/a6afc54b-a857-4bd7-a624-827cf65727f5_7a5cd88aefa046aa332fbc830fcb5f3f7e422f620aa12e41f176b4b28b7f2767",
+   "link": "https://avalanche.ca/forecasts/a0964283-c11e-48dc-9bdd-f64bc3f23032_7a5cd88aefa046aa332fbc830fcb5f3f7e422f620aa12e41f176b4b28b7f2767",
    "kind": "forecast",
    "region": null
   },
@@ -4056,95 +4117,45 @@
    "level": 3,
    "ratings": [
     {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "earlier"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "earlier"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "later"
-    },
-    {
      "level": 3,
      "above": null,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [
     {
      "type": "wind_slab",
-     "above": null,
+     "above": 2300,
      "below": null,
      "aspects": [
-      "S",
-      "SW",
       "NE",
-      "NW",
-      "E",
-      "W",
+      "SE",
+      "SW",
+      "S",
       "N",
-      "SE"
+      "E"
      ]
     },
     {
      "type": "new_snow",
-     "above": 1900,
+     "above": 1800,
      "below": null,
      "aspects": [
-      "S",
-      "SW",
       "NE",
       "NW",
-      "E",
-      "W",
-      "N",
-      "SE"
-     ]
-    },
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "S",
+      "SE",
       "SW",
-      "NE",
-      "NW",
-      "E",
-      "W",
-      "N",
-      "SE"
-     ]
-    },
-    {
-     "type": "new_snow",
-     "above": 1900,
-     "below": null,
-     "aspects": [
       "S",
-      "SW",
-      "NE",
-      "NW",
-      "E",
       "W",
       "N",
-      "SE"
+      "E"
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T23:00:00+00:00",
-   "until": "2027-01-01T23:00:00+00:00",
+   "published": "2027-01-01T16:00:00+00:00",
+   "from": "2027-01-01T23:00:00+00:00",
+   "until": "2027-01-02T23:00:00+00:00",
    "provider": "AINEVA Valle d'Aosta",
    "link": "https://bollettini-en.aineva.it",
    "kind": "forecast",
@@ -4204,17 +4215,17 @@
    ],
    "problems": [
     {
-     "type": "windslab"
+     "type": "deeppersistentslab"
     },
     {
-     "type": "deeppersistentslab"
+     "type": "windslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/01d2d523-04ca-454e-b0b3-ccf042d1d55e_b91868264de62d55f7725bb4518ce51732c69823643eb78dec6ed26d153c2ef7",
+   "link": "https://avalanche.ca/forecasts/2996ed52-1b52-4f1c-9c84-2d83a5c09b36_b91868264de62d55f7725bb4518ce51732c69823643eb78dec6ed26d153c2ef7",
    "kind": "forecast",
    "region": null
   },
@@ -4238,25 +4249,6 @@
    "region": null
   },
   "AVORG:2747": {
-   "level": 1,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [],
-   "published": "2026-12-31T23:30:00-07:00",
-   "from": "2026-12-31T23:30:00-07:00",
-   "until": "2027-01-01T23:30:00-07:00",
-   "provider": "Colorado Avalanche Information Center",
-   "link": "https://avalanche.state.co.us/",
-   "kind": "forecast",
-   "region": null
-  },
-  "AVORG:2660": {
    "level": 2,
    "ratings": [
     {
@@ -4267,9 +4259,28 @@
     }
    ],
    "problems": [],
-   "published": "2026-12-31T23:30:00-07:00",
-   "from": "2026-12-31T23:30:00-07:00",
-   "until": "2027-01-01T23:30:00-07:00",
+   "published": "2027-01-01T23:30:00-07:00",
+   "from": "2027-01-01T23:30:00-07:00",
+   "until": "2027-01-02T23:30:00-07:00",
+   "provider": "Colorado Avalanche Information Center",
+   "link": "https://avalanche.state.co.us/",
+   "kind": "forecast",
+   "region": null
+  },
+  "AVORG:2660": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 3,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [],
+   "published": "2027-01-01T23:30:00-07:00",
+   "from": "2027-01-01T23:30:00-07:00",
+   "until": "2027-01-02T23:30:00-07:00",
    "provider": "Colorado Avalanche Information Center",
    "link": "https://avalanche.state.co.us/",
    "kind": "forecast",
@@ -4302,12 +4313,12 @@
    "region": "FR-17"
   },
   "AVCAN:[49.11, -117.84]": {
-   "level": 3,
+   "level": 2,
    "ratings": [],
    "bands": [
     {
      "name": "Alpine",
-     "level": 3
+     "level": 2
     },
     {
      "name": "Treeline",
@@ -4326,11 +4337,11 @@
      "type": "persistentslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/a9fe8f62-168d-4249-b5e5-bfa354d4db12_dc2d124f2b2796d26540b7e2c019f2cec1602ab7abf5265b5de8b9f2703088c4",
+   "link": "https://avalanche.ca/forecasts/f12ce853-1121-4373-8525-e2480dfffff7_dc2d124f2b2796d26540b7e2c019f2cec1602ab7abf5265b5de8b9f2703088c4",
    "kind": "forecast",
    "region": null
   },
@@ -4363,7 +4374,7 @@
     },
     {
      "name": "Treeline",
-     "level": 3
+     "level": 2
     },
     {
      "name": "Below Treeline",
@@ -4378,11 +4389,11 @@
      "type": "windslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/45ffafe1-2374-4562-b9d4-038290b12f0f_233b6bf0b13ab23aff935c15c2d1c9d36695c5497e36514f1c571d843e98e4fd",
+   "link": "https://avalanche.ca/forecasts/3d13fb90-8f26-4ffd-804f-733179e94c9c_233b6bf0b13ab23aff935c15c2d1c9d36695c5497e36514f1c571d843e98e4fd",
    "kind": "forecast",
    "region": null
   },
@@ -4647,11 +4658,11 @@
      "type": "deeppersistentslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/7e3e9ccd-56ae-4f3b-a099-d07a3acae083_1a0634e547cd901a0e74908afaf9cf44b13f7f28cead6bd3b2feaac4c76c01df",
+   "link": "https://avalanche.ca/forecasts/f2a89d32-c6b8-435f-9c61-b55b81d42276_1a0634e547cd901a0e74908afaf9cf44b13f7f28cead6bd3b2feaac4c76c01df",
    "kind": "forecast",
    "region": null
   },
@@ -4734,11 +4745,11 @@
      "type": "deeppersistentslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/7e3e9ccd-56ae-4f3b-a099-d07a3acae083_1a0634e547cd901a0e74908afaf9cf44b13f7f28cead6bd3b2feaac4c76c01df",
+   "link": "https://avalanche.ca/forecasts/f2a89d32-c6b8-435f-9c61-b55b81d42276_1a0634e547cd901a0e74908afaf9cf44b13f7f28cead6bd3b2feaac4c76c01df",
    "kind": "forecast",
    "region": null
   },
@@ -4916,95 +4927,45 @@
    "level": 3,
    "ratings": [
     {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "earlier"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "earlier"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "later"
-    },
-    {
      "level": 3,
      "above": null,
      "below": null,
-     "period": "later"
+     "period": "all_day"
     }
    ],
    "problems": [
     {
      "type": "wind_slab",
-     "above": null,
+     "above": 2300,
      "below": null,
      "aspects": [
-      "S",
-      "SW",
       "NE",
-      "NW",
-      "E",
-      "W",
+      "SE",
+      "SW",
+      "S",
       "N",
-      "SE"
+      "E"
      ]
     },
     {
      "type": "new_snow",
-     "above": 1900,
+     "above": 1800,
      "below": null,
      "aspects": [
-      "S",
-      "SW",
       "NE",
       "NW",
-      "E",
-      "W",
-      "N",
-      "SE"
-     ]
-    },
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "S",
+      "SE",
       "SW",
-      "NE",
-      "NW",
-      "E",
-      "W",
-      "N",
-      "SE"
-     ]
-    },
-    {
-     "type": "new_snow",
-     "above": 1900,
-     "below": null,
-     "aspects": [
       "S",
-      "SW",
-      "NE",
-      "NW",
-      "E",
       "W",
       "N",
-      "SE"
+      "E"
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T23:00:00+00:00",
-   "until": "2027-01-01T23:00:00+00:00",
+   "published": "2027-01-01T16:00:00+00:00",
+   "from": "2027-01-01T23:00:00+00:00",
+   "until": "2027-01-02T23:00:00+00:00",
    "provider": "AINEVA Valle d'Aosta",
    "link": "https://bollettini-en.aineva.it",
    "kind": "forecast",
@@ -5082,12 +5043,12 @@
    "region": null
   },
   "AVCAN:[49.44, -117.16]": {
-   "level": 3,
+   "level": 2,
    "ratings": [],
    "bands": [
     {
      "name": "Alpine",
-     "level": 3
+     "level": 2
     },
     {
      "name": "Treeline",
@@ -5106,11 +5067,11 @@
      "type": "persistentslab"
     }
    ],
-   "published": "2026-12-31T23:00:00Z",
-   "from": "2026-12-31T23:00:00Z",
-   "until": "2027-01-01T23:00:00Z",
+   "published": "2027-01-01T23:00:00Z",
+   "from": "2027-01-01T23:00:00Z",
+   "until": "2027-01-02T23:00:00Z",
    "provider": "Avalanche Canada",
-   "link": "https://avalanche.ca/forecasts/a9fe8f62-168d-4249-b5e5-bfa354d4db12_dc2d124f2b2796d26540b7e2c019f2cec1602ab7abf5265b5de8b9f2703088c4",
+   "link": "https://avalanche.ca/forecasts/f12ce853-1121-4373-8525-e2480dfffff7_dc2d124f2b2796d26540b7e2c019f2cec1602ab7abf5265b5de8b9f2703088c4",
    "kind": "forecast",
    "region": null
   },
@@ -5175,207 +5136,6 @@
    "link": "https://lauegi.report/en",
    "kind": "forecast",
    "region": "ES-CT-L-01"
-  },
-  "ES-CT:\"ES-CT-VN\"": {
-   "level": 1,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-31T00:00:00+01:00",
-   "from": "2027-01-01T00:00:00+01:00",
-   "until": "2027-01-02T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-VN"
-  },
-  "ES-CT:\"ES-CT-TF\"": {
-   "level": 1,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-31T00:00:00+01:00",
-   "from": "2027-01-01T00:00:00+01:00",
-   "until": "2027-01-02T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-TF"
-  },
-  "ES-CT:\"ES-CT-PA\"": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-31T00:00:00+01:00",
-   "from": "2027-01-01T00:00:00+01:00",
-   "until": "2027-01-02T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-PA"
-  },
-  "ES-CT:\"ES-CT-RF\"": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-31T00:00:00+01:00",
-   "from": "2027-01-01T00:00:00+01:00",
-   "until": "2027-01-02T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-RF"
-  },
-  "ES-CT:\"ES-CT-PR\"": {
-   "level": 1,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-31T00:00:00+01:00",
-   "from": "2027-01-01T00:00:00+01:00",
-   "until": "2027-01-02T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-PR"
   },
   "AT-05:\"AT-05-08\"": {
    "level": 3,
@@ -11112,6 +10872,14 @@
   "Cerler": "ES-AR:\"ES-AR-19\"",
   "Candanchú": "ES-AR:\"ES-AR-03\"",
   "Astún": "ES-AR:\"ES-AR-03\"",
+  "La Molina": "ES-CT:\"ES-CT-VN\"",
+  "Masella": "ES-CT:\"ES-CT-VN\"",
+  "Vall de Núria": "ES-CT:\"ES-CT-TF\"",
+  "Vallter": "ES-CT:\"ES-CT-TF\"",
+  "Espot": "ES-CT:\"ES-CT-PA\"",
+  "Port Ainé": "ES-CT:\"ES-CT-PA\"",
+  "Boí Taüll": "ES-CT:\"ES-CT-RF\"",
+  "Port del Comte": "ES-CT:\"ES-CT-PR\"",
   "Zermatt": "SLF:\"CH-4222\"",
   "Verbier (4 Vallées)": "SLF:\"CH-4115\"",
   "Saas-Fee": "SLF:\"CH-4223\"",
@@ -11359,14 +11127,6 @@
   "Yuzawa Nakazato Ski Resort": "JAN:4",
   "Zinal / Grimentz": "SLF:\"CH-4124\"",
   "Baqueira Beret": "ES-CT-L:\"ES-CT-L-01\"",
-  "La Molina": "ES-CT:\"ES-CT-VN\"",
-  "Masella": "ES-CT:\"ES-CT-VN\"",
-  "Vall de Núria": "ES-CT:\"ES-CT-TF\"",
-  "Vallter": "ES-CT:\"ES-CT-TF\"",
-  "Espot": "ES-CT:\"ES-CT-PA\"",
-  "Port Ainé": "ES-CT:\"ES-CT-PA\"",
-  "Boí Taüll": "ES-CT:\"ES-CT-RF\"",
-  "Port del Comte": "ES-CT:\"ES-CT-PR\"",
   "Flachau": "AT-05:\"AT-05-08\"",
   "St. Anton am Arlberg": "AT-07:\"AT-07-07\"",
   "Krvavec": "SI:\"SI-3\"",

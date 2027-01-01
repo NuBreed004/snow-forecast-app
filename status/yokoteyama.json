@@ -15,13 +15,13 @@
    "name": "Yokoteyama 1st Sky B",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Yokoteyama 2nd Sky Lift",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Yokoteyama 3rd Sky Lift",
@@ -39,13 +39,13 @@
    "name": "Yokoteyama 5th Single",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Yokoteyama 6th Single",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   }
  ],
  "tz": "Asia/Tokyo",
@@ -123,5 +123,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T23:27:13+00:00"
+ "checked": "2027-01-01T23:47:14+00:00"
 }
