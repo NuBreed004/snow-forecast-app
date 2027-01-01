@@ -2,7 +2,7 @@
  "resort": "Niseko United",
  "operator": "Niseko United",
  "source": "https://www.niseko.ne.jp/en/niseko-lift-status/",
- "updated": "2027-01-01T05:00:57+00:00",
+ "updated": "2027-01-01T05:22:27+00:00",
  "station": null,
  "lifts": [
   {
@@ -117,13 +117,13 @@
    "name": "Shin Mori No Gondola",
    "sector": "Niseko Village",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Country Road Chair",
    "sector": "Niseko Village",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Wonderland Chair",
@@ -159,7 +159,7 @@
    "name": "Jumbo Pair #3",
    "sector": "Annupuri",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Jumbo Pair #4",
@@ -169,5 +169,5 @@
   }
  ],
  "tz": "Asia/Tokyo",
- "checked": "2027-01-01T05:07:15+00:00"
+ "checked": "2027-01-01T05:27:15+00:00"
 }
