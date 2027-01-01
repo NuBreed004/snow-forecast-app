@@ -2,7 +2,7 @@
  "resort": "Alta Ski Area",
  "operator": "Alta Ski Area",
  "source": "https://www.alta.com/lift-terrain-status",
- "updated": "2027-01-01T09:37:00-07:00",
+ "updated": "2027-01-01T15:30:00-07:00",
  "station": null,
  "lifts": [
   {
@@ -15,7 +15,7 @@
    "name": "Supreme",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sugarloaf",
@@ -108,49 +108,49 @@
    "name": "Challenger",
    "sector": "Supreme",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "No. 9 Express",
    "sector": "Supreme",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sleepy Hollow",
    "sector": "Supreme",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Upper Big Dipper",
    "sector": "Supreme",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Big Dipper",
    "sector": "Supreme",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Rock N' Roll",
    "sector": "Supreme",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "3 Bears",
    "sector": "Supreme",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Vicky's",
    "sector": "Supreme",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Catherine's Outrun",
@@ -228,7 +228,7 @@
    "name": "Upper Sleepy Hollow",
    "sector": "Supreme",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "East Castle",
@@ -747,5 +747,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T22:07:15+00:00"
+ "checked": "2027-01-01T22:47:14+00:00"
 }

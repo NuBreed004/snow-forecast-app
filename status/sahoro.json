@@ -2,26 +2,26 @@
  "resort": "Sahoro",
  "operator": "Sahoro Resort (yukiyama)",
  "source": "https://sahoro-resort.com/",
- "updated": "2027-01-01T06:34:15+00:00",
+ "updated": "2027-01-01T22:37:19+00:00",
  "station": null,
  "lifts": [
   {
    "name": "Sahoro gondola",
    "sector": null,
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "The first high-speed lift",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "The second high-speed lift",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Sixth lift",
@@ -33,25 +33,25 @@
    "name": "Sixth Pealift",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Seventh lift",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Eighth lift",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sahoro Express",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "HOLD"
   }
  ],
  "tz": "Asia/Tokyo",
@@ -183,5 +183,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T22:07:15+00:00"
+ "checked": "2027-01-01T22:47:14+00:00"
 }
