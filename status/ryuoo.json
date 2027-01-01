@@ -15,7 +15,7 @@
    "name": "Red chair (レッドチェア)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Mid chair (ミッドチェア)",
@@ -27,31 +27,31 @@
    "name": "Green chair (グリーンチェア)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Blue chair (ブルーチェア)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Seventh heaven (セブンス ヘブン)",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Crystal chair (クリスタル チェア)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Rw.ロープウェイ",
    "sector": null,
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Asia/Tokyo",
@@ -96,25 +96,25 @@
    "name": "Aコース",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Bコース",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Cコース",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Crystal コース",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "木落しBowl a",
@@ -141,5 +141,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T01:27:14+00:00"
+ "checked": "2027-01-01T02:47:24+00:00"
 }
