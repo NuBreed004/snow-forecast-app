@@ -2,7 +2,7 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2027-01-01T18:07:00+01:00",
+ "updated": "2027-01-01T18:27:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -72,24 +72,6 @@
    "status": "OPEN"
   },
   {
-   "name": "B2 12er KOGEL II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "H2 Kohlmaisbahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "A2 Schattberg X-press II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "E2 Reckmoos Nord II",
    "sector": null,
    "kind": "Gondola",
@@ -114,7 +96,19 @@
    "status": "OPEN"
   },
   {
-   "name": "F3 Doischberg",
+   "name": "B2 12er KOGEL II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "H2 Kohlmaisbahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "A2 Schattberg X-press II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -133,6 +127,12 @@
   },
   {
    "name": "L3 Steinbergbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "F3 Doischberg",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -186,12 +186,6 @@
    "status": "OPEN"
   },
   {
-   "name": "D2 Hasenauer 8er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "G2 Bernkogel 6er",
    "sector": null,
    "kind": "Chairlift",
@@ -199,6 +193,12 @@
   },
   {
    "name": "C2 Spieleck 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D2 Hasenauer 8er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -240,12 +240,6 @@
    "status": "OPEN"
   },
   {
-   "name": "I4 Polten 8er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "H4 Panorama 6er",
    "sector": null,
    "kind": "Chairlift",
@@ -258,7 +252,7 @@
    "status": "OPEN"
   },
   {
-   "name": "B5 Zehner 6er",
+   "name": "I4 Polten 8er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -288,13 +282,19 @@
    "status": "OPEN"
   },
   {
-   "name": "D6 Reiter-Ost 6er",
+   "name": "B5 Zehner 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
    "name": "L6 Muldenbahn 8er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "D6 Reiter-Ost 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -324,13 +324,13 @@
    "status": "OPEN"
   },
   {
-   "name": "F5 Obingleitnlift",
+   "name": "I5 Übungslift Vorderglemm",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
   },
   {
-   "name": "I5 Übungslift Vorderglemm",
+   "name": "F5 Obingleitnlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -390,13 +390,13 @@
    "status": "OPEN"
   },
   {
-   "name": "A11 Wieshoflift",
+   "name": "L11 Übungslift Kraller",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
   },
   {
-   "name": "L11 Übungslift Kraller",
+   "name": "A11 Wieshoflift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T17:07:15+00:00"
+ "checked": "2027-01-01T17:27:14+00:00"
 }

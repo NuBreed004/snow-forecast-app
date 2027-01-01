@@ -2,7 +2,7 @@
  "resort": "Solitude Mountain Resort",
  "operator": "Solitude Mountain Resort",
  "source": "https://solitudemountain.com/mountain-and-village/conditions-and-maps",
- "updated": "2027-01-01T08:57:32-07:00",
+ "updated": "2027-01-01T10:13:02-07:00",
  "station": {
   "open": true
  },
@@ -41,7 +41,7 @@
    "name": "Powderhorn II",
    "sector": "Eagle Ridge",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Apex Express",
@@ -140,19 +140,19 @@
    "name": "Concord",
    "sector": "Eagle Ridge",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Diamond Lane",
    "sector": "Eagle Ridge",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Eagle Ridge",
    "sector": "Eagle Ridge",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Fleet Street",
@@ -224,13 +224,13 @@
    "name": "Paradise",
    "sector": "Eagle Ridge",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Paradise Lost",
    "sector": "Eagle Ridge",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Post Card",
@@ -242,7 +242,7 @@
    "name": "Rhapsody",
    "sector": "Eagle Ridge",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Rumble Lower",
@@ -314,7 +314,7 @@
    "name": "Vertigo",
    "sector": "Eagle Ridge",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Wall Street",
@@ -641,5 +641,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T16:47:15+00:00"
+ "checked": "2027-01-01T17:27:14+00:00"
 }
