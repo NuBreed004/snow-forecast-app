@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2027-01-01T16:40:00+01:00",
+ "updated": "2027-01-01T17:00:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -19,25 +19,25 @@
    "name": "Crêtes",
    "sector": "Cirque du Lys",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Breche",
    "sector": "Cirque du Lys",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Grand-Barbat",
    "sector": "Cirque du Lys",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Touyarolles",
    "sector": "Cirque du Lys",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Baumes",
@@ -97,7 +97,7 @@
    "name": "Clot Long",
    "sector": "Pont d'Espagne",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   }
  ],
  "tz": "Europe/Paris",
@@ -112,7 +112,7 @@
    "name": "Jonction",
    "sector": "Cirque du Lys",
    "level": "green",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Yéti",
@@ -124,7 +124,7 @@
    "name": "Aconit",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Chardon",
@@ -136,37 +136,37 @@
    "name": "Crêtes",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Dryade",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Gentiane",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Gentiane Variante",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Nouvelle Piste des Crêtes",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sacca",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Ancolie",
@@ -184,19 +184,19 @@
    "name": "Campanule",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Edelweiss",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Mahl Blanc",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Martagon",
@@ -208,7 +208,7 @@
    "name": "Stade de Slalom",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Combe du Barbat",
@@ -256,8 +256,8 @@
    "name": "Tremplin",
    "sector": "Pont d'Espagne",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   }
  ],
- "checked": "2027-01-01T16:47:15+00:00"
+ "checked": "2027-01-01T17:07:15+00:00"
 }
