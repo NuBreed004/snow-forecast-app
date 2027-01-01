@@ -9,7 +9,7 @@
    "name": "Ellis Chair",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "HOLD"
   },
   {
    "name": "Homewood Gondola",
@@ -27,7 +27,7 @@
    "name": "Quail Chair",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "South Carpet",
@@ -45,7 +45,7 @@
    "name": "Bear Cub",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   }
  ],
  "tz": "America/Los_Angeles",
@@ -72,19 +72,19 @@
    "name": "Hidden Vein",
    "sector": "Ellis Chair",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "High Grade",
    "sector": "Ellis Chair",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Hoop's",
    "sector": "Ellis Chair",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Lower Ego Alley",
@@ -96,13 +96,13 @@
    "name": "Noonchester Traverse",
    "sector": "Ellis Chair",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Second Creek",
    "sector": "Ellis Chair",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Smooth Cruise",
@@ -114,13 +114,13 @@
    "name": "The Glades",
    "sector": "Ellis Chair",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Third Creek",
    "sector": "Ellis Chair",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Big Dipper",
@@ -132,13 +132,13 @@
    "name": "Blow Off",
    "sector": "Ellis Chair",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Cedar Ridge",
    "sector": "Ellis Chair",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Dutch Treat",
@@ -150,13 +150,13 @@
    "name": "Ego Alley",
    "sector": "Ellis Chair",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Hobbit Land",
    "sector": "Ellis Chair",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Ivory Face",
@@ -174,7 +174,7 @@
    "name": "Show Off",
    "sector": "Ellis Chair",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "The Shoulder",
@@ -186,7 +186,7 @@
    "name": "White Lightning",
    "sector": "Ellis Chair",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "55' Chutes",
@@ -210,49 +210,49 @@
    "name": "Joyride",
    "sector": "Homewood Gondola",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Smooth Ride",
    "sector": "Homewood Gondola",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Chute",
    "sector": "Homewood Gondola",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Cradle",
    "sector": "Homewood Gondola",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Last Resort",
    "sector": "Homewood Gondola",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Lombard Street",
    "sector": "Homewood Gondola",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Northern Return",
    "sector": "Homewood Gondola",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Ore Car",
    "sector": "Homewood Gondola",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Shaft",
@@ -270,25 +270,25 @@
    "name": "Glory Hole",
    "sector": "Homewood Gondola",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Jimmy's Run",
    "sector": "Homewood Gondola",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Race Course",
    "sector": "Homewood Gondola",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "The Face",
    "sector": "Homewood Gondola",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Bonanza",
@@ -453,5 +453,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T00:07:16+00:00"
+ "checked": "2027-01-01T16:47:15+00:00"
 }

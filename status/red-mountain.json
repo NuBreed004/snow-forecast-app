@@ -2,44 +2,44 @@
  "resort": "Red Mountain Resort",
  "operator": "RED Mountain Resort",
  "source": "https://www.redresort.com/snow-report/report-data",
- "updated": "2027-01-01T09:14:00-07:00",
+ "updated": "2027-01-01T09:35:00-07:00",
  "station": null,
  "lifts": [
   {
    "name": "Magic Carpet",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "T-Bar",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Red Chair (2)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Silverlode Chair (quad)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Topping Creek Chair (triple)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Motherlode Chair (triple)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Paradise Chair (triple)",
@@ -51,7 +51,7 @@
    "name": "Grey Chair (quad)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Kirkup Cat (opens Jan 15)",
@@ -126,7 +126,7 @@
    "name": "Hole in the Wall",
    "sector": "Red Mountain",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Poochies Trees",
@@ -348,7 +348,7 @@
    "name": "Link's Line",
    "sector": "Granite Mountain",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Main Run",
@@ -552,7 +552,7 @@
    "name": "Ruby Monday",
    "sector": "Paradise Basin",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Southern Belle",
@@ -699,5 +699,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T16:27:16+00:00"
+ "checked": "2027-01-01T16:47:15+00:00"
 }

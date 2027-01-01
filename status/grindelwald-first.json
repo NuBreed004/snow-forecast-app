@@ -2,7 +2,7 @@
  "resort": "Grindelwald First",
  "operator": "Jungfraubahnen",
  "source": "https://www.jungfrau.ch/de-ch/jungfrau-ski-region/pistenbericht/",
- "updated": "2027-01-01T15:15:04+00:00",
+ "updated": "2027-01-01T16:30:06+00:00",
  "station": null,
  "lifts": [
   {
@@ -33,7 +33,7 @@
    "name": "Bort – Schreckfeld",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Hohwald",
@@ -51,13 +51,13 @@
    "name": "Grindelwald – Bort",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Schreckfeld – First",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "bodmiARENA",
@@ -68,84 +68,6 @@
  ],
  "tz": "Europe/Zurich",
  "runs": [
-  {
-   "name": "22 Grindel",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "23 Stepfi",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "1 Oberjoch rot",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "4 Tirrli",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "7 Faxhubel Ost",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "9 Furggi",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "12 Innerbärgel",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "2 Oberjoch Steilhang",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "20 Chapf",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "21 Kirche",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "21 Mühlebach",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "22 Stählisboden",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "23 Stepfi",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
   {
    "name": "21 Bort - Mühlebach",
    "sector": null,
@@ -225,24 +147,6 @@
    "status": "OPEN"
   },
   {
-   "name": "5 Bort direkt",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "16 Faxhubel West",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "6 Schreckfeld - Egg",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "20 Bort - Chapf",
    "sector": null,
    "level": "route",
@@ -265,7 +169,103 @@
    "sector": null,
    "level": "route",
    "status": "CLOSED"
+  },
+  {
+   "name": "20 Chapf",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "21 Kirche",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "21 Mühlebach",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "22 Stählisboden",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "23 Stepfi",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "22 Grindel",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "23 Stepfi",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "1 Oberjoch rot",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "4 Tirrli",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7 Faxhubel Ost",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "9 Furggi",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "12 Innerbärgel",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "2 Oberjoch Steilhang",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "5 Bort direkt",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "16 Faxhubel West",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "6 Schreckfeld - Egg",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T16:27:16+00:00"
+ "checked": "2027-01-01T16:47:15+00:00"
 }

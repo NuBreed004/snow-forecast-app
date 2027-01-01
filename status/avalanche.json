@@ -1,6 +1,6 @@
 {
- "checked": "2027-01-01T15:48:57+00:00",
- "read": "2027-01-01T15:48:57+00:00",
+ "checked": "2027-01-01T16:48:59+00:00",
+ "read": "2027-01-01T16:48:59+00:00",
  "regions": {
   "FR:\"FR-03\"": {
    "level": 4,
@@ -377,85 +377,133 @@
     }
    ],
    "problems": [],
-   "published": "2026-12-31T16:00:00+01:00",
-   "from": "2026-12-31T16:00:00+01:00",
-   "until": "2027-01-01T18:00:00+01:00",
+   "published": "2027-01-01T17:00:00+01:00",
+   "from": "2027-01-01T17:00:00+01:00",
+   "until": "2027-01-02T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
    "region": "FR-64"
   },
   "FR:\"FR-65\"": {
-   "level": 2,
+   "level": 3,
    "ratings": [
     {
      "level": 2,
      "above": null,
+     "below": 2000,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": 2000,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-31T16:00:00+01:00",
-   "from": "2026-12-31T16:00:00+01:00",
-   "until": "2027-01-01T18:00:00+01:00",
+   "published": "2027-01-01T17:00:00+01:00",
+   "from": "2027-01-01T17:00:00+01:00",
+   "until": "2027-01-02T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
    "region": "FR-65"
   },
   "FR:\"FR-66\"": {
-   "level": 2,
+   "level": 3,
    "ratings": [
     {
      "level": 2,
      "above": null,
+     "below": 2000,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": 2000,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-31T16:00:00+01:00",
-   "from": "2026-12-31T16:00:00+01:00",
-   "until": "2027-01-01T18:00:00+01:00",
+   "published": "2027-01-01T17:00:00+01:00",
+   "from": "2027-01-01T17:00:00+01:00",
+   "until": "2027-01-02T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
    "region": "FR-66"
   },
   "FR:\"FR-67\"": {
-   "level": 2,
+   "level": 3,
    "ratings": [
     {
      "level": 2,
      "above": null,
+     "below": 2000,
+     "period": "later"
+    },
+    {
+     "level": 2,
+     "above": 2000,
      "below": null,
-     "period": "all_day"
+     "period": "earlier"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": 2000,
+     "period": "later"
+    },
+    {
+     "level": 3,
+     "above": 2000,
+     "below": null,
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-31T16:00:00+01:00",
-   "from": "2026-12-31T16:00:00+01:00",
-   "until": "2027-01-01T18:00:00+01:00",
+   "published": "2027-01-01T17:00:00+01:00",
+   "from": "2027-01-01T17:00:00+01:00",
+   "until": "2027-01-02T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
    "region": "FR-67"
   },
   "FR:\"FR-68\"": {
-   "level": 2,
+   "level": 3,
    "ratings": [
     {
      "level": 2,
      "above": null,
+     "below": 2000,
+     "period": "later"
+    },
+    {
+     "level": 2,
+     "above": 2000,
      "below": null,
-     "period": "all_day"
+     "period": "earlier"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": 2000,
+     "period": "later"
+    },
+    {
+     "level": 3,
+     "above": 2000,
+     "below": null,
+     "period": "later"
     }
    ],
    "problems": [],
-   "published": "2026-12-31T16:00:00+01:00",
-   "from": "2026-12-31T16:00:00+01:00",
-   "until": "2027-01-01T18:00:00+01:00",
+   "published": "2027-01-01T17:00:00+01:00",
+   "from": "2027-01-01T17:00:00+01:00",
+   "until": "2027-01-02T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
    "kind": "forecast",
@@ -667,16 +715,16 @@
    "region": "AD-02"
   },
   "ES-AR:\"ES-AR-05\"": {
-   "level": 2,
+   "level": 3,
    "ratings": [
     {
-     "level": 1,
+     "level": 2,
      "above": null,
      "below": 1800,
      "period": "all_day"
     },
     {
-     "level": 2,
+     "level": 3,
      "above": 1800,
      "below": null,
      "period": "all_day"
@@ -710,25 +758,25 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
+   "published": "2027-01-01T16:00:00+00:00",
+   "from": "2027-01-01T16:00:00+00:00",
+   "until": "2027-01-02T16:00:00+00:00",
    "provider": "Aludes Aragón, Gobierno Aragón",
    "link": "https://aludes.aragon.es/",
    "kind": "forecast",
    "region": "ES-AR-05"
   },
   "ES-AR:\"ES-AR-08\"": {
-   "level": 2,
+   "level": 3,
    "ratings": [
     {
-     "level": 1,
+     "level": 2,
      "above": null,
      "below": 1800,
      "period": "all_day"
     },
     {
-     "level": 2,
+     "level": 3,
      "above": 1800,
      "below": null,
      "period": "all_day"
@@ -762,25 +810,46 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
+   "published": "2027-01-01T16:00:00+00:00",
+   "from": "2027-01-01T16:00:00+00:00",
+   "until": "2027-01-02T16:00:00+00:00",
    "provider": "Aludes Aragón, Gobierno Aragón",
    "link": "https://aludes.aragon.es/",
    "kind": "forecast",
    "region": "ES-AR-08"
   },
   "ES-AR:\"ES-AR-19\"": {
-   "level": 1,
+   "level": 2,
    "ratings": [
     {
      "level": 1,
      "above": null,
+     "below": 2200,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": 2200,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "W",
+      "NE",
+      "E",
+      "SE",
+      "NW",
+      "N",
+      "S",
+      "SW"
+     ]
+    },
     {
      "type": "persistent_weak_layers",
      "above": 2200,
@@ -793,31 +862,46 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
+   "published": "2027-01-01T16:00:00+00:00",
+   "from": "2027-01-01T16:00:00+00:00",
+   "until": "2027-01-02T16:00:00+00:00",
    "provider": "Aludes Aragón, Gobierno Aragón",
    "link": "https://aludes.aragon.es/",
    "kind": "forecast",
    "region": "ES-AR-19"
   },
   "ES-AR:\"ES-AR-03\"": {
-   "level": 2,
+   "level": 3,
    "ratings": [
     {
-     "level": 1,
+     "level": 2,
      "above": null,
      "below": 1800,
      "period": "all_day"
     },
     {
-     "level": 2,
+     "level": 3,
      "above": 1800,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [
+    {
+     "type": "new_snow",
+     "above": 1800,
+     "below": null,
+     "aspects": [
+      "W",
+      "NE",
+      "E",
+      "SE",
+      "NW",
+      "N",
+      "S",
+      "SW"
+     ]
+    },
     {
      "type": "wind_slab",
      "above": 1800,
@@ -834,9 +918,9 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
+   "published": "2027-01-01T16:00:00+00:00",
+   "from": "2027-01-01T16:00:00+00:00",
+   "until": "2027-01-02T16:00:00+00:00",
    "provider": "Aludes Aragón, Gobierno Aragón",
    "link": "https://aludes.aragon.es/",
    "kind": "forecast",
@@ -855,34 +939,38 @@
    "problems": [
     {
      "type": "persistent_weak_layers",
-     "above": 2000,
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     },
     {
-     "type": "wind_slab",
-     "above": 2000,
+     "type": "new_snow",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -900,8 +988,23 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
-     "above": 1800,
+     "type": "persistent_weak_layers",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "new_snow",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
@@ -915,9 +1018,9 @@
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -935,35 +1038,39 @@
    ],
    "problems": [
     {
-     "type": "persistent_weak_layers",
-     "above": 2000,
+     "type": "wind_slab",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     },
     {
-     "type": "wind_slab",
-     "above": 2000,
+     "type": "persistent_weak_layers",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -981,35 +1088,24 @@
    ],
    "problems": [
     {
-     "type": "persistent_weak_layers",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "W",
-      "NW"
-     ]
-    },
-    {
      "type": "wind_slab",
-     "above": 2000,
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -1027,35 +1123,39 @@
    ],
    "problems": [
     {
-     "type": "persistent_weak_layers",
-     "above": 2000,
+     "type": "wind_slab",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     },
     {
-     "type": "wind_slab",
-     "above": 2000,
+     "type": "persistent_weak_layers",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -1181,7 +1281,7 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
+     "type": "new_snow",
      "above": 1800,
      "below": null,
      "aspects": [
@@ -1189,14 +1289,16 @@
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -1233,7 +1335,7 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
+     "type": "new_snow",
      "above": 1800,
      "below": null,
      "aspects": [
@@ -1248,9 +1350,9 @@
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -1276,19 +1378,19 @@
    "region": null
   },
   "AVORG:2815": {
-   "level": 3,
+   "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-31T16:15:00-09:00",
-   "from": "2026-12-31T16:15:00-09:00",
-   "until": "2027-01-01T16:00:00-09:00",
+   "published": "2027-01-01T16:00:00-09:00",
+   "from": "2027-01-01T16:00:00-09:00",
+   "until": "2027-01-02T16:00:00-09:00",
    "provider": "Chugach National Forest Avalanche Center",
    "link": "https://www.cnfaic.org/forecast/#/turnagain-pass-and-girdwood/",
    "kind": "forecast",
@@ -1314,10 +1416,10 @@
    "region": "FR-19"
   },
   "SLF:\"CH-4121\"": {
-   "level": 3,
+   "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
      "below": null,
      "period": "all_day"
@@ -1325,24 +1427,22 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
-     "above": 1800,
+     "type": "new_snow",
+     "above": 2000,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
-      "S",
-      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -1379,35 +1479,24 @@
    ],
    "problems": [
     {
-     "type": "persistent_weak_layers",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "W",
-      "NW"
-     ]
-    },
-    {
      "type": "wind_slab",
-     "above": 2000,
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -1580,14 +1669,16 @@
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -1605,7 +1696,7 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
+     "type": "new_snow",
      "above": 1800,
      "below": null,
      "aspects": [
@@ -1620,9 +1711,9 @@
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -1692,7 +1783,7 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
+     "type": "new_snow",
      "above": 1800,
      "below": null,
      "aspects": [
@@ -1700,14 +1791,16 @@
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -1771,14 +1864,16 @@
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -1827,9 +1922,9 @@
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -1888,10 +1983,10 @@
    "region": "FR-21"
   },
   "SLF:\"CH-1312\"": {
-   "level": 3,
+   "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
      "below": null,
      "period": "all_day"
@@ -1900,7 +1995,7 @@
    "problems": [
     {
      "type": "new_snow",
-     "above": 1800,
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
@@ -1914,9 +2009,9 @@
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -1961,14 +2056,16 @@
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -1994,14 +2091,16 @@
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -2114,14 +2213,16 @@
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -2139,7 +2240,7 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
+     "type": "new_snow",
      "above": 1800,
      "below": null,
      "aspects": [
@@ -2147,14 +2248,16 @@
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -2173,34 +2276,38 @@
    "problems": [
     {
      "type": "persistent_weak_layers",
-     "above": 2000,
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     },
     {
-     "type": "wind_slab",
-     "above": 2000,
+     "type": "new_snow",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -2259,14 +2366,16 @@
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -2358,10 +2467,10 @@
    "region": null
   },
   "SLF:\"CH-1223\"": {
-   "level": 3,
+   "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
      "below": null,
      "period": "all_day"
@@ -2370,23 +2479,21 @@
    "problems": [
     {
      "type": "new_snow",
-     "above": 1800,
+     "above": 2000,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
-      "S",
-      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -2423,7 +2530,7 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
+     "type": "new_snow",
      "above": 1800,
      "below": null,
      "aspects": [
@@ -2431,14 +2538,16 @@
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -2457,34 +2566,38 @@
    "problems": [
     {
      "type": "persistent_weak_layers",
-     "above": 2000,
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     },
     {
-     "type": "wind_slab",
-     "above": 2000,
+     "type": "new_snow",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -2502,7 +2615,7 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
+     "type": "new_snow",
      "above": 1800,
      "below": null,
      "aspects": [
@@ -2517,9 +2630,9 @@
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -2696,14 +2809,16 @@
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -2841,10 +2956,10 @@
    "region": null
   },
   "SLF:\"CH-1111\"": {
-   "level": 2,
+   "level": 3,
    "ratings": [
     {
-     "level": 2,
+     "level": 3,
      "above": null,
      "below": null,
      "period": "all_day"
@@ -2853,20 +2968,23 @@
    "problems": [
     {
      "type": "wind_slab",
-     "above": 1400,
+     "above": 1800,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
+      "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -2897,19 +3015,19 @@
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
    "region": "CH-8112"
   },
   "SLF:\"CH-4211\"": {
-   "level": 3,
+   "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
      "below": null,
      "period": "all_day"
@@ -2917,34 +3035,32 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
-     "above": 1800,
+     "type": "new_snow",
+     "above": 2000,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
-      "S",
-      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
    "region": "CH-4211"
   },
   "SLF:\"CH-1113\"": {
-   "level": 3,
+   "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
      "below": null,
      "period": "all_day"
@@ -2952,24 +3068,22 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
-     "above": 1800,
+     "type": "new_snow",
+     "above": 2000,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
-      "S",
-      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -3026,21 +3140,23 @@
    "problems": [
     {
      "type": "wind_slab",
-     "above": 1800,
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -3091,7 +3207,7 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
+     "type": "new_snow",
      "above": 1800,
      "below": null,
      "aspects": [
@@ -3099,14 +3215,16 @@
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -3132,14 +3250,16 @@
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -3176,7 +3296,7 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
+     "type": "new_snow",
      "above": 1800,
      "below": null,
      "aspects": [
@@ -3191,9 +3311,9 @@
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -3483,10 +3603,10 @@
    "region": null
   },
   "SLF:\"CH-1234\"": {
-   "level": 3,
+   "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
      "below": null,
      "period": "all_day"
@@ -3494,24 +3614,22 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
-     "above": 1800,
+     "type": "new_snow",
+     "above": 2000,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
-      "S",
-      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -3562,35 +3680,39 @@
    ],
    "problems": [
     {
-     "type": "persistent_weak_layers",
-     "above": 2000,
+     "type": "wind_slab",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     },
     {
-     "type": "wind_slab",
-     "above": 2000,
+     "type": "persistent_weak_layers",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -3747,14 +3869,16 @@
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -3966,35 +4090,39 @@
    ],
    "problems": [
     {
-     "type": "persistent_weak_layers",
-     "above": 2000,
+     "type": "wind_slab",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     },
     {
-     "type": "wind_slab",
-     "above": 2000,
+     "type": "persistent_weak_layers",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -4013,34 +4141,38 @@
    "problems": [
     {
      "type": "persistent_weak_layers",
-     "above": 2000,
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     },
     {
-     "type": "wind_slab",
-     "above": 2000,
+     "type": "new_snow",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -4077,35 +4209,39 @@
    ],
    "problems": [
     {
-     "type": "persistent_weak_layers",
-     "above": 2000,
+     "type": "wind_slab",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     },
     {
-     "type": "wind_slab",
-     "above": 2000,
+     "type": "persistent_weak_layers",
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -4142,35 +4278,24 @@
    ],
    "problems": [
     {
-     "type": "persistent_weak_layers",
-     "above": 2000,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "W",
-      "NW"
-     ]
-    },
-    {
      "type": "wind_slab",
-     "above": 2000,
+     "above": 2200,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -4248,14 +4373,16 @@
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -4352,14 +4479,16 @@
       "NE",
       "E",
       "SE",
+      "S",
+      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -4430,10 +4559,10 @@
    "region": null
   },
   "SLF:\"CH-1311\"": {
-   "level": 3,
+   "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
      "below": null,
      "period": "all_day"
@@ -4441,24 +4570,22 @@
    ],
    "problems": [
     {
-     "type": "wind_slab",
-     "above": 1800,
+     "type": "new_snow",
+     "above": 2000,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
-      "S",
-      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
@@ -4563,10 +4690,10 @@
    "region": "IT-23-AO-24"
   },
   "SLF:\"CH-1114\"": {
-   "level": 3,
+   "level": 4,
    "ratings": [
     {
-     "level": 3,
+     "level": 4,
      "above": null,
      "below": null,
      "period": "all_day"
@@ -4575,23 +4702,21 @@
    "problems": [
     {
      "type": "new_snow",
-     "above": 1800,
+     "above": 2000,
      "below": null,
      "aspects": [
       "N",
       "NE",
       "E",
       "SE",
-      "S",
-      "SW",
       "W",
       "NW"
      ]
     }
    ],
-   "published": "2027-01-01T07:00:00Z",
-   "from": "2027-01-01T07:00:00Z",
-   "until": "2027-01-01T16:00:00Z",
+   "published": "2027-01-01T16:00:00Z",
+   "from": "2027-01-01T16:00:00Z",
+   "until": "2027-01-02T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
