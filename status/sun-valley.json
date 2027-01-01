@@ -39,7 +39,7 @@
    "name": "Christmas",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Lookout Express",
@@ -525,16 +525,16 @@
    "status": "OPEN"
   },
   {
-   "name": "Numbers",
+   "name": "Cold Springs Chutes",
    "sector": "Sunrise",
    "level": "black",
    "status": "OPEN"
   },
   {
-   "name": "Cold Springs Chutes",
+   "name": "Numbers",
    "sector": "Sunrise",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Sunrise Bowl",
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T18:07:15+00:00"
+ "checked": "2027-01-01T19:07:14+00:00"
 }
