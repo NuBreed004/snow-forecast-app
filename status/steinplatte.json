@@ -2,7 +2,7 @@
  "resort": "Skigebiet Steinplatte Winklmoosalm",
  "operator": "Bergbahnen Steinplatte",
  "source": "https://www.steinplatte.tirol/de/liftstatus.html",
- "updated": "2027-01-01T05:30:00+01:00",
+ "updated": "2027-01-01T07:35:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -19,6 +19,18 @@
   },
   {
    "name": "8-SB Steinplatte",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "6-SB Plattenkogel",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "6-SB Bäreck",
    "sector": "Bergbahnen Steinplatte-Waidring",
    "kind": "Chairlift",
    "status": "OPEN"
@@ -72,18 +84,6 @@
    "status": "OPEN"
   },
   {
-   "name": "6-SB Plattenkogel",
-   "sector": "Bergbahnen Steinplatte-Waidring",
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "6-SB Bäreck",
-   "sector": "Bergbahnen Steinplatte-Waidring",
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Dorflift Waidring",
    "sector": "Bergbahnen Steinplatte-Waidring",
    "kind": "Drag lift",
@@ -124,6 +124,36 @@
   },
   {
    "name": "Lärchenabfahrt (Nr. 6)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Südhang (Nr. 7)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Nordhang (Nr. 8)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "Skiroute Nordhang (Nr. 8)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "Steinberg (Nr. 9)",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Steinberg Abfahrt (Nr. 9A)",
    "sector": "Bergbahnen Steinplatte-Waidring",
    "level": "red",
    "status": "OPEN"
@@ -195,41 +225,11 @@
    "status": "OPEN"
   },
   {
-   "name": "Südhang (Nr. 7)",
-   "sector": "Bergbahnen Steinplatte-Waidring",
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Nordhang (Nr. 8)",
-   "sector": "Bergbahnen Steinplatte-Waidring",
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Skiroute Nordhang (Nr. 8)",
-   "sector": "Bergbahnen Steinplatte-Waidring",
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Steinberg (Nr. 9)",
-   "sector": "Bergbahnen Steinplatte-Waidring",
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Steinberg Abfahrt (Nr. 9A)",
-   "sector": "Bergbahnen Steinplatte-Waidring",
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "Skiroute Seegatterl (Nr. 21)",
    "sector": "Skigebiet Winklmoosalm",
    "level": "route",
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T06:27:35+00:00"
+ "checked": "2027-01-01T06:47:16+00:00"
 }

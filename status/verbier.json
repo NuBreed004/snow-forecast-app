@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2027-01-01T07:26:00+01:00",
+ "updated": "2027-01-01T07:39:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -576,55 +576,55 @@
    "name": "Combe du Nord",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Croix de coeur - Planards",
    "sector": "La Tzoumaz",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Cœur inférieur",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Cœur supérieur",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Etablons",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Planards",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Planards-Carrefour",
    "sector": "La Tzoumaz",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Planards-Esserts",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Route du Marteau",
    "sector": "La Tzoumaz",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Saxon",
@@ -636,19 +636,19 @@
    "name": "Sud",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Taillay",
    "sector": "La Tzoumaz",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tournelle",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Grand-Tsai",
@@ -1047,5 +1047,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2027-01-01T06:27:35+00:00"
+ "checked": "2027-01-01T06:47:16+00:00"
 }

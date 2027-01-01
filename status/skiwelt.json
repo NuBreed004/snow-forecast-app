@@ -2,7 +2,7 @@
  "resort": "SkiWelt Wilder Kaiser - Brixental",
  "operator": "SkiWelt Wilder Kaiser - Brixental",
  "source": "https://www.skiwelt.at/de/liftstatus.html",
- "updated": "2027-01-01T06:30:00+01:00",
+ "updated": "2027-01-01T07:40:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -231,7 +231,7 @@
    "name": "10er Gondelbahn Hartkaiserbahn",
    "sector": "Ellmau - Going",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Marcher",
@@ -315,13 +315,13 @@
    "name": "Astbergbahn",
    "sector": "Ellmau - Going",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Sonnenlift",
    "sector": "Ellmau - Going",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Maxilift",
@@ -1272,7 +1272,7 @@
    "name": "Abfahrt Funpark Kaiserpark",
    "sector": "Ellmau - Going",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "80d Skiroute Jägerhütte bis Einmündung 80c",
@@ -1845,5 +1845,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T06:07:17+00:00"
+ "checked": "2027-01-01T06:47:16+00:00"
 }
