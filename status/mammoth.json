@@ -2,7 +2,7 @@
  "resort": "Mammoth Mountain",
  "operator": "Mammoth Mountain",
  "source": "https://www.mammothmountain.com/on-the-mountain/mountain-report",
- "updated": "2027-01-01T10:06:53-08:00",
+ "updated": "2027-01-01T10:26:57-08:00",
  "station": {
   "open": true
  },
@@ -11,13 +11,13 @@
    "name": "Broadway Express 1",
    "sector": "Main Lodge",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Stump Alley Express 2",
    "sector": "Main Lodge",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Face Lift Express 3",
@@ -29,25 +29,25 @@
    "name": "Unbound Express 6",
    "sector": "Main Lodge",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Gold Rush Express 10",
    "sector": "Main Lodge",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Discovery Express 11",
    "sector": "Main Lodge",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Chair 12",
    "sector": "Main Lodge",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Chair 13",
@@ -71,7 +71,7 @@
    "name": "Panorama Lower",
    "sector": "Main Lodge",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Panorama Upper",
@@ -83,7 +83,7 @@
    "name": "Roller Coaster Express 4",
    "sector": "Canyon Lodge",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "High 5 Express",
@@ -101,7 +101,7 @@
    "name": "Chair 8",
    "sector": "Canyon Lodge",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Canyon Express 16",
@@ -119,13 +119,13 @@
    "name": "Chair 20",
    "sector": "Canyon Lodge",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Chair 21",
    "sector": "Canyon Lodge",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Chair 22",
@@ -149,7 +149,7 @@
    "name": "Eagle Express 15",
    "sector": "Eagle Lodge",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chair 25",
@@ -1265,5 +1265,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T18:07:15+00:00"
+ "checked": "2027-01-01T18:27:15+00:00"
 }
