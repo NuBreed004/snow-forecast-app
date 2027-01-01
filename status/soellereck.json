@@ -12,12 +12,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Höllwieslift",
-   "sector": "Söllereck",
-   "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Schrattenwangbahn",
    "sector": "Söllereck",
    "kind": "Lift",
@@ -40,6 +34,12 @@
    "sector": "Söllereck",
    "kind": "Lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Höllwieslift",
+   "sector": "Söllereck",
+   "kind": "Lift",
+   "status": "IN_PREVISION"
   },
   {
    "name": "Wannenköpflelift",
@@ -129,5 +129,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T07:07:15+00:00"
+ "checked": "2027-01-01T07:47:14+00:00"
 }

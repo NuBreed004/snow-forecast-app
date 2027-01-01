@@ -2,7 +2,7 @@
  "resort": "La Pierre Saint-Martin",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/pierre-saint-martin/infos-neige",
- "updated": "2027-01-01T07:25:00+01:00",
+ "updated": "2027-01-01T07:40:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -12,31 +12,31 @@
    "name": "Arlas.",
    "sector": "Contrebandiers",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Contrebandier",
    "sector": "Contrebandiers",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Massare 1",
    "sector": "Contrebandiers",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Massare 2",
    "sector": "Contrebandiers",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pluviometre",
    "sector": "Contrebandiers",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Family",
@@ -48,7 +48,7 @@
    "name": "Panoramique",
    "sector": "Coté Horizon",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sapins.",
@@ -72,7 +72,7 @@
    "name": "Télécorde La Combe",
    "sector": "Pescamou",
    "kind": "Rope tow",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Paris",
@@ -81,55 +81,55 @@
    "name": "Arlas",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Coccinelles",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "La Junte",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Réglisse",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Roncal",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Colchiques",
    "sector": "Contrebandiers",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Face Nord",
    "sector": "Contrebandiers",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gypaete",
    "sector": "Contrebandiers",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Isaba",
    "sector": "Contrebandiers",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Bd des Myrtilles",
@@ -141,7 +141,7 @@
    "name": "Bd des Pyrenees",
    "sector": "Coté Horizon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Grand Tetras",
@@ -159,7 +159,7 @@
    "name": "Lagopedes",
    "sector": "Coté Horizon",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Les Ifs",
@@ -219,20 +219,20 @@
    "name": "Ibéris",
    "sector": "Pescamou",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Pescamou",
    "sector": "Pescamou",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "La Combe",
    "sector": "Pescamou",
    "level": "black",
-   "status": "HOLD"
+   "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T07:27:14+00:00"
+ "checked": "2027-01-01T07:47:14+00:00"
 }

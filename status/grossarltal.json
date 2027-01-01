@@ -2,7 +2,7 @@
  "resort": "Großarltal-Dorfgastein",
  "operator": "Großarler Bergbahnen",
  "source": "https://www.grossarltal.info/de/winter/skiurlaub/aktueller-lift-pistenstatus.html",
- "updated": "2027-01-01T08:00:00+01:00",
+ "updated": "2027-01-01T08:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -81,7 +81,7 @@
    "name": "Wengerhochalmbahn",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Gipfelexpress Fulseck",
@@ -99,7 +99,7 @@
    "name": "Kühageralm",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Rauchleiten",
@@ -333,5 +333,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T07:07:15+00:00"
+ "checked": "2027-01-01T07:47:14+00:00"
 }

@@ -18,19 +18,7 @@
    "status": "OPEN"
   },
   {
-   "name": "Sendleitenbahn",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Weitmoserlift",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Hohe Scharte Lift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
    "status": "OPEN"
@@ -70,6 +58,18 @@
    "sector": "Schlossalm",
    "kind": "Gondola",
    "status": "OPEN"
+  },
+  {
+   "name": "Sendleitenbahn",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hohe Scharte Lift",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
+   "status": "CLOSED"
   },
   {
    "name": "Schlosshochalmlift",
@@ -121,5 +121,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-31T15:07:20+00:00"
+ "checked": "2027-01-01T07:47:14+00:00"
 }

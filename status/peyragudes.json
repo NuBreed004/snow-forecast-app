@@ -2,7 +2,7 @@
  "resort": "Peyragudes",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/peyragudes/infos-neige",
- "updated": "2027-01-01T07:20:00+01:00",
+ "updated": "2027-01-01T07:40:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -213,13 +213,13 @@
    "name": "Eperviers",
    "sector": "Cimes",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Faucon Haut",
    "sector": "Cimes",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Blanche Neige",
@@ -291,13 +291,13 @@
    "name": "Faucon Bas",
    "sector": "Peyresourde Bas",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Stade de Slalom",
    "sector": "Peyresourde Bas",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Val des Lumieres",
@@ -387,13 +387,13 @@
    "name": "Pene Nere",
    "sector": "Serre Doumenge",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Val de Montsegu 1",
    "sector": "Serre Doumenge",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Vallee Blanche",
@@ -402,5 +402,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T07:27:14+00:00"
+ "checked": "2027-01-01T07:47:14+00:00"
 }

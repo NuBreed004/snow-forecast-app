@@ -1,6 +1,6 @@
 {
- "checked": "2027-01-01T03:47:45+00:00",
- "read": "2027-01-01T06:49:07+00:00",
+ "checked": "2027-01-01T07:48:59+00:00",
+ "read": "2027-01-01T07:48:59+00:00",
  "regions": {
   "FR:\"FR-03\"": {
    "level": 4,
@@ -854,6 +854,207 @@
    "kind": "forecast",
    "region": "ES-AR-03"
   },
+  "ES-CT:\"ES-CT-VN\"": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-31T00:00:00+01:00",
+   "from": "2027-01-01T00:00:00+01:00",
+   "until": "2027-01-02T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-VN"
+  },
+  "ES-CT:\"ES-CT-TF\"": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-31T00:00:00+01:00",
+   "from": "2027-01-01T00:00:00+01:00",
+   "until": "2027-01-02T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-TF"
+  },
+  "ES-CT:\"ES-CT-PA\"": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-31T00:00:00+01:00",
+   "from": "2027-01-01T00:00:00+01:00",
+   "until": "2027-01-02T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-PA"
+  },
+  "ES-CT:\"ES-CT-RF\"": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-31T00:00:00+01:00",
+   "from": "2027-01-01T00:00:00+01:00",
+   "until": "2027-01-02T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-RF"
+  },
+  "ES-CT:\"ES-CT-PR\"": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-31T00:00:00+01:00",
+   "from": "2027-01-01T00:00:00+01:00",
+   "until": "2027-01-02T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-PR"
+  },
   "SLF:\"CH-4222\"": {
    "level": 3,
    "ratings": [
@@ -892,8 +1093,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -927,8 +1128,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -973,8 +1174,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -1019,8 +1220,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -1065,8 +1266,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -1206,8 +1407,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -1260,8 +1461,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -1358,8 +1559,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -1423,8 +1624,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -1615,8 +1816,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -1650,8 +1851,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -1659,19 +1860,19 @@
    "region": "CH-1224"
   },
   "AVORG:2822": {
-   "level": 3,
+   "level": 0,
    "ratings": [
     {
-     "level": 3,
+     "level": 0,
      "above": null,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-31T14:22:00-07:00",
-   "from": "2026-12-31T14:22:00-07:00",
-   "until": "2027-01-01T07:00:00-07:00",
+   "published": null,
+   "from": null,
+   "until": null,
    "provider": "Gallatin NF Avalanche Center",
    "link": "https://www.mtavalanche.com/avalanche-forecast#/northern-madison-range/",
    "kind": "forecast",
@@ -1735,8 +1936,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -1763,19 +1964,19 @@
    "region": null
   },
   "AVORG:2819": {
-   "level": 3,
+   "level": 0,
    "ratings": [
     {
-     "level": 3,
+     "level": 0,
      "above": null,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-31T14:24:00-07:00",
-   "from": "2026-12-31T14:24:00-07:00",
-   "until": "2027-01-01T07:00:00-07:00",
+   "published": null,
+   "from": null,
+   "until": null,
    "provider": "Gallatin NF Avalanche Center",
    "link": "https://www.mtavalanche.com/avalanche-forecast#/bridger-range/",
    "kind": "forecast",
@@ -1806,8 +2007,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -1857,8 +2058,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -1950,8 +2151,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2008,8 +2209,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2041,8 +2242,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2179,8 +2380,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2212,8 +2413,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2258,8 +2459,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2324,8 +2525,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2444,8 +2645,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2453,19 +2654,19 @@
    "region": "CH-1223"
   },
   "AVORG:2855": {
-   "level": 3,
+   "level": 0,
    "ratings": [
     {
-     "level": 3,
+     "level": 0,
      "above": null,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-31T13:54:00-07:00",
-   "from": "2026-12-31T13:54:00-07:00",
-   "until": "2027-01-01T07:00:00-07:00",
+   "published": null,
+   "from": null,
+   "until": null,
    "provider": "Bridger-Teton Avalanche Center",
    "link": "https://bridgertetonavalanchecenter.org/forecasts/#/tetons",
    "kind": "forecast",
@@ -2496,8 +2697,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2542,8 +2743,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2577,8 +2778,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2761,8 +2962,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2924,8 +3125,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2957,8 +3158,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -2992,8 +3193,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -3027,8 +3228,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -3098,8 +3299,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -3164,8 +3365,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -3197,8 +3398,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -3251,8 +3452,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -3569,8 +3770,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -3648,8 +3849,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -3812,8 +4013,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -4058,8 +4259,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -4104,8 +4305,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -4187,8 +4388,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -4252,8 +4453,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -4337,8 +4538,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -4441,8 +4642,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -4540,8 +4741,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -4673,8 +4874,8 @@
      ]
     }
    ],
-   "published": "2026-12-31T16:00:00Z",
-   "from": "2026-12-31T16:00:00Z",
+   "published": "2027-01-01T07:00:00Z",
+   "from": "2027-01-01T07:00:00Z",
    "until": "2027-01-01T16:00:00Z",
    "provider": "SLF",
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
@@ -4813,207 +5014,6 @@
    "link": "https://lauegi.report/en",
    "kind": "forecast",
    "region": "ES-CT-L-01"
-  },
-  "ES-CT:\"ES-CT-VN\"": {
-   "level": 1,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-31T00:00:00+01:00",
-   "from": "2027-01-01T00:00:00+01:00",
-   "until": "2027-01-02T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-VN"
-  },
-  "ES-CT:\"ES-CT-TF\"": {
-   "level": 1,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-31T00:00:00+01:00",
-   "from": "2027-01-01T00:00:00+01:00",
-   "until": "2027-01-02T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-TF"
-  },
-  "ES-CT:\"ES-CT-PA\"": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-31T00:00:00+01:00",
-   "from": "2027-01-01T00:00:00+01:00",
-   "until": "2027-01-02T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-PA"
-  },
-  "ES-CT:\"ES-CT-RF\"": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-31T00:00:00+01:00",
-   "from": "2027-01-01T00:00:00+01:00",
-   "until": "2027-01-02T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-RF"
-  },
-  "ES-CT:\"ES-CT-PR\"": {
-   "level": 1,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-31T00:00:00+01:00",
-   "from": "2027-01-01T00:00:00+01:00",
-   "until": "2027-01-02T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-PR"
   },
   "AT-05:\"AT-05-08\"": {
    "level": 2,
@@ -10739,6 +10739,14 @@
   "Cerler": "ES-AR:\"ES-AR-19\"",
   "Candanchú": "ES-AR:\"ES-AR-03\"",
   "Astún": "ES-AR:\"ES-AR-03\"",
+  "La Molina": "ES-CT:\"ES-CT-VN\"",
+  "Masella": "ES-CT:\"ES-CT-VN\"",
+  "Vall de Núria": "ES-CT:\"ES-CT-TF\"",
+  "Vallter": "ES-CT:\"ES-CT-TF\"",
+  "Espot": "ES-CT:\"ES-CT-PA\"",
+  "Port Ainé": "ES-CT:\"ES-CT-PA\"",
+  "Boí Taüll": "ES-CT:\"ES-CT-RF\"",
+  "Port del Comte": "ES-CT:\"ES-CT-PR\"",
   "Zermatt": "SLF:\"CH-4222\"",
   "Verbier (4 Vallées)": "SLF:\"CH-4115\"",
   "Saas-Fee": "SLF:\"CH-4223\"",
@@ -10986,14 +10994,6 @@
   "Yuzawa Nakazato Ski Resort": "JAN:4",
   "Zinal / Grimentz": "SLF:\"CH-4124\"",
   "Baqueira Beret": "ES-CT-L:\"ES-CT-L-01\"",
-  "La Molina": "ES-CT:\"ES-CT-VN\"",
-  "Masella": "ES-CT:\"ES-CT-VN\"",
-  "Vall de Núria": "ES-CT:\"ES-CT-TF\"",
-  "Vallter": "ES-CT:\"ES-CT-TF\"",
-  "Espot": "ES-CT:\"ES-CT-PA\"",
-  "Port Ainé": "ES-CT:\"ES-CT-PA\"",
-  "Boí Taüll": "ES-CT:\"ES-CT-RF\"",
-  "Port del Comte": "ES-CT:\"ES-CT-PR\"",
   "Flachau": "AT-05:\"AT-05-08\"",
   "St. Anton am Arlberg": "AT-07:\"AT-07-07\"",
   "Krvavec": "SI:\"SI-3\"",

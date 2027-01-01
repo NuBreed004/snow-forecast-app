@@ -30,6 +30,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Hexenbodenbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Hinterwieslift",
    "sector": null,
    "kind": "Drag lift",
@@ -37,6 +43,18 @@
   },
   {
    "name": "Kriegerhornbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Madlochbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Muggengratbahn",
    "sector": null,
    "kind": "Detachable chairlift",
    "status": "OPEN"
@@ -72,6 +90,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Seekopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Steinmähderbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -81,6 +105,12 @@
    "name": "Superbabylift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trittalpbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
    "status": "OPEN"
   },
   {
@@ -126,24 +156,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Hexenbodenbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Madlochbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Muggengratbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Rüfikopfbahn I",
    "sector": null,
    "kind": "Gondola",
@@ -165,18 +177,6 @@
    "name": "Schüttbodenlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Seekopfbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Trittalpbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
    "status": "CLOSED"
   },
   {
@@ -357,6 +357,30 @@
    "status": "OPEN"
   },
   {
+   "name": "180 Monzabonsee",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "181 Steinmännle",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "183 Kurtschuss",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "185 Schüttboden-Zürs",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "200 Kriegeralpe-Oberlech-Lech",
    "sector": null,
    "level": "blue",
@@ -414,6 +438,12 @@
    "name": "212 Schlosskopf-Lech",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "215 Langerzug",
+   "sector": null,
+   "level": "black",
    "status": "OPEN"
   },
   {
@@ -579,27 +609,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "180 Monzabonsee",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "181 Steinmännle",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "182 Rossgraben",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "183 Kurtschuss",
-   "sector": null,
-   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -609,21 +621,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "185 Schüttboden-Zürs",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "202 Südhang",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "215 Langerzug",
-   "sector": null,
-   "level": "black",
    "status": "CLOSED"
   },
   {
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T07:27:14+00:00"
+ "checked": "2027-01-01T07:47:14+00:00"
 }
