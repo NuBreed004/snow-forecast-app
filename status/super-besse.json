@@ -14,7 +14,7 @@
   {
    "name": "TSD Falaise",
    "sector": "Tout Domaine",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -26,7 +26,7 @@
   {
    "name": "TS Perce Neige",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -38,7 +38,7 @@
   {
    "name": "TK Bergerie",
    "sector": "Tout Domaine",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -50,7 +50,7 @@
   {
    "name": "TK Bleue",
    "sector": "Tout Domaine",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -68,13 +68,13 @@
   {
    "name": "TK Lac 1",
    "sector": "Tout Domaine",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Lac 2",
    "sector": "Tout Domaine",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -98,13 +98,13 @@
   {
    "name": "TK Perdrix 1",
    "sector": "Tout Domaine",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK Perdrix 2",
    "sector": "Tout Domaine",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -179,13 +179,13 @@
   {
    "name": "Bergerie",
    "sector": "Tout Domaine",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Capucin H",
    "sector": "Tout Domaine",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -197,7 +197,7 @@
   {
    "name": "Chemin de Ronde",
    "sector": "Tout Domaine",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -215,7 +215,7 @@
   {
    "name": "Grive",
    "sector": "Tout Domaine",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -233,7 +233,7 @@
   {
    "name": "Source",
    "sector": "Tout Domaine",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -257,7 +257,7 @@
   {
    "name": "Faucon",
    "sector": "Tout Domaine",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -281,7 +281,7 @@
   {
    "name": "Mado",
    "sector": "Tout Domaine",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -299,13 +299,13 @@
   {
    "name": "Stade Perdrix",
    "sector": "Tout Domaine",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Ancolie",
    "sector": "Tout Domaine",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -339,5 +339,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T08:47:14+00:00"
+ "checked": "2027-01-01T09:07:15+00:00"
 }

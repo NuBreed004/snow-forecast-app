@@ -18,7 +18,7 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Fellhornbahn I",
+   "name": "Fellhorn-Gipfelbahn",
    "sector": null,
    "status": "OPEN",
    "kind": "Gondola"
@@ -204,6 +204,12 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Sonngehren",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Swisscord",
    "sector": null,
    "status": "OPEN",
@@ -228,15 +234,15 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Fellhorn-Gipfelbahn",
+   "name": "Nebelhorn Gipfelbahn",
    "sector": null,
    "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
-   "name": "Nebelhorn Gipfelbahn",
+   "name": "Fellhornbahn I",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -252,12 +258,6 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Sonngehren",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Wannenköpflelift",
    "sector": null,
    "status": "CLOSED",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T08:47:14+00:00"
+ "checked": "2027-01-01T09:07:15+00:00"
 }

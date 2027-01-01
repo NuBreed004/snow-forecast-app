@@ -56,7 +56,7 @@
   {
    "name": "Tommelet",
    "sector": "Arc 1600",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -353,7 +353,7 @@
   {
    "name": "Belvedere 4",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -623,7 +623,7 @@
   {
    "name": "Edelweiss",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -653,7 +653,7 @@
   {
    "name": "Plan",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -719,7 +719,7 @@
   {
    "name": "LAC",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -761,7 +761,7 @@
   {
    "name": "Bois de l'Ours",
    "sector": "Arc 2000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -1011,5 +1011,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T08:47:14+00:00"
+ "checked": "2027-01-01T09:07:15+00:00"
 }

@@ -56,7 +56,7 @@
   {
    "name": "Chanrossa",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -170,7 +170,7 @@
   {
    "name": "Marmottes",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -254,7 +254,7 @@
   {
    "name": "Roc Merlet",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -371,7 +371,7 @@
   {
    "name": "Américain",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -479,7 +479,7 @@
   {
    "name": "Chanrossa",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -503,13 +503,13 @@
   {
    "name": "Combe Saulire",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Combe des Pylônes",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -527,7 +527,7 @@
   {
    "name": "Creux",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -587,7 +587,7 @@
   {
    "name": "Grand Couloir",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -647,7 +647,7 @@
   {
    "name": "Jean Pachod",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -671,7 +671,7 @@
   {
    "name": "Lac des Creux",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -695,13 +695,13 @@
   {
    "name": "M",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "Marmottes",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -767,7 +767,7 @@
   {
    "name": "Park City",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -809,7 +809,7 @@
   {
    "name": "Plan du Lac",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -881,7 +881,7 @@
   {
    "name": "Roc Merlet",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -953,7 +953,7 @@
   {
    "name": "Suisses",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -977,7 +977,7 @@
   {
    "name": "Téléphone",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -995,13 +995,13 @@
   {
    "name": "Vizelle-Combe",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Vizelle-Creux",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1041,5 +1041,5 @@
    "level": "green"
   }
  ],
- "checked": "2027-01-01T08:47:14+00:00"
+ "checked": "2027-01-01T09:07:15+00:00"
 }

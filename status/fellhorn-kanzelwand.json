@@ -6,13 +6,13 @@
  "station": null,
  "lifts": [
   {
-   "name": "Fellhornbahn I",
+   "name": "Fellhornbahn II",
    "sector": "Fellhorn",
    "kind": "Lift",
    "status": "OPEN"
   },
   {
-   "name": "Fellhornbahn II",
+   "name": "Fellhorn-Gipfelbahn",
    "sector": "Fellhorn",
    "kind": "Lift",
    "status": "OPEN"
@@ -42,10 +42,10 @@
    "status": "OPEN"
   },
   {
-   "name": "Fellhorn-Gipfelbahn",
+   "name": "Fellhornbahn I",
    "sector": "Fellhorn",
    "kind": "Lift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Kanzelwandbahn",
@@ -255,5 +255,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T08:27:15+00:00"
+ "checked": "2027-01-01T09:07:15+00:00"
 }

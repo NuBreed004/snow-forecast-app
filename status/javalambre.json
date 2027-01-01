@@ -2,13 +2,13 @@
  "resort": "Javalambre",
  "operator": "Aramón",
  "source": "https://www.aramon.com/javalambre/partes/parteNieve",
- "updated": "2027-01-01T08:23:00+01:00",
+ "updated": "2027-01-01T10:00:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Ventisquero",
    "sector": "Sector Sabina",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -20,19 +20,19 @@
   {
    "name": "Sabina",
    "sector": "Sector Sabina",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Debutantes II",
    "sector": "Sector Sabina",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Debutantes I",
    "sector": "Sector Sabina",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -44,7 +44,7 @@
   {
    "name": "Barranco",
    "sector": "Sector Sabina",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Magic carpet"
   },
   {
@@ -165,5 +165,5 @@
    "level": "route"
   }
  ],
- "checked": "2027-01-01T07:27:14+00:00"
+ "checked": "2027-01-01T09:07:15+00:00"
 }

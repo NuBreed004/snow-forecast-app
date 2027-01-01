@@ -83,13 +83,13 @@
   {
    "name": "Lac 1",
    "sector": "Bonneval-sur-Arc",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Lac 2",
    "sector": "Bonneval-sur-Arc",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -179,7 +179,7 @@
   {
    "name": "TS Norma 2",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "TK Les Granges",
    "sector": "Repose",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -452,7 +452,7 @@
   {
    "name": "Lagopède",
    "sector": "Bonneval-sur-Arc",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -722,7 +722,7 @@
   {
    "name": "Route de la Repose",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -894,5 +894,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T08:47:14+00:00"
+ "checked": "2027-01-01T09:07:15+00:00"
 }
