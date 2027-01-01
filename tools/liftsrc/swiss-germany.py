@@ -380,8 +380,10 @@ SOURCES["graechen"] = {"resort": "Grächen", "provider": "facilityitem", "operat
 def p_alpenplus(src):
     """Alpen Plus resorts (brauneck-bergbahn.de, alpenbahnen-spitzingsee.de): server-rendered 'Liftstatus' and 'Pistenstatus'
     tables, each row a State label (Geöffnet / Geschlossen / In Vorbereitung) then the title with an icon-ski-* type icon."""
+    _last = {}
+
     def rows(url):
-        page = fetch(url)
+        page = _last["page"] = fetch(url)
         return re.findall(r'State_label__\w+">([^<]*)</p></div></div><div class="Title_title__\w+">(?:<i class="[^"]*icon-ski-([\w-]+)"[^>]*></i>)?'
                           r'<span>(.*?)</span></div>(.*?)(?=<div class="State_state__|$)', page, re.S)
     status = lambda t: {"geöffnet": "OPEN", "geschlossen": "CLOSED", "in vorbereitung": "IN_PREVISION"}.get(clean(t).lower(), "UNKNOWN")
@@ -394,6 +396,8 @@ def p_alpenplus(src):
     for st, ic, n, rest in rows(src["runs_url"]):
         typ = re.search(r'Type_label__\w+">([^<]*)</p>', rest)
         runs.append({"name": clean(n), "sector": None, "level": levels.get(clean(typ.group(1)).lower()) if typ else None, "status": status(st)})
+    if not runs and "Keine Pisten gefunden" in _last.get("page", ""):
+        return lifts, NONE, None, None  # the run page lists no runs at all ("Keine Pisten gefunden!"): no run list today
     return lifts, runs, None, None
 
 

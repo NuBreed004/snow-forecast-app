@@ -366,8 +366,8 @@ SOURCES.update({
     **_fb_lumi("thollon", "Thollon-les-Mémises", "thollon", "https://bulletinv3.lumiplan.pro/bulletin.php?station=thollon&lang=fr&isSoir=false"),
     **_fb_lumi("laguiole", "Laguiole", "laguiole", "https://www.tourisme-en-aubrac.com/neige/station-de-laguiole/enneigement/"),
     **_fb_lumi("queyras-molines", "Queyras - Molines/Saint-Véran", "queyras", "https://bulletinv3.lumiplan.pro/bulletin.php?station=queyras&lang=fr&isSoir=false",
-               "Queyras (Lumiplan)", sectors=["Molines / Saint-Véran"]),
-    **_fb_lumi("queyras-abries", "Queyras - Haut-Guil (Abriès)", "queyras", "https://abries-queyras.com/pistes-abries.html", "Queyras (Lumiplan)", sectors=["Abriès"]),
+               "Queyras (Lumiplan)", sectors=["Molines / Saint-Véran", "Molines / Saint-Véran Alpin"]),  # " Alpin" since 31 Dec 2026
+    **_fb_lumi("queyras-abries", "Queyras - Haut-Guil (Abriès)", "queyras", "https://abries-queyras.com/pistes-abries.html", "Queyras (Lumiplan)", sectors=["Abriès", "Abriès Alpin"]),
     # Umbrella areas made of resorts above
     "haute-maurienne-vanoise": {"resort": "Espace Haute Maurienne Vanoise", "provider": "fb_multi", "operator": "Haute Maurienne Vanoise (Lumiplan)", "tz": FB_FR,
                                 "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=aussois&lang=fr&isSoir=false", "host": "bulletinv3.lumiplan.pro",
