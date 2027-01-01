@@ -44,7 +44,7 @@
   {
    "name": "Aiguille",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -104,7 +104,7 @@
   {
    "name": "Balme",
    "sector": "Balme",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
@@ -299,7 +299,7 @@
   {
    "name": "L'Aiguille",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -341,7 +341,7 @@
   {
    "name": "Balme",
    "sector": "Balme",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -537,5 +537,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T10:27:15+00:00"
+ "checked": "2027-01-01T12:07:16+00:00"
 }

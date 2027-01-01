@@ -120,12 +120,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Steinmähderbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Superbabylift",
    "sector": null,
    "kind": "Drag lift",
@@ -195,6 +189,12 @@
    "name": "Flexenbahn",
    "sector": null,
    "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Steinmähderbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
    "status": "CLOSED"
   }
  ],
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T12:07:16+00:00"
 }

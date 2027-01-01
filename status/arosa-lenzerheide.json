@@ -18,18 +18,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Hörnli",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Plattenhorn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Tschuggen Ost",
    "sector": null,
    "kind": "Chairlift",
@@ -69,6 +57,18 @@
    "name": "Hörnli-Express",
    "sector": null,
    "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hörnli",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Plattenhorn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -126,12 +126,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Lavoz",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Valbella",
    "sector": null,
    "kind": "Drag lift",
@@ -162,12 +156,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Windegga",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Rothorn 1. Sektion",
    "sector": null,
    "kind": "Gondola",
@@ -183,12 +171,6 @@
    "name": "Scharmoin",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Heimberg",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -216,9 +198,21 @@
    "status": "IN_PREVISION"
   },
   {
+   "name": "Windegga",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "IN_PREVISION"
+  },
+  {
    "name": "Gertrud",
    "sector": null,
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lavoz",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -252,6 +246,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Heimberg",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Motta",
    "sector": null,
    "kind": "Chairlift",
@@ -280,114 +280,6 @@
   },
   {
    "name": "20 Urdenfürggli",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "1 Hintere Piste oberer Teil",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "1b Skibob Piste",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "2 Mittlere Piste",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "2a Munggaegg",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "2b Herrenbächli - Hundschopf - Alpenblick",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "2c Alpenblick - Hörnli-Express Tal",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "3 Direttisima",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "3a Piste 3",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "4 Skiclub",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "5 Hörnli Traverse",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "5a Strada Oberer Teil",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "5b Zufahrt SB Hörnli Talstation",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "5d SBP Tal - Carmenna Tal",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "5c Strada Unterer Teil",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "5e Klempen - Alpentobel",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "6 SBP Berg-Oberer Carmennahang-Unterer Carmennahang-Zufahrt SBP Tal",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "6a Emsla",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "7 Obersässpiste",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -489,9 +381,117 @@
    "status": "CLOSED"
   },
   {
+   "name": "1 Hintere Piste oberer Teil",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "1b Skibob Piste",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
    "name": "1h Heimfahrtspiste Robinson",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "2 Mittlere Piste",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "2a Munggaegg",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "2b Herrenbächli - Hundschopf - Alpenblick",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "2c Alpenblick - Hörnli-Express Tal",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 Direttisima",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3a Piste 3",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "4 Skiclub",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "5 Hörnli Traverse",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "5a Strada Oberer Teil",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "5b Zufahrt SB Hörnli Talstation",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "5d SBP Tal - Carmenna Tal",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "5c Strada Unterer Teil",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "5e Klempen - Alpentobel",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 SBP Berg-Oberer Carmennahang-Unterer Carmennahang-Zufahrt SBP Tal",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "6a Emsla",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Obersässpiste",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -594,7 +594,7 @@
    "name": "52 Nova ↦ Lavoz",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "53 Pedra Grossa Abfahrt",
@@ -610,54 +610,6 @@
   },
   {
    "name": "55a FIS Traverse",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "55 Sisseala",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "64 Netzpiste",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "62 Foppa",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "61 Livia Piste",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "60a Originale Lavoz Abschnitt 1",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "63 Mulde",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "65 Cresta",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "65a Lavoz ↦ Stätz",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -747,30 +699,6 @@
    "status": "OPEN"
   },
   {
-   "name": "80 Grünbühl",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "81 Schrägrot",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "82 Schwarz",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "83 Talabfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "21c Crapera",
    "sector": null,
    "level": "blue",
@@ -813,22 +741,28 @@
    "status": "CLOSED"
   },
   {
-   "name": "25 Heimberg",
+   "name": "83 Talabfahrt",
    "sector": null,
    "level": "red",
    "status": "OPEN"
   },
   {
-   "name": "25a Stierenstall",
+   "name": "80 Grünbühl",
    "sector": null,
-   "level": "red",
-   "status": "CLOSED"
+   "level": "blue",
+   "status": "OPEN"
   },
   {
-   "name": "24 Weltcup-Strecke Silvano Beltrametti",
+   "name": "81 Schrägrot",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "82 Schwarz",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "51 Danis",
@@ -841,6 +775,54 @@
    "sector": null,
    "level": "blue",
    "status": "CLOSED"
+  },
+  {
+   "name": "55 Sisseala",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "64 Netzpiste",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "62 Foppa",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "61 Livia Piste",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "60a Originale Lavoz Abschnitt 1",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "63 Mulde",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "65 Cresta",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "65a Lavoz ↦ Stätz",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
   },
   {
    "name": "52a Milchstrasse/Hochstand",
@@ -939,11 +921,29 @@
    "status": "CLOSED"
   },
   {
+   "name": "25 Heimberg",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "25a Stierenstall",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "24 Weltcup-Strecke Silvano Beltrametti",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
    "name": "23a Untere Leons",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T11:44:38+00:00"
+ "checked": "2027-01-01T12:07:16+00:00"
 }

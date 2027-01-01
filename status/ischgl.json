@@ -114,12 +114,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Zeblasbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Paznauner Thayabahn",
    "sector": null,
    "kind": "Chairlift",
@@ -253,6 +247,12 @@
   },
   {
    "name": "Palinkopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zeblasbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -441,24 +441,6 @@
    "status": "OPEN"
   },
   {
-   "name": "20 Palinkopf - Palinkopfbahn Tal",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "21 Zeblasbahn Berg - Zeblasbahn Tal",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "22 Palinkopf - Palinkopfbahn Tal",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "23 Palinkopf Tal - Höllboden",
    "sector": null,
    "level": "blue",
@@ -489,30 +471,6 @@
    "status": "OPEN"
   },
   {
-   "name": "33 Palinkopf - Paznauner Thaya",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "34 Bodenalpbahn Bergstation - Paznauner Thaya",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "34 Höllspitz - Bodenalpbahn Bergstation",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "35 Höllspitz - Paznauner Thaya",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "36 Paznauner Thaya - Bodenalp",
    "sector": null,
    "level": "red",
@@ -525,33 +483,9 @@
    "status": "OPEN"
   },
   {
-   "name": "38 Höllspitzbahn Berg - Gampen",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "40 Palinkopf - Gampenalp",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "40a Palinkopf - Gampenalp",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "40b Gampenbahn Tal - Bodenalpe",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "40c Gampenalp",
-   "sector": null,
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -597,13 +531,13 @@
    "status": "OPEN"
   },
   {
-   "name": "65 Visnitzbahn Berg - Alp Trida",
+   "name": "65a Visnitzbahn Berg - Alp Trida",
    "sector": null,
    "level": "red",
    "status": "OPEN"
   },
   {
-   "name": "65a Visnitzbahn Berg - Alp Trida",
+   "name": "65 Visnitzbahn Berg - Alp Trida",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -753,6 +687,24 @@
    "status": "CLOSED"
   },
   {
+   "name": "20 Palinkopf - Palinkopfbahn Tal",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "21 Zeblasbahn Berg - Zeblasbahn Tal",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "22 Palinkopf - Palinkopfbahn Tal",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "26 Höllkar",
    "sector": null,
    "level": "route",
@@ -771,15 +723,63 @@
    "status": "CLOSED"
   },
   {
+   "name": "33 Palinkopf - Paznauner Thaya",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "34 Bodenalpbahn Bergstation - Paznauner Thaya",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "34 Höllspitz - Bodenalpbahn Bergstation",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "35 Höllspitz - Paznauner Thaya",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "38 Höllspitzbahn Berg - Gampen",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "39 Palinkopf - Gampenalp",
    "sector": null,
    "level": "route",
    "status": "CLOSED"
   },
   {
+   "name": "40 Palinkopf - Gampenalp",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "40a Palinkopf - Gampenalp",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "40a Gampenalp",
    "sector": null,
    "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "40c Gampenalp",
+   "sector": null,
+   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T11:52:29+00:00"
+ "checked": "2027-01-01T12:07:16+00:00"
 }

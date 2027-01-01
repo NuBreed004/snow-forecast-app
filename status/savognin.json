@@ -18,18 +18,6 @@
    "status": "OPEN"
   },
   {
-   "name": "6er SB Martegnas",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Laritg",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Radons I",
    "sector": null,
    "kind": "Drag lift",
@@ -58,6 +46,18 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
+  },
+  {
+   "name": "6er SB Martegnas",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Laritg",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
   },
   {
    "name": "Naladas",
@@ -351,5 +351,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T11:27:35+00:00"
+ "checked": "2027-01-01T12:07:16+00:00"
 }

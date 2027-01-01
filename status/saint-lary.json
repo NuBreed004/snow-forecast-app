@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2027-01-01T12:35:00+01:00",
+ "updated": "2027-01-01T12:59:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -92,7 +92,7 @@
   {
    "name": "Glacier",
    "sector": "Le Vallon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -104,7 +104,7 @@
   {
    "name": "Lac",
    "sector": "Le Vallon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -122,7 +122,7 @@
   {
    "name": "Aulon",
    "sector": "Espiaube",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -437,7 +437,7 @@
   {
    "name": "Combes d'Aulon",
    "sector": "Espiaube",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -449,7 +449,7 @@
   {
    "name": "Les Tours",
    "sector": "Espiaube",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2027-01-01T11:52:29+00:00"
+ "checked": "2027-01-01T12:07:16+00:00"
 }

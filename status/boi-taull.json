@@ -8,12 +8,6 @@
  },
  "lifts": [
   {
-   "name": "Cinta Neret",
-   "sector": "Boí Taüll",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
    "name": "Cinta Irgo",
    "sector": "Boí Taüll",
    "status": "OPEN",
@@ -21,6 +15,12 @@
   },
   {
    "name": "Cinta Viuet",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cinta Neret",
    "sector": "Boí Taüll",
    "status": "OPEN",
    "kind": "Magic carpet"
@@ -329,5 +329,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T11:52:29+00:00"
+ "checked": "2027-01-01T12:07:16+00:00"
 }
