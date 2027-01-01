@@ -12,21 +12,9 @@
    "status": "OPEN"
   },
   {
-   "name": "Balmengratlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Bergbahn Lech-Oberlech",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Hasensprungbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
    "status": "OPEN"
   },
   {
@@ -55,12 +43,6 @@
   },
   {
    "name": "Schlegelkopfbahn II",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Schlosskopfbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -102,9 +84,21 @@
    "status": "CLOSED"
   },
   {
+   "name": "Balmengratlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Flexenbahn",
    "sector": null,
    "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hasensprungbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
    "status": "CLOSED"
   },
   {
@@ -147,6 +141,12 @@
    "name": "Schafalplift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Schlosskopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T13:27:15+00:00"
+ "checked": "2027-01-01T14:47:14+00:00"
 }

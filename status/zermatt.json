@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2027-01-01T15:25:00+01:00",
+ "updated": "2027-01-01T15:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -78,12 +78,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Hublot-Express: Gant - Blauherd",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Eisfluh",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
@@ -126,6 +120,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Hublot-Express: Gant - Blauherd",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Eja - Breitenboden",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
@@ -159,7 +159,7 @@
    "name": "Gifthittli",
    "sector": "Gornergrat",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gant - Hohtälli",
@@ -861,5 +861,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T14:27:16+00:00"
+ "checked": "2027-01-01T14:47:14+00:00"
 }

@@ -32,7 +32,7 @@
   {
    "name": "TC du Signal",
    "sector": "Montjoie",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -50,7 +50,7 @@
   {
    "name": "TSD Olympique",
    "sector": "Roselette",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "TSD de Nant Rouge",
    "sector": "Tierces",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "TSD du Col",
    "sector": "Hauteluce",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -152,7 +152,7 @@
   {
    "name": "TK du Plan",
    "sector": "Hauteluce",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   }
  ],
@@ -443,9 +443,9 @@
   {
    "name": "Les Pres",
    "sector": "Hauteluce",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "black"
   }
  ],
- "checked": "2027-01-01T14:27:16+00:00"
+ "checked": "2027-01-01T14:47:14+00:00"
 }

@@ -8,12 +8,6 @@
  },
  "lifts": [
   {
-   "name": "Cinta Marmota",
-   "sector": "Vallter",
-   "status": "CLOSED",
-   "kind": "Magic carpet"
-  },
-  {
    "name": "Cinta L'Isard",
    "sector": "Vallter",
    "status": "OPEN",
@@ -23,6 +17,12 @@
    "name": "Cinta Morens",
    "sector": "Vallter",
    "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Cinta Marmota",
+   "sector": "Vallter",
+   "status": "CLOSED",
    "kind": "Magic carpet"
   },
   {
@@ -149,5 +149,5 @@
    "level": "red"
   }
  ],
- "checked": "2027-01-01T14:27:16+00:00"
+ "checked": "2027-01-01T14:47:14+00:00"
 }

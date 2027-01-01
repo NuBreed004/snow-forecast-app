@@ -18,25 +18,13 @@
    "status": "OPEN"
   },
   {
-   "name": "Weitmoserlift",
+   "name": "Sendleitenbahn",
    "sector": "Schlossalm",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
-   "name": "Kaserebenbahn",
-   "sector": "Schlossalm",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Senderbahn I",
-   "sector": "Schlossalm",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Sendleitenbahn",
+   "name": "Weitmoserlift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
    "status": "CLOSED"
@@ -60,6 +48,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Kaserebenbahn",
+   "sector": "Schlossalm",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
    "name": "Jungeralmbahn",
    "sector": "Schlossalm",
    "kind": "Drag lift",
@@ -69,6 +63,12 @@
    "name": "Burgstalllift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Senderbahn I",
+   "sector": "Schlossalm",
+   "kind": "Gondola",
    "status": "CLOSED"
   },
   {
@@ -121,5 +121,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T14:07:15+00:00"
+ "checked": "2027-01-01T14:47:14+00:00"
 }

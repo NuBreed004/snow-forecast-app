@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2027-01-01T15:26:00+01:00",
+ "updated": "2027-01-01T15:39:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -87,7 +87,7 @@
    "name": "Rouge",
    "sector": "Verbier",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Esserts",
@@ -309,7 +309,7 @@
    "name": "Slow Vallon",
    "sector": "4 Vallées",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tapis de Siviez",
@@ -1047,5 +1047,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T14:27:16+00:00"
+ "checked": "2027-01-01T14:47:14+00:00"
 }

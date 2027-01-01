@@ -126,18 +126,6 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Pöglbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Gondola"
-  },
-  {
-   "name": "Pöglbahn Mittelstation",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Gondola"
-  },
-  {
    "name": "Reitherkogelbahn",
    "sector": null,
    "status": "OPEN",
@@ -244,6 +232,18 @@
    "sector": null,
    "status": "CLOSED",
    "kind": "Drag lift"
+  },
+  {
+   "name": "Pöglbahn",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Pöglbahn Mittelstation",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Gondola"
   },
   {
    "name": "Böglerlift",
@@ -741,5 +741,5 @@
    "level": "blue"
   }
  ],
- "checked": "2027-01-01T10:07:31+00:00"
+ "checked": "2027-01-01T14:47:14+00:00"
 }

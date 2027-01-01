@@ -90,12 +90,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Tanzbödenbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Übungslift Gampen I",
    "sector": null,
    "kind": "Drag lift",
@@ -117,12 +111,6 @@
    "name": "Walchlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Zammermoosbahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -210,6 +198,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Tanzbödenbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Valfagehrbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -231,6 +225,12 @@
    "name": "Vallugalift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zammermoosbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   }
  ],
@@ -279,30 +279,6 @@
    "status": "OPEN"
   },
   {
-   "name": "40 Mattun",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "42 Kandahar - Kapall",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "43 Fasch",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "44 Gstans",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "50 Zammermoos - St. Anton",
    "sector": null,
    "level": "blue",
@@ -327,103 +303,7 @@
    "status": "OPEN"
   },
   {
-   "name": "56 Steissbachtal Zufahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "57 Steissbachtal Arlenrain",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "58 Arlensattel",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "59 Schwarze Wand",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "60 Skiweg Tanzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "61 Tanzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "62 Tanzböden Direkte",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "63 Osthang Einfahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "64 St. Christoph",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "65 Maiensee",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "66 Arlbergpassroute",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "75 Arlbergfilmrinne",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "76 Arlenmähder",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "77 Pfannenbach",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "78 Ulmerhütte",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "79 Schindlerhänge",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "80 Innere Schweinströge",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -621,9 +501,33 @@
    "status": "CLOSED"
   },
   {
+   "name": "40 Mattun",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
    "name": "41 Kapall",
    "sector": null,
    "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "42 Kandahar - Kapall",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "43 Fasch",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "44 Gstans",
+   "sector": null,
+   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -634,6 +538,102 @@
   },
   {
    "name": "55 Steissbachtal",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "56 Steissbachtal Zufahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "57 Steissbachtal Arlenrain",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "58 Arlensattel",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "59 Schwarze Wand",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "60 Skiweg Tanzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "61 Tanzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "62 Tanzböden Direkte",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "63 Osthang Einfahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "64 St. Christoph",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "66 Arlbergpassroute",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "75 Arlbergfilmrinne",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "76 Arlenmähder",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "77 Pfannenbach",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "78 Ulmerhütte",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "79 Schindlerhänge",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "80 Innere Schweinströge",
    "sector": null,
    "level": "blue",
    "status": "CLOSED"
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T14:27:16+00:00"
+ "checked": "2027-01-01T14:47:14+00:00"
 }

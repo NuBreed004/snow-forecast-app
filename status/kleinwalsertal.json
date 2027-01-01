@@ -6,10 +6,22 @@
  "station": null,
  "lifts": [
   {
-   "name": "Fellhornbahn I",
+   "name": "Doppelsessellift Walmendingerhorn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Fellhorn-Gipfelbahn",
    "sector": null,
    "status": "OPEN",
    "kind": "Gondola"
+  },
+  {
+   "name": "Fellhornbahn II",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Cable car"
   },
   {
    "name": "Förderband Rodelpark",
@@ -54,10 +66,22 @@
    "kind": "Cable car"
   },
   {
+   "name": "Ifen II",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
    "name": "Jedermannlift",
    "sector": null,
    "status": "OPEN",
    "kind": "Drag lift"
+  },
+  {
+   "name": "Kanzelwandbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Cable car"
   },
   {
    "name": "Kesslerlift",
@@ -66,13 +90,43 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Koblat",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Mooslift",
    "sector": null,
    "status": "OPEN",
    "kind": "Drag lift"
   },
   {
+   "name": "Möserbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Muttelberg",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Nebelhorn Gipfelbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
    "name": "Nebelhornbahn I",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Cable car"
+  },
+  {
+   "name": "Nebelhornbahn II",
    "sector": null,
    "status": "OPEN",
    "kind": "Cable car"
@@ -84,10 +138,22 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Olympiabahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Parsennbahn",
    "sector": null,
    "status": "OPEN",
    "kind": "Cable car"
+  },
+  {
+   "name": "Scheidtobel",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
   },
   {
    "name": "Schöntallift",
@@ -97,6 +163,12 @@
   },
   {
    "name": "Schrattenwangbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "See-Eck Bahn",
    "sector": null,
    "status": "OPEN",
    "kind": "Chairlift"
@@ -132,9 +204,33 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Doppelsessellift Walmendingerhorn",
+   "name": "Sonngehren",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Swisscord",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Walmendingerhornbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
+   "name": "Zweiländerbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Zwerenalpbahn",
+   "sector": null,
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -144,16 +240,10 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Fellhorn-Gipfelbahn",
+   "name": "Fellhornbahn I",
    "sector": null,
    "status": "CLOSED",
    "kind": "Gondola"
-  },
-  {
-   "name": "Fellhornbahn II",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Cable car"
   },
   {
    "name": "Hubertuslift",
@@ -162,108 +252,18 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Ifen II",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Cable car"
-  },
-  {
-   "name": "Kanzelwandbahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Cable car"
-  },
-  {
-   "name": "Koblat",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Möserbahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Muttelberg",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Nebelhorn Gipfelbahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Gondola"
-  },
-  {
-   "name": "Nebelhornbahn II",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Cable car"
-  },
-  {
-   "name": "Olympiabahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Scheidtobel",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Schlößlelift",
    "sector": null,
    "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
-   "name": "See-Eck Bahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Sonngehren",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Swisscord",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Lift"
-  },
-  {
-   "name": "Walmendingerhornbahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Gondola"
-  },
-  {
    "name": "Wannenköpflelift",
    "sector": null,
    "status": "CLOSED",
    "kind": "Drag lift"
-  },
-  {
-   "name": "Zweiländerbahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Zwerenalpbahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T14:07:15+00:00"
+ "checked": "2027-01-01T14:47:14+00:00"
 }

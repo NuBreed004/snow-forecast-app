@@ -2,7 +2,7 @@
  "resort": "Valdelinares",
  "operator": "Aramón",
  "source": "https://www.aramon.com/valdelinares/partes/parteNieve",
- "updated": "2027-01-01T08:17:00+01:00",
+ "updated": "2027-01-01T15:31:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -26,7 +26,7 @@
   {
    "name": "Valdelinares",
    "sector": "Zona principal",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -113,7 +113,7 @@
   {
    "name": "Monegro",
    "sector": "Zona principal",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -147,5 +147,6 @@
    "level": "red"
   }
  ],
- "checked": "2027-01-01T07:27:14+00:00"
+ "plan_for": "2027-01-02",
+ "checked": "2027-01-01T14:47:14+00:00"
 }

@@ -2,69 +2,9 @@
  "resort": "Großarltal-Dorfgastein",
  "operator": "Großarler Bergbahnen",
  "source": "https://www.grossarltal.info/de/winter/skiurlaub/aktueller-lift-pistenstatus.html",
- "updated": "2027-01-01T14:45:00+01:00",
+ "updated": "2027-01-01T15:30:00+01:00",
  "station": null,
  "lifts": [
-  {
-   "name": "Kieserlbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Kieserlbahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Panoramabahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Panoramabahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Harbach",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Kreuzkogel",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Kreuzkogel",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Übungslift Fischbacher",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Tellerlift Kreuzhöhe",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "63 Stricklift Harbachgraben",
-   "sector": null,
-   "kind": "Magic carpet",
-   "status": "CLOSED"
-  },
   {
    "name": "Gipfelbahn Fulseck I",
    "sector": null,
@@ -106,6 +46,66 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Kieserlbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kieserlbahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panoramabahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panoramabahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Harbach",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Kreuzkogel",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kreuzkogel",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Übungslift Fischbacher",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tellerlift Kreuzhöhe",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "63 Stricklift Harbachgraben",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
@@ -333,5 +333,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T13:47:16+00:00"
+ "checked": "2027-01-01T14:47:14+00:00"
 }
