@@ -2,14 +2,14 @@
  "resort": "Hakuba Happo-one",
  "operator": "Happo-one",
  "source": "https://www.happo-one.jp/en/gelande/lift-report/",
- "updated": "2027-01-01T00:34:56+00:00",
+ "updated": "2027-01-01T01:26:17+00:00",
  "station": null,
  "lifts": [
   {
    "name": "Alpen Quad",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Kitaone 3",
@@ -45,7 +45,7 @@
    "name": "Kurobishi 3",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Kurobishi Quad",
@@ -133,5 +133,5 @@
   }
  ],
  "tz": "Asia/Tokyo",
- "checked": "2027-01-01T00:47:37+00:00"
+ "checked": "2027-01-01T01:27:14+00:00"
 }
