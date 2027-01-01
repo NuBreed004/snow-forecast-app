@@ -74,7 +74,7 @@
   {
    "name": "Masse",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -104,7 +104,7 @@
   {
    "name": "Pointe de la Masse",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -170,7 +170,7 @@
   {
    "name": "Sunny Express",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -335,7 +335,7 @@
   {
    "name": "Bouquetin",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -359,7 +359,7 @@
   {
    "name": "Chemin Vallons",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -371,7 +371,7 @@
   {
    "name": "Crêtes",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -407,7 +407,7 @@
   {
    "name": "Enverses",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -425,19 +425,19 @@
   {
    "name": "Fred Covili",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Fred Covili partie basse",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Friendly Natural Park",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -521,7 +521,7 @@
   {
    "name": "Liberty Ride Masse",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -533,7 +533,7 @@
   {
    "name": "Longet",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -551,7 +551,7 @@
   {
    "name": "Masse",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -683,7 +683,7 @@
   {
    "name": "Rocher Noir",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -725,7 +725,7 @@
   {
    "name": "Vallons",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -753,5 +753,5 @@
    "level": "red"
   }
  ],
- "checked": "2027-01-01T11:44:38+00:00"
+ "checked": "2027-01-01T11:52:29+00:00"
 }

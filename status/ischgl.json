@@ -114,12 +114,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Palinkopfbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Zeblasbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -256,6 +250,12 @@
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
+  },
+  {
+   "name": "Palinkopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
   },
   {
    "name": "Höllspitzbahn",
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T11:27:35+00:00"
+ "checked": "2027-01-01T11:52:29+00:00"
 }
