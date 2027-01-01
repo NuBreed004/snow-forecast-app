@@ -9,49 +9,49 @@
    "name": "Base Lift (ベースリフト)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Red chair (レッドチェア)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Mid chair (ミッドチェア)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Green chair (グリーンチェア)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Blue chair (ブルーチェア)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Seventh heaven (セブンス ヘブン)",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Crystal chair (クリスタル チェア)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Rw.ロープウェイ",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   }
  ],
  "tz": "Asia/Tokyo",
@@ -84,37 +84,37 @@
    "name": "Blue ゲレンデ",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "スノボデビューエリア",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Aコース",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Bコース",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Cコース",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Crystal コース",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "木落しBowl a",
@@ -141,5 +141,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T06:27:35+00:00"
+ "checked": "2027-01-01T22:07:15+00:00"
 }

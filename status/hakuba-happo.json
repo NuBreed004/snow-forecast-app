@@ -2,14 +2,14 @@
  "resort": "Hakuba Happo-one",
  "operator": "Happo-one",
  "source": "https://www.happo-one.jp/en/gelande/lift-report/",
- "updated": "2027-01-01T07:54:48+00:00",
+ "updated": "2027-01-01T22:06:09+00:00",
  "station": null,
  "lifts": [
   {
    "name": "Alpen Quad",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Kitaone 3",
@@ -21,55 +21,55 @@
    "name": "Sakka Kitaone Quad",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Sakka 3",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Sakka 2",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Skyline 2",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Kurobishi 3",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Kurobishi Quad",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Kokusai 3",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Kokusai 1",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Panorama",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Shirakaba 2",
@@ -81,19 +81,19 @@
    "name": "Shirakaba 1",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Adam Gondola",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Nakiyama 3",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Nakiyama 2",
@@ -117,7 +117,7 @@
    "name": "Usagidaira",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Grat Quad",
@@ -129,9 +129,9 @@
    "name": "",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   }
  ],
  "tz": "Asia/Tokyo",
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T22:07:15+00:00"
 }

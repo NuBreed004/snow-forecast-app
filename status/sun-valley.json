@@ -21,7 +21,7 @@
    "name": "Mayday",
    "sector": null,
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Frenchman's",
@@ -81,12 +81,6 @@
  "tz": "America/Denver",
  "runs": [
   {
-   "name": "Lookout Lane",
-   "sector": "Bowls",
-   "level": "green",
-   "status": "OPEN"
-  },
-  {
    "name": "Bowl Lane",
    "sector": "Bowls",
    "level": "green",
@@ -144,6 +138,12 @@
    "name": "Lookout Bowl",
    "sector": "Bowls",
    "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
+   "name": "Lookout Lane",
+   "sector": "Bowls",
+   "level": "green",
    "status": "IN_PREVISION"
   },
   {
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T21:47:15+00:00"
+ "checked": "2027-01-01T22:07:15+00:00"
 }

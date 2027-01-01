@@ -2,13 +2,13 @@
  "resort": "Naeba Ski Resort",
  "operator": "Naeba (Prince Snow Resorts)",
  "source": "https://yukiyamap.com/naeba/anm_map_en.php",
- "updated": "2027-01-01T19:04:00+09:00",
+ "updated": "2027-01-02T06:04:00+09:00",
  "station": null,
  "lifts": [
   {
    "name": "A Prince Gondola # 2",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
@@ -26,19 +26,19 @@
   {
    "name": "DG Dragondola",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
    "name": "D High-Speed Lift # 4",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "E High-Speed Lift # 5",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -50,13 +50,13 @@
   {
    "name": "G High-Speed Lift # 3",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "H Romance Lift # 4",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -68,13 +68,13 @@
   {
    "name": "J Takenokodaira Romance Lift",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "L Hiuchi Romance Lift # 1",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   }
  ],
@@ -89,13 +89,13 @@
   {
    "name": "E1 Top of High-Speed Lift No.5",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": null
   },
   {
    "name": "E1 Base of High-Speed Lift No.5",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": null
   },
   {
@@ -125,7 +125,7 @@
   {
    "name": "H1 Top (south) of Pair Lift No.4",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": null
   },
   {
@@ -267,5 +267,5 @@
    "level": null
   }
  ],
- "checked": "2027-01-01T10:27:15+00:00"
+ "checked": "2027-01-01T22:07:15+00:00"
 }

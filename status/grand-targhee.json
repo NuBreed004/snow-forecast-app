@@ -14,7 +14,7 @@
   {
    "name": "Colter",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -275,7 +275,7 @@
   {
    "name": "Reliable",
    "sector": "Colter",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -683,13 +683,13 @@
   {
    "name": "K1",
    "sector": "Huckleberry",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "Mary's Nipple",
    "sector": "Huckleberry",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -723,5 +723,5 @@
    "level": "blue"
   }
  ],
- "checked": "2027-01-01T21:07:13+00:00"
+ "checked": "2027-01-01T22:07:15+00:00"
 }

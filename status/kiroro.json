@@ -8,19 +8,19 @@
   {
    "name": "Kiroro Gondola",
    "sector": null,
-   "status": "CLOSED",
+   "status": "HOLD",
    "kind": "Gondola"
   },
   {
    "name": "Asari No.2 Express",
    "sector": null,
-   "status": "CLOSED",
+   "status": "HOLD",
    "kind": "Lift"
   },
   {
    "name": "Yoichi No.1 Express",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -32,31 +32,31 @@
   {
    "name": "Center Express",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Nagamine No.1 Express",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Nagamine No.2 Express",
    "sector": null,
-   "status": "CLOSED",
+   "status": "HOLD",
    "kind": "Lift"
   },
   {
    "name": "Family Lift",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "Gateway Express",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   }
  ],
@@ -303,5 +303,5 @@
    "level": null
   }
  ],
- "checked": "2027-01-01T10:07:31+00:00"
+ "checked": "2027-01-01T22:07:15+00:00"
 }

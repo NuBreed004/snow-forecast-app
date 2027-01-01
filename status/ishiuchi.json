@@ -38,7 +38,7 @@
   {
    "name": "観光第1エクスプレス",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -68,13 +68,13 @@
   {
    "name": "ハツカ石第１トリプルリフト",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "ハツカ石ファミリートリプルリフト/ペアリフト",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -101,7 +101,7 @@
   {
    "name": "パラダイスコース",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -113,7 +113,7 @@
   {
    "name": "大丸山ゲレンデ",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -143,25 +143,25 @@
   {
    "name": "銀座ゲレンデ",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "サンライズライン（上部）",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "サンライズライン（下部）",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "ザイラーコース",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -173,7 +173,7 @@
   {
    "name": "スポーツマンコース",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -209,7 +209,7 @@
   {
    "name": "中央バイパス",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -255,5 +255,5 @@
    "level": "green"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T22:07:15+00:00"
 }
