@@ -2,7 +2,7 @@
  "resort": "Skigebiet Damüls-Mellau-Faschina",
  "operator": "Seilbahnen Damüls-Mellau",
  "source": "https://www.damuels-mellau.at/de/liftstatus.html",
- "updated": "2027-01-01T15:00:00+01:00",
+ "updated": "2027-01-01T15:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -33,7 +33,7 @@
    "name": "Furka",
    "sector": "Damüls",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Uga Express",
@@ -45,7 +45,7 @@
    "name": "Elsenkopf",
    "sector": "Damüls",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Hasenbühel",
@@ -63,7 +63,7 @@
    "name": "Oberdamüls",
    "sector": "Damüls",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ragaz",
@@ -75,7 +75,7 @@
    "name": "Sunnegg",
    "sector": "Damüls",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Suttis",
@@ -127,5 +127,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T14:07:15+00:00"
+ "checked": "2027-01-01T14:27:16+00:00"
 }

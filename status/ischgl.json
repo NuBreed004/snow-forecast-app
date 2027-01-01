@@ -84,12 +84,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Bodenalpbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Übungslift Mathon",
    "sector": null,
    "kind": "Drag lift",
@@ -247,6 +241,12 @@
   },
   {
    "name": "Höllspitzbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bodenalpbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -483,15 +483,15 @@
    "status": "OPEN"
   },
   {
-   "name": "62a Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "62b Viderjoch - Alp Trida",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "62a Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T14:07:15+00:00"
+ "checked": "2027-01-01T14:27:16+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Solitude Mountain Resort",
  "operator": "Solitude Mountain Resort",
  "source": "https://solitudemountain.com/mountain-and-village/conditions-and-maps",
- "updated": "2026-12-31T13:00:26-07:00",
+ "updated": "2027-01-01T07:14:24-07:00",
  "station": {
   "open": true
  },
@@ -59,7 +59,7 @@
    "name": "Summit Express",
    "sector": "Solitude Canyon",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Honeycomb Return",
@@ -338,13 +338,13 @@
    "name": "Back Door",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Broadway",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Cathedral Cirque",
@@ -356,31 +356,31 @@
    "name": "Corner Chute",
    "sector": "Solitude Canyon",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Dynamite",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Front Door",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Headwall Forest",
    "sector": "Solitude Canyon",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Liberty",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Middle Slope",
@@ -398,7 +398,7 @@
    "name": "Mine",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "North Star",
@@ -446,7 +446,7 @@
    "name": "Shaft",
    "sector": "Solitude Canyon",
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "SolBright",
@@ -464,13 +464,13 @@
    "name": "Summit Access East",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Summit Access West",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Timberline",
@@ -482,7 +482,7 @@
    "name": "Zip-A-Dee",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Black Bess",
@@ -641,5 +641,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T23:07:19+00:00"
+ "checked": "2027-01-01T14:27:16+00:00"
 }

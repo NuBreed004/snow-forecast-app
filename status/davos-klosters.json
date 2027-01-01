@@ -93,13 +93,13 @@
    "name": "Gotschnaboden – Gotschnagrat",
    "sector": "Parsenn Klosters",
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gruobenalp",
    "sector": "Parsenn Klosters",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Schwarzseealp",
@@ -198,18 +198,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Juonli",
-   "sector": "Rinerhorn",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Hubel",
-   "sector": "Rinerhorn",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Nülli",
    "sector": "Rinerhorn",
    "kind": "Drag lift",
@@ -220,6 +208,18 @@
    "sector": "Rinerhorn",
    "kind": "Drag lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Juonli",
+   "sector": "Rinerhorn",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hubel",
+   "sector": "Rinerhorn",
+   "kind": "Drag lift",
+   "status": "CLOSED"
   },
   {
    "name": "4er Gondel Madrisa: Klosters Dorf – Saaseralp",
@@ -319,5 +319,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2027-01-01T14:07:15+00:00"
+ "checked": "2027-01-01T14:27:16+00:00"
 }

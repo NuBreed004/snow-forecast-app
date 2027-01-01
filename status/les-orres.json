@@ -2,7 +2,7 @@
  "resort": "Les Orres",
  "operator": "Les Orres",
  "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes",
- "updated": "2027-01-01T15:06:00+01:00",
+ "updated": "2027-01-01T15:14:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -93,7 +93,7 @@
    "name": "Pousterle",
    "sector": "Pousterle",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Génépi",
@@ -209,7 +209,7 @@
   {
    "name": "Cairn",
    "sector": "Cretes",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -221,13 +221,13 @@
   {
    "name": "Crêtes",
    "sector": "Cretes",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Bergerie",
    "sector": "Cretes",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -251,7 +251,7 @@
   {
    "name": "Portette",
    "sector": "Cretes",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -327,5 +327,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T14:07:15+00:00"
+ "checked": "2027-01-01T14:27:16+00:00"
 }

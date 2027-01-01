@@ -144,7 +144,7 @@
    "name": "Ridge Run - Lower",
    "sector": "North Ridge Area",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Ridge Run - Upper",
@@ -288,7 +288,7 @@
    "name": "Cascade",
    "sector": "Killington Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Cascade - Headwall",
@@ -312,19 +312,19 @@
    "name": "Escapade",
    "sector": "Killington Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "FIS",
    "sector": "Killington Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Flume",
    "sector": "Killington Peak",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Great Northern - Upper",
@@ -336,7 +336,7 @@
    "name": "Helter Skelter",
    "sector": "Killington Peak",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Home Run",
@@ -906,7 +906,7 @@
    "name": "Escape",
    "sector": "South Ridge Area",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Jug Handle",
@@ -978,7 +978,7 @@
    "name": "Chop Chop",
    "sector": "Snowdon",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Chute - Lower",
@@ -1128,7 +1128,7 @@
    "name": "The Throne",
    "sector": "Snowdon",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Tin Man",
@@ -1167,5 +1167,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T14:07:15+00:00"
+ "checked": "2027-01-01T14:27:16+00:00"
 }

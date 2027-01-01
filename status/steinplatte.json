@@ -2,7 +2,7 @@
  "resort": "Skigebiet Steinplatte Winklmoosalm",
  "operator": "Bergbahnen Steinplatte",
  "source": "https://www.steinplatte.tirol/de/liftstatus.html",
- "updated": "2027-01-01T12:30:00+01:00",
+ "updated": "2027-01-01T15:26:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -19,12 +19,6 @@
   },
   {
    "name": "8-SB Steinplatte",
-   "sector": "Bergbahnen Steinplatte-Waidring",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "6-SB Plattenkogel",
    "sector": "Bergbahnen Steinplatte-Waidring",
    "kind": "Chairlift",
    "status": "OPEN"
@@ -82,6 +76,12 @@
    "sector": "Skigebiet Winklmoosalm",
    "kind": "Gondola",
    "status": "OPEN"
+  },
+  {
+   "name": "6-SB Plattenkogel",
+   "sector": "Bergbahnen Steinplatte-Waidring",
+   "kind": "Chairlift",
+   "status": "CLOSED"
   },
   {
    "name": "Dorflift Waidring",
@@ -231,5 +231,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T12:07:16+00:00"
+ "checked": "2027-01-01T14:27:16+00:00"
 }

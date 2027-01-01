@@ -8,7 +8,7 @@
   {
    "name": "Aiguille du Fruit",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -44,7 +44,7 @@
   {
    "name": "Biollay",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -182,7 +182,7 @@
   {
    "name": "Mine",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -230,7 +230,7 @@
   {
    "name": "Pralong",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -1041,5 +1041,5 @@
    "level": "green"
   }
  ],
- "checked": "2027-01-01T13:47:16+00:00"
+ "checked": "2027-01-01T14:27:16+00:00"
 }

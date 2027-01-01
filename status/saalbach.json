@@ -2,21 +2,9 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2027-01-01T15:07:00+01:00",
+ "updated": "2027-01-01T15:27:00+01:00",
  "station": null,
  "lifts": [
-  {
-   "name": "G1 Bernkogelbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "F1 Streuböden I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
   {
    "name": "D1b Reiterkogel II",
    "sector": null,
@@ -66,6 +54,18 @@
    "status": "OPEN"
   },
   {
+   "name": "G1 Bernkogelbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "F1 Streuböden I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "I2 Schönleitenbahn II",
    "sector": null,
    "kind": "Gondola",
@@ -90,12 +90,6 @@
    "status": "OPEN"
   },
   {
-   "name": "A3 Westgipfelbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "L3 Steinbergbahn I",
    "sector": null,
    "kind": "Gondola",
@@ -114,19 +108,19 @@
    "status": "OPEN"
   },
   {
-   "name": "E4 Reckmoos Süd",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "B4 12er NORD",
+   "name": "A3 Westgipfelbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
    "name": "L4 Steinbergbahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "E4 Reckmoos Süd",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -174,6 +168,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "B4 12er NORD",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
    "name": "A4 Westgipfelbahn II",
    "sector": null,
    "kind": "Gondola",
@@ -193,12 +193,6 @@
   },
   {
    "name": "G2 Bernkogel 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "D3 Rosswald 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -234,6 +228,12 @@
    "status": "OPEN"
   },
   {
+   "name": "D3 Rosswald 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "F4 Lärchfilzen 4er",
    "sector": null,
    "kind": "Chairlift",
@@ -252,6 +252,12 @@
    "status": "OPEN"
   },
   {
+   "name": "D5 Sunliner 4er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "L5 Asitzgipfelbahn 8er",
    "sector": null,
    "kind": "Chairlift",
@@ -259,12 +265,6 @@
   },
   {
    "name": "H5 Magic 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "D5 Sunliner 4er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -288,13 +288,13 @@
    "status": "OPEN"
   },
   {
-   "name": "L8 Almbahn 4er",
+   "name": "F8 Maiskopf 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
-   "name": "F8 Maiskopf 6er",
+   "name": "L8 Almbahn 4er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T14:07:15+00:00"
+ "checked": "2027-01-01T14:27:16+00:00"
 }
