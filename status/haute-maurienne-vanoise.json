@@ -113,7 +113,7 @@
   {
    "name": "TC Arrondaz",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -215,7 +215,7 @@
   {
    "name": "TS Le Clot",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -776,13 +776,13 @@
   {
    "name": "Les Crêtes",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Les Perdrix",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -872,7 +872,7 @@
   {
    "name": "Le Clot",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -894,5 +894,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T09:07:15+00:00"
+ "checked": "2027-01-01T09:27:14+00:00"
 }

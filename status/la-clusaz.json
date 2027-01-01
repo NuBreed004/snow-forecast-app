@@ -134,7 +134,7 @@
   {
    "name": "Beauregard",
    "sector": "Beauregard",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -182,13 +182,13 @@
   {
    "name": "Etale",
    "sector": "Etale",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
    "name": "Belvedere",
    "sector": "Etale",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -537,5 +537,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T08:47:14+00:00"
+ "checked": "2027-01-01T09:27:14+00:00"
 }

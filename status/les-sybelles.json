@@ -296,7 +296,7 @@
   {
    "name": "73-TSF 3 Lacs",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
@@ -869,19 +869,19 @@
   {
    "name": "Couloir",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "Les Trios",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "Vallee Perdue",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -1245,5 +1245,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T09:07:15+00:00"
+ "checked": "2027-01-01T09:27:14+00:00"
 }

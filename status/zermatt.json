@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2027-01-01T10:05:00+01:00",
+ "updated": "2027-01-01T10:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -48,6 +48,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Furggsattel",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Matterhorn Glacier Ride I",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Cable car",
@@ -57,12 +63,6 @@
    "name": "Matterhorn Glacier Ride II",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Cable car",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Furggsattel",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Chairlift",
    "status": "UNKNOWN"
   },
   {
@@ -285,31 +285,37 @@
    "status": "OPEN"
   },
   {
-   "name": "85.2 Matterhorn Glacier Paradise",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "70 Schusspiste",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "71 Theodulgletscher",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "72 Furggsattel",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "73 Gandegg",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "75 Verbindung Theodulsee",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "85.2 Matterhorn Glacier Paradise",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
    "status": "UNKNOWN"
@@ -340,12 +346,6 @@
   },
   {
    "name": "80.1 Testa Grigia",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "75 Verbindung Theodulsee",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
    "status": "UNKNOWN"
@@ -861,5 +861,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T09:07:15+00:00"
+ "checked": "2027-01-01T09:27:14+00:00"
 }

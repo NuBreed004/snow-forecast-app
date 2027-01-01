@@ -2,7 +2,7 @@
  "resort": "Hochzeiger",
  "operator": "Hochzeiger Bergbahnen Pitztal",
  "source": "https://www.hochzeiger.com/de/liftstatus-hochzeiger.html",
- "updated": "2027-01-01T09:32:00+01:00",
+ "updated": "2027-01-01T10:11:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -18,7 +18,7 @@
    "status": "OPEN"
   },
   {
-   "name": "Panoramabahn",
+   "name": "Zirbenbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -42,22 +42,22 @@
    "status": "OPEN"
   },
   {
-   "name": "Lisslift",
+   "name": "Wiesenlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
-   "name": "Zirbenbahn",
+   "name": "Panoramabahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
-   "name": "Wiesenlift",
+   "name": "Lisslift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Vienna",
@@ -156,7 +156,7 @@
    "name": "12 Zirbenfall-Abfahrt",
    "sector": null,
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "12a Zirbenfall-Abfahrt",
@@ -192,7 +192,7 @@
    "name": "10 Panorama-Abfahrt",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "5 Kanonenrohr",
@@ -207,5 +207,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T09:07:15+00:00"
+ "checked": "2027-01-01T09:27:14+00:00"
 }
