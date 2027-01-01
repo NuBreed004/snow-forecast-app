@@ -152,7 +152,7 @@
   {
    "name": "Bois de l'Ours.",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -365,7 +365,7 @@
   {
    "name": "Clapet",
    "sector": "Arc 1600",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -419,7 +419,7 @@
   {
    "name": "Clocheret",
    "sector": "Arc 1600",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -617,7 +617,7 @@
   {
    "name": "Dents du Peigne",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -659,13 +659,13 @@
   {
    "name": "Plan des Eaux",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Plan Vert",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -689,7 +689,7 @@
   {
    "name": "Vallee de l'Arc 3",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -725,31 +725,31 @@
   {
    "name": "Muguet",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Plagnettes",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Secret",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Teppes",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Tuffes",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -767,13 +767,13 @@
   {
    "name": "Combes",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "Comborciere",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -1011,5 +1011,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T12:27:14+00:00"
+ "checked": "2027-01-01T12:47:15+00:00"
 }

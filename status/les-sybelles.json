@@ -146,13 +146,13 @@
   {
    "name": "22-TK Chamois 1",
    "sector": "L'Ouillon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "22-TK Chamois 2",
    "sector": "L'Ouillon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -224,7 +224,7 @@
   {
    "name": "10-Tapis Grands Lutins",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -653,7 +653,7 @@
   {
    "name": "Chamois",
    "sector": "L'Ouillon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -677,7 +677,7 @@
   {
    "name": "Plan de la Combe",
    "sector": "L'Ouillon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1245,5 +1245,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T12:27:14+00:00"
+ "checked": "2027-01-01T12:47:15+00:00"
 }

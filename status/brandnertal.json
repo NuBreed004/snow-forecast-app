@@ -14,7 +14,7 @@
   {
    "name": "Loischkopfbahn",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -44,13 +44,13 @@
   {
    "name": "Tannlegerlift",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "Niggenkopfbahn II",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "Gulmabahn",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -74,13 +74,13 @@
   {
    "name": "Panoramabahn",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Cable car"
   },
   {
    "name": "Dorfbahn",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   }
  ],
@@ -267,5 +267,5 @@
    "level": "blue"
   }
  ],
- "checked": "2027-01-01T12:07:16+00:00"
+ "checked": "2027-01-01T12:47:15+00:00"
 }

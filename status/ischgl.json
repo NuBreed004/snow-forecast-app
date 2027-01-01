@@ -363,12 +363,6 @@
    "status": "OPEN"
   },
   {
-   "name": "7 Velilltal - Velilleckbahn Tal",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "7a Velilleckbahn Tal - Pardatschgrat Tal",
    "sector": null,
    "level": "black",
@@ -507,15 +501,15 @@
    "status": "OPEN"
   },
   {
-   "name": "62b Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "62a Viderjoch - Alp Trida",
    "sector": null,
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "62b Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -654,6 +648,12 @@
    "name": "3a Idalp - Mittelstation A3",
    "sector": null,
    "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7 Velilltal - Velilleckbahn Tal",
+   "sector": null,
+   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T12:27:14+00:00"
+ "checked": "2027-01-01T12:47:15+00:00"
 }

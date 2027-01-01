@@ -6,7 +6,7 @@
  "station": null,
  "lifts": [
   {
-   "name": "Fellhornbahn II",
+   "name": "Fellhornbahn I",
    "sector": "Fellhorn",
    "kind": "Lift",
    "status": "OPEN"
@@ -18,25 +18,25 @@
    "status": "OPEN"
   },
   {
-   "name": "Scheidtobel",
-   "sector": "Fellhorn",
-   "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Swisscord",
    "sector": "Fellhorn",
    "kind": "Lift",
    "status": "OPEN"
   },
   {
-   "name": "Fellhornbahn I",
+   "name": "Fellhornbahn II",
    "sector": "Fellhorn",
    "kind": "Lift",
    "status": "CLOSED"
   },
   {
    "name": "Fellhorn-Gipfelbahn",
+   "sector": "Fellhorn",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Scheidtobel",
    "sector": "Fellhorn",
    "kind": "Lift",
    "status": "CLOSED"
@@ -255,5 +255,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T12:27:14+00:00"
+ "checked": "2027-01-01T12:47:15+00:00"
 }

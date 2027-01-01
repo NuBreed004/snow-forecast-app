@@ -12,12 +12,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Urdenbahn",
-   "sector": null,
-   "kind": "Cable car",
-   "status": "OPEN"
-  },
-  {
    "name": "Tomeli",
    "sector": null,
    "kind": "Drag lift",
@@ -51,6 +45,12 @@
    "name": "Hörnli-Express",
    "sector": null,
    "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Urdenbahn",
+   "sector": null,
+   "kind": "Cable car",
    "status": "CLOSED"
   },
   {
@@ -180,12 +180,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Pradaschier",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "IN_PREVISION"
-  },
-  {
    "name": "Scalottas",
    "sector": null,
    "kind": "Chairlift",
@@ -219,6 +213,12 @@
    "name": "Panoramabahn Heidbüel",
    "sector": null,
    "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Pradaschier",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -276,12 +276,6 @@
    "name": "15a LAW Mittelstation - Tomeli Tal - Vetter",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "20 Urdenfürggli",
-   "sector": null,
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -484,6 +478,12 @@
   },
   {
    "name": "6a Emsla",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "20 Urdenfürggli",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -705,12 +705,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "83 Talabfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "40 Schäfermulde",
    "sector": null,
    "level": "red",
@@ -867,6 +861,12 @@
    "status": "OPEN"
   },
   {
+   "name": "83 Talabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "80 Grünbühl",
    "sector": null,
    "level": "blue",
@@ -945,5 +945,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T12:27:14+00:00"
+ "checked": "2027-01-01T12:47:15+00:00"
 }

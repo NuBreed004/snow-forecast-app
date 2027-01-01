@@ -42,24 +42,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Kriegerhornbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Madlochbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Muggengratbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Petersbodenbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -102,12 +84,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Trittalpbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Übungshangbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -138,12 +114,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Zürserseebahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Auenfeldjet",
    "sector": null,
    "kind": "Gondola",
@@ -153,6 +123,24 @@
    "name": "Flexenbahn",
    "sector": null,
    "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kriegerhornbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Madlochbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Muggengratbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
    "status": "CLOSED"
   },
   {
@@ -186,6 +174,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Trittalpbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Trittkopfbahn I",
    "sector": null,
    "kind": "Gondola",
@@ -196,18 +190,18 @@
    "sector": null,
    "kind": "Gondola",
    "status": "CLOSED"
+  },
+  {
+   "name": "Zürserseebahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
  "runs": [
   {
    "name": "120 Hexenboden Standard",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "122 Pazieltal",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -226,12 +220,6 @@
   },
   {
    "name": "126 Obere Familienabfahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "127 Trittalp",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -357,27 +345,9 @@
    "status": "OPEN"
   },
   {
-   "name": "180 Monzabonsee",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "181 Steinmännle",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "183 Kurtschuss",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "185 Schüttboden-Zürs",
-   "sector": null,
-   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -438,12 +408,6 @@
    "name": "212 Schlosskopf-Lech",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "215 Langerzug",
-   "sector": null,
-   "level": "black",
    "status": "OPEN"
   },
   {
@@ -555,9 +519,21 @@
    "status": "CLOSED"
   },
   {
+   "name": "122 Pazieltal",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "124 Südhang",
    "sector": null,
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "127 Trittalp",
+   "sector": null,
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -609,6 +585,18 @@
    "status": "CLOSED"
   },
   {
+   "name": "180 Monzabonsee",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "181 Steinmännle",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "182 Rossgraben",
    "sector": null,
    "level": "route",
@@ -621,9 +609,21 @@
    "status": "CLOSED"
   },
   {
+   "name": "185 Schüttboden-Zürs",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "202 Südhang",
    "sector": null,
    "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "215 Langerzug",
+   "sector": null,
+   "level": "black",
    "status": "CLOSED"
   },
   {
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T12:27:14+00:00"
+ "checked": "2027-01-01T12:47:15+00:00"
 }

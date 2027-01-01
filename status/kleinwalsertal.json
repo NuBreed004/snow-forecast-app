@@ -12,10 +12,10 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Fellhornbahn II",
+   "name": "Fellhornbahn I",
    "sector": null,
    "status": "OPEN",
-   "kind": "Cable car"
+   "kind": "Gondola"
   },
   {
    "name": "Förderband Rodelpark",
@@ -78,12 +78,6 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Koblat",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Mooslift",
    "sector": null,
    "status": "OPEN",
@@ -94,12 +88,6 @@
    "sector": null,
    "status": "OPEN",
    "kind": "Chairlift"
-  },
-  {
-   "name": "Nebelhorn Gipfelbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Gondola"
   },
   {
    "name": "Nebelhornbahn I",
@@ -186,12 +174,6 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Sonngehren",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Swisscord",
    "sector": null,
    "status": "OPEN",
@@ -216,10 +198,10 @@
    "kind": "Gondola"
   },
   {
-   "name": "Fellhornbahn I",
+   "name": "Fellhornbahn II",
    "sector": null,
    "status": "CLOSED",
-   "kind": "Gondola"
+   "kind": "Cable car"
   },
   {
    "name": "Hubertuslift",
@@ -234,16 +216,34 @@
    "kind": "Cable car"
   },
   {
+   "name": "Koblat",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Möserbahn",
    "sector": null,
    "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
+   "name": "Nebelhorn Gipfelbahn",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
    "name": "Schlößlelift",
    "sector": null,
    "status": "CLOSED",
    "kind": "Drag lift"
+  },
+  {
+   "name": "Sonngehren",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
   },
   {
    "name": "Wannenköpflelift",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T12:27:14+00:00"
+ "checked": "2027-01-01T12:47:15+00:00"
 }
