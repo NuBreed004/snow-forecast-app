@@ -2,7 +2,7 @@
  "resort": "Luz Ardiden",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/luz-ardiden/infos-neige",
- "updated": "2027-01-01T13:00:00+01:00",
+ "updated": "2027-01-01T13:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -30,7 +30,7 @@
    "name": "Caperette",
    "sector": "Secteur CAPERETTE",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Cloze",
@@ -123,7 +123,7 @@
    "name": "Crêtes",
    "sector": "Secteur AULIAN EXPRESS",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lisey",
@@ -177,37 +177,37 @@
    "name": "Badette",
    "sector": "Secteur CAPERETTE",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Lagopèdes",
    "sector": "Secteur CAPERETTE",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Marmottes",
    "sector": "Secteur CAPERETTE",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Vallons",
    "sector": "Secteur CAPERETTE",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Aulian",
    "sector": "Secteur CAPERETTE",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Pique",
    "sector": "Secteur CAPERETTE",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Cîmes",
@@ -240,5 +240,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T13:07:14+00:00"
+ "checked": "2027-01-01T13:27:15+00:00"
 }

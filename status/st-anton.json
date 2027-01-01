@@ -120,12 +120,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Riffelbahn I",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Salzbödenlift",
    "sector": null,
    "kind": "Drag lift",
@@ -201,6 +195,12 @@
    "name": "Gampbergbahn",
    "sector": null,
    "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Riffelbahn I",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -280,24 +280,6 @@
   },
   {
    "name": "11 Salzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "13 Wasserloch",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "14 Riffel 1",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "15 Riffelkar",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -615,6 +597,24 @@
    "status": "CLOSED"
   },
   {
+   "name": "13 Wasserloch",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14 Riffel 1",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "15 Riffelkar",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "16 Riffelscharte",
    "sector": null,
    "level": "route",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T12:47:15+00:00"
+ "checked": "2027-01-01T13:27:15+00:00"
 }

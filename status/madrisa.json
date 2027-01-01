@@ -12,18 +12,6 @@
    "status": "OPEN"
   },
   {
-   "name": "2er-Sesselbahn Zügenhüttli",
-   "sector": "Madrisa",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Glatteggen",
-   "sector": "Madrisa",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Albeina I (Tellerlift)",
    "sector": "Madrisa",
    "kind": "Drag lift",
@@ -31,12 +19,6 @@
   },
   {
    "name": "Albeina II (Bügellift)",
-   "sector": "Madrisa",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Skilift Madrisa",
    "sector": "Madrisa",
    "kind": "Drag lift",
    "status": "OPEN"
@@ -58,8 +40,26 @@
    "sector": "Madrisa",
    "kind": "Chairlift",
    "status": "CLOSED"
+  },
+  {
+   "name": "2er-Sesselbahn Zügenhüttli",
+   "sector": "Madrisa",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Glatteggen",
+   "sector": "Madrisa",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Skilift Madrisa",
+   "sector": "Madrisa",
+   "kind": "Drag lift",
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2027-01-01T12:27:14+00:00"
+ "checked": "2027-01-01T13:27:15+00:00"
 }

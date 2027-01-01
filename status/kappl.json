@@ -12,18 +12,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Sesselbahn Alblittkopf mit Haube",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Sesselbahn Gongall",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Mardinalift",
    "sector": null,
    "kind": "Drag lift",
@@ -61,6 +49,18 @@
   },
   {
    "name": "Sesselbahn Alblitt mit Haube",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sesselbahn Alblittkopf mit Haube",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sesselbahn Gongall",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -207,5 +207,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T13:07:14+00:00"
+ "checked": "2027-01-01T13:27:15+00:00"
 }

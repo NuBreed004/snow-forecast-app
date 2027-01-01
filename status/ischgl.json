@@ -78,12 +78,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Höllkarbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Sassgalunbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -91,12 +85,6 @@
   },
   {
    "name": "Nachtweidebahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Lange Wandbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -223,6 +211,18 @@
   },
   {
    "name": "Gratbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Höllkarbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lange Wandbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -501,15 +501,15 @@
    "status": "OPEN"
   },
   {
-   "name": "62b Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "62a Viderjoch - Alp Trida",
    "sector": null,
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "62b Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T13:07:14+00:00"
+ "checked": "2027-01-01T13:27:15+00:00"
 }

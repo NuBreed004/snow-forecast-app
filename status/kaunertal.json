@@ -2,7 +2,7 @@
  "resort": "Kaunertaler Gletscher",
  "operator": "Kaunertaler Gletscherbahnen",
  "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html",
- "updated": "2027-01-01T14:00:00+01:00",
+ "updated": "2027-01-01T14:10:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -161,13 +161,13 @@
   {
    "name": "Karles-Easy",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Karles-Expert",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -225,5 +225,5 @@
    "level": "blue"
   }
  ],
- "checked": "2027-01-01T13:07:14+00:00"
+ "checked": "2027-01-01T13:27:15+00:00"
 }

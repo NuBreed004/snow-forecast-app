@@ -6,30 +6,6 @@
  "station": null,
  "lifts": [
   {
-   "name": "Tomeli",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Tschuggen West",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Ried",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Prätschli",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Weisshorn 1. Sektion",
    "sector": null,
    "kind": "Cable car",
@@ -90,6 +66,30 @@
    "status": "CLOSED"
   },
   {
+   "name": "Tomeli",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Tschuggen West",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Ried",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Prätschli",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Crestas",
    "sector": null,
    "kind": "Drag lift",
@@ -129,12 +129,6 @@
    "name": "Proschieri",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Stätzertäli",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -210,6 +204,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Stätzertäli",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Panoramabahn Heidbüel",
    "sector": null,
    "kind": "Gondola",
@@ -267,42 +267,6 @@
  "tz": "Europe/Zurich",
  "runs": [
   {
-   "name": "13 Ried Berg-Gondelbahn Kulm Tal",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "13a Carmenna Tal - Hörnli-Express Tal",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "13b Kulmwiese",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "14 Gondelbahn Kulm Berg-Tschuggenhütte-Ried Tal",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "14a Gondelbahn Kulm Berg - Ried Berg",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "14h Heimfahrtspiste Tschuggen",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "15 Tomelisteilhang",
    "sector": null,
    "level": "blue",
@@ -310,18 +274,6 @@
   },
   {
    "name": "15a LAW Mittelstation - Tomeli Tal - Vetter",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "11h Heimfahrtspiste Valsana",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "16 Prätschli Pisten",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -373,6 +325,12 @@
    "sector": null,
    "level": "blue",
    "status": "CLOSED"
+  },
+  {
+   "name": "11h Heimfahrtspiste Valsana",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
   },
   {
    "name": "1 Hintere Piste oberer Teil",
@@ -495,6 +453,48 @@
    "status": "OPEN"
   },
   {
+   "name": "13 Ried Berg-Gondelbahn Kulm Tal",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "13a Carmenna Tal - Hörnli-Express Tal",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "13b Kulmwiese",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "14 Gondelbahn Kulm Berg-Tschuggenhütte-Ried Tal",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "14a Gondelbahn Kulm Berg - Ried Berg",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "14h Heimfahrtspiste Tschuggen",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "16 Prätschli Pisten",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "46 Crestas",
    "sector": null,
    "level": "red",
@@ -604,48 +604,6 @@
   },
   {
    "name": "70c Proschieri Abschnitt 2",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "70a Täli",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "73 Safari",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "74 Wasserböden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "74a Stallpiste",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "78 Damiez",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "70b Proschieri",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "73a Riedboden",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -849,6 +807,48 @@
    "status": "CLOSED"
   },
   {
+   "name": "70a Täli",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "73 Safari",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "74 Wasserböden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "74a Stallpiste",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "78 Damiez",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "70b Proschieri",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "73a Riedboden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "78a Farbela ↦ Churwalden",
    "sector": null,
    "level": "red",
@@ -945,5 +945,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T13:07:14+00:00"
+ "checked": "2027-01-01T13:27:15+00:00"
 }

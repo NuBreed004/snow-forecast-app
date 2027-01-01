@@ -12,12 +12,6 @@
    "status": "OPEN"
   },
   {
-   "name": "10er GB Tigignas - Somtgant",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Radons I",
    "sector": null,
    "kind": "Drag lift",
@@ -46,6 +40,12 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
+  },
+  {
+   "name": "10er GB Tigignas - Somtgant",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
   },
   {
    "name": "6er SB Martegnas",
@@ -351,5 +351,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T13:07:14+00:00"
+ "checked": "2027-01-01T13:27:15+00:00"
 }
