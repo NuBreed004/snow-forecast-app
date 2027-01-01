@@ -87,6 +87,12 @@
  "tz": "America/Denver",
  "runs": [
   {
+   "name": "Lower Demoisy Gate",
+   "sector": "Access Gates",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "Mt Ogden Road Gate",
    "sector": "Access Gates",
    "level": "black",
@@ -112,12 +118,6 @@
   },
   {
    "name": "Lone Tree Gate",
-   "sector": "Access Gates",
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Lower Demoisy Gate",
    "sector": "Access Gates",
    "level": "black",
    "status": "CLOSED"
@@ -921,5 +921,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T19:27:37+00:00"
+ "checked": "2027-01-01T19:47:14+00:00"
 }
