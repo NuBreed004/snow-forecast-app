@@ -8,24 +8,6 @@
  },
  "lifts": [
   {
-   "name": "TSC Torrent Negre",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "TSC El Llac",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "TS Roc Blanc",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
    "name": "TSC Fontcanaleta",
    "sector": "La Molina",
    "status": "CLOSED",
@@ -41,6 +23,24 @@
    "name": "TSC Trampolí",
    "sector": "La Molina",
    "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSC Torrent Negre",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSC El Llac",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Roc Blanc",
+   "sector": "La Molina",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -68,22 +68,16 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "TSD Cap de Comella",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Detachable chairlift"
-  },
-  {
    "name": "TSD Alabau",
    "sector": "La Molina",
    "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
-   "name": "TQ Sant Jordi",
+   "name": "TSD Cap de Comella",
    "sector": "La Molina",
    "status": "CLOSED",
-   "kind": "Drag lift"
+   "kind": "Detachable chairlift"
   },
   {
    "name": "TQ. Set Fonts",
@@ -93,6 +87,12 @@
   },
   {
    "name": "TQ Pedró",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TQ Sant Jordi",
    "sector": "La Molina",
    "status": "CLOSED",
    "kind": "Drag lift"
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T13:27:15+00:00"
+ "checked": "2027-01-01T13:47:16+00:00"
 }

@@ -1,6 +1,6 @@
 {
- "checked": "2027-01-01T12:49:05+00:00",
- "read": "2027-01-01T12:49:05+00:00",
+ "checked": "2027-01-01T13:49:07+00:00",
+ "read": "2027-01-01T13:49:07+00:00",
  "regions": {
   "FR:\"FR-03\"": {
    "level": 4,
@@ -854,258 +854,6 @@
    "kind": "forecast",
    "region": "ES-AR-03"
   },
-  "ES-CT:\"ES-CT-VN\"": {
-   "level": 1,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-31T00:00:00+01:00",
-   "from": "2027-01-01T00:00:00+01:00",
-   "until": "2027-01-02T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-VN"
-  },
-  "ES-CT:\"ES-CT-TF\"": {
-   "level": 1,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-31T00:00:00+01:00",
-   "from": "2027-01-01T00:00:00+01:00",
-   "until": "2027-01-02T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-TF"
-  },
-  "ES-CT:\"ES-CT-PA\"": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-31T00:00:00+01:00",
-   "from": "2027-01-01T00:00:00+01:00",
-   "until": "2027-01-02T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-PA"
-  },
-  "ES-CT:\"ES-CT-RF\"": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "SE",
-      "S",
-      "SW",
-      "W",
-      "NW"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-31T00:00:00+01:00",
-   "from": "2027-01-01T00:00:00+01:00",
-   "until": "2027-01-02T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-RF"
-  },
-  "ES-CT:\"ES-CT-PR\"": {
-   "level": 1,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "persistent_weak_layers",
-     "above": 2100,
-     "below": null,
-     "aspects": [
-      "N",
-      "NE",
-      "E",
-      "W",
-      "NW"
-     ]
-    }
-   ],
-   "published": "2026-12-31T00:00:00+01:00",
-   "from": "2027-01-01T00:00:00+01:00",
-   "until": "2027-01-02T23:59:59.999999+01:00",
-   "provider": "ICGC",
-   "link": "https://bpa.icgc.cat/",
-   "kind": "forecast",
-   "region": "ES-CT-PR"
-  },
-  "AT-05:\"AT-05-08\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2300,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "NE",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-08"
-  },
   "SLF:\"CH-4222\"": {
    "level": 3,
    "ratings": [
@@ -1325,44 +1073,6 @@
    "kind": "forecast",
    "region": "CH-7114"
   },
-  "AT-05:\"AT-05-14\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-14"
-  },
   "AVCAN:[50.06, -122.95]": {
    "level": 3,
    "ratings": [],
@@ -1569,9 +1279,9 @@
     }
    ],
    "problems": [],
-   "published": "2026-12-31T14:02:00-07:00",
-   "from": "2026-12-31T14:02:00-07:00",
-   "until": "2027-01-01T14:02:00-07:00",
+   "published": "2027-01-01T13:48:00-07:00",
+   "from": "2027-01-01T13:48:00-07:00",
+   "until": "2027-01-02T13:48:00-07:00",
    "provider": "Utah Avalanche Center",
    "link": "https://utahavalanchecenter.org/forecast/salt-lake",
    "kind": "forecast",
@@ -2743,19 +2453,19 @@
    "region": "CH-1223"
   },
   "AVORG:2855": {
-   "level": 0,
+   "level": 3,
    "ratings": [
     {
-     "level": 0,
+     "level": 3,
      "above": null,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": null,
-   "from": null,
-   "until": null,
+   "published": "2027-01-01T13:48:00-07:00",
+   "from": "2027-01-01T13:48:00-07:00",
+   "until": "2027-01-02T07:00:00-07:00",
    "provider": "Bridger-Teton Avalanche Center",
    "link": "https://bridgertetonavalanchecenter.org/forecasts/#/tetons",
    "kind": "forecast",
@@ -2793,108 +2503,6 @@
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
    "region": "CH-1242"
-  },
-  "AT-05:\"AT-05-09\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2300,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "NE",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-09"
-  },
-  "AT-05:\"AT-05-02\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2300,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "NE",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-02"
   },
   "SLF:\"CH-4221\"": {
    "level": 3,
@@ -2976,44 +2584,6 @@
    "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
    "kind": "forecast",
    "region": "CH-1112"
-  },
-  "AT-05:\"AT-05-13\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-13"
   },
   "AVCAN:[54.78, -127.24]": {
    "level": 3,
@@ -3099,95 +2669,6 @@
    "link": "https://www.esavalanche.org/forecasts#/eastside-region",
    "kind": "forecast",
    "region": null
-  },
-  "AT-05:\"AT-05-10\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2300,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "NE",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-10"
-  },
-  "AT-05:\"AT-05-01\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-01"
   },
   "AVCAN:[51.28, -117.07]": {
    "level": 3,
@@ -4175,57 +3656,6 @@
    "kind": "forecast",
    "region": "CH-5214"
   },
-  "AT-05:\"AT-05-04\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2300,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "NE",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-04"
-  },
   "AVCAN:[50.44, -116.21]": {
    "level": 3,
    "ratings": [],
@@ -4863,184 +4293,6 @@
    "kind": "forecast",
    "region": null
   },
-  "AT-05:\"AT-05-05\"": {
-   "level": 3,
-   "ratings": [
-    {
-     "level": 2,
-     "above": null,
-     "below": 2200,
-     "period": "all_day"
-    },
-    {
-     "level": 3,
-     "above": 2200,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": 2200,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2300,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "NE",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-05"
-  },
-  "AT-05:\"AT-05-21\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-21"
-  },
-  "AT-05:\"AT-05-16\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2300,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "NE",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-16"
-  },
-  "AT-05:\"AT-05-12\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-12"
-  },
   "AVORG:3024": {
    "level": 2,
    "ratings": [
@@ -5449,19 +4701,19 @@
    "region": null
   },
   "AVORG:3041": {
-   "level": 2,
+   "level": 0,
    "ratings": [
     {
-     "level": 2,
+     "level": 0,
      "above": null,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": "2026-12-31T13:49:00-07:00",
-   "from": "2026-12-31T13:49:00-07:00",
-   "until": "2027-01-01T13:00:00-07:00",
+   "published": null,
+   "from": null,
+   "until": null,
    "provider": "Flathead Avalanche Center",
    "link": "https://www.flatheadavalanche.org/avalanche-forecast/#/southern-whitefish-range",
    "kind": "forecast",
@@ -5499,57 +4751,6 @@
    "link": "https://avalanche.ca/forecasts/a9fe8f62-168d-4249-b5e5-bfa354d4db12_dc2d124f2b2796d26540b7e2c019f2cec1602ab7abf5265b5de8b9f2703088c4",
    "kind": "forecast",
    "region": null
-  },
-  "AT-05:\"AT-05-15\"": {
-   "level": 2,
-   "ratings": [
-    {
-     "level": 1,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    },
-    {
-     "level": 2,
-     "above": null,
-     "below": null,
-     "period": "all_day"
-    }
-   ],
-   "problems": [
-    {
-     "type": "wind_slab",
-     "above": null,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "SE",
-      "NE",
-      "N"
-     ]
-    },
-    {
-     "type": "persistent_weak_layers",
-     "above": 2300,
-     "below": null,
-     "aspects": [
-      "W",
-      "NW",
-      "E",
-      "NE",
-      "N"
-     ]
-    }
-   ],
-   "published": "2026-12-31T16:00:00+00:00",
-   "from": "2026-12-31T16:00:00+00:00",
-   "until": "2027-01-01T16:00:00+00:00",
-   "provider": "LWD Salzburg",
-   "link": "https://lawine.salzburg.at/en",
-   "kind": "forecast",
-   "region": "AT-05-15"
   },
   "ES-CT-L:\"ES-CT-L-01\"": {
    "level": 3,
@@ -5612,6 +4813,258 @@
    "link": "https://lauegi.report/en",
    "kind": "forecast",
    "region": "ES-CT-L-01"
+  },
+  "ES-CT:\"ES-CT-VN\"": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-31T00:00:00+01:00",
+   "from": "2027-01-01T00:00:00+01:00",
+   "until": "2027-01-02T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-VN"
+  },
+  "ES-CT:\"ES-CT-TF\"": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-31T00:00:00+01:00",
+   "from": "2027-01-01T00:00:00+01:00",
+   "until": "2027-01-02T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-TF"
+  },
+  "ES-CT:\"ES-CT-PA\"": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-31T00:00:00+01:00",
+   "from": "2027-01-01T00:00:00+01:00",
+   "until": "2027-01-02T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-PA"
+  },
+  "ES-CT:\"ES-CT-RF\"": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-31T00:00:00+01:00",
+   "from": "2027-01-01T00:00:00+01:00",
+   "until": "2027-01-02T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-RF"
+  },
+  "ES-CT:\"ES-CT-PR\"": {
+   "level": 1,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "persistent_weak_layers",
+     "above": 2100,
+     "below": null,
+     "aspects": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "published": "2026-12-31T00:00:00+01:00",
+   "from": "2027-01-01T00:00:00+01:00",
+   "until": "2027-01-02T23:59:59.999999+01:00",
+   "provider": "ICGC",
+   "link": "https://bpa.icgc.cat/",
+   "kind": "forecast",
+   "region": "ES-CT-PR"
+  },
+  "AT-05:\"AT-05-08\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2300,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "NE",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-31T16:00:00+00:00",
+   "from": "2026-12-31T16:00:00+00:00",
+   "until": "2027-01-01T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-08"
   },
   "AT-07:\"AT-07-07\"": {
    "level": 2,
@@ -5774,6 +5227,44 @@
    "link": "https://warnung.vorarlberg.at/vtgdb/dist/index.html#//lwd_lagebericht_en.html",
    "kind": "forecast",
    "region": "AT-08-03-01"
+  },
+  "AT-05:\"AT-05-14\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-31T16:00:00+00:00",
+   "from": "2026-12-31T16:00:00+00:00",
+   "until": "2027-01-01T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-14"
   },
   "AT-07:\"AT-07-20\"": {
    "level": 3,
@@ -7557,6 +7048,108 @@
    "kind": "forecast",
    "region": "DE-BY-30"
   },
+  "AT-05:\"AT-05-09\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2300,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "NE",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-31T16:00:00+00:00",
+   "from": "2026-12-31T16:00:00+00:00",
+   "until": "2027-01-01T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-09"
+  },
+  "AT-05:\"AT-05-02\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2300,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "NE",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-31T16:00:00+00:00",
+   "from": "2026-12-31T16:00:00+00:00",
+   "until": "2027-01-01T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-02"
+  },
   "AT-02:\"AT-02-01-02-01\"": {
    "level": 3,
    "ratings": [
@@ -7808,6 +7401,44 @@
    "kind": "forecast",
    "region": "AT-07-23"
   },
+  "AT-05:\"AT-05-13\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-31T16:00:00+00:00",
+   "from": "2026-12-31T16:00:00+00:00",
+   "until": "2027-01-01T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-13"
+  },
   "AT-07:\"AT-07-14-02\"": {
    "level": 3,
    "ratings": [
@@ -8047,6 +7678,57 @@
    "kind": "forecast",
    "region": "AT-07-11"
   },
+  "AT-05:\"AT-05-10\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2300,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "NE",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-31T16:00:00+00:00",
+   "from": "2026-12-31T16:00:00+00:00",
+   "until": "2027-01-01T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-10"
+  },
   "AT-04:\"AT-04-07\"": {
    "level": 2,
    "ratings": [
@@ -8095,6 +7777,44 @@
    "link": "https://oberoesterreich.avalanche-warnings.eu",
    "kind": "forecast",
    "region": "AT-04-07"
+  },
+  "AT-05:\"AT-05-01\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-31T16:00:00+00:00",
+   "from": "2026-12-31T16:00:00+00:00",
+   "until": "2027-01-01T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-01"
   },
   "AT-07:\"AT-07-19\"": {
    "level": 3,
@@ -8875,6 +8595,57 @@
    "link": "https://avalanche.report/bulletin/latest",
    "kind": "forecast",
    "region": "AT-07-04-01"
+  },
+  "AT-05:\"AT-05-04\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2300,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "NE",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-31T16:00:00+00:00",
+   "from": "2026-12-31T16:00:00+00:00",
+   "until": "2027-01-01T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-04"
   },
   "NO:\"NO-3022\"": {
    "level": 2,
@@ -9942,6 +9713,57 @@
    "kind": "forecast",
    "region": "NO-3037"
   },
+  "AT-05:\"AT-05-05\"": {
+   "level": 3,
+   "ratings": [
+    {
+     "level": 2,
+     "above": null,
+     "below": 2200,
+     "period": "all_day"
+    },
+    {
+     "level": 3,
+     "above": 2200,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": 2200,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2300,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "NE",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-31T16:00:00+00:00",
+   "from": "2026-12-31T16:00:00+00:00",
+   "until": "2027-01-01T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-05"
+  },
   "IT-25:\"IT-25-SO-01\"": {
    "level": 3,
    "ratings": [
@@ -10029,6 +9851,44 @@
    "link": "https://lawinenwarndienst.bayern.de/",
    "kind": "forecast",
    "region": "DE-BY-11"
+  },
+  "AT-05:\"AT-05-21\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-31T16:00:00+00:00",
+   "from": "2026-12-31T16:00:00+00:00",
+   "until": "2027-01-01T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-21"
   },
   "AT-04:\"AT-04-04\"": {
    "level": 2,
@@ -10142,6 +10002,95 @@
    "link": "https://lawinenwarndienst.bayern.de/",
    "kind": "forecast",
    "region": "DE-BY-52"
+  },
+  "AT-05:\"AT-05-16\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2300,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "NE",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-31T16:00:00+00:00",
+   "from": "2026-12-31T16:00:00+00:00",
+   "until": "2027-01-01T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-16"
+  },
+  "AT-05:\"AT-05-12\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-31T16:00:00+00:00",
+   "from": "2026-12-31T16:00:00+00:00",
+   "until": "2027-01-01T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-12"
   },
   "IT-32-BZ:\"IT-32-BZ-10\"": {
    "level": 2,
@@ -10596,6 +10545,57 @@
    "kind": "forecast",
    "region": "SK-01"
   },
+  "AT-05:\"AT-05-15\"": {
+   "level": 2,
+   "ratings": [
+    {
+     "level": 1,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    },
+    {
+     "level": 2,
+     "above": null,
+     "below": null,
+     "period": "all_day"
+    }
+   ],
+   "problems": [
+    {
+     "type": "wind_slab",
+     "above": null,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "SE",
+      "NE",
+      "N"
+     ]
+    },
+    {
+     "type": "persistent_weak_layers",
+     "above": 2300,
+     "below": null,
+     "aspects": [
+      "W",
+      "NW",
+      "E",
+      "NE",
+      "N"
+     ]
+    }
+   ],
+   "published": "2026-12-31T16:00:00+00:00",
+   "from": "2026-12-31T16:00:00+00:00",
+   "until": "2027-01-01T16:00:00+00:00",
+   "provider": "LWD Salzburg",
+   "link": "https://lawine.salzburg.at/en",
+   "kind": "forecast",
+   "region": "AT-05-15"
+  },
   "IT-36:\"IT-36-UD-02\"": {
    "level": 3,
    "ratings": [
@@ -10739,21 +10739,11 @@
   "Cerler": "ES-AR:\"ES-AR-19\"",
   "Candanchú": "ES-AR:\"ES-AR-03\"",
   "Astún": "ES-AR:\"ES-AR-03\"",
-  "La Molina": "ES-CT:\"ES-CT-VN\"",
-  "Masella": "ES-CT:\"ES-CT-VN\"",
-  "Vall de Núria": "ES-CT:\"ES-CT-TF\"",
-  "Vallter": "ES-CT:\"ES-CT-TF\"",
-  "Espot": "ES-CT:\"ES-CT-PA\"",
-  "Port Ainé": "ES-CT:\"ES-CT-PA\"",
-  "Boí Taüll": "ES-CT:\"ES-CT-RF\"",
-  "Port del Comte": "ES-CT:\"ES-CT-PR\"",
-  "Flachau": "AT-05:\"AT-05-08\"",
   "Zermatt": "SLF:\"CH-4222\"",
   "Verbier (4 Vallées)": "SLF:\"CH-4115\"",
   "Saas-Fee": "SLF:\"CH-4223\"",
   "Davos Klosters": "SLF:\"CH-5123\"",
   "St. Moritz (Corviglia)": "SLF:\"CH-7114\"",
-  "Saalbach Hinterglemm": "AT-05:\"AT-05-14\"",
   "Whistler Blackcomb": "AVCAN:[50.06, -122.95]",
   "Niseko": "JAN:6",
   "Hakuba (Happo-one)": "JAN:2",
@@ -10829,14 +10819,11 @@
   "Gresse en Vercors": "FR:\"FR-14\"",
   "Grindelwald - Männlichen (Schlittelpiste)": "SLF:\"CH-1242\"",
   "Grindelwald First": "SLF:\"CH-1242\"",
-  "Großarltal-Dorfgastein": "AT-05:\"AT-05-09\"",
-  "Großeck-Speiereck": "AT-05:\"AT-05-02\"",
   "Grächen": "SLF:\"CH-4221\"",
   "Gstaad - Saanen - Rougemont": "SLF:\"CH-1112\"",
   "Hakuba Norikura Onsen Ski Resort": "JAN:2",
   "Heavenly Mountain Resort": "AVORG:2458",
   "Hirmentaz - Les Habères": "FR:\"FR-01\"",
-  "Hochkönig": "AT-05:\"AT-05-13\"",
   "Hodaigi Ski Resort": "JAN:4",
   "Homewood Ski Area": "AVORG:2458",
   "Hudson Bay Mountain": "AVCAN:[54.78, -127.24]",
@@ -10850,9 +10837,7 @@
   "June Mountain": "AVORG:128",
   "Kagura Area": "JAN:4",
   "Kandatsu Kogen Ski Resort": "JAN:4",
-  "Kaprun - Kitzsteinhorn/Maiskogel": "AT-05:\"AT-05-10\"",
   "Kashimayari Snow Resort": "JAN:2",
-  "Katschberg-Aineck": "AT-05:\"AT-05-01\"",
   "Kawaba Ski Resort": "JAN:4",
   "Keystone": "AVORG:2730",
   "Kicking Horse Resort": "AVCAN:[51.28, -117.07]",
@@ -10916,7 +10901,6 @@
   "Naeba Ski Resort": "JAN:4",
   "Nakiska": "AVCAN:[50.95, -115.17]",
   "Obersaxen": "SLF:\"CH-5214\"",
-  "Obertauern": "AT-05:\"AT-05-04\"",
   "Oguna Hotaka Ski Area": "JAN:4",
   "Okutone": "JAN:4",
   "Orcières Merlette": "FR:\"FR-19\"",
@@ -10937,7 +10921,6 @@
   "Purgatory Resort": "AVORG:2660",
   "Queyras - Haut-Guil (Abriès)": "FR:\"FR-17\"",
   "Queyras - Molines/Saint-Véran": "FR:\"FR-17\"",
-  "Raurisertal": "AT-05:\"AT-05-09\"",
   "Red Mountain Resort": "AVCAN:[49.11, -117.84]",
   "Red River Ski Area": "AVORG:490",
   "Revelstoke Mountain Resort": "AVCAN:[50.97, -118.13]",
@@ -10946,23 +10929,16 @@
   "Saint-Luc - Chandolin": "SLF:\"CH-4124\"",
   "Saint-Pierre-de-Chartreuse": "FR:\"FR-07\"",
   "Savognin": "SLF:\"CH-5232\"",
-  "Schmittenhöhe Zell am See": "AT-05:\"AT-05-14\"",
   "Schweitzer Mountain Resort": "AVORG:3018",
   "Schönried - Saanenmöser - Zweisimmen - St. Stephan": "SLF:\"CH-1224\"",
   "Scuol Motta Naluns": "SLF:\"CH-7124\"",
-  "Shuttleberg Flachauwinkl-Kleinarl": "AT-05:\"AT-05-08\"",
   "Sierra-at-Tahoe Ski Resort": "AVORG:2458",
   "Silver Mountain Resort": "AVORG:1902",
   "Silver Star Mountain Resort": "AVCAN:[50.37, -119.05]",
   "Silverton Mountain": "AVORG:2660",
   "Ski Cooper": "AVORG:2730",
-  "Ski Gastein - Schlossalm/Angertal/Stubnerkogel": "AT-05:\"AT-05-05\"",
-  "Ski amadé": "AT-05:\"AT-05-04\"",
   "Skiarena Andermatt-Sedrun": "SLF:\"CH-5211\"",
-  "Skigebiet Almenwelt Lofer": "AT-05:\"AT-05-21\"",
-  "Skiregion Dachstein West": "AT-05:\"AT-05-16\"",
   "Snow Park Oze Tokura": "JAN:4",
-  "Snow Space Salzburg": "AT-05:\"AT-05-12\"",
   "Snowbasin Resort": "AVORG:1737",
   "Snowbird": "AVORG:1738",
   "Solitude Mountain Resort": "AVORG:1738",
@@ -10997,7 +10973,6 @@
   "Vercorin": "SLF:\"CH-4122\"",
   "Villard de Lans - Corrençon": "FR:\"FR-14\"",
   "Villars/Gryon/Les Diablerets": "SLF:\"CH-1114\"",
-  "Wagrain": "AT-05:\"AT-05-08\"",
   "Wasatch Peaks Ranch": "AVORG:1737",
   "White Pass Ski Area": "AVORG:3023",
   "White World Oze Iwakura": "JAN:4",
@@ -11005,17 +10980,25 @@
   "Whitefish Mountain Resort": "AVORG:3041",
   "Whitewater Ski Resort": "AVCAN:[49.44, -117.16]",
   "Wildhaus": "SLF:\"CH-3222\"",
-  "Wildkogel": "AT-05:\"AT-05-15\"",
   "Winter Park Resort": "AVORG:2730",
   "Wolf Creek Ski Area": "AVORG:2660",
   "Yellowstone Club": "AVORG:2822",
   "Yuzawa Nakazato Ski Resort": "JAN:4",
-  "Zauchensee-Flachauwinkl": "AT-05:\"AT-05-08\"",
   "Zinal / Grimentz": "SLF:\"CH-4124\"",
   "Baqueira Beret": "ES-CT-L:\"ES-CT-L-01\"",
+  "La Molina": "ES-CT:\"ES-CT-VN\"",
+  "Masella": "ES-CT:\"ES-CT-VN\"",
+  "Vall de Núria": "ES-CT:\"ES-CT-TF\"",
+  "Vallter": "ES-CT:\"ES-CT-TF\"",
+  "Espot": "ES-CT:\"ES-CT-PA\"",
+  "Port Ainé": "ES-CT:\"ES-CT-PA\"",
+  "Boí Taüll": "ES-CT:\"ES-CT-RF\"",
+  "Port del Comte": "ES-CT:\"ES-CT-PR\"",
+  "Flachau": "AT-05:\"AT-05-08\"",
   "St. Anton am Arlberg": "AT-07:\"AT-07-07\"",
   "Krvavec": "SI:\"SI-3\"",
   "Lech Zürs": "AT-08:\"AT-08-03-01\"",
+  "Saalbach Hinterglemm": "AT-05:\"AT-05-14\"",
   "Sölden": "AT-07:\"AT-07-20\"",
   "Obergurgl-Hochgurgl": "AT-07:\"AT-07-21\"",
   "Livigno": "IT-25:\"IT-25-SO-03\"",
@@ -11062,12 +11045,15 @@
   "Glenshee Ski Center": "GB:\"GB-SCT-5\"",
   "Gletscher-Skigebiet Zugspitze": "DE-BY:\"DE-BY-30\"",
   "Golm": "AT-08:\"AT-08-05-01\"",
+  "Großarltal-Dorfgastein": "AT-05:\"AT-05-09\"",
+  "Großeck-Speiereck": "AT-05:\"AT-05-02\"",
   "Großglockner Heiligenblut": "AT-02:\"AT-02-01-02-01\"",
   "Hauser Kaibling": "AT-06:\"AT-06-04-01\"",
   "Hemsedal skisenter": "NO:\"NO-3032\"",
   "Herlíkovice": "CZ:\"CZ-04\"",
   "Hindelang Oberjoch": "DE-BY:\"DE-BY-12\"",
   "Hintertuxer Gletscher": "AT-07:\"AT-07-23\"",
+  "Hochkönig": "AT-05:\"AT-05-13\"",
   "Hochoetz": "AT-07:\"AT-07-14-02\"",
   "Hochoetz-Kühtai": "AT-07:\"AT-07-14-02\"",
   "Hochzeiger": "AT-07:\"AT-07-14-02\"",
@@ -11077,7 +11063,9 @@
   "Jasna Low Tatras": "SK:\"SK-05\"",
   "Kals-Matrei": "AT-07:\"AT-07-26\"",
   "Kappl": "AT-07:\"AT-07-11\"",
+  "Kaprun - Kitzsteinhorn/Maiskogel": "AT-05:\"AT-05-10\"",
   "Kasberg Grünau - Almtal": "AT-04:\"AT-04-07\"",
+  "Katschberg-Aineck": "AT-05:\"AT-05-01\"",
   "Kaunertaler Gletscher": "AT-07:\"AT-07-19\"",
   "KitzSki": "AT-07:\"AT-07-17-02\"",
   "Klausberg - Monte Chiusetta": "IT-32-BZ:\"IT-32-BZ-11\"",
@@ -11105,6 +11093,7 @@
   "Nevis Range": "GB:\"GB-SCT-3\"",
   "Niederau (Wildschönau)": "AT-07:\"AT-07-17-01\"",
   "Nordkette": "AT-07:\"AT-07-04-01\"",
+  "Obertauern": "AT-05:\"AT-05-04\"",
   "Oppdal Skisenter": "NO:\"NO-3022\"",
   "Ovindoli": "IT-MeteoMont:\"IT-MeteoMont-11-5\"",
   "Ośrodek Narciarski Kotelnica Białczańska": "PL-12:\"PL-12\"",
@@ -11121,6 +11110,7 @@
   "Ramsau am Dachstein": "AT-06:\"AT-06-01\"",
   "Ramundberget": "SE:\"SE-07\"",
   "Ratschings-Jaufen": "IT-32-BZ:\"IT-32-BZ-04\"",
+  "Raurisertal": "AT-05:\"AT-05-09\"",
   "Reiteralm": "AT-06:\"AT-06-04-01\"",
   "Riesneralm - Donnersbachwald": "AT-06:\"AT-06-05\"",
   "Riksgränsen": "NO:\"NO-3015\"",
@@ -11132,6 +11122,7 @@
   "Santa Caterina": "IT-25:\"IT-25-SO-03\"",
   "Sauze D'Oulx": "IT-21:\"IT-21-TO-03\"",
   "Schladming Dachstein": "AT-06:\"AT-06-04-01\"",
+  "Schmittenhöhe Zell am See": "AT-05:\"AT-05-14\"",
   "Schnalstal": "IT-32-BZ:\"IT-32-BZ-03\"",
   "Schöneben - Belpiano": "IT-32-BZ:\"IT-32-BZ-01\"",
   "See": "AT-07:\"AT-07-13\"",
@@ -11140,6 +11131,7 @@
   "Seiser Alm - Mont de Sëuc - Alpe di Siusi": "IT-32-BZ:\"IT-32-BZ-18\"",
   "Serfaus Fiss Ladis": "AT-07:\"AT-07-13\"",
   "Sestriere": "IT-21:\"IT-21-TO-03\"",
+  "Shuttleberg Flachauwinkl-Kleinarl": "AT-05:\"AT-05-08\"",
   "Sillian - Hochpustertal": "AT-07:\"AT-07-27\"",
   "Silvretta Arena Ischgl/Samnaun": "AT-07:\"AT-07-13\"",
   "Silvretta Montafon": "AT-08:\"AT-08-04\"",
@@ -11150,13 +11142,16 @@
   "Ski Area San Pellegrino - Falcade": "IT-34:\"IT-34-BL-01\"",
   "Ski Center Lavarone": "IT-32-TN:\"IT-32-TN-06\"",
   "Ski Civetta": "IT-34:\"IT-34-BL-01\"",
+  "Ski Gastein - Schlossalm/Angertal/Stubnerkogel": "AT-05:\"AT-05-05\"",
   "Ski Geilo": "NO:\"NO-3032\"",
   "Ski Juwel Alpbachtal-Wildschönau": "AT-07:\"AT-07-17-01\"",
+  "Ski amadé": "AT-05:\"AT-05-04\"",
   "SkiWelt Wilder Kaiser - Brixental": "AT-07:\"AT-07-17-02\"",
   "Skiarea Valchiavenna Madesimo/Campodolcino": "IT-25:\"IT-25-SO-01\"",
   "Skiarena Jizerky": "CZ:\"CZ-04\"",
   "Skiarena Steibis": "DE-BY:\"DE-BY-11\"",
   "Skiareál Benecko": "CZ:\"CZ-04\"",
+  "Skigebiet Almenwelt Lofer": "AT-05:\"AT-05-21\"",
   "Skigebiet Damüls-Mellau": "AT-08:\"AT-08-01\"",
   "Skigebiet Damüls-Mellau-Faschina": "AT-08:\"AT-08-01\"",
   "Skigebiet Diedamskopf": "AT-08:\"AT-08-02\"",
@@ -11167,7 +11162,9 @@
   "Skigebiet Spitzingsee - Tegernsee": "DE-BY:\"DE-BY-42\"",
   "Skigebiet Steinplatte Winklmoosalm": "DE-BY:\"DE-BY-52\"",
   "Skigebiet Söllereck": "DE-BY:\"DE-BY-12\"",
+  "Skiregion Dachstein West": "AT-05:\"AT-05-16\"",
   "Skiresort Černá Hora-Pec": "CZ:\"CZ-04\"",
+  "Snow Space Salzburg": "AT-05:\"AT-05-12\"",
   "Sonnenkopf": "AT-08:\"AT-08-04\"",
   "Speikboden": "IT-32-BZ:\"IT-32-BZ-10\"",
   "Spieljoch - Fügen": "AT-07:\"AT-07-16\"",
@@ -11187,10 +11184,13 @@
   "Voss Resort Fjellheisar": "NO:\"NO-3031\"",
   "Vrátna": "SK:\"SK-07\"",
   "Vysoké Tatry - Tatranská Lomnica": "SK:\"SK-01\"",
+  "Wagrain": "AT-05:\"AT-05-08\"",
   "Wendelstein": "DE-BY:\"DE-BY-43\"",
+  "Wildkogel": "AT-05:\"AT-05-15\"",
   "Wurzeralm": "AT-04:\"AT-04-04\"",
   "Wysoki Wierch": "PL-12:\"PL-12\"",
   "Ylläs Ski Resort": "FI:\"FI-04\"",
+  "Zauchensee-Flachauwinkl": "AT-05:\"AT-05-08\"",
   "Zillertal Arena": "AT-07:\"AT-07-17-01\"",
   "Zoncolan": "IT-36:\"IT-36-UD-02\"",
   "Åre": "SE:\"SE-03\"",

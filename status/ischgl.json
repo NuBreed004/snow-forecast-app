@@ -78,12 +78,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Sassgalunbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Nachtweidebahn",
    "sector": null,
    "kind": "Chairlift",
@@ -217,6 +211,12 @@
   },
   {
    "name": "Höllkarbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sassgalunbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -447,24 +447,6 @@
    "status": "OPEN"
   },
   {
-   "name": "25 Sassgalun - Höllboden",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "30 Sassgalun - Paznauner Thaya",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "31 Sassgalun - Paznauner Thaya",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "36 Paznauner Thaya - Bodenalp",
    "sector": null,
    "level": "red",
@@ -501,15 +483,15 @@
    "status": "OPEN"
   },
   {
-   "name": "62a Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "62b Viderjoch - Alp Trida",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "62a Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -693,6 +675,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "25 Sassgalun - Höllboden",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "26 Höllkar",
    "sector": null,
    "level": "route",
@@ -702,6 +690,18 @@
    "name": "26a Höllkar",
    "sector": null,
    "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "30 Sassgalun - Paznauner Thaya",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "31 Sassgalun - Paznauner Thaya",
+   "sector": null,
+   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T13:27:15+00:00"
+ "checked": "2027-01-01T13:47:16+00:00"
 }

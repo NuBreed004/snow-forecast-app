@@ -120,18 +120,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Clavadeler Bubble",
-   "sector": "Jakobshorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Jatz Quattro",
-   "sector": "Jakobshorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Carjöl – Carjöler Rank",
    "sector": "Jakobshorn",
    "kind": "Chairlift",
@@ -156,6 +144,18 @@
    "status": "CLOSED"
   },
   {
+   "name": "Clavadeler Bubble",
+   "sector": "Jakobshorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jatz Quattro",
+   "sector": "Jakobshorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Usser Isch-Express",
    "sector": "Jakobshorn",
    "kind": "Chairlift",
@@ -168,28 +168,28 @@
    "status": "CLOSED"
   },
   {
-   "name": "Schlepplift Strelaberg - Strelapass",
-   "sector": "Schatzalp",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Sessellift Schatzalp - Strelaberg",
-   "sector": "Schatzalp",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Standseilbahn Davos Platz - Schatzalp",
    "sector": "Schatzalp",
    "kind": "Cable car",
    "status": "OPEN"
   },
   {
+   "name": "Schlepplift Strelaberg - Strelapass",
+   "sector": "Schatzalp",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Sessellift Schatzalp - Strelaberg",
+   "sector": "Schatzalp",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Strelapass Junior",
    "sector": "Schatzalp",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Glaris – Jatzmeder",
@@ -319,5 +319,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2027-01-01T13:27:15+00:00"
+ "checked": "2027-01-01T13:47:16+00:00"
 }

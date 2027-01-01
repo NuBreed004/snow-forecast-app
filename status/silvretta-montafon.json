@@ -2,7 +2,7 @@
  "resort": "Silvretta Montafon",
  "operator": "Silvretta Montafon",
  "source": "https://www.silvretta-montafon.at/de/info-service/lift-info",
- "updated": "2027-01-01T14:25:00+01:00",
+ "updated": "2027-01-01T14:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -26,13 +26,13 @@
   {
    "name": "Hochjoch Bahn I",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
    "name": "Hochjoch Bahn II",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "Valisera Bahn II",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -795,5 +795,5 @@
    "level": null
   }
  ],
- "checked": "2027-01-01T13:27:15+00:00"
+ "checked": "2027-01-01T13:47:16+00:00"
 }

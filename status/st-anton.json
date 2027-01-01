@@ -54,12 +54,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Maassbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Maienseelift I + II",
    "sector": null,
    "kind": "Drag lift",
@@ -117,12 +111,6 @@
    "name": "Rendlbahn",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Salzbödenlift",
-   "sector": null,
-   "kind": "Drag lift",
    "status": "OPEN"
   },
   {
@@ -198,6 +186,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Maassbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Riffelbahn I",
    "sector": null,
    "kind": "Chairlift",
@@ -207,6 +201,12 @@
    "name": "Riffelbahn II",
    "sector": null,
    "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Salzbödenlift",
+   "sector": null,
+   "kind": "Drag lift",
    "status": "CLOSED"
   },
   {
@@ -258,30 +258,6 @@
    "name": "4 Tobelroute",
    "sector": null,
    "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "7 Restauranthang",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "9 Übungswiese",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "10 Maass",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "11 Salzböden",
-   "sector": null,
-   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -585,9 +561,33 @@
    "status": "CLOSED"
   },
   {
+   "name": "7 Restauranthang",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
    "name": "8 Gampbergloch",
    "sector": null,
    "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "9 Übungswiese",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "10 Maass",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "11 Salzböden",
+   "sector": null,
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T13:27:15+00:00"
+ "checked": "2027-01-01T13:47:16+00:00"
 }
