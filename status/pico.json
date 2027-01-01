@@ -15,7 +15,7 @@
    "name": "Summit Express Quad",
    "sector": "Summit",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Little Pico Triple",
@@ -27,13 +27,13 @@
    "name": "Golden Express Quad",
    "sector": "Golden",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Bonanza Carpet I",
    "sector": "Bonanza",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Bonanza Carpet II",
@@ -120,7 +120,7 @@
    "name": "Birch Woods",
    "sector": "Summit",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Charlie's Highway",
@@ -150,7 +150,7 @@
    "name": "Giant Killer - Upper",
    "sector": "Summit",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "K.A. - Lower",
@@ -180,7 +180,7 @@
    "name": "Lower Sunset 71",
    "sector": "Summit",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Mid Pike",
@@ -210,13 +210,13 @@
    "name": "Summit Glade East",
    "sector": "Summit",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Summit Glade West",
    "sector": "Summit",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Summit Glades",
@@ -228,7 +228,7 @@
    "name": "Sunset Schuss",
    "sector": "Summit",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Sunset Woods",
@@ -252,7 +252,7 @@
    "name": "Upper Sunset 71",
    "sector": "Summit",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "A Slope - Cutoff",
@@ -288,13 +288,13 @@
    "name": "Bushwacker",
    "sector": "Little Pico",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "C Slope",
    "sector": "Little Pico",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Exhibition",
@@ -336,7 +336,7 @@
    "name": "Gold Rush - Lower",
    "sector": "Golden",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Gold Rush - Upper",
@@ -408,7 +408,7 @@
    "name": "The Draw",
    "sector": "Knomes Knoll",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Triple Slope",
@@ -417,5 +417,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T17:27:14+00:00"
+ "checked": "2027-01-01T21:07:13+00:00"
 }

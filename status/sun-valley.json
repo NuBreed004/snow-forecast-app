@@ -21,7 +21,7 @@
    "name": "Mayday",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Frenchman's",
@@ -528,25 +528,25 @@
    "name": "Cold Springs Chutes",
    "sector": "Sunrise",
    "level": "black",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Numbers",
    "sector": "Sunrise",
    "level": "black",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sunrise Bowl",
    "sector": "Sunrise",
    "level": "black",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "The Glades",
    "sector": "Sunrise",
    "level": "black",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Broadway Family Cross Course",
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T20:47:14+00:00"
+ "checked": "2027-01-01T21:07:13+00:00"
 }
