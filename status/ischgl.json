@@ -30,6 +30,24 @@
    "status": "OPEN"
   },
   {
+   "name": "Flimjochbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Idjochbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Greitspitzlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Sonnenbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -45,6 +63,12 @@
    "name": "Übungslift Viderböden",
    "sector": null,
    "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gratbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -84,7 +108,31 @@
    "status": "OPEN"
   },
   {
+   "name": "Lange Wandbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Palinkopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zeblasbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Paznauner Thayabahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Höllspitzbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -93,6 +141,24 @@
    "name": "Bodenalpbahn",
    "sector": null,
    "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gampenbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Velilleckbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pardoramabahn",
+   "sector": null,
+   "kind": "Gondola",
    "status": "OPEN"
   },
   {
@@ -186,75 +252,9 @@
    "status": "OPEN"
   },
   {
-   "name": "Flimjochbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Idjochbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Greitspitzlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Gratbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Lange Wandbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Palinkopfbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Zeblasbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Höllspitzbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Gampenbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Piz Val Grondabahn",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Velilleckbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Pardoramabahn",
-   "sector": null,
-   "kind": "Gondola",
    "status": "CLOSED"
   },
   {
@@ -339,6 +339,12 @@
    "status": "OPEN"
   },
   {
+   "name": "4a Velilleckbahn Berg - Velilleckbahn Tal",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "5a Pardatschgrat",
    "sector": null,
    "level": "red",
@@ -381,6 +387,78 @@
    "status": "OPEN"
   },
   {
+   "name": "10 Flimjoch - Idalp",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Idjoch - Idalp",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "12 Idjoch - Höllboden",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "13 Greitspitze - Idalp",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "13 Beginn Piste Eleven",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "14 Greitspitze - Idjoch",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "14a Greitspitz - Höllkar",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "14b Greitspitze - Höllkar",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "14c Greitspitze - Höllkar",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "20 Palinkopf - Palinkopfbahn Tal",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "21 Zeblasbahn Berg - Zeblasbahn Tal",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "22 Palinkopf - Palinkopfbahn Tal",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "23 Palinkopf Tal - Höllboden",
    "sector": null,
    "level": "blue",
@@ -411,6 +489,36 @@
    "status": "OPEN"
   },
   {
+   "name": "32 Höllspitz - Restaurant Schwarzwand",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "33 Palinkopf - Paznauner Thaya",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "34 Bodenalpbahn Bergstation - Paznauner Thaya",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "34 Höllspitz - Bodenalpbahn Bergstation",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "35 Höllspitz - Paznauner Thaya",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "36 Paznauner Thaya - Bodenalp",
    "sector": null,
    "level": "red",
@@ -418,6 +526,36 @@
   },
   {
    "name": "37 Bodenalpbahn Berg - Fimbamitte",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "38 Höllspitzbahn Berg - Gampen",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "40 Palinkopf - Gampenalp",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "40a Palinkopf - Gampenalp",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "40b Gampenbahn Tal - Bodenalpe",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "40c Gampenalp",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -555,33 +693,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "4a Velilleckbahn Berg - Velilleckbahn Tal",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "7a Velilltal",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "10 Flimjoch - Idalp",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "11 Idjoch - Idalp",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "12 Idjoch - Höllboden",
-   "sector": null,
-   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -591,63 +705,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "13 Greitspitze - Idalp",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "13 Beginn Piste Eleven",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "14 Greitspitze - Idjoch",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "14a Greitspitz - Höllkar",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "14b Greitspitze - Höllkar",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "14c Greitspitze - Höllkar",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "15 Greitspitze - Höllkar",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "20 Palinkopf - Palinkopfbahn Tal",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "21 Zeblasbahn Berg - Zeblasbahn Tal",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "22 Palinkopf - Palinkopfbahn Tal",
-   "sector": null,
-   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -663,75 +723,15 @@
    "status": "CLOSED"
   },
   {
-   "name": "32 Höllspitz - Restaurant Schwarzwand",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "33 Palinkopf - Paznauner Thaya",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "34 Bodenalpbahn Bergstation - Paznauner Thaya",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "34 Höllspitz - Bodenalpbahn Bergstation",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "35 Höllspitz - Paznauner Thaya",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "38 Höllspitzbahn Berg - Gampen",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "39 Palinkopf - Gampenalp",
    "sector": null,
    "level": "route",
    "status": "CLOSED"
   },
   {
-   "name": "40 Palinkopf - Gampenalp",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "40a Palinkopf - Gampenalp",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "40a Gampenalp",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "40b Gampenbahn Tal - Bodenalpe",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "40c Gampenalp",
-   "sector": null,
-   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T06:07:17+00:00"
+ "checked": "2027-01-01T07:27:14+00:00"
 }

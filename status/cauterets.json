@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2027-01-01T07:00:00+01:00",
+ "updated": "2027-01-01T07:25:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -43,7 +43,7 @@
    "name": "Baumes",
    "sector": "Cirque du Lys",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Source",
@@ -220,7 +220,7 @@
    "name": "Orchis",
    "sector": "Cirque du Lys",
    "level": "black",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Génépi",
@@ -259,5 +259,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2027-01-01T07:07:15+00:00"
+ "checked": "2027-01-01T07:27:14+00:00"
 }

@@ -6,6 +6,18 @@
  "station": null,
  "lifts": [
   {
+   "name": "Seggiovia campo scuola Abetone",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Seggiovia triposto Campo Tennis",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Tapis Roulant Ovovia",
    "sector": null,
    "status": "OPEN",
@@ -16,6 +28,18 @@
    "sector": null,
    "status": "OPEN",
    "kind": "Gondola"
+  },
+  {
+   "name": "Seggiovia Quadriposto Val di Luce - M.Gomito",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Seggiovia Triposto Passo d'Annibale",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
   },
   {
    "name": "Seggiovia Quadriposto Passo della Sprella",
@@ -54,18 +78,6 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Seggiovia campo scuola Abetone",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Seggiovia triposto Campo Tennis",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Seggiovia biposto Villa Imperatori - Selletta",
    "sector": null,
    "status": "CLOSED",
@@ -94,22 +106,46 @@
    "sector": null,
    "status": "CLOSED",
    "kind": "Chairlift"
-  },
-  {
-   "name": "Seggiovia Quadriposto Val di Luce - M.Gomito",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Seggiovia Triposto Passo d'Annibale",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
   }
  ],
  "tz": "Europe/Rome",
  "runs": [
+  {
+   "name": "Giulio Ferrari",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Campo scuola Abetone",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Zeno 3",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Campo scuola Ovovia",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Stadio da Slalom",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Passo d'Annibale",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
   {
    "name": "Abetina",
    "sector": null,
@@ -136,18 +172,6 @@
   },
   {
    "name": "Selletta",
-   "sector": null,
-   "status": "CLOSED",
-   "level": "blue"
-  },
-  {
-   "name": "Giulio Ferrari",
-   "sector": null,
-   "status": "CLOSED",
-   "level": "blue"
-  },
-  {
-   "name": "Campo scuola Abetone",
    "sector": null,
    "status": "CLOSED",
    "level": "blue"
@@ -201,24 +225,6 @@
    "level": "red"
   },
   {
-   "name": "Zeno 3",
-   "sector": null,
-   "status": "CLOSED",
-   "level": "red"
-  },
-  {
-   "name": "Campo scuola Ovovia",
-   "sector": null,
-   "status": "CLOSED",
-   "level": "blue"
-  },
-  {
-   "name": "Stadio da Slalom",
-   "sector": null,
-   "status": "CLOSED",
-   "level": "red"
-  },
-  {
    "name": "Raccordo Pulicchio / Zeno3",
    "sector": null,
    "status": "CLOSED",
@@ -255,12 +261,6 @@
    "level": "red"
   },
   {
-   "name": "Passo d'Annibale",
-   "sector": null,
-   "status": "CLOSED",
-   "level": "red"
-  },
-  {
    "name": "Tre Potenze",
    "sector": null,
    "status": "CLOSED",
@@ -273,5 +273,5 @@
    "level": "red"
   }
  ],
- "checked": "2027-01-01T07:07:15+00:00"
+ "checked": "2027-01-01T07:27:14+00:00"
 }

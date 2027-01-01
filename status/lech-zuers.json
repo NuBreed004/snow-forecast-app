@@ -201,6 +201,60 @@
  "tz": "Europe/Vienna",
  "runs": [
   {
+   "name": "120 Hexenboden Standard",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "122 Pazieltal",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "123 Familienabfahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "125 Hexenboden Direkte",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "126 Obere Familienabfahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "127 Trittalp",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "128 Übungshang",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "129 Tobelmähder",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "134 Balmen",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "135 Hübner Hang",
    "sector": null,
    "level": "route",
@@ -208,6 +262,84 @@
   },
   {
    "name": "136 Skiweg Trittkopf",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "138 Skiweg Ochsenboden",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "144 Muggengrat - Täli",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "145 Muggengrat - Zürsersee",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "150 Muggengrat",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "153 Mähder",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "154 Sonnenberg",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "155 Seekopf Run",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "156 Linherabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "157 Seekopf Standard",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "158 Hohe Standard",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "159 Madlochalm",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "170 Madloch - Zug",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "171 Rinderhütte",
    "sector": null,
    "level": "route",
    "status": "OPEN"
@@ -381,10 +513,10 @@
    "status": "OPEN"
   },
   {
-   "name": "120 Hexenboden Standard",
+   "name": "140 Balmen unten",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "121 Tonisböden",
@@ -393,55 +525,7 @@
    "status": "CLOSED"
   },
   {
-   "name": "122 Pazieltal",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "123 Familienabfahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "124 Südhang",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "125 Hexenboden Direkte",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "126 Obere Familienabfahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "127 Trittalp",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "128 Übungshang",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "129 Tobelmähder",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "134 Balmen",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
@@ -453,33 +537,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "138 Skiweg Ochsenboden",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "139 Ochsenboden",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "144 Muggengrat - Täli",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "145 Muggengrat - Zürsersee",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "150 Muggengrat",
-   "sector": null,
-   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -495,48 +555,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "153 Mähder",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "154 Sonnenberg",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "155 Seekopf Run",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "156 Linherabfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "157 Seekopf Standard",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "158 Hohe Standard",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "159 Madlochalm",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "160 Wiesele",
    "sector": null,
    "level": "route",
@@ -546,18 +564,6 @@
    "name": "165 Madloch - Zürsersee",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "170 Madloch - Zug",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "171 Rinderhütte",
-   "sector": null,
-   "level": "route",
    "status": "CLOSED"
   },
   {
@@ -655,13 +661,7 @@
    "sector": null,
    "level": "route",
    "status": "CLOSED"
-  },
-  {
-   "name": "140 Balmen unten",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T07:07:15+00:00"
+ "checked": "2027-01-01T07:27:14+00:00"
 }
