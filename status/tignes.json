@@ -44,13 +44,13 @@
   {
    "name": "TC de Toviere",
    "sector": "Toviere",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
    "name": "TSD de Fresse",
    "sector": "Toviere",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -68,7 +68,7 @@
   {
    "name": "TSD Tommeuses",
    "sector": "Toviere",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "TK de Combe Folle",
    "sector": "Toviere",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -110,7 +110,7 @@
   {
    "name": "TSD du Grattalu",
    "sector": "Palet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -134,13 +134,13 @@
   {
    "name": "TK du Col du Palet",
    "sector": "Palet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "Tapis Balme 1 & 2",
    "sector": "Palet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Magic carpet"
   },
   {
@@ -170,7 +170,7 @@
   {
    "name": "TSD des Merles",
    "sector": "Aiguille Percee",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -299,13 +299,13 @@
   {
    "name": "Isolee",
    "sector": "Grande Motte",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Prariond",
    "sector": "Grande Motte",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -509,7 +509,7 @@
   {
    "name": "Grattalu",
    "sector": "Palet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -521,19 +521,19 @@
   {
    "name": "Premou",
    "sector": "Palet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Signal",
    "sector": "Palet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Le Mur",
    "sector": "Palet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -771,5 +771,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T15:07:16+00:00"
+ "checked": "2027-01-01T15:27:14+00:00"
 }

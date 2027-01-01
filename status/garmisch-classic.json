@@ -15,7 +15,7 @@
    "name": "Hochalmbahn",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Kreuzeckbahn",
@@ -93,13 +93,13 @@
    "name": "Bernadeinlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Längenfelderbahn (2er-Sesselbahn)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Osterfelderkopflift",
@@ -234,19 +234,19 @@
    "name": "Bernadein-Abfahrt",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Längenfelder-Abfahrt I",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Längenfelder-Abfahrt II",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Hochalmweg",
@@ -255,5 +255,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T14:27:16+00:00"
+ "checked": "2027-01-01T15:27:14+00:00"
 }

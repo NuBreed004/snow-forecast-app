@@ -2,26 +2,32 @@
  "resort": "Hochzeiger",
  "operator": "Hochzeiger Bergbahnen Pitztal",
  "source": "https://www.hochzeiger.com/de/liftstatus-hochzeiger.html",
- "updated": "2027-01-01T14:03:00+01:00",
+ "updated": "2027-01-01T16:26:00+01:00",
  "station": null,
  "lifts": [
+  {
+   "name": "Hochzeiger Gondelbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
   {
    "name": "Hochzeiger 2.5",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Panoramabahn",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
-   "name": "Zirbenbahn",
+   "name": "Sechszeigerbahn",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Zollberglift",
@@ -33,7 +39,7 @@
    "name": "Hahntennenlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Lisslift",
@@ -42,21 +48,15 @@
    "status": "OPEN"
   },
   {
-   "name": "Wiesenlift",
+   "name": "Zirbenbahn",
    "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Hochzeiger Gondelbahn",
-   "sector": null,
-   "kind": "Gondola",
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
-   "name": "Sechszeigerbahn",
+   "name": "Wiesenlift",
    "sector": null,
-   "kind": "Chairlift",
+   "kind": "Drag lift",
    "status": "CLOSED"
   }
  ],
@@ -66,13 +66,13 @@
    "name": "1 Familien-Abfahrt",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "1a Familien-Abfahrt",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "1c Tal-Abfahrt",
@@ -84,7 +84,7 @@
    "name": "2 FIS-Abfahrt",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "2a Tal-Abfahrt",
@@ -108,79 +108,79 @@
    "name": "7 Sechszeiger-Abfahrt",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "8 Kalbenalm-Abfahrt",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "9 Niederjöchl-Abfahrt",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "10 Panorama-Abfahrt",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "10a Panorama-Abfahrt",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "11 Zirben-Abfahrt",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "3 Benni Raich-Abfahrt",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "5 Kanonenrohr",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "12 Zirbenfall-Abfahrt",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "12a Zirbenfall-Abfahrt",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "A Buckelpiste",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "C Narrenkopf",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "1b Familien-Abfahrt",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "6 Zollberg-Abfahrt",
@@ -198,14 +198,14 @@
    "name": "4 Rotmoos-Abfahrt",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "B Hochzeigerloch",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T15:07:16+00:00"
+ "checked": "2027-01-01T15:27:14+00:00"
 }

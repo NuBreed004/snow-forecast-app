@@ -2,7 +2,7 @@
  "resort": "Solitude Mountain Resort",
  "operator": "Solitude Mountain Resort",
  "source": "https://solitudemountain.com/mountain-and-village/conditions-and-maps",
- "updated": "2027-01-01T08:01:28-07:00",
+ "updated": "2027-01-01T08:13:55-07:00",
  "station": {
   "open": true
  },
@@ -11,7 +11,7 @@
    "name": "Link",
    "sector": "Moonbeam Area",
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Moonbeam Express",
@@ -122,13 +122,13 @@
    "name": "Abba's Alley",
    "sector": "Eagle Ridge",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Blue Spruce",
    "sector": "Eagle Ridge",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Challenger",
@@ -152,19 +152,19 @@
    "name": "Eagle Ridge",
    "sector": "Eagle Ridge",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Fleet Street",
    "sector": "Eagle Ridge",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Fluid Drive",
    "sector": "Eagle Ridge",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Gary's Glade",
@@ -308,7 +308,7 @@
    "name": "TBD",
    "sector": "Eagle Ridge",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Vertigo",
@@ -320,7 +320,7 @@
    "name": "Wall Street",
    "sector": "Eagle Ridge",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Wanderer",
@@ -641,5 +641,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T15:07:16+00:00"
+ "checked": "2027-01-01T15:27:14+00:00"
 }

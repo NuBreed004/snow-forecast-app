@@ -2,7 +2,7 @@
  "resort": "KitzSki",
  "operator": "Bergbahn AG Kitzbühel",
  "source": "https://www.kitzski.at/de/aktuelle-info/kitzski-liftstatus.html",
- "updated": "2027-01-01T16:01:00+01:00",
+ "updated": "2027-01-01T16:10:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -528,13 +528,13 @@
    "name": "23 Griesalm",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "24 Jufen",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "25 Fleck",
@@ -576,43 +576,43 @@
    "name": "27a Brunn",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "27b Brunn-Kälberwald",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "27c Brunn-Steilhang",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "28 Silberstube",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "28a Silberstube",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "29 Kasereck",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "29a Kasereck",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "30 Pengelstein II",
@@ -708,7 +708,7 @@
    "name": "55 Hochsaukaser",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "56 Schwarzkogel",
@@ -981,5 +981,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T15:07:16+00:00"
+ "checked": "2027-01-01T15:27:14+00:00"
 }

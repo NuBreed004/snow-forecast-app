@@ -93,6 +93,12 @@
    "status": "IN_PREVISION"
   },
   {
+   "name": "Cold Springs Cut Off",
+   "sector": "Bowls",
+   "level": "blue",
+   "status": "IN_PREVISION"
+  },
+  {
    "name": "Easter Bowl",
    "sector": "Bowls",
    "level": "black",
@@ -141,6 +147,12 @@
    "status": "IN_PREVISION"
   },
   {
+   "name": "Lower Christmas Bowl",
+   "sector": "Bowls",
+   "level": "black",
+   "status": "IN_PREVISION"
+  },
+  {
    "name": "Mayday Bowl",
    "sector": "Bowls",
    "level": "black",
@@ -163,18 +175,6 @@
    "sector": "Bowls",
    "level": "blue",
    "status": "IN_PREVISION"
-  },
-  {
-   "name": "Cold Springs Cut Off",
-   "sector": "Bowls",
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Lower Christmas Bowl",
-   "sector": "Bowls",
-   "level": "black",
-   "status": "CLOSED"
   },
   {
    "name": "Three Bears",
@@ -522,16 +522,16 @@
    "name": "29 Turns",
    "sector": "Sunrise",
    "level": "black",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "Numbers",
-   "sector": "Sunrise",
-   "level": "black",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Cold Springs Chutes",
+   "sector": "Sunrise",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Numbers",
    "sector": "Sunrise",
    "level": "black",
    "status": "CLOSED"
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T23:07:19+00:00"
+ "checked": "2027-01-01T15:27:14+00:00"
 }

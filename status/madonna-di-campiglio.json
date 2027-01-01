@@ -66,12 +66,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Patascoss",
-   "sector": "Madonna di Campiglio",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Pinzolo Campiglio express III Colarin-Patascoss",
    "sector": "Madonna di Campiglio",
    "kind": "Gondola",
@@ -127,6 +121,12 @@
   },
   {
    "name": "Rododendro",
+   "sector": "Madonna di Campiglio",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Patascoss",
    "sector": "Madonna di Campiglio",
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -355,5 +355,5 @@
   }
  ],
  "tz": "Europe/Rome",
- "checked": "2027-01-01T15:07:16+00:00"
+ "checked": "2027-01-01T15:27:14+00:00"
 }

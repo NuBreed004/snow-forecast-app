@@ -9,79 +9,79 @@
    "name": "Davos – Höhenweg",
    "sector": "Parsenn Davos",
    "kind": "Train",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Höhenweg – Weissfluhjoch",
    "sector": "Parsenn Davos",
    "kind": "Train",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Weissfluhjoch – Weissfluhgipfel",
    "sector": "Parsenn Davos",
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Parsennhütte – Weissfluhjoch",
    "sector": "Parsenn Davos",
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Schifer – Obersäss",
    "sector": "Parsenn Davos",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Obersäss – Weissfluhjoch",
    "sector": "Parsenn Davos",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Furka-Zipper",
    "sector": "Parsenn Davos",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Rapid (Dorftäli)",
    "sector": "Parsenn Davos",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Totalp",
    "sector": "Parsenn Davos",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Meierhoftälli",
    "sector": "Parsenn Davos",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Kreuzweg",
    "sector": "Parsenn Davos",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Hauptertäli",
    "sector": "Parsenn Davos",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Seetäli",
    "sector": "Parsenn Davos",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Klosters – Gotschnaboden",
@@ -93,25 +93,25 @@
    "name": "Gotschnaboden – Gotschnagrat",
    "sector": "Parsenn Klosters",
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Gruobenalp",
    "sector": "Parsenn Klosters",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Schwarzseealp",
    "sector": "Parsenn Klosters",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Parsennmäder",
    "sector": "Parsenn Klosters",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Davos - Ischalp",
@@ -120,52 +120,58 @@
    "status": "OPEN"
   },
   {
+   "name": "Jschalp - Jakobshorn",
+   "sector": "Jakobshorn",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
    "name": "Güggel – Jakobshorn",
    "sector": "Jakobshorn",
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Clavadeler Bubble",
    "sector": "Jakobshorn",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Jatz Quattro",
    "sector": "Jakobshorn",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Usser Isch-Express",
    "sector": "Jakobshorn",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Bräma Jet",
    "sector": "Jakobshorn",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Carjöl – Carjöler Rank",
    "sector": "Jakobshorn",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Carjöler Rank – Fuxägufer",
    "sector": "Jakobshorn",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Jatz Junior",
    "sector": "Jakobshorn",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Standseilbahn Davos Platz - Schatzalp",
@@ -240,6 +246,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Skilift Madrisa",
+   "sector": "Madrisa",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Heidlift",
    "sector": "Madrisa",
    "kind": "Drag lift",
@@ -265,12 +277,6 @@
   },
   {
    "name": "Glatteggen",
-   "sector": "Madrisa",
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Skilift Madrisa",
    "sector": "Madrisa",
    "kind": "Drag lift",
    "status": "CLOSED"
@@ -319,5 +325,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2027-01-01T15:07:16+00:00"
+ "checked": "2027-01-01T15:27:14+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Pitztaler Gletscher",
  "operator": "Pitztaler Gletscherbahn",
  "source": "https://www.pitztaler-gletscher.at/statusbericht",
- "updated": "2027-01-01T13:30:00+01:00",
+ "updated": "2027-01-01T16:15:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -14,7 +14,7 @@
   {
    "name": "Wildspitzbahn",
    "sector": "GLE",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -26,7 +26,7 @@
   {
    "name": "Mittelbergbahn",
    "sector": "GLE",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -79,5 +79,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T12:47:15+00:00"
+ "checked": "2027-01-01T15:27:14+00:00"
 }
