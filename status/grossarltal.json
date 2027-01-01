@@ -111,114 +111,6 @@
  "tz": "Europe/Vienna",
  "runs": [
   {
-   "name": "Fulseck Gipfelexpress (D1a)",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Wengerhochalmbahn - Mittelstation (D1c)",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Wengerhochalmbahn - Talstation (D1d)",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Grabnerabfahrt (D2)",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Fulseck (D3a)",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Kühhageralm (D3b)",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Gletscherabfahrt (D4)",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Gruberwald (D5)",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "FIS - Wengeralm (D6)",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Familienabfahrt Kristall (D7a)",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Familienabfahrt Brandlalm (D7a)",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Familienabfahrt Mühlwinkel (D7c)",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Familienabfahrt Gruberwaldweg (D8)",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Buckelpiste (D9)",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Heumoospiste (D10)",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Gratabfahrt (D11)",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Rauchleiten (D12)",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Adrenalin (D13)",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "Skiweg (1)",
    "sector": null,
    "level": "blue",
@@ -331,7 +223,115 @@
    "sector": null,
    "level": "blue",
    "status": "OPEN"
+  },
+  {
+   "name": "Fulseck Gipfelexpress (D1a)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wengerhochalmbahn - Mittelstation (D1c)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Wengerhochalmbahn - Talstation (D1d)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Grabnerabfahrt (D2)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Fulseck (D3a)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Kühhageralm (D3b)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gletscherabfahrt (D4)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gruberwald (D5)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "FIS - Wengeralm (D6)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Familienabfahrt Kristall (D7a)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Familienabfahrt Brandlalm (D7a)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Familienabfahrt Mühlwinkel (D7c)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Familienabfahrt Gruberwaldweg (D8)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Buckelpiste (D9)",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Heumoospiste (D10)",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gratabfahrt (D11)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rauchleiten (D12)",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Adrenalin (D13)",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T17:07:15+00:00"
+ "checked": "2027-01-01T17:47:15+00:00"
 }

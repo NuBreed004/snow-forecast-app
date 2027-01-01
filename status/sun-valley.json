@@ -183,12 +183,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "French Connection",
-   "sector": "Frenchman's",
-   "level": "green",
-   "status": "OPEN"
-  },
-  {
    "name": "Graduate",
    "sector": "Frenchman's",
    "level": "blue",
@@ -222,6 +216,12 @@
    "name": "Aujus",
    "sector": "Frenchman's",
    "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "French Connection",
+   "sector": "Frenchman's",
+   "level": "green",
    "status": "CLOSED"
   },
   {
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T17:27:14+00:00"
+ "checked": "2027-01-01T17:47:15+00:00"
 }

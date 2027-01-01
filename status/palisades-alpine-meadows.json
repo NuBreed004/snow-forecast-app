@@ -2,7 +2,7 @@
  "resort": "Palisades Tahoe Alpine Meadows",
  "operator": "Palisades Tahoe",
  "source": "https://www.palisadestahoe.com/mountain-information/mountain-report",
- "updated": "2027-01-01T09:05:34-08:00",
+ "updated": "2027-01-01T09:42:50-08:00",
  "station": {
   "open": true
  },
@@ -35,7 +35,7 @@
    "name": "Roundhouse",
    "sector": "Summit Peak",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Summit Express",
@@ -47,7 +47,7 @@
    "name": "Yellow",
    "sector": "Summit Peak",
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Lakeview",
@@ -65,7 +65,7 @@
    "name": "Scott",
    "sector": "Scott/Lakeview Peak",
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Subway",
@@ -482,7 +482,7 @@
    "name": "Bobby's Run",
    "sector": "Scott/Lakeview Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Chute That Seldom Slides",
@@ -602,7 +602,7 @@
    "name": "Scott Ridge",
    "sector": "Scott/Lakeview Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Scotty's Beam",
@@ -626,7 +626,7 @@
    "name": "Standard Run",
    "sector": "Scott/Lakeview Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Subway Beginner Area",
@@ -743,5 +743,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T17:07:15+00:00"
+ "checked": "2027-01-01T17:47:15+00:00"
 }
