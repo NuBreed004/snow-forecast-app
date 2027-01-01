@@ -2,7 +2,7 @@
  "resort": "Sahoro",
  "operator": "Sahoro Resort (yukiyama)",
  "source": "https://sahoro-resort.com/",
- "updated": "2027-01-01T22:37:19+00:00",
+ "updated": "2027-01-01T23:14:43+00:00",
  "station": null,
  "lifts": [
   {
@@ -27,7 +27,7 @@
    "name": "Sixth lift",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Sixth Pealift",
@@ -45,13 +45,13 @@
    "name": "Eighth lift",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Sahoro Express",
    "sector": null,
    "kind": "Lift",
-   "status": "HOLD"
+   "status": "CLOSED"
   }
  ],
  "tz": "Asia/Tokyo",
@@ -183,5 +183,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T22:47:14+00:00"
+ "checked": "2027-01-01T23:27:13+00:00"
 }
