@@ -233,19 +233,19 @@
   {
    "name": "Borsat",
    "sector": "Bellevarde",
-   "status": "HOLD",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Fresse",
    "sector": "Bellevarde",
-   "status": "HOLD",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Genepy",
    "sector": "Bellevarde",
-   "status": "HOLD",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -365,7 +365,7 @@
   {
    "name": "Raye",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -705,5 +705,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T09:47:16+00:00"
+ "checked": "2027-01-01T10:07:31+00:00"
 }

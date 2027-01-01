@@ -21,7 +21,7 @@
    "name": "大佐第2リフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "里見第1リフト",
@@ -33,13 +33,13 @@
    "name": "里見第2リフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "雪ん子パーク「ぷぷら」",
    "sector": null,
    "kind": "Lift",
-   "status": "UNKNOWN"
+   "status": "IN_PREVISION"
   }
  ],
  "tz": "Asia/Tokyo",
@@ -72,8 +72,8 @@
    "name": "雪ん子パークぷぷら",
    "sector": null,
    "level": "park",
-   "status": "UNKNOWN"
+   "status": "IN_PREVISION"
   }
  ],
- "checked": "2026-12-31T22:07:24+00:00"
+ "checked": "2027-01-01T10:07:31+00:00"
 }

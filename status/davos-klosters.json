@@ -138,18 +138,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Usser Isch-Express",
-   "sector": "Jakobshorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Bräma Jet",
-   "sector": "Jakobshorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Carjöl – Carjöler Rank",
    "sector": "Jakobshorn",
    "kind": "Chairlift",
@@ -171,6 +159,18 @@
    "name": "Güggel – Jakobshorn",
    "sector": "Jakobshorn",
    "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Usser Isch-Express",
+   "sector": "Jakobshorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Bräma Jet",
+   "sector": "Jakobshorn",
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -325,5 +325,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2027-01-01T09:47:16+00:00"
+ "checked": "2027-01-01T10:07:31+00:00"
 }

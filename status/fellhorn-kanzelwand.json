@@ -54,18 +54,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Zweiländerbahn",
-   "sector": "Kanzelwand",
-   "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Zwerenalpbahn",
-   "sector": "Kanzelwand",
-   "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Kesslerlift",
    "sector": "Kanzelwand",
    "kind": "Lift",
@@ -78,6 +66,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Zweiländerbahn",
+   "sector": "Kanzelwand",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zwerenalpbahn",
+   "sector": "Kanzelwand",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Schwandlift",
    "sector": "Kanzelwand",
    "kind": "Lift",
@@ -86,12 +86,6 @@
  ],
  "tz": "Europe/Berlin",
  "runs": [
-  {
-   "name": "1 Faistenoy-Abfahrt",
-   "sector": "Fellhorn",
-   "level": "red",
-   "status": "OPEN"
-  },
   {
    "name": "2 Schlappold-Abfahrt",
    "sector": "Fellhorn",
@@ -189,6 +183,12 @@
    "status": "OPEN"
   },
   {
+   "name": "1 Faistenoy-Abfahrt",
+   "sector": "Fellhorn",
+   "level": "red",
+   "status": "IN_PREVISION"
+  },
+  {
    "name": "9 Katzenkopf-Piste",
    "sector": "Fellhorn",
    "level": "red",
@@ -205,12 +205,6 @@
    "sector": "Fellhorn",
    "level": "red",
    "status": "CLOSED"
-  },
-  {
-   "name": "12 2-Länder-Piste",
-   "sector": "Kanzelwand",
-   "level": "red",
-   "status": "OPEN"
   },
   {
    "name": "14 Zwerenalp-Piste",
@@ -237,6 +231,12 @@
    "status": "OPEN"
   },
   {
+   "name": "12 2-Länder-Piste",
+   "sector": "Kanzelwand",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "e Buckelpiste Zweiländerbahn",
    "sector": "Kanzelwand",
    "level": "black",
@@ -255,5 +255,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T09:07:15+00:00"
+ "checked": "2027-01-01T10:07:31+00:00"
 }

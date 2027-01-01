@@ -2,7 +2,7 @@
  "resort": "Gourette",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/gourette/infos-neige",
- "updated": "2027-01-01T09:35:00+01:00",
+ "updated": "2027-01-01T10:00:00+01:00",
  "station": {
   "open": true,
   "hours": "Ley 08:00–18:00 · Station 09:00–17:30"
@@ -24,7 +24,7 @@
    "name": "Sarriere",
    "sector": "Secteur Cotch",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Cinto.",
@@ -99,13 +99,13 @@
    "name": "Prehistoire",
    "sector": "Secteur Cotch",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Cotch rouge",
    "sector": "Secteur Cotch",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La Glaciere",
@@ -228,5 +228,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T09:47:16+00:00"
+ "checked": "2027-01-01T10:07:31+00:00"
 }
