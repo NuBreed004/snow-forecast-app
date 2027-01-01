@@ -2,7 +2,7 @@
  "resort": "Solitude Mountain Resort",
  "operator": "Solitude Mountain Resort",
  "source": "https://solitudemountain.com/mountain-and-village/conditions-and-maps",
- "updated": "2027-01-01T12:01:12-07:00",
+ "updated": "2027-01-01T13:46:38-07:00",
  "station": {
   "open": true
  },
@@ -59,7 +59,7 @@
    "name": "Summit Express",
    "sector": "Solitude Canyon",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Honeycomb Return",
@@ -338,13 +338,13 @@
    "name": "Back Door",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Broadway",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Cathedral Cirque",
@@ -356,31 +356,31 @@
    "name": "Corner Chute",
    "sector": "Solitude Canyon",
    "level": "black",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Dynamite",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Front Door",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Headwall Forest",
    "sector": "Solitude Canyon",
    "level": "black",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Liberty",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Middle Slope",
@@ -398,7 +398,7 @@
    "name": "Mine",
    "sector": "Solitude Canyon",
    "level": "blue",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "North Star",
@@ -446,7 +446,7 @@
    "name": "Shaft",
    "sector": "Solitude Canyon",
    "level": "black",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "SolBright",
@@ -641,5 +641,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T19:07:14+00:00"
+ "checked": "2027-01-01T20:47:14+00:00"
 }
