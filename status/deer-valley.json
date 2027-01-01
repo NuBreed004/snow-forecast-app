@@ -2,7 +2,7 @@
  "resort": "Deer Valley Resort",
  "operator": "Deer Valley Resort",
  "source": "https://www.deervalley.com/explore-the-mountain/mountain-report",
- "updated": "2027-01-01T08:59:36-07:00",
+ "updated": "2027-01-01T09:27:42-07:00",
  "station": {
   "open": true
  },
@@ -113,7 +113,7 @@
    "name": "East Village Gondola Mid Station",
    "sector": "Park Peak",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Pinyon Express",
@@ -782,7 +782,7 @@
    "name": "Ontario Bowl",
    "sector": "Flagstaff Mountain",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Ontario (Lower)",
@@ -944,7 +944,7 @@
    "name": "Exchange",
    "sector": "Park Peak",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Fallon",
@@ -1613,5 +1613,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T16:07:16+00:00"
+ "checked": "2027-01-01T16:27:16+00:00"
 }

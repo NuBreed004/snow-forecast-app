@@ -2,7 +2,7 @@
  "resort": "Piau-Engaly",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/piau-engaly/infos-neige",
- "updated": "2027-01-01T16:00:00+01:00",
+ "updated": "2027-01-01T16:25:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:00"
@@ -18,7 +18,7 @@
    "name": "Tapis école",
    "sector": "Remontees Mecaniques",
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Engaly",
@@ -36,31 +36,31 @@
    "name": "Mouscades",
    "sector": "Remontees Mecaniques",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Lac",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Telecorde Mouscades",
    "sector": "Remontees Mecaniques",
    "kind": "Rope tow",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Marmottes 1",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Marmottes 2",
    "sector": "Remontees Mecaniques",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Paris",
@@ -69,31 +69,31 @@
    "name": "Ecole",
    "sector": "Pistes",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Edelweiss",
    "sector": "Pistes",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Isards",
    "sector": "Pistes",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Marmottes",
    "sector": "Pistes",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "ESF",
    "sector": "Pistes",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "3 Ruisseaux",
@@ -147,7 +147,7 @@
    "name": "Fontaine",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Grande Bleue Bas",
@@ -165,13 +165,13 @@
    "name": "Grives",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Laquette",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Liaison Cantoural",
@@ -189,7 +189,7 @@
    "name": "Lys",
    "sector": "Pistes",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Perce-Neige",
@@ -309,8 +309,8 @@
    "name": "La Vidoni",
    "sector": "Pistes",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T16:07:16+00:00"
+ "checked": "2027-01-01T16:27:16+00:00"
 }

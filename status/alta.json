@@ -2,14 +2,14 @@
  "resort": "Alta Ski Area",
  "operator": "Alta Ski Area",
  "source": "https://www.alta.com/lift-terrain-status",
- "updated": "2026-12-31T16:30:00-07:00",
+ "updated": "2027-01-01T09:21:00-07:00",
  "station": null,
  "lifts": [
   {
    "name": "Sunnyside",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Supreme",
@@ -21,19 +21,19 @@
    "name": "Sugarloaf",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Collins",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Wildcat",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   }
  ],
  "tz": "America/Denver",
@@ -42,61 +42,61 @@
    "name": "Patsey Marley",
    "sector": "Sunnyside",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Crooked Mile",
    "sector": "Sunnyside",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Sugar Way",
    "sector": "Sunnyside",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Dipsy Doodle",
    "sector": "Sunnyside",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Sunnyside",
    "sector": "Sunnyside",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Blue Bell",
    "sector": "Sunnyside",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Home Run",
    "sector": "Sunnyside",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Race Hill",
    "sector": "Sunnyside",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Vail Ridge",
    "sector": "Sunnyside",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Over the River",
    "sector": "Sunnyside",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Summer Road",
@@ -252,31 +252,31 @@
    "name": "Devil's Elbow",
    "sector": "Sugarloaf",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Rollercoaster",
    "sector": "Sugarloaf",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Razor Back",
    "sector": "Sugarloaf",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Sugar Bowl",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Gravy Boat",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "East Baldy Traverse (EBT)",
@@ -288,19 +288,19 @@
    "name": "Extrovert",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Amen",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Supreme Access",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Cecret Chutes",
@@ -324,7 +324,7 @@
    "name": "Chartreuse",
    "sector": "Sugarloaf",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Glory Gulch",
@@ -372,31 +372,31 @@
    "name": "Rustler Four",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Devil's Way",
    "sector": "Collins",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Collin's Face",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Race Course",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Mambo",
    "sector": "Collins",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "High Main Street",
@@ -414,67 +414,67 @@
    "name": "Spring Valley",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Strawberry",
    "sector": "Collins",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Sunspot",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Race Course Saddle",
    "sector": "Collins",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Saddle Traverse",
    "sector": "Collins",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Corkscrew",
    "sector": "Collins",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Nina's",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Lower Rustler",
    "sector": "Collins",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Meadow",
    "sector": "Collins",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Nordic Ski Track - 3km",
    "sector": "Collins",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Lower Sunspot",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Eddie's High Nowhere",
@@ -486,163 +486,163 @@
    "name": "Gunsight",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "High Greeley",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Greeley Bowl",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Greeley Hill",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "High Traverse",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "High Race Course",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "High Sunspot",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Spruces",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Columbine",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Watson Line",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Annie's",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Jake's",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "No Name",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Santa Claus",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Jitterbug",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Christmas Tree",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Stone Crusher",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Lone Pine",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Alf's High Rustler",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Regal Chute",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Hourglass Chute",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Eagle's Nest",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "North Rustler",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "High Nowhere",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "180 Bend",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "West Rustler",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Fred's Slot",
    "sector": "Collins",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Ballroom",
@@ -678,74 +678,74 @@
    "name": "Aggie's Alley",
    "sector": "Wildcat",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Blitz",
    "sector": "Wildcat",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Taint",
    "sector": "Wildcat",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Stimulation",
    "sector": "Wildcat",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Johnson's Warm-up",
    "sector": "Wildcat",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Punch Bowl",
    "sector": "Wildcat",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Bear Paw",
    "sector": "Wildcat",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Rock Gully",
    "sector": "Wildcat",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Wildcat Face",
    "sector": "Wildcat",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Wildcat Bowl",
    "sector": "Wildcat",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Westward Ho",
    "sector": "Wildcat",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Blackjack/Snowbird Return",
    "sector": "Wildcat",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T23:47:18+00:00"
+ "checked": "2027-01-01T16:27:16+00:00"
 }

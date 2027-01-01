@@ -2,7 +2,7 @@
  "resort": "Wisp Resort",
  "operator": "Wisp Resort",
  "source": "https://www.wispresort.com/mountain-report-cams/",
- "updated": "2027-01-01T07:17:00-05:00",
+ "updated": "2027-01-01T11:12:00-05:00",
  "station": null,
  "lifts": [
   {
@@ -39,7 +39,7 @@
    "name": "Chair 6",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Chair 7",
@@ -132,7 +132,7 @@
    "name": "Long View",
    "sector": "Front Side Trails",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Muskrat",
@@ -198,7 +198,7 @@
    "name": "Little Dipper",
    "sector": "North Camp Trails",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Logger's Way",
@@ -273,5 +273,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T12:27:14+00:00"
+ "checked": "2027-01-01T16:27:16+00:00"
 }

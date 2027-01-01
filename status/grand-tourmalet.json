@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2027-01-01T15:55:00+01:00",
+ "updated": "2027-01-01T16:15:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -42,7 +42,7 @@
    "name": "TK Campana",
    "sector": "Barèges",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "TK Etoile 1 - 2",
@@ -54,7 +54,7 @@
    "name": "TK Toue",
    "sector": "Barèges",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tapis Granges",
@@ -90,7 +90,7 @@
    "name": "TSD Pourteilh",
    "sector": "Mongie",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TS 4 Termes",
@@ -120,7 +120,7 @@
    "name": "TS Panoramic",
    "sector": "Mongie",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "TS Sapins",
@@ -213,7 +213,7 @@
    "name": "Col",
    "sector": "Barèges",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Colonque",
@@ -249,7 +249,7 @@
    "name": "Toue",
    "sector": "Barèges",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tourmalet Bleue",
@@ -393,13 +393,13 @@
    "name": "Panoramic Bleue",
    "sector": "Mongie",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Pourteilh Bleue",
    "sector": "Mongie",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sapins Bleue",
@@ -411,7 +411,7 @@
    "name": "Sud Bleue",
    "sector": "Mongie",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Tour de France",
@@ -423,13 +423,13 @@
    "name": "Coume",
    "sector": "Mongie",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Coume Lounque",
    "sector": "Mongie",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Gentianes",
@@ -480,5 +480,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T16:07:16+00:00"
+ "checked": "2027-01-01T16:27:16+00:00"
 }
