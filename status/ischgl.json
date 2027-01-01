@@ -120,6 +120,24 @@
    "status": "OPEN"
   },
   {
+   "name": "Grivaleabahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mullerbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Visnitzbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Milolift (Übungslift)",
    "sector": null,
    "kind": "Drag lift",
@@ -147,12 +165,6 @@
    "name": "Blais Grondalift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Viderjochbahn 2",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -246,25 +258,7 @@
    "status": "CLOSED"
   },
   {
-   "name": "Grivaleabahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Mullerbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Flimsattelbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Visnitzbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -277,6 +271,12 @@
   },
   {
    "name": "Greitspitzbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Viderjochbahn 2",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -441,12 +441,6 @@
    "status": "OPEN"
   },
   {
-   "name": "62b Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "62a Viderjoch - Alp Trida",
    "sector": null,
    "level": "red",
@@ -456,6 +450,48 @@
    "name": "63 Idjoch - Alp Trida",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "65 Visnitzbahn Berg - Alp Trida",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "65a Visnitzbahn Berg - Alp Trida",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "66 Visnitzbahn Berg - Alp Bella",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "67 Mullerbahn Berg - Alp Trida",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "68 Muller Berg - Muller Tal",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "68a Muller Berg - Muller Tal",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "68b Muller Bergstation - Alp Trida",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -480,6 +516,12 @@
    "name": "71 Viderjochbahn Berg - Salaas",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "76 Grivaleabahn Berg - Grivaleabahn Tal",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -717,51 +759,15 @@
    "status": "CLOSED"
   },
   {
-   "name": "64 Idjoch - Salaas",
+   "name": "62b Viderjoch - Alp Trida",
    "sector": null,
    "level": "blue",
    "status": "CLOSED"
   },
   {
-   "name": "65 Visnitzbahn Berg - Alp Trida",
+   "name": "64 Idjoch - Salaas",
    "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "65a Visnitzbahn Berg - Alp Trida",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "66 Visnitzbahn Berg - Alp Bella",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "67 Mullerbahn Berg - Alp Trida",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "68 Muller Berg - Muller Tal",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "68a Muller Berg - Muller Tal",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "68b Muller Bergstation - Alp Trida",
-   "sector": null,
-   "level": "red",
+   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -789,12 +795,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "76 Grivaleabahn Berg - Grivaleabahn Tal",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "80 Schipiste nach Samnaun Dorf",
    "sector": null,
    "level": "red",
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T18:27:16+00:00"
+ "checked": "2027-01-01T06:07:17+00:00"
 }

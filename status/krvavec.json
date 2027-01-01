@@ -2,7 +2,7 @@
  "resort": "Krvavec",
  "operator": "RTC Krvavec",
  "source": "https://www.rtc-krvavec.si/krvavec-live",
- "updated": "2026-12-31T07:46:00+01:00",
+ "updated": "2026-12-31T21:42:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -27,7 +27,7 @@
    "name": "Dvosedežnica Njivice 1",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Dvosedežnica Njivice 2",
@@ -126,7 +126,7 @@
    "name": "7 Otroška",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "8 Loacker park",
@@ -144,7 +144,7 @@
    "name": "10 Vrh Krvavca - Gradišče - Tiha dolina",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "11 Njivice - Gradišče",
@@ -180,7 +180,7 @@
    "name": "17 Poligon Triglav: FIS race course (1)",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "17a Proga Jureta Koširja",
@@ -204,7 +204,7 @@
    "name": "18 Vrh Krvavca - plato - Tiha dolina",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "18a INTERSPORT proga",
@@ -237,5 +237,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T06:47:14+00:00"
+ "checked": "2027-01-01T06:07:17+00:00"
 }

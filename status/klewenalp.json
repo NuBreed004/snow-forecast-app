@@ -9,19 +9,19 @@
    "name": "Beckenried-Klewenalp",
    "sector": null,
    "kind": "Cable car",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Emmetten-Stockhütte",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Klewenboden",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Theo's Zauberteppich Klewenboden",
@@ -33,19 +33,19 @@
    "name": "Ergglen",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Junior 1",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Junior 2",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Klewenstock",
@@ -57,13 +57,13 @@
    "name": "Chälen",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Aengi",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Verbindungslift Twäregg",
@@ -102,25 +102,25 @@
    "name": "Chälen (3.6 km)",
    "sector": null,
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Holderli (2.2 km)",
    "sector": null,
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Büel (3.7 km)",
    "sector": null,
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Aengital (2.0 km)",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Klewenstock (2.1 km)",
@@ -132,19 +132,19 @@
    "name": "Junior (0.6 km)",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Blauweiss (0.6 km)",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ergglen (1.2 km)",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Twäregg (2.1 km)",
@@ -183,5 +183,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T17:27:14+00:00"
+ "checked": "2027-01-01T06:07:17+00:00"
 }
