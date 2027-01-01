@@ -164,31 +164,31 @@
   {
    "name": "12-TC Côte du Bois",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "16-TSD Medaille d'Or",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "17-TSD Ravieres",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "18-TSD Tête de Bellard",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "24-TSF le Chaput",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -218,7 +218,7 @@
   {
    "name": "15-TK Petite Verdette",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -260,19 +260,19 @@
   {
    "name": "70-TSD Choseaux",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "71-TSD Rouet",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "75-TSD Eau d Olle",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -296,13 +296,13 @@
   {
    "name": "73-TSF 3 Lacs",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "74-TSF Petit Perron",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -326,7 +326,7 @@
   {
    "name": "72-TK Bancs",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -356,7 +356,7 @@
   {
    "name": "4-TS Ormet",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -374,7 +374,7 @@
   {
    "name": "2-TK Epinette",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -392,7 +392,7 @@
   {
    "name": "1-Tapis Ourson",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   }
  ],
@@ -683,7 +683,7 @@
   {
    "name": "Grands Lutins",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -707,13 +707,13 @@
   {
    "name": "Comborciere",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Escargot",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -785,7 +785,7 @@
   {
    "name": "La Cote du Bois",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -797,7 +797,7 @@
   {
    "name": "La Grande Verdette",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -809,13 +809,13 @@
   {
    "name": "Le Coq",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Les Gorges",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -833,13 +833,13 @@
   {
    "name": "Piste A Pat",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Renard",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -971,7 +971,7 @@
   {
    "name": "Blanchons",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -995,7 +995,7 @@
   {
    "name": "Col des Lacs",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1013,7 +1013,7 @@
   {
    "name": "Longe Combe",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1025,13 +1025,13 @@
   {
    "name": "Myrtilles",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Panoramique Bas",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1043,13 +1043,13 @@
   {
    "name": "Vallons",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Aiguille",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1061,7 +1061,7 @@
   {
    "name": "Edelweiss",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1091,7 +1091,7 @@
   {
    "name": "Tufs",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1103,7 +1103,7 @@
   {
    "name": "Etendard",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -1181,7 +1181,7 @@
   {
    "name": "Liaison Coin",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1193,7 +1193,7 @@
   {
    "name": "Ormet Inferieur B",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1245,5 +1245,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T07:47:14+00:00"
+ "checked": "2027-01-01T08:07:15+00:00"
 }

@@ -38,7 +38,7 @@
   {
    "name": "TK Stade de Slalom",
    "sector": "Flaine - Aup de Veran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "TSD Tete des Verds",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "Telebenne",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -116,13 +116,13 @@
   {
    "name": "TS Gerats",
    "sector": "Flaine - Grands Vans",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "TK la Foret",
    "sector": "Flaine - Grands Vans",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "Tapis Bissac",
    "sector": "Flaine - Grands Vans",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -275,7 +275,7 @@
   {
    "name": "Epicea",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -293,7 +293,7 @@
   {
    "name": "Emeraude",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -341,7 +341,7 @@
   {
    "name": "Azurite",
    "sector": "Flaine - Grandes Platieres",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -425,25 +425,25 @@
   {
    "name": "Malachite",
    "sector": "Flaine - Grands Vans",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Opale",
    "sector": "Flaine - Grands Vans",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Aigue Marine",
    "sector": "Flaine - Grands Vans",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Baudroie",
    "sector": "Flaine - Grands Vans",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -507,5 +507,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T07:47:14+00:00"
+ "checked": "2027-01-01T08:07:15+00:00"
 }

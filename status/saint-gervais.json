@@ -8,7 +8,7 @@
   {
    "name": "TC Princesse",
    "sector": "Princesse",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -38,7 +38,7 @@
   {
    "name": "TC Bettex",
    "sector": "Saint-Gervais",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "TSD Mont Rosset",
    "sector": "Saint-Gervais",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
@@ -80,7 +80,7 @@
   {
    "name": "TK Bettex",
    "sector": "Saint-Gervais",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -104,7 +104,7 @@
   {
    "name": "TK Ecole",
    "sector": "Saint-Gervais",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -122,7 +122,7 @@
   {
    "name": "TK Venaz",
    "sector": "Saint-Gervais",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "TSD Chattrix",
    "sector": "Saint-Nicolas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -152,7 +152,7 @@
   {
    "name": "TS Chef Lieu",
    "sector": "Saint-Nicolas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -245,7 +245,7 @@
   {
    "name": "Chateluy",
    "sector": "Saint-Gervais",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -269,7 +269,7 @@
   {
    "name": "Marmottons",
    "sector": "Saint-Gervais",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -293,7 +293,7 @@
   {
    "name": "La Finance",
    "sector": "Saint-Gervais",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -335,7 +335,7 @@
   {
    "name": "La Crete",
    "sector": "Saint-Gervais",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -431,7 +431,7 @@
   {
    "name": "Les Chattrix",
    "sector": "Saint-Nicolas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -537,5 +537,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T07:47:14+00:00"
+ "checked": "2027-01-01T08:07:15+00:00"
 }

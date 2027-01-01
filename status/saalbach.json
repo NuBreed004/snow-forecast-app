@@ -2,9 +2,15 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2027-01-01T08:47:00+01:00",
+ "updated": "2027-01-01T09:07:00+01:00",
  "station": null,
  "lifts": [
+  {
+   "name": "F1 Streuböden I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
   {
    "name": "D1b Reiterkogel II",
    "sector": null,
@@ -12,13 +18,13 @@
    "status": "OPEN"
   },
   {
-   "name": "H1 Kohlmaisbahn I",
+   "name": "B1 12er KOGEL I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "B1 12er KOGEL I",
+   "name": "H1 Kohlmaisbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -36,13 +42,13 @@
    "status": "OPEN"
   },
   {
-   "name": "L1 Asitzbahn I",
+   "name": "C1 Hochalmbahn",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "C1 Hochalmbahn",
+   "name": "L1 Asitzbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -66,12 +72,6 @@
    "status": "OPEN"
   },
   {
-   "name": "F1 Streuböden I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "I2 Schönleitenbahn II",
    "sector": null,
    "kind": "Gondola",
@@ -84,13 +84,13 @@
    "status": "OPEN"
   },
   {
-   "name": "H2 Kohlmaisbahn II",
+   "name": "B2 12er KOGEL II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "B2 12er KOGEL II",
+   "name": "H2 Kohlmaisbahn II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -114,6 +114,12 @@
    "status": "OPEN"
   },
   {
+   "name": "A3 Westgipfelbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "L3 Steinbergbahn I",
    "sector": null,
    "kind": "Gondola",
@@ -132,7 +138,7 @@
    "status": "OPEN"
   },
   {
-   "name": "A3 Westgipfelbahn I",
+   "name": "E4 Reckmoos Süd",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -151,12 +157,6 @@
   },
   {
    "name": "L4 Steinbergbahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "E4 Reckmoos Süd",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -186,6 +186,12 @@
    "status": "OPEN"
   },
   {
+   "name": "C2 Spieleck 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "D2 Hasenauer 8er",
    "sector": null,
    "kind": "Chairlift",
@@ -193,12 +199,6 @@
   },
   {
    "name": "G2 Bernkogel 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "C2 Spieleck 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -258,6 +258,18 @@
    "status": "OPEN"
   },
   {
+   "name": "L5 Asitzgipfelbahn 8er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H5 Magic 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "D5 Sunliner 4er",
    "sector": null,
    "kind": "Chairlift",
@@ -271,18 +283,6 @@
   },
   {
    "name": "B5 Zehner 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "L5 Asitzgipfelbahn 8er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "H5 Magic 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T07:47:14+00:00"
+ "checked": "2027-01-01T08:07:15+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Gourette",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/gourette/infos-neige",
- "updated": "2027-01-01T07:40:00+01:00",
+ "updated": "2027-01-01T08:00:00+01:00",
  "station": {
   "open": true,
   "hours": "Ley 08:00–18:00 · Station 09:00–17:30"
@@ -24,7 +24,7 @@
    "name": "Sarriere",
    "sector": "Secteur Cotch",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Cinto.",
@@ -66,13 +66,13 @@
    "name": "Plaa Segoune",
    "sector": "Secteur Pene Blanque",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Anglas",
    "sector": "Secteur Pene Blanque",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Paris",
@@ -81,7 +81,7 @@
    "name": "La Foret",
    "sector": "Secteur Cotch",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Les Muguets",
@@ -93,19 +93,19 @@
    "name": "Les Rhododendrons",
    "sector": "Secteur Cotch",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Prehistoire",
    "sector": "Secteur Cotch",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Cotch rouge",
    "sector": "Secteur Cotch",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "La Glaciere",
@@ -117,7 +117,7 @@
    "name": "Les Cretets",
    "sector": "Secteur Cotch",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Sarriere",
@@ -201,7 +201,7 @@
    "name": "La Combe",
    "sector": "Secteur Pene Blanque",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Les Myrtilles",
@@ -213,13 +213,13 @@
    "name": "Pene Blanque",
    "sector": "Secteur Pene Blanque",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Pene Medaa",
    "sector": "Secteur Pene Blanque",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Les Flancs du Ger",
@@ -228,5 +228,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T07:47:14+00:00"
+ "checked": "2027-01-01T08:07:15+00:00"
 }

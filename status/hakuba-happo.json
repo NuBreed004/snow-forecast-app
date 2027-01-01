@@ -2,7 +2,7 @@
  "resort": "Hakuba Happo-one",
  "operator": "Happo-one",
  "source": "https://www.happo-one.jp/en/gelande/lift-report/",
- "updated": "2027-01-01T03:28:43+00:00",
+ "updated": "2027-01-01T07:54:48+00:00",
  "station": null,
  "lifts": [
   {
@@ -21,7 +21,7 @@
    "name": "Sakka Kitaone Quad",
    "sector": null,
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Sakka 3",
@@ -57,19 +57,19 @@
    "name": "Kokusai 3",
    "sector": null,
    "kind": "Lift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Kokusai 1",
    "sector": null,
    "kind": "Lift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Panorama",
    "sector": null,
    "kind": "Lift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Shirakaba 2",
@@ -87,7 +87,7 @@
    "name": "Adam Gondola",
    "sector": null,
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Nakiyama 3",
@@ -111,7 +111,7 @@
    "name": "Happo Riesen Quad",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "HOLD"
   },
   {
    "name": "Usagidaira",
@@ -133,5 +133,5 @@
   }
  ],
  "tz": "Asia/Tokyo",
- "checked": "2027-01-01T07:27:14+00:00"
+ "checked": "2027-01-01T08:07:15+00:00"
 }

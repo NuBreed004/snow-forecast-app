@@ -198,6 +198,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Flimsattelbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Visnitzbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -228,9 +234,21 @@
    "status": "OPEN"
   },
   {
+   "name": "Greitspitzbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Blais Grondalift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Viderjochbahn 2",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -258,27 +276,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "Flimsattelbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Alp Trider Ecklift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Greitspitzbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Viderjochbahn 2",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "CLOSED"
   }
  ],
@@ -567,12 +567,6 @@
    "status": "OPEN"
   },
   {
-   "name": "60 Alp Trida - Samnaun Laret",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "62 Viderjoch - Alp Trida",
    "sector": null,
    "level": "blue",
@@ -585,7 +579,19 @@
    "status": "OPEN"
   },
   {
+   "name": "62b Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "63 Idjoch - Alp Trida",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "64 Idjoch - Salaas",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -651,13 +657,43 @@
    "status": "OPEN"
   },
   {
+   "name": "70 Greitspitze - Salaas",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "70a Greitspitze - Salaas",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "71 Viderjochbahn Berg - Salaas",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
   },
   {
+   "name": "72 Greitspitze - 72a",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "72a Idjoch - Salaas",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "76 Grivaleabahn Berg - Grivaleabahn Tal",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "80 Schipiste nach Samnaun Dorf",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -672,6 +708,12 @@
    "name": "80b Samnaun Dorf – Talstation Ravaisch",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "80c Zeblasbahn Bergstation - Samnaun",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -753,55 +795,13 @@
    "status": "CLOSED"
   },
   {
+   "name": "60 Alp Trida - Samnaun Laret",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "61 Grivaleabahn Tal - Samnaun Laret",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "62b Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "64 Idjoch - Salaas",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "70 Greitspitze - Salaas",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "70a Greitspitze - Salaas",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "72 Greitspitze - 72a",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "72a Idjoch - Salaas",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "80 Schipiste nach Samnaun Dorf",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "80c Zeblasbahn Bergstation - Samnaun",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T07:27:14+00:00"
+ "checked": "2027-01-01T08:07:15+00:00"
 }

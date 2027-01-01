@@ -120,16 +120,16 @@
    "status": "OPEN"
   },
   {
+   "name": "Obertalbahn",
+   "sector": "Hochwurzen",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Hopsilift",
    "sector": "Hochwurzen",
    "kind": "Drag lift",
    "status": "OPEN"
-  },
-  {
-   "name": "Obertalbahn",
-   "sector": "Hochwurzen",
-   "kind": "Gondola",
-   "status": "CLOSED"
   },
   {
    "name": "Schütterlift",
@@ -139,5 +139,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T07:07:15+00:00"
+ "checked": "2027-01-01T08:07:15+00:00"
 }

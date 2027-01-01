@@ -72,6 +72,12 @@
    "kind": "Cable car"
   },
   {
+   "name": "Kesslerlift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
    "name": "Koblat",
    "sector": null,
    "status": "OPEN",
@@ -82,6 +88,12 @@
    "sector": null,
    "status": "OPEN",
    "kind": "Drag lift"
+  },
+  {
+   "name": "Möserbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
   },
   {
    "name": "Muttelberg",
@@ -168,6 +180,12 @@
    "kind": "Chairlift"
   },
   {
+   "name": "Swisscord",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
    "name": "Walmendingerhornbahn",
    "sector": null,
    "status": "OPEN",
@@ -204,18 +222,6 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Kesslerlift",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Drag lift"
-  },
-  {
-   "name": "Möserbahn",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Nebelhorn Gipfelbahn",
    "sector": null,
    "status": "IN_PREVISION",
@@ -232,12 +238,6 @@
    "sector": null,
    "status": "IN_PREVISION",
    "kind": "Drag lift"
-  },
-  {
-   "name": "Swisscord",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Lift"
   },
   {
    "name": "Zweiländerbahn",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T07:47:14+00:00"
+ "checked": "2027-01-01T08:07:15+00:00"
 }

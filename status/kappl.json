@@ -12,6 +12,36 @@
    "status": "OPEN"
   },
   {
+   "name": "Sesselbahn Alblitt mit Haube",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sesselbahn Alblittkopf mit Haube",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sesselbahn Gongall",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Mardinalift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Alblittlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Förderband Sunny I mit Galerie 200m",
    "sector": null,
    "kind": "Magic carpet",
@@ -24,52 +54,34 @@
    "status": "OPEN"
   },
   {
-   "name": "Förderband Sunny IV mit Galerie 24 m",
+   "name": "Förderband Sunny III mit Galerie 100m",
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
   },
   {
-   "name": "Sesselbahn Alblitt mit Haube",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Sesselbahn Alblittkopf mit Haube",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Sesselbahn Gongall",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Mardinalift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Alblittlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Förderband Sunny III mit Galerie 100m",
+   "name": "Förderband Sunny IV mit Galerie 24 m",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Vienna",
  "runs": [
   {
    "name": "1 Mardinaabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "2 Gongallabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "2a Gongallwiesenabfahrt",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -147,16 +159,10 @@
    "status": "OPEN"
   },
   {
-   "name": "2 Gongallabfahrt",
+   "name": "15 Oberhaus Hof",
    "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "2a Gongallwiesenabfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
+   "level": "route",
+   "status": "OPEN"
   },
   {
    "name": "3 Bergwiesenabfahrt",
@@ -174,12 +180,6 @@
    "name": "9a Bergwiesen-Skiweg",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "15 Oberhaus Hof",
-   "sector": null,
-   "level": "route",
    "status": "CLOSED"
   },
   {
@@ -207,5 +207,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T06:27:35+00:00"
+ "checked": "2027-01-01T08:07:15+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Gransnow Okuibuki",
  "operator": "Gransnow Okuibuki",
  "source": "https://www.okuibuki.co.jp/gelande/",
- "updated": "2026-12-31T17:00:00+09:00",
+ "updated": "2027-01-01T17:00:00+09:00",
  "station": null,
  "lifts": [
   {
@@ -15,7 +15,7 @@
    "name": "モンブランペア",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "バラエティークワッド",
@@ -27,7 +27,7 @@
    "name": "チャンピオントリプル",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "パラダイスペアa線・b線",
@@ -63,7 +63,7 @@
    "name": "トンネル付動く歩道（オレンジ）",
    "sector": null,
    "kind": "Lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
  "tz": "Asia/Tokyo",
@@ -72,7 +72,7 @@
    "name": "ビギナーゲレンデ",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "ファミリーゲレンデ",
@@ -102,7 +102,7 @@
    "name": "ダイナミックコース",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "アルペンコース",
@@ -153,5 +153,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2026-12-31T23:47:18+00:00"
+ "checked": "2027-01-01T08:07:15+00:00"
 }

@@ -72,6 +72,24 @@
    "status": "OPEN"
   },
   {
+   "name": "Rüfikopfbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rüfikopfbahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schafalplift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Schlegelkopfbahn I",
    "sector": null,
    "kind": "Chairlift",
@@ -87,6 +105,12 @@
    "name": "Schlosskopfbahn",
    "sector": null,
    "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schüttbodenlift",
+   "sector": null,
+   "kind": "Drag lift",
    "status": "OPEN"
   },
   {
@@ -111,6 +135,18 @@
    "name": "Trittalpbahn",
    "sector": null,
    "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trittkopfbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trittkopfbahn II",
+   "sector": null,
+   "kind": "Gondola",
    "status": "OPEN"
   },
   {
@@ -144,6 +180,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Zürserseebahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Auenfeldjet",
    "sector": null,
    "kind": "Gondola",
@@ -153,48 +195,6 @@
    "name": "Flexenbahn",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Rüfikopfbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Rüfikopfbahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Schafalplift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Schüttbodenlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Trittkopfbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Trittkopfbahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Zürserseebahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "CLOSED"
   }
  ],
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T07:47:14+00:00"
+ "checked": "2027-01-01T08:07:15+00:00"
 }

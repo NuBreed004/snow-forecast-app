@@ -11,13 +11,13 @@
   {
    "name": "TC Le Mélezet",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "TS Le Carrelet",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -41,13 +41,13 @@
   {
    "name": "TK Les Avenières",
    "sector": "Pra Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TSD La Repose",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -59,13 +59,13 @@
   {
    "name": "TS Le Clot",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "TK Les Granges",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -77,13 +77,13 @@
   {
    "name": "TK St Joseph",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TLC Pré Pinet",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Magic carpet"
   }
  ],
@@ -270,5 +270,5 @@
    "level": "black"
   }
  ],
- "checked": "2026-12-31T17:07:16+00:00"
+ "checked": "2027-01-01T08:07:15+00:00"
 }

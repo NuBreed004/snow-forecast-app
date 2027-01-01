@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2027-01-01T08:39:00+01:00",
+ "updated": "2027-01-01T08:52:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -27,7 +27,7 @@
    "name": "Funispace",
    "sector": "Verbier",
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Mont-Gelé",
@@ -63,7 +63,7 @@
    "name": "Lac des Vaux 1",
    "sector": "Verbier",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lac des Vaux 2",
@@ -510,13 +510,13 @@
    "name": "Lacs",
    "sector": "Verbier",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lacs",
    "sector": "Verbier",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lacs II",
@@ -816,19 +816,19 @@
    "name": "L'Eteygeon",
    "sector": "4 Vallées",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "La Dent",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La Jean-Pierre",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La Meina",
@@ -840,7 +840,7 @@
    "name": "La Nationale",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La petite Combe",
@@ -1044,8 +1044,8 @@
    "name": "Variante Pracondu",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T07:47:14+00:00"
+ "checked": "2027-01-01T08:07:15+00:00"
 }

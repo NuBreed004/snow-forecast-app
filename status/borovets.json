@@ -8,7 +8,7 @@
   {
    "name": "Gondola",
    "sector": "Borovets",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "Drag lift Markudjik 0",
    "sector": "Borovets",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -192,13 +192,13 @@
    "name": "Haramia",
    "sector": "Borovets",
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Suhar",
    "sector": "Borovets",
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Markudjik 1",
@@ -267,5 +267,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-28T19:47:38+00:00"
+ "checked": "2027-01-01T08:07:15+00:00"
 }

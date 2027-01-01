@@ -14,7 +14,7 @@
   {
    "name": "TPH Olympique",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Cable car"
   },
   {
@@ -32,7 +32,7 @@
   {
    "name": "TSD Borsat",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "kind": "Detachable chairlift"
   },
   {
@@ -44,7 +44,7 @@
   {
    "name": "TSD Loyes",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "kind": "Detachable chairlift"
   },
   {
@@ -68,7 +68,7 @@
   {
    "name": "TK Lanches",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "kind": "Drag lift"
   },
   {
@@ -98,7 +98,7 @@
   {
    "name": "TC Vallon",
    "sector": "Fornet/Iseran",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "kind": "Gondola"
   },
   {
@@ -110,13 +110,13 @@
   {
    "name": "TK Signal",
    "sector": "Fornet/Iseran",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TSD Cascade",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -158,7 +158,7 @@
   {
    "name": "TSD Leissieres",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -170,13 +170,13 @@
   {
    "name": "TSD Manchet",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS Cugnai",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "kind": "Chairlift"
   },
   {
@@ -200,7 +200,7 @@
   {
    "name": "TK 3000",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -233,163 +233,163 @@
   {
    "name": "Borsat",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "level": "green"
   },
   {
    "name": "Fresse",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "level": "green"
   },
   {
    "name": "Genepy",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "level": "green"
   },
   {
    "name": "Grand Pre",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Lanches",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Verte",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "3J",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Club des Sports",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Collet",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Criterium",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "DIEBOLD Bas",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "DIEBOLD Haut",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Les Tines",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Moutons",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Fontaine Froide",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "G",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Joseray",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Les Gamelles",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "OK bas",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "OK haut",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "ORANGE bas",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "ORANGE haut",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Raye",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Santons",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Epaule Charvet",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "Face",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "Stade Olympique",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -407,49 +407,49 @@
   {
    "name": "COL",
    "sector": "Fornet/Iseran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Iserane",
    "sector": "Fornet/Iseran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Pont Abatte",
    "sector": "Fornet/Iseran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Pre Chemin",
    "sector": "Fornet/Iseran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Pyramides",
    "sector": "Fornet/Iseran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Vallon",
    "sector": "Fornet/Iseran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Mangard",
    "sector": "Fornet/Iseran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Petit Bois",
    "sector": "Fornet/Iseran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -467,7 +467,7 @@
   {
    "name": "Signal",
    "sector": "Fornet/Iseran",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -509,43 +509,43 @@
   {
    "name": "Pisaillas",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Trav.des Arses",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Cascade",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Combe du Geant",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Moraine",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Lac Ouillette",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Madeleine",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -563,61 +563,61 @@
   {
    "name": "Zone Tranquille de Madeleine",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Col Madeleine",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Glaciers",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "La Fourche",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Lac Parc A Moutons",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Leissieres",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Marais",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Plan Millet",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "St Jacques",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "TR du Laisinant",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -629,25 +629,25 @@
   {
    "name": "Aiglon",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Arcelle",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Cugnai",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Germain Mattis",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -659,19 +659,19 @@
   {
    "name": "M",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Plan",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Route du Col",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -683,7 +683,7 @@
   {
    "name": "Combe Martin",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -695,15 +695,15 @@
   {
    "name": "Rhone Alpes",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "S",
    "sector": "Solaise",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "black"
   }
  ],
- "checked": "2027-01-01T07:47:14+00:00"
+ "checked": "2027-01-01T08:07:15+00:00"
 }
