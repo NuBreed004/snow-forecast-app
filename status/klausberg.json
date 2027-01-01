@@ -6,19 +6,7 @@
  "station": null,
  "lifts": [
   {
-   "name": "K-Express",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Panorama",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Klaussee I | K1",
+   "name": "Steinhauslift",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -30,13 +18,31 @@
    "status": "OPEN"
   },
   {
+   "name": "Klaussee II | K2",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Klaussee I | K1",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Panorama",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Bruggerlift",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
-   "name": "Steinhauslift",
+   "name": "Almboden",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -48,25 +54,19 @@
    "status": "OPEN"
   },
   {
+   "name": "K-Express",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Kids Area | Magic carpet",
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
   },
   {
-   "name": "Almboden",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Sonnen",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Klaussee II | K2",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -75,103 +75,7 @@
  "tz": "Europe/Rome",
  "runs": [
   {
-   "name": "Goasleitn | Steinhauslift",
-   "sector": null,
-   "status": "OPEN",
-   "level": "black"
-  },
-  {
-   "name": "Murmelweg | K2",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Family 1 | Panorama",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Dino Funline | Almboden",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Sonnen 1",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Skiweg Moaregg | Sonnen",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Snowpark K2 | Lower Park",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Kids ski world | Klausiland",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Snowpark K2 | Upper Park",
-   "sector": null,
-   "status": "OPEN",
-   "level": "black"
-  },
-  {
-   "name": "Hexenschuss | K1",
-   "sector": null,
-   "status": "OPEN",
-   "level": "black"
-  },
-  {
-   "name": "Latschenpiste | K2",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Hosenscheisserweg | K2",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Weissnbachl | Valley run",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Almboden",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Gamsboden | K2",
-   "sector": null,
-   "status": "OPEN",
-   "level": "black"
-  },
-  {
-   "name": "Baurschaft | Sonnen",
-   "sector": null,
-   "status": "OPEN",
-   "level": "black"
-  },
-  {
-   "name": "Sledge run Klausberg – St. Johann/San Giovanni",
+   "name": "Klaussee II | K2",
    "sector": null,
    "status": "OPEN",
    "level": "red"
@@ -183,70 +87,10 @@
    "level": "red"
   },
   {
-   "name": "Kernaweg | Panorama",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "S-Line | Sonnen",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Family 3 | Panorama",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
    "name": "Sonnen 2",
    "sector": null,
    "status": "OPEN",
    "level": "black"
-  },
-  {
-   "name": "Panorama 2",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Dureck | K2",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Sledge run Klausberg",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Slope to the valley Klausberg",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Klaussee II | K2",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Abendleite | Almboden",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Family 2 | Panorama",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
   },
   {
    "name": "Klaussee I | K1",
@@ -255,25 +99,145 @@
    "level": "red"
   },
   {
+   "name": "Brugger",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Sledge run Klausberg",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Hexenschuss | K1",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Goasleitn | Steinhauslift",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Almboden",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Abendleite | Almboden",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Weissnbachl | Valley run",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Panorama 2",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "S-Line | Sonnen",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Kernaweg | Panorama",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Latschenpiste | K2",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Family 3 | Panorama",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Baurschaft | Sonnen",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
    "name": "Sattelhorn | K2",
    "sector": null,
    "status": "OPEN",
    "level": "black"
   },
   {
-   "name": "Enzenberg | Valley run",
+   "name": "Sledge run Klausberg – St. Johann/San Giovanni",
    "sector": null,
    "status": "OPEN",
-   "level": "black"
+   "level": "red"
   },
   {
-   "name": "Kristall | Sonnen",
+   "name": "Snowpark K2 | Lower Park",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Family 2 | Panorama",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
   },
   {
-   "name": "Brugger",
+   "name": "Murmelweg | K2",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Sonnen 1",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Kids ski world | Klausiland",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Dino Funline | Almboden",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Gamsboden | K2",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Family 1 | Panorama",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Slope to the valley Klausberg",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
@@ -285,11 +249,47 @@
    "level": "black"
   },
   {
+   "name": "Snowpark K2 | Upper Park",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Kristall | Sonnen",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Skiweg Moaregg | Sonnen",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Enzenberg | Valley run",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Dureck | K2",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Hosenscheisserweg | K2",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
    "name": "Speedline | K2",
    "sector": null,
    "status": "OPEN",
    "level": "red"
   }
  ],
- "checked": "2027-01-01T11:27:35+00:00"
+ "checked": "2027-01-01T11:44:38+00:00"
 }

@@ -12,18 +12,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Weisshorn 2. Sektion",
-   "sector": null,
-   "kind": "Cable car",
-   "status": "OPEN"
-  },
-  {
-   "name": "Hörnli-Express",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Urdenbahn",
    "sector": null,
    "kind": "Cable car",
@@ -37,12 +25,6 @@
   },
   {
    "name": "Plattenhorn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Carmenna",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -76,6 +58,24 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Weisshorn 2. Sektion",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hörnli-Express",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Carmenna",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
   },
   {
    "name": "Kulm",
@@ -162,12 +162,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Pradaschier",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Windegga",
    "sector": null,
    "kind": "Drag lift",
@@ -198,12 +192,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Motta",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Fastatsch",
    "sector": null,
    "kind": "Drag lift",
@@ -220,6 +208,12 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Pradaschier",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "IN_PREVISION"
   },
   {
    "name": "Gertrud",
@@ -258,6 +252,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Motta",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Urdenfürggli",
    "sector": null,
    "kind": "Chairlift",
@@ -279,57 +279,9 @@
    "status": "OPEN"
   },
   {
-   "name": "8 Weisshorn-Carmennaberg",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "8a Carmennaberg-Carmennahütte",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "9a Carmenna Mitte-Briggerhang Traverse-Ried Berg",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "9b Carmenna Mitte-Emsla",
+   "name": "20 Urdenfürggli",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "9c PGS",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "10 Weisshorngipfel-Sattelhütte-LAW Mitte",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "10a Traxloch-Kreuzung Hintere Hütte",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "11 Leichte Maran Oberer Teil",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "11h Heimfahrtspiste Valsana",
-   "sector": null,
-   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -343,12 +295,6 @@
    "sector": null,
    "level": "route",
    "status": "CLOSED"
-  },
-  {
-   "name": "1h Heimfahrtspiste Robinson",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
   },
   {
    "name": "2 Mittlere Piste",
@@ -441,12 +387,6 @@
    "status": "OPEN"
   },
   {
-   "name": "20 Urdenfürggli",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "7 Obersässpiste",
    "sector": null,
    "level": "red",
@@ -489,7 +429,67 @@
    "status": "OPEN"
   },
   {
+   "name": "11h Heimfahrtspiste Valsana",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "16 Prätschli Pisten",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "8 Weisshorn-Carmennaberg",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "8a Carmennaberg-Carmennahütte",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "9a Carmenna Mitte-Briggerhang Traverse-Ried Berg",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "9b Carmenna Mitte-Emsla",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "9c PGS",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "10 Weisshorngipfel-Sattelhütte-LAW Mitte",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "10a Traxloch-Kreuzung Hintere Hütte",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Leichte Maran Oberer Teil",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "1h Heimfahrtspiste Robinson",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -747,12 +747,6 @@
    "status": "OPEN"
   },
   {
-   "name": "83 Talabfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "80 Grünbühl",
    "sector": null,
    "level": "blue",
@@ -768,6 +762,12 @@
    "name": "82 Schwarz",
    "sector": null,
    "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "83 Talabfahrt",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -829,18 +829,6 @@
    "sector": null,
    "level": "black",
    "status": "CLOSED"
-  },
-  {
-   "name": "20a Motta",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "23a Untere Leons",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
   },
   {
    "name": "51 Danis",
@@ -930,20 +918,32 @@
    "name": "21a Lunar Lane",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "21b Caracciola-Weg",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "22a Plams",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
+  },
+  {
+   "name": "20a Motta",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "23a Untere Leons",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T11:27:35+00:00"
+ "checked": "2027-01-01T11:44:38+00:00"
 }

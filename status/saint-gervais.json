@@ -146,7 +146,7 @@
   {
    "name": "TSD Epaule",
    "sector": "Saint-Nicolas",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Detachable chairlift"
   },
   {
@@ -461,13 +461,13 @@
   {
    "name": "Blanchot",
    "sector": "Saint-Nicolas",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
    "name": "Chevreuil",
    "sector": "Saint-Nicolas",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -485,7 +485,7 @@
   {
    "name": "Gde Epaule",
    "sector": "Saint-Nicolas",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
@@ -537,5 +537,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T10:47:15+00:00"
+ "checked": "2027-01-01T11:44:38+00:00"
 }

@@ -18,12 +18,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Weissfluhjoch – Weissfluhgipfel",
-   "sector": "Parsenn Davos",
-   "kind": "Cable car",
-   "status": "OPEN"
-  },
-  {
    "name": "Parsennhütte – Weissfluhjoch",
    "sector": "Parsenn Davos",
    "kind": "Cable car",
@@ -40,6 +34,12 @@
    "sector": "Parsenn Davos",
    "kind": "Drag lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Weissfluhjoch – Weissfluhgipfel",
+   "sector": "Parsenn Davos",
+   "kind": "Cable car",
+   "status": "CLOSED"
   },
   {
    "name": "Schifer – Obersäss",
@@ -325,5 +325,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2027-01-01T11:27:35+00:00"
+ "checked": "2027-01-01T11:44:38+00:00"
 }
