@@ -27,7 +27,7 @@
    "name": "Green chair (グリーンチェア)",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Blue chair (ブルーチェア)",
@@ -51,7 +51,7 @@
    "name": "Rw.ロープウェイ",
    "sector": null,
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
  "tz": "Asia/Tokyo",
@@ -78,13 +78,13 @@
    "name": "Green ゲレンデ",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Blue ゲレンデ",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "スノボデビューエリア",
@@ -96,25 +96,25 @@
    "name": "Aコース",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Bコース",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Cコース",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Crystal コース",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "木落しBowl a",
@@ -141,5 +141,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T23:47:18+00:00"
+ "checked": "2027-01-01T00:07:16+00:00"
 }
