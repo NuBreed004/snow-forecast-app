@@ -29,13 +29,13 @@
   {
    "name": "TK La Combe",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Fontaine aux oiseaux",
    "sector": "Pra Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -47,19 +47,19 @@
   {
    "name": "TSD La Repose",
    "sector": "Repose",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS L'Arlette",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "TS Le Clot",
    "sector": "Repose",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -71,19 +71,19 @@
   {
    "name": "TK Les Mélèzes",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK St Joseph",
    "sector": "Repose",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TLC Pré Pinet",
    "sector": "Repose",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Magic carpet"
   }
  ],
@@ -92,7 +92,7 @@
   {
    "name": "La Combe",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -104,7 +104,7 @@
   {
    "name": "Les Gentianes",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -116,7 +116,7 @@
   {
    "name": "Adrenaline",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -128,7 +128,7 @@
   {
    "name": "La Forêt",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -140,13 +140,13 @@
   {
    "name": "Le Stade",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Le Tétras",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -176,73 +176,73 @@
   {
    "name": "Avenières",
    "sector": "Pra Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Fontaine aux oiseaux",
    "sector": "Pra Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Stade Fontaine",
    "sector": "Pra Pied de pistes",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Grange 1",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Les Blanchons",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Retour des Granges",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Ste Anne",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Grange 2",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Les Myrtilles",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Les Piniers",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Mélèzes",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "L'Arlette",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -254,7 +254,7 @@
   {
    "name": "Les Cerfs",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -270,5 +270,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T08:27:15+00:00"
 }

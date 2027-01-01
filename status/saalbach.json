@@ -2,15 +2,9 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2027-01-01T09:07:00+01:00",
+ "updated": "2027-01-01T09:27:00+01:00",
  "station": null,
  "lifts": [
-  {
-   "name": "F1 Streuböden I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
   {
    "name": "D1b Reiterkogel II",
    "sector": null,
@@ -72,6 +66,12 @@
    "status": "OPEN"
   },
   {
+   "name": "F1 Streuböden I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "I2 Schönleitenbahn II",
    "sector": null,
    "kind": "Gondola",
@@ -114,12 +114,6 @@
    "status": "OPEN"
   },
   {
-   "name": "A3 Westgipfelbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "L3 Steinbergbahn I",
    "sector": null,
    "kind": "Gondola",
@@ -133,6 +127,12 @@
   },
   {
    "name": "B3 12er Express",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "A3 Westgipfelbahn I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -186,12 +186,6 @@
    "status": "OPEN"
   },
   {
-   "name": "C2 Spieleck 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "D2 Hasenauer 8er",
    "sector": null,
    "kind": "Chairlift",
@@ -199,6 +193,12 @@
   },
   {
    "name": "G2 Bernkogel 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "C2 Spieleck 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -258,12 +258,6 @@
    "status": "OPEN"
   },
   {
-   "name": "L5 Asitzgipfelbahn 8er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "H5 Magic 6er",
    "sector": null,
    "kind": "Chairlift",
@@ -283,6 +277,12 @@
   },
   {
    "name": "B5 Zehner 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L5 Asitzgipfelbahn 8er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -402,13 +402,13 @@
    "status": "OPEN"
   },
   {
-   "name": "A12 Mitteregglift",
+   "name": "L12 Schanteilift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
   },
   {
-   "name": "L12 Schanteilift",
+   "name": "A12 Mitteregglift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T08:27:15+00:00"
 }

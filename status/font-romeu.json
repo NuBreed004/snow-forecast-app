@@ -2,7 +2,7 @@
  "resort": "Font-Romeu Pyrénées 2000",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/font-romeu-pyrenees-2000/info-pistes",
- "updated": "2027-01-01T09:00:00+01:00",
+ "updated": "2027-01-01T09:15:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -50,7 +50,7 @@
   {
    "name": "TSD Aveillans",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "TSF Col Rouge",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -80,7 +80,7 @@
   {
    "name": "TK Sud 2",
    "sector": "Gallinera",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
@@ -110,7 +110,7 @@
   {
    "name": "TSF Nord P2000",
    "sector": "Pyrenees 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -269,7 +269,7 @@
   {
    "name": "Grand Tétras bas",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -281,7 +281,7 @@
   {
    "name": "Record",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -299,13 +299,13 @@
   {
    "name": "Belvédère Bas",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Championnat",
    "sector": "Gallinera",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -335,7 +335,7 @@
   {
    "name": "Pradeilles",
    "sector": "La Calme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -353,7 +353,7 @@
   {
    "name": "Paul Ribeill / CNN",
    "sector": "La Calme",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -407,7 +407,7 @@
   {
    "name": "Perce Neige",
    "sector": "Pyrenees 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -429,5 +429,5 @@
    "level": "blue"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T08:27:15+00:00"
 }

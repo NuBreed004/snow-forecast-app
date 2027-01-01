@@ -8,25 +8,25 @@
   {
    "name": "Funival",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Train"
   },
   {
    "name": "TPH Olympique",
    "sector": "Bellevarde",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Cable car"
   },
   {
    "name": "TC Daille",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "TSD Bellevarde",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "kind": "Detachable chairlift"
   },
   {
@@ -38,7 +38,7 @@
   {
    "name": "TSD Fontaine Froide",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -50,19 +50,19 @@
   {
    "name": "TSD Marmottes",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS Grand Pre",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "TS Mont Blanc",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -74,25 +74,25 @@
   {
    "name": "TK Slalom",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Snowpark",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Tapis Carpe Diem",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "TPH Fornet",
    "sector": "Fornet/Iseran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Cable car"
   },
   {
@@ -104,7 +104,7 @@
   {
    "name": "TSD Pyramides",
    "sector": "Fornet/Iseran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -122,37 +122,37 @@
   {
    "name": "TS Cema",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "kind": "Chairlift"
   },
   {
    "name": "TK Montets",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK Pays Desert",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "kind": "Drag lift"
   },
   {
    "name": "TC Solaise",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "TSD Glacier",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD Laisinant",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -164,7 +164,7 @@
   {
    "name": "TSD Madeleine",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -182,49 +182,49 @@
   {
    "name": "TS Datcha",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "TS Rogoney",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "TS Village",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "TK 3000",
    "sector": "Solaise",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Legettaz",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Savonette",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Tapis Pim Pam",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "Tapis Poum",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   }
  ],
@@ -705,5 +705,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T08:27:15+00:00"
 }

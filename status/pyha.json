@@ -2,7 +2,7 @@
  "resort": "Pyhätunturi - Luosto",
  "operator": "Pyhä (Panoraama)",
  "source": "https://www.pyha.fi/fi/hiihtokeskus/rinteet",
- "updated": "2026-12-31T22:39:00+02:00",
+ "updated": "2027-01-01T10:11:00+02:00",
  "station": null,
  "lifts": [
   {
@@ -106,9 +106,9 @@
   },
   {
    "name": "6 Pohjoisrinne Sinipunainen",
-   "sector": "11",
+   "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "6b Liittymärinne",
@@ -118,7 +118,7 @@
   },
   {
    "name": "7 Pohjoisrinne Sininen",
-   "sector": null,
+   "sector": "40",
    "level": "blue",
    "status": "OPEN"
   },
@@ -243,5 +243,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T05:07:15+00:00"
+ "checked": "2027-01-01T08:27:15+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2027-01-01T08:00:00+01:00",
+ "updated": "2027-01-01T08:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -12,7 +12,7 @@
    "name": "TC Tournaboup",
    "sector": "Barèges",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TSD Caoubère",
@@ -189,7 +189,7 @@
    "name": "Tournaboup Verte",
    "sector": "Barèges",
    "level": "green",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Bastan",
@@ -261,7 +261,7 @@
    "name": "Tournaboup Bleue",
    "sector": "Barèges",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Campana",
@@ -480,5 +480,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T08:27:15+00:00"
 }

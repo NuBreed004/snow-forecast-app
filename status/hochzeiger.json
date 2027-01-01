@@ -2,7 +2,7 @@
  "resort": "Hochzeiger",
  "operator": "Hochzeiger Bergbahnen Pitztal",
  "source": "https://www.hochzeiger.com/de/liftstatus-hochzeiger.html",
- "updated": "2027-01-01T08:56:00+01:00",
+ "updated": "2027-01-01T09:26:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -21,7 +21,7 @@
    "name": "Panoramabahn",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sechszeigerbahn",
@@ -51,7 +51,7 @@
    "name": "Zirbenbahn",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Wiesenlift",
@@ -207,5 +207,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T08:27:15+00:00"
 }

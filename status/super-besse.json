@@ -8,13 +8,13 @@
   {
    "name": "TPH Perdrix",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Cable car"
   },
   {
    "name": "TSD Falaise",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "HOLD",
    "kind": "Detachable chairlift"
   },
   {
@@ -38,7 +38,7 @@
   {
    "name": "TK Bergerie",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -98,19 +98,19 @@
   {
    "name": "TK Perdrix 1",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "TK Perdrix 2",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "Tapis Lou Petiot",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Magic carpet"
   },
   {
@@ -179,13 +179,13 @@
   {
    "name": "Bergerie",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Capucin H",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -197,7 +197,7 @@
   {
    "name": "Chemin de Ronde",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -233,7 +233,7 @@
   {
    "name": "Source",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -257,7 +257,7 @@
   {
    "name": "Faucon",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -281,7 +281,7 @@
   {
    "name": "Mado",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -299,13 +299,13 @@
   {
    "name": "Stade Perdrix",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Ancolie",
    "sector": "Tout Domaine",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -339,5 +339,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T08:27:15+00:00"
 }

@@ -8,7 +8,7 @@
   {
    "name": "Fernuy",
    "sector": "Aiguille",
-   "status": "HOLD",
+   "status": "UNKNOWN",
    "kind": "Gondola"
   },
   {
@@ -26,7 +26,7 @@
   {
    "name": "Combe des Juments",
    "sector": "Aiguille",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -104,13 +104,13 @@
   {
    "name": "Balme",
    "sector": "Balme",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
    "name": "Bergerie",
    "sector": "Balme",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -128,7 +128,7 @@
   {
    "name": "Torchere",
    "sector": "Balme",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -341,13 +341,13 @@
   {
    "name": "Balme",
    "sector": "Balme",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Bergerie",
    "sector": "Balme",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -359,7 +359,7 @@
   {
    "name": "Bergerie Variante",
    "sector": "Balme",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -371,7 +371,7 @@
   {
    "name": "Botion",
    "sector": "Balme",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -383,19 +383,19 @@
   {
    "name": "Lachat",
    "sector": "Balme",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Roualle",
    "sector": "Balme",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Torchere",
    "sector": "Balme",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -407,13 +407,13 @@
   {
    "name": "Choucas",
    "sector": "Balme",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "Vraille",
    "sector": "Balme",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -537,5 +537,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T08:27:15+00:00"
 }

@@ -26,7 +26,7 @@
   {
    "name": "TSF Lac Vieille",
    "sector": "Crey du Quart - Valloire",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -56,13 +56,13 @@
   {
    "name": "TC Setaz",
    "sector": "Setaz - Valloire",
-   "status": "OPEN",
+   "status": "HOLD",
    "kind": "Gondola"
   },
   {
    "name": "TSD Cornafond",
    "sector": "Setaz - Valloire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
@@ -275,7 +275,7 @@
   {
    "name": "Setaz Bleue",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -287,19 +287,19 @@
   {
    "name": "Airelles",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Blaireau",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Bouquetin",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -317,7 +317,7 @@
   {
    "name": "Choucas",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -335,7 +335,7 @@
   {
    "name": "Tetras",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -381,5 +381,5 @@
    "level": null
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T08:27:15+00:00"
 }

@@ -32,7 +32,7 @@
   {
    "name": "Mulaterie",
    "sector": "Alpin Chinaillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -56,7 +56,7 @@
   {
    "name": "Taverne",
    "sector": "Alpin Joyere",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -92,7 +92,7 @@
   {
    "name": "Terres Rouges",
    "sector": "Alpin Maroly",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -104,19 +104,19 @@
   {
    "name": "Almet",
    "sector": "Alpin Maroly",
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
    "name": "Prarian 1",
    "sector": "Alpin Maroly",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Prarian 2",
    "sector": "Alpin Maroly",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "Les Ancelles",
    "sector": "Alpin Chinaillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -257,7 +257,7 @@
   {
    "name": "La Sapiniere",
    "sector": "Alpin Joyere",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -281,13 +281,13 @@
   {
    "name": "Les Myrtilles",
    "sector": "Alpin Maroly",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Les Primeveres",
    "sector": "Alpin Maroly",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -347,13 +347,13 @@
   {
    "name": "Le Tetras",
    "sector": "Alpin Maroly",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Les Chardons Blancs",
    "sector": "Alpin Maroly",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -459,5 +459,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T08:27:15+00:00"
 }

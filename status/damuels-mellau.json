@@ -2,14 +2,14 @@
  "resort": "Skigebiet Damüls-Mellau-Faschina",
  "operator": "Seilbahnen Damüls-Mellau",
  "source": "https://www.damuels-mellau.at/de/liftstatus.html",
- "updated": "2027-01-01T08:45:00+01:00",
+ "updated": "2027-01-01T09:25:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Hohes Licht",
    "sector": "Damüls",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Walisgaden",
@@ -27,7 +27,7 @@
    "name": "Mellaubahn",
    "sector": "Mellau",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Furka",
@@ -69,7 +69,7 @@
    "name": "Ragaz",
    "sector": "Damüls",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Sunnegg",
@@ -81,19 +81,19 @@
    "name": "Suttis",
    "sector": "Mellau",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Wildgunten",
    "sector": "Mellau",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Rossstelle",
    "sector": "Mellau",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Kinderwelt Bunny 1",
@@ -111,7 +111,7 @@
    "name": "Übungslift Easy Cheesy",
    "sector": "Mellau",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Übungslift Hasenlift",
@@ -127,5 +127,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T07:47:14+00:00"
+ "checked": "2027-01-01T08:27:15+00:00"
 }

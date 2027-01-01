@@ -2,7 +2,7 @@
  "resort": "Gourette",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/gourette/infos-neige",
- "updated": "2027-01-01T08:00:00+01:00",
+ "updated": "2027-01-01T08:20:00+01:00",
  "station": {
   "open": true,
   "hours": "Ley 08:00–18:00 · Station 09:00–17:30"
@@ -81,7 +81,7 @@
    "name": "La Foret",
    "sector": "Secteur Cotch",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Muguets",
@@ -93,7 +93,7 @@
    "name": "Les Rhododendrons",
    "sector": "Secteur Cotch",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Prehistoire",
@@ -228,5 +228,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T08:27:15+00:00"
 }

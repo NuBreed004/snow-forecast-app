@@ -87,6 +87,12 @@
    "status": "OPEN"
   },
   {
+   "name": "3 Bergwiesenabfahrt",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "4 Talabfahrt",
    "sector": null,
    "level": "red",
@@ -129,6 +135,18 @@
    "status": "OPEN"
   },
   {
+   "name": "9 Lattenabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "9a Bergwiesen-Skiweg",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "10 Almstüberlabfahrt",
    "sector": null,
    "level": "black",
@@ -165,40 +183,22 @@
    "status": "OPEN"
   },
   {
-   "name": "3 Bergwiesenabfahrt",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "9 Lattenabfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "9a Bergwiesen-Skiweg",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "16 Blanka",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "17 Alblittkopf",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "18 Gonda",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "19 Hartlas Extrem",
@@ -207,5 +207,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T08:27:15+00:00"
 }

@@ -29,13 +29,13 @@
   {
    "name": "TSF Roy",
    "sector": "Praz de Lys",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "TSF Véran",
    "sector": "Praz de Lys",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -101,7 +101,7 @@
   {
    "name": "TK Buchilles",
    "sector": "Sommand",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -176,7 +176,7 @@
   {
    "name": "Gentiane",
    "sector": "Praz de Lys",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -188,7 +188,7 @@
   {
    "name": "Lagopède",
    "sector": "Praz de Lys",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -284,13 +284,13 @@
   {
    "name": "Les Sonnailles",
    "sector": "Praz de Lys",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Roy",
    "sector": "Praz de Lys",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -302,7 +302,7 @@
   {
    "name": "la Face",
    "sector": "Praz de Lys",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -344,13 +344,13 @@
   {
    "name": "Accès Fleury",
    "sector": "Sommand",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Buchilles",
    "sector": "Sommand",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -386,7 +386,7 @@
   {
    "name": "Les Coqs",
    "sector": "Sommand",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -416,13 +416,13 @@
   {
    "name": "Pierre Rouge",
    "sector": "Sommand",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Serpentine",
    "sector": "Sommand",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -434,13 +434,13 @@
   {
    "name": "Chamois",
    "sector": "Sommand",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Fleury",
    "sector": "Sommand",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -504,5 +504,5 @@
    "level": "green"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T08:27:15+00:00"
 }

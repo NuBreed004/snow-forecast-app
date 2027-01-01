@@ -44,7 +44,7 @@
   {
    "name": "50-TSD Gaston Express",
    "sector": "Le Corbier",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "51-TK les Nieblais",
    "sector": "Le Corbier",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -128,37 +128,37 @@
   {
    "name": "19-TSD Pierre du Turc",
    "sector": "L'Ouillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "20-TSF 2 Croix",
    "sector": "L'Ouillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "21-TK 2 Croix",
    "sector": "L'Ouillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "22-TK Chamois 1",
    "sector": "L'Ouillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "22-TK Chamois 2",
    "sector": "L'Ouillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "23-TK Plan de la Combe",
    "sector": "L'Ouillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -206,7 +206,7 @@
   {
    "name": "30-TSF Liaison",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -236,19 +236,19 @@
   {
    "name": "18-TK les Cabris",
    "sector": "Les Bottieres",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "28-TK Marmottes",
    "sector": "Les Bottieres",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "29-TK Lauze",
    "sector": "Les Bottieres",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -362,7 +362,7 @@
   {
    "name": "6-TS Charmette",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -431,7 +431,7 @@
   {
    "name": "Plan de la Guerre",
    "sector": "Le Corbier",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -461,7 +461,7 @@
   {
    "name": "Marguerites",
    "sector": "Le Corbier",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -653,13 +653,13 @@
   {
    "name": "Chamois",
    "sector": "L'Ouillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Combe Abbesse",
    "sector": "L'Ouillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -671,13 +671,13 @@
   {
    "name": "Les Deux Croix",
    "sector": "L'Ouillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Plan de la Combe",
    "sector": "L'Ouillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -743,7 +743,7 @@
   {
    "name": "Les Cretes du Foehn",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -773,7 +773,7 @@
   {
    "name": "Bellard",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -851,19 +851,19 @@
   {
    "name": "Stade J-P Augert",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Stephane Laurence",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Villarine",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -887,31 +887,31 @@
   {
    "name": "Cabris",
    "sector": "Les Bottieres",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Les Marmottes",
    "sector": "Les Bottieres",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "La Chavonnerie",
    "sector": "Les Bottieres",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Lauze",
    "sector": "Les Bottieres",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Sapins",
    "sector": "Les Bottieres",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -965,7 +965,7 @@
   {
    "name": "Bellard",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -1073,7 +1073,7 @@
   {
    "name": "Ouillon 1",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1151,7 +1151,7 @@
   {
    "name": "Bouyans",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1163,7 +1163,7 @@
   {
    "name": "Grand Creux",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1205,7 +1205,7 @@
   {
    "name": "Plan Fin",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1245,5 +1245,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T08:27:15+00:00"
 }
