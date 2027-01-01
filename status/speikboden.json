@@ -6,19 +6,7 @@
  "station": null,
  "lifts": [
   {
-   "name": "Sonnklar",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Tottomandl",
-   "sector": null,
-   "kind": "Magic carpet",
-   "status": "OPEN"
-  },
-  {
-   "name": "Family-Funpark | Leni",
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
@@ -30,9 +18,9 @@
    "status": "OPEN"
   },
   {
-   "name": "Family-Funpark | Toni",
+   "name": "Seenock",
    "sector": null,
-   "kind": "Magic carpet",
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -42,9 +30,21 @@
    "status": "OPEN"
   },
   {
-   "name": "Seenock",
+   "name": "Family-Funpark | Leni",
+   "sector": null,
+   "kind": "Magic carpet",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sonnklar",
    "sector": null,
    "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Family-Funpark | Toni",
+   "sector": null,
+   "kind": "Magic carpet",
    "status": "OPEN"
   },
   {
@@ -57,64 +57,22 @@
  "tz": "Europe/Rome",
  "runs": [
   {
-   "name": "Sonnklar",
+   "name": "Alm",
    "sector": null,
    "status": "OPEN",
-   "level": "black"
+   "level": "blue"
+  },
+  {
+   "name": "Tottomandl 1",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
   },
   {
    "name": "Gamslaiten | Sonnklar",
    "sector": null,
    "status": "OPEN",
    "level": "black"
-  },
-  {
-   "name": "Tottomandl 2",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Bernhard Glück",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Tobogganing + ski route | Luttach",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Snowpark | Seenock",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Zirm | Bernhard Glück",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Sonnenpiste | Seenock",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Skimovie",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Alm",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
   },
   {
    "name": "Tobogganing + ski route | Weißenbach",
@@ -129,25 +87,25 @@
    "level": "blue"
   },
   {
+   "name": "Tobogganing + ski route | Luttach",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
    "name": "Slope to the valley | Speikboden",
    "sector": null,
    "status": "OPEN",
    "level": "red"
   },
   {
-   "name": "Family-Funpark | Toni",
+   "name": "Family-Funpark | Leni",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
   },
   {
-   "name": "Tottomandl 1",
-   "sector": null,
-   "status": "OPEN",
-   "level": "blue"
-  },
-  {
-   "name": "Smiley | Alm-Express",
+   "name": "Skimovie",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
@@ -157,6 +115,12 @@
    "sector": null,
    "status": "OPEN",
    "level": "black"
+  },
+  {
+   "name": "Smiley | Alm-Express",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
   },
   {
    "name": "Seenock",
@@ -171,11 +135,47 @@
    "level": "red"
   },
   {
-   "name": "Family-Funpark | Leni",
+   "name": "Zirm | Bernhard Glück",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Sonnenpiste | Seenock",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
+  },
+  {
+   "name": "Sonnklar",
+   "sector": null,
+   "status": "OPEN",
+   "level": "black"
+  },
+  {
+   "name": "Snowpark | Seenock",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
+  },
+  {
+   "name": "Family-Funpark | Toni",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Tottomandl 2",
+   "sector": null,
+   "status": "OPEN",
+   "level": "blue"
+  },
+  {
+   "name": "Bernhard Glück",
+   "sector": null,
+   "status": "OPEN",
+   "level": "red"
   }
  ],
- "checked": "2027-01-01T15:27:14+00:00"
+ "checked": "2027-01-01T15:47:14+00:00"
 }

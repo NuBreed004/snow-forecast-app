@@ -15,7 +15,7 @@
    "name": "Murtèl-Corvatsch",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Sils-Furtschellas",
@@ -33,7 +33,7 @@
    "name": "Giand' Alva",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Alp Surlej",
@@ -45,13 +45,13 @@
    "name": "Curtinella",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Rabgiusa",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Furtschellas",
@@ -75,19 +75,19 @@
    "name": "Margun",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Chüderun",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Grialetsch",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Zurich",
@@ -96,13 +96,13 @@
    "name": "Standard (3.5 km)",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Dürrenast (5.8 km)",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Fuorcla (6.2 km)",
@@ -120,7 +120,7 @@
    "name": "Giand' Alva (3.9 km)",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Hahnensee (13.4 km)",
@@ -180,13 +180,13 @@
    "name": "Curtinella Run (6.9 km)",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Rabgiusa (9.0 km)",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Ravulaunas (2.8 km)",
@@ -204,7 +204,7 @@
    "name": "Curtinella unten (1.8 km)",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Furtschellas (7.9 km)",
@@ -249,5 +249,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T14:47:14+00:00"
+ "checked": "2027-01-01T15:47:14+00:00"
 }

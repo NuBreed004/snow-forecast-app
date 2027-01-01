@@ -2,16 +2,16 @@
  "resort": "Valgrande-Pajares",
  "operator": "Valgrande-Pajares (Principado de Asturias)",
  "source": "https://www.valgrande-pajares.com/parte-de-nieve-meteo/",
- "updated": "2027-01-01T13:28:00+01:00",
+ "updated": null,
  "station": {
-  "open": false
+  "open": true
  },
  "lifts": [
   {
    "name": "Telecabina Cuetu Negru",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Telesquí Fuente la Reina",
@@ -281,5 +281,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T12:47:15+00:00"
+ "checked": "2027-01-01T15:47:14+00:00"
 }

@@ -102,6 +102,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Scalottas",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Fadail 1",
    "sector": null,
    "kind": "Drag lift",
@@ -120,9 +126,27 @@
    "status": "OPEN"
   },
   {
+   "name": "Gertrud",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lavoz",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Valbella",
    "sector": null,
    "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Cumascheals",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -132,13 +156,43 @@
    "status": "OPEN"
   },
   {
+   "name": "Stätzerhorn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stätzertäli",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Obertor",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
+   "name": "Panoramabahn Heidbüel",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Pradafenz",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Pradaschier",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Windegga",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -150,9 +204,39 @@
    "status": "OPEN"
   },
   {
+   "name": "Rothorn 2. Sektion",
+   "sector": null,
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
    "name": "Scharmoin",
    "sector": null,
    "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Weisshorn Speed",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Heimberg",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Motta",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Urdenfürggli",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -174,93 +258,9 @@
    "status": "OPEN"
   },
   {
-   "name": "Scalottas",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Gertrud",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Lavoz",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Cumascheals",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Stätzerhorn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Stätzertäli",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Panoramabahn Heidbüel",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Pradaschier",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Windegga",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Rothorn 2. Sektion",
-   "sector": null,
-   "kind": "Cable car",
-   "status": "CLOSED"
-  },
-  {
    "name": "Crappa Grossa",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Weisshorn Speed",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Heimberg",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Motta",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Urdenfürggli",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "CLOSED"
   }
  ],
@@ -537,6 +537,36 @@
    "status": "OPEN"
   },
   {
+   "name": "40 Schäfermulde",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "42 Plam da Bots",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "42a FIS",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "50a Jammeri",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "50 Nova",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "49 Fadail",
    "sector": null,
    "level": "blue",
@@ -564,7 +594,7 @@
    "name": "52 Nova ↦ Lavoz",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "53 Pedra Grossa Abfahrt",
@@ -580,6 +610,66 @@
   },
   {
    "name": "55a FIS Traverse",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "51 Danis",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "51a Danis ↦ Lavoz",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "55 Sisseala",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "64 Netzpiste",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "62 Foppa",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "61 Livia Piste",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "60a Originale Lavoz Abschnitt 1",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "63 Mulde",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "65 Cresta",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "65a Lavoz ↦ Stätz",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -603,156 +693,6 @@
    "status": "OPEN"
   },
   {
-   "name": "70c Proschieri Abschnitt 2",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "25b Älpliweg",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "28a Älpliweg / Schluocht",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "77 Obertor",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "21c Crapera",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "28 Scharmoin",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "29 Valbella",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "30 Curtschin",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "31 Bossi-Hang",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "26 Standard Scharmoin",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "40 Schäfermulde",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "42 Plam da Bots",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "42a FIS",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "50a Jammeri",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "50 Nova",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "51 Danis",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "51a Danis ↦ Lavoz",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "55 Sisseala",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "64 Netzpiste",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "62 Foppa",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "61 Livia Piste",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "60a Originale Lavoz Abschnitt 1",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "63 Mulde",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "65 Cresta",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "65a Lavoz ↦ Stätz",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "52a Milchstrasse/Hochstand",
    "sector": null,
    "level": "blue",
@@ -762,7 +702,7 @@
    "name": "66 Cumascheals Alter Rennhang",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "67 Cumascheals blau",
@@ -774,7 +714,7 @@
    "name": "68 Valetta",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "68a Chumascheals rot",
@@ -783,16 +723,22 @@
    "status": "OPEN"
   },
   {
+   "name": "70c Proschieri Abschnitt 2",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "60 Stätzerhorn ↦ Lavoz",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "70 Die Rote",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "71 Zündhölzli",
@@ -804,19 +750,19 @@
    "name": "72 Black Viper",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "70a Täli",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "73 Safari",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "74 Wasserböden",
@@ -844,6 +790,24 @@
   },
   {
    "name": "73a Riedboden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "25b Älpliweg",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "28a Älpliweg / Schluocht",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "77 Obertor",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -885,28 +849,58 @@
    "status": "OPEN"
   },
   {
-   "name": "21 Totälpli",
+   "name": "21c Crapera",
    "sector": null,
-   "level": "red",
-   "status": "CLOSED"
+   "level": "blue",
+   "status": "OPEN"
   },
   {
-   "name": "27 Slalomhang Crappa Grossa",
+   "name": "28 Scharmoin",
    "sector": null,
    "level": "red",
    "status": "OPEN"
   },
   {
-   "name": "21a Lunar Lane",
+   "name": "29 Valbella",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "30 Curtschin",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "31 Bossi-Hang",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "21 Totälpli",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "26 Standard Scharmoin",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
   },
   {
+   "name": "21a Lunar Lane",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "21b Caracciola-Weg",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "22a Plams",
@@ -918,7 +912,7 @@
    "name": "20a Motta",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "25 Heimberg",
@@ -942,8 +936,14 @@
    "name": "23a Untere Leons",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
+  },
+  {
+   "name": "27 Slalomhang Crappa Grossa",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T13:27:15+00:00"
+ "checked": "2027-01-01T15:47:14+00:00"
 }

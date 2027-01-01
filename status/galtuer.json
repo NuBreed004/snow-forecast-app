@@ -18,6 +18,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Ballunspitzbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Breitspitzbahn",
    "sector": null,
    "kind": "Gondola",
@@ -52,12 +58,6 @@
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
-  },
-  {
-   "name": "Ballunspitzbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
@@ -225,5 +225,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T14:47:14+00:00"
+ "checked": "2027-01-01T15:47:14+00:00"
 }

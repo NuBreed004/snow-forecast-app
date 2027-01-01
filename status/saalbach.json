@@ -2,7 +2,7 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2027-01-01T16:27:00+01:00",
+ "updated": "2027-01-01T16:47:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -126,13 +126,13 @@
    "status": "OPEN"
   },
   {
-   "name": "E4 Reckmoos Süd",
+   "name": "L4 Steinbergbahn II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
   },
   {
-   "name": "L4 Steinbergbahn II",
+   "name": "E4 Reckmoos Süd",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -258,12 +258,6 @@
    "status": "OPEN"
   },
   {
-   "name": "H5 Magic 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "D5 Sunliner 4er",
    "sector": null,
    "kind": "Chairlift",
@@ -277,6 +271,12 @@
   },
   {
    "name": "L5 Asitzgipfelbahn 8er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "H5 Magic 6er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -396,13 +396,13 @@
    "status": "OPEN"
   },
   {
-   "name": "L12 Schanteilift",
+   "name": "A12 Mitteregglift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
   },
   {
-   "name": "A12 Mitteregglift",
+   "name": "L12 Schanteilift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T15:27:14+00:00"
+ "checked": "2027-01-01T15:47:14+00:00"
 }

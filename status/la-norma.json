@@ -11,7 +11,7 @@
   {
    "name": "TC Le Mélezet",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -35,7 +35,7 @@
   {
    "name": "TK Fontaine aux oiseaux",
    "sector": "Pra Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -47,13 +47,13 @@
   {
    "name": "TSD La Repose",
    "sector": "Repose",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS L'Arlette",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "Le Pracara",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -164,13 +164,13 @@
   {
    "name": "Norma 1",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Norma 2",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -270,5 +270,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T15:27:14+00:00"
+ "checked": "2027-01-01T15:47:14+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Bear Mountain",
  "operator": "Big Bear Mountain Resort",
  "source": "https://www.bigbearmountainresort.com/mountain-information",
- "updated": "2027-01-01T07:21:32-08:00",
+ "updated": "2027-01-01T07:27:43-08:00",
  "station": {
   "open": true
  },
@@ -17,7 +17,7 @@
    "name": "Chair 4",
    "sector": "Bear Mountain",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Chair 5",
@@ -29,19 +29,19 @@
    "name": "Chair 6",
    "sector": "Bear Mountain",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Chair 7",
    "sector": "Bear Mountain",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Chair 8",
    "sector": "Bear Mountain",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Chair 9",
@@ -221,5 +221,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T15:27:14+00:00"
+ "checked": "2027-01-01T15:47:14+00:00"
 }

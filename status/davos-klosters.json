@@ -174,28 +174,28 @@
    "status": "OPEN"
   },
   {
+   "name": "Schlepplift Strelaberg - Strelapass",
+   "sector": "Schatzalp",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sessellift Schatzalp - Strelaberg",
+   "sector": "Schatzalp",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Standseilbahn Davos Platz - Schatzalp",
    "sector": "Schatzalp",
    "kind": "Cable car",
    "status": "OPEN"
   },
   {
-   "name": "Schlepplift Strelaberg - Strelapass",
-   "sector": "Schatzalp",
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Sessellift Schatzalp - Strelaberg",
-   "sector": "Schatzalp",
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Strelapass Junior",
    "sector": "Schatzalp",
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Nülli",
@@ -325,5 +325,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2027-01-01T15:27:14+00:00"
+ "checked": "2027-01-01T15:47:14+00:00"
 }

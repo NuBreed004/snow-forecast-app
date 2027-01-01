@@ -60,6 +60,12 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Hahnkopfbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Hohlriederalmlift",
    "sector": null,
    "status": "OPEN",
@@ -214,12 +220,6 @@
    "sector": null,
    "status": "OPEN",
    "kind": "Gondola"
-  },
-  {
-   "name": "Hahnkopfbahn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
   },
   {
    "name": "Hochlift",
@@ -741,5 +741,5 @@
    "level": "blue"
   }
  ],
- "checked": "2027-01-01T15:27:14+00:00"
+ "checked": "2027-01-01T15:47:14+00:00"
 }

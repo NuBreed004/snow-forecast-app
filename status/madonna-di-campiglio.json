@@ -12,6 +12,24 @@
    "status": "OPEN"
   },
   {
+   "name": "Groste' 2",
+   "sector": "Madonna di Campiglio",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Groste'",
+   "sector": "Madonna di Campiglio",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rododendro",
+   "sector": "Madonna di Campiglio",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Spinale",
    "sector": "Madonna di Campiglio",
    "kind": "Gondola",
@@ -66,6 +84,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Patascoss",
+   "sector": "Madonna di Campiglio",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Pinzolo Campiglio express III Colarin-Patascoss",
    "sector": "Madonna di Campiglio",
    "kind": "Gondola",
@@ -106,30 +130,6 @@
    "sector": "Madonna di Campiglio",
    "kind": "Chairlift",
    "status": "OPEN"
-  },
-  {
-   "name": "Groste' 2",
-   "sector": "Madonna di Campiglio",
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Groste'",
-   "sector": "Madonna di Campiglio",
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Rododendro",
-   "sector": "Madonna di Campiglio",
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Patascoss",
-   "sector": "Madonna di Campiglio",
-   "kind": "Chairlift",
-   "status": "CLOSED"
   },
   {
    "name": "Pinzolo - Pra Rodont",
@@ -355,5 +355,5 @@
   }
  ],
  "tz": "Europe/Rome",
- "checked": "2027-01-01T15:27:14+00:00"
+ "checked": "2027-01-01T15:47:14+00:00"
 }

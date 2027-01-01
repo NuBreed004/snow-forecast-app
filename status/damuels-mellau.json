@@ -2,14 +2,14 @@
  "resort": "Skigebiet Damüls-Mellau-Faschina",
  "operator": "Seilbahnen Damüls-Mellau",
  "source": "https://www.damuels-mellau.at/de/liftstatus.html",
- "updated": "2027-01-01T15:25:00+01:00",
+ "updated": "2027-01-01T16:45:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Hohes Licht",
    "sector": "Damüls",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Walisgaden",
@@ -21,73 +21,73 @@
    "name": "Gipfelbahn",
    "sector": "Mellau",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Mellaubahn",
    "sector": "Mellau",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Furka",
    "sector": "Damüls",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Uga Express",
    "sector": "Damüls",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Elsenkopf",
    "sector": "Damüls",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Hasenbühel",
    "sector": "Damüls",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Hohe Wacht",
    "sector": "Damüls",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Oberdamüls",
    "sector": "Damüls",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Ragaz",
    "sector": "Damüls",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Sunnegg",
    "sector": "Damüls",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Suttis",
    "sector": "Mellau",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Wildgunten",
    "sector": "Mellau",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Rossstelle",
@@ -127,5 +127,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T14:27:16+00:00"
+ "checked": "2027-01-01T15:47:14+00:00"
 }
