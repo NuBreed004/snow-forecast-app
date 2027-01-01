@@ -9,13 +9,13 @@
    "name": "TITLIS Xpress Engelberg – Trübsee",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TITLIS Xpress Trübsee – Stand",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "TITLIS Connect Stand – Titlis",
@@ -27,13 +27,13 @@
    "name": "TITLIS Rotair Stand – Titlis",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Engelberg – Gerschnialp",
    "sector": null,
    "kind": "Train",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Ice Flyer",
@@ -45,37 +45,37 @@
    "name": "Älplerseil Untertrübsee – Trübsee",
    "sector": null,
    "kind": "Cable car",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Engstlenalp – Jochpass",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Jochstock Xpress",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Trübsee – Jochpass",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Trübsee Hopper",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Rindertitlis – Laubersgrat",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Untertrübsee",
@@ -87,31 +87,31 @@
    "name": "Gerschnialplift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Eggenlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Ponylift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Förderband Trübsee",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Schmugglis Winterland",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Engelberg – Ristis",
@@ -258,55 +258,55 @@
    "name": "2 Stand - Rindertitlis (Zubringer)",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "2a Stand - Rindertitlis",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "2b Rindertitlis - Trübsee",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "2c Laubersgrat - Stand",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "2d Stand – Rindertitlis (Skiweg)",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "3a Laubersgrat - Rindertitlis",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "3b Laubersgrat - Rindertitlis",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "4a Erika: Laubersgrat - Rindertitlis",
    "sector": null,
    "level": "black",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "4b Erika: Laubersgrat - Rindertitlis",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "7 Jochpass - Trübsee",
@@ -318,7 +318,7 @@
    "name": "8 Jochpass - Trübsee",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "9a Graustock Jochpass - Trübsee",
@@ -330,13 +330,13 @@
    "name": "9b Graustock Jochpass - Trübsee",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "10 Jochstock - Jochpass",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "11 Jochstock - Jochpass",
@@ -348,7 +348,7 @@
    "name": "12 Jochpass - Engstlenalp",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "13 Jochpass - Engstlenalp",
@@ -360,7 +360,7 @@
    "name": "6 Talabfahrt Kanonenrohr Trübsee - Engelberg",
    "sector": null,
    "level": null,
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "5 Talabfahrt Standard Trübsee - Engelberg",
@@ -378,7 +378,7 @@
    "name": "20-23 Gerschnialp",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "24 Untertrübsee",
@@ -441,5 +441,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T07:27:14+00:00"
+ "checked": "2027-01-01T12:27:14+00:00"
 }

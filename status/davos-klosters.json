@@ -234,12 +234,6 @@
    "status": "OPEN"
   },
   {
-   "name": "6er-Sesselbahn Schaffürggli",
-   "sector": "Madrisa",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "2er-Sesselbahn Zügenhüttli",
    "sector": "Madrisa",
    "kind": "Chairlift",
@@ -280,6 +274,12 @@
    "sector": "Madrisa",
    "kind": "Magic carpet",
    "status": "OPEN"
+  },
+  {
+   "name": "6er-Sesselbahn Schaffürggli",
+   "sector": "Madrisa",
+   "kind": "Chairlift",
+   "status": "CLOSED"
   },
   {
    "name": "Dörfji – Pischa",
@@ -325,5 +325,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2027-01-01T11:44:38+00:00"
+ "checked": "2027-01-01T12:27:14+00:00"
 }

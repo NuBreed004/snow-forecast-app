@@ -48,12 +48,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Versingbahn (8er Gondelbahn)",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Zeinisbahn (Nachtskilauf)",
    "sector": null,
    "kind": "Chairlift",
@@ -61,6 +55,12 @@
   },
   {
    "name": "Furglerblick (8er Gondelbahn)",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Versingbahn (8er Gondelbahn)",
    "sector": null,
    "kind": "Gondola",
    "status": "CLOSED"
@@ -78,12 +78,6 @@
    "name": "14 Almwiese",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "31 Ascherhüttenabfahrt",
-   "sector": null,
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -189,10 +183,10 @@
    "status": "OPEN"
   },
   {
-   "name": "34 Zwischenbachroute",
+   "name": "31 Ascherhüttenabfahrt",
    "sector": null,
-   "level": "route",
-   "status": "OPEN"
+   "level": "red",
+   "status": "CLOSED"
   },
   {
    "name": "36 Bodenroute",
@@ -223,7 +217,13 @@
    "sector": null,
    "level": "route",
    "status": "CLOSED"
+  },
+  {
+   "name": "34 Zwischenbachroute",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T11:07:15+00:00"
+ "checked": "2027-01-01T12:27:14+00:00"
 }

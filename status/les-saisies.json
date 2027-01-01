@@ -71,7 +71,7 @@
   {
    "name": "TSF Chamois",
    "sector": "Remontées Mécaniques",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -218,7 +218,7 @@
   {
    "name": "Daguet",
    "sector": "Domaine Alpin",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -356,7 +356,7 @@
   {
    "name": "Chevreuils",
    "sector": "Domaine Alpin",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -380,7 +380,7 @@
   {
    "name": "Coudray Variante Facile",
    "sector": "Domaine Alpin",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -440,7 +440,7 @@
   {
    "name": "Les Esserts",
    "sector": "Domaine Alpin",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -488,7 +488,7 @@
   {
    "name": "Liaison Ruan-Drosera",
    "sector": "Domaine Alpin",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -602,7 +602,7 @@
   {
    "name": "Chamois",
    "sector": "Domaine Alpin",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -620,7 +620,7 @@
   {
    "name": "Eterlou",
    "sector": "Domaine Alpin",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -662,7 +662,7 @@
   {
    "name": "Pechette",
    "sector": "Domaine Alpin",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -686,7 +686,7 @@
   {
    "name": "Stade Eterlou",
    "sector": "Domaine Alpin",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -710,7 +710,7 @@
   {
    "name": "Kamikaze",
    "sector": "Domaine Alpin",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -726,5 +726,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T12:07:16+00:00"
+ "checked": "2027-01-01T12:27:14+00:00"
 }

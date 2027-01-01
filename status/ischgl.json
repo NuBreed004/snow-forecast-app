@@ -66,12 +66,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Gratbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Förderband Übungsareal",
    "sector": null,
    "kind": "Magic carpet",
@@ -121,12 +115,6 @@
   },
   {
    "name": "Bodenalpbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Velilleckbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -246,6 +234,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Gratbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Palinkopfbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -273,6 +267,12 @@
    "name": "Piz Val Grondabahn",
    "sector": null,
    "kind": "Cable car",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Velilleckbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   },
   {
@@ -531,13 +531,13 @@
    "status": "OPEN"
   },
   {
-   "name": "65a Visnitzbahn Berg - Alp Trida",
+   "name": "65 Visnitzbahn Berg - Alp Trida",
    "sector": null,
    "level": "red",
    "status": "OPEN"
   },
   {
-   "name": "65 Visnitzbahn Berg - Alp Trida",
+   "name": "65a Visnitzbahn Berg - Alp Trida",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -627,12 +627,6 @@
    "status": "OPEN"
   },
   {
-   "name": "80 Schipiste nach Samnaun Dorf",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "80a Samnaun Dorf – Talstation Ravaisch",
    "sector": null,
    "level": "blue",
@@ -642,12 +636,6 @@
    "name": "80b Samnaun Dorf – Talstation Ravaisch",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "80c Zeblasbahn Bergstation - Samnaun",
-   "sector": null,
-   "level": "red",
    "status": "OPEN"
   },
   {
@@ -807,11 +795,23 @@
    "status": "CLOSED"
   },
   {
+   "name": "80 Schipiste nach Samnaun Dorf",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "80c Zeblasbahn Bergstation - Samnaun",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "81 Zeblasbahn Berg - Samnaun",
    "sector": null,
    "level": "black",
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T12:07:16+00:00"
+ "checked": "2027-01-01T12:27:14+00:00"
 }

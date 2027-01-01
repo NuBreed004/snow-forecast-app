@@ -90,12 +90,6 @@
    "kind": "Drag lift"
   },
   {
-   "name": "Möserbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Muttelberg",
    "sector": null,
    "status": "OPEN",
@@ -240,6 +234,12 @@
    "kind": "Cable car"
   },
   {
+   "name": "Möserbahn",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Schlößlelift",
    "sector": null,
    "status": "CLOSED",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T11:07:15+00:00"
+ "checked": "2027-01-01T12:27:14+00:00"
 }

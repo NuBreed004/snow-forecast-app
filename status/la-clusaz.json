@@ -104,7 +104,7 @@
   {
    "name": "Balme",
    "sector": "Balme",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "Beauregard",
    "sector": "Beauregard",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   },
   {
@@ -182,7 +182,7 @@
   {
    "name": "Etale",
    "sector": "Etale",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -245,7 +245,7 @@
   {
    "name": "Juments 2000",
    "sector": "Aiguille",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -537,5 +537,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T12:07:16+00:00"
+ "checked": "2027-01-01T12:27:14+00:00"
 }

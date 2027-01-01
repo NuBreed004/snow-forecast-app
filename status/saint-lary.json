@@ -2,7 +2,7 @@
  "resort": "Saint-Lary",
  "operator": "Altiservice",
  "source": "https://www.altiservice.com/saint-lary/info-pistes",
- "updated": "2027-01-01T12:59:00+01:00",
+ "updated": "2027-01-01T13:12:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -62,7 +62,7 @@
   {
    "name": "Arrouyes",
    "sector": "Le Vallon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -80,7 +80,7 @@
   {
    "name": "Corneblanque",
    "sector": "Le Vallon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "Soumaye",
    "sector": "Espiaube",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -281,7 +281,7 @@
   {
    "name": "Arrouyes",
    "sector": "Le Vallon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -299,7 +299,7 @@
   {
    "name": "Bastan",
    "sector": "Le Vallon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -317,7 +317,7 @@
   {
    "name": "Corneblanque",
    "sector": "Le Vallon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -353,7 +353,7 @@
   {
    "name": "Marmotte",
    "sector": "Le Vallon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -371,7 +371,7 @@
   {
    "name": "Ours",
    "sector": "Le Vallon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -383,7 +383,7 @@
   {
    "name": "Palombes",
    "sector": "Le Vallon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -395,7 +395,7 @@
   {
    "name": "Soumaye",
    "sector": "Le Vallon",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -473,7 +473,7 @@
   {
    "name": "Peyramède",
    "sector": "Espiaube",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -507,5 +507,5 @@
    "level": "blue"
   }
  ],
- "checked": "2027-01-01T12:07:16+00:00"
+ "checked": "2027-01-01T12:27:14+00:00"
 }

@@ -24,12 +24,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Möserbahn",
-   "sector": "Fellhorn",
-   "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Swisscord",
    "sector": "Fellhorn",
    "kind": "Lift",
@@ -43,6 +37,12 @@
   },
   {
    "name": "Fellhorn-Gipfelbahn",
+   "sector": "Fellhorn",
+   "kind": "Lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Möserbahn",
    "sector": "Fellhorn",
    "kind": "Lift",
    "status": "CLOSED"
@@ -207,18 +207,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "14 Zwerenalp-Piste",
-   "sector": "Kanzelwand",
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "15 Kanzelwand Talabfahrt",
-   "sector": "Kanzelwand",
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "16 Kessler-Hang",
    "sector": "Kanzelwand",
    "level": "blue",
@@ -232,6 +220,18 @@
   },
   {
    "name": "12 2-Länder-Piste",
+   "sector": "Kanzelwand",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "14 Zwerenalp-Piste",
+   "sector": "Kanzelwand",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "15 Kanzelwand Talabfahrt",
    "sector": "Kanzelwand",
    "level": "red",
    "status": "CLOSED"
@@ -255,5 +255,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T10:47:15+00:00"
+ "checked": "2027-01-01T12:27:14+00:00"
 }

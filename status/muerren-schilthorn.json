@@ -2,7 +2,7 @@
  "resort": "Mürren/Schilthorn",
  "operator": "Jungfraubahnen / Schilthornbahn",
  "source": "https://www.jungfrau.ch/de-ch/jungfrau-ski-region/pistenbericht/",
- "updated": "2027-01-01T11:45:05+00:00",
+ "updated": "2027-01-01T12:25:04+00:00",
  "station": null,
  "lifts": [
   {
@@ -63,7 +63,7 @@
    "name": "Gimmeln",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mürren – Allmendhubel",
@@ -92,6 +92,66 @@
  ],
  "tz": "Europe/Zurich",
  "runs": [
+  {
+   "name": "5 Palace-Run",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 Lauterbrunnen",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "1 Winteregg - Oberberg",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "13 Stellifluh",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "15 Bietenhorn",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "24 Gimmeln",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "22 Suppen / Rad",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "25 Finel",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "5a Palace-Run",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 Lauterbrunnen",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
   {
    "name": "11 Engetal",
    "sector": null,
@@ -153,84 +213,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "27 Abfahrtsroute Gimmelwald",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Abfahrtsroute Finel",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "27 Abfahrtsroute Schiltgrat - Gimmeln",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "3 Lauterbrunnen",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "5 Palace-Run",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "3 Lauterbrunnen",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "1 Winteregg - Oberberg",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "13 Stellifluh",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "15 Bietenhorn",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "24 Gimmeln",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "22 Suppen / Rad",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "25 Finel",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "5a Palace-Run",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "10 Schilthorn Abfahrt",
    "sector": null,
    "level": "black",
@@ -271,7 +253,25 @@
    "sector": null,
    "level": "black",
    "status": "CLOSED"
+  },
+  {
+   "name": "27 Abfahrtsroute Gimmelwald",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Abfahrtsroute Finel",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "27 Abfahrtsroute Schiltgrat - Gimmeln",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T12:07:16+00:00"
+ "checked": "2027-01-01T12:27:14+00:00"
 }

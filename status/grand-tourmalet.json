@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2027-01-01T12:05:00+01:00",
+ "updated": "2027-01-01T12:25:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -12,7 +12,7 @@
    "name": "TC Tournaboup",
    "sector": "Barèges",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TSD Caoubère",
@@ -42,7 +42,7 @@
    "name": "TK Campana",
    "sector": "Barèges",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TK Etoile 1 - 2",
@@ -54,7 +54,7 @@
    "name": "TK Toue",
    "sector": "Barèges",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tapis Granges",
@@ -120,7 +120,7 @@
    "name": "TS Panoramic",
    "sector": "Mongie",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "TS Sapins",
@@ -213,7 +213,7 @@
    "name": "Col",
    "sector": "Barèges",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Colonque",
@@ -249,7 +249,7 @@
    "name": "Toue",
    "sector": "Barèges",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Tourmalet Bleue",
@@ -393,7 +393,7 @@
    "name": "Panoramic Bleue",
    "sector": "Mongie",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Pourteilh Bleue",
@@ -429,7 +429,7 @@
    "name": "Coume Lounque",
    "sector": "Mongie",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Gentianes",
@@ -480,5 +480,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T12:07:16+00:00"
+ "checked": "2027-01-01T12:27:14+00:00"
 }
