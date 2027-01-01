@@ -2,7 +2,7 @@
  "resort": "Naeba Ski Resort",
  "operator": "Naeba (Prince Snow Resorts)",
  "source": "https://yukiyamap.com/naeba/anm_map_en.php",
- "updated": "2027-01-02T07:04:00+09:00",
+ "updated": "2027-01-02T08:04:00+09:00",
  "station": null,
  "lifts": [
   {
@@ -50,13 +50,13 @@
   {
    "name": "G High-Speed Lift # 3",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "H Romance Lift # 4",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -101,37 +101,37 @@
   {
    "name": "F1 Top of High-Speed Lift No.8",
    "sector": null,
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": null
   },
   {
    "name": "F2 South side of High-Speed Lift No.8",
    "sector": null,
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": null
   },
   {
    "name": "F3 World Cup Mogul Trail",
    "sector": null,
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": null
   },
   {
    "name": "G3 South side of High-Speed Lift No.3",
    "sector": null,
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": null
   },
   {
    "name": "H1 Top (south) of Pair Lift No.4",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": null
   },
   {
    "name": "H2 Top (north) of Pair Lift No.4",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": null
   },
   {
@@ -149,13 +149,13 @@
   {
    "name": "G1 Top of High-Speed Lift No.3",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": null
   },
   {
    "name": "G1 Base of High-Speed Lift No.3",
    "sector": null,
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": null
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "B3 Women’s Riesen Slalom Trail",
    "sector": null,
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": null
   },
   {
@@ -233,7 +233,7 @@
   {
    "name": "DG2 Challenge Trail",
    "sector": null,
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": null
   },
   {
@@ -267,5 +267,5 @@
    "level": null
   }
  ],
- "checked": "2027-01-01T22:27:34+00:00"
+ "checked": "2027-01-01T23:07:15+00:00"
 }

@@ -6,21 +6,15 @@
  "station": null,
  "lifts": [
   {
-   "name": "長坂ゴンドラ",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Gondola"
-  },
-  {
    "name": "日影ゴンドラ",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "日影トリプル",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -32,13 +26,13 @@
   {
    "name": "長坂トリプル",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "長坂ゴンドラ連絡ペア",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -50,7 +44,7 @@
   {
    "name": "遊ロード",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -351,5 +345,5 @@
    "level": null
   }
  ],
- "checked": "2027-01-01T08:27:15+00:00"
+ "checked": "2027-01-01T23:07:15+00:00"
 }
