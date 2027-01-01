@@ -6,6 +6,12 @@
  "station": null,
  "lifts": [
   {
+   "name": "Mt. Judah Express",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Jerome Hill Express",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -67,5 +73,5 @@
   }
  ],
  "tz": "America/Los_Angeles",
- "checked": "2027-01-01T17:27:14+00:00"
+ "checked": "2027-01-01T18:07:15+00:00"
 }

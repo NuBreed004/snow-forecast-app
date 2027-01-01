@@ -21,7 +21,7 @@
    "name": "Peruvian Tunnel",
    "sector": "Mineral Basin",
    "kind": "Magic carpet",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Chickadee",
@@ -39,13 +39,13 @@
    "name": "Mineral Basin",
    "sector": "Mineral Basin",
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Baldy",
    "sector": "Mineral Basin",
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "CLOSED"
   },
   {
    "name": "Chickadee Conveyor",
@@ -57,7 +57,7 @@
    "name": "Gad 2",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Gadzoom",
@@ -81,13 +81,13 @@
    "name": "Baby Thunder",
    "sector": "Gad Valley",
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Baby Thunder Conveyor",
    "sector": "Gad Valley",
    "kind": "Magic carpet",
-   "status": "HOLD"
+   "status": "OPEN"
   }
  ],
  "tz": "America/Denver",
@@ -648,7 +648,7 @@
    "name": "Cirque Traverse",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Gad Chutes",
@@ -732,7 +732,7 @@
    "name": "Sneaky Pete",
    "sector": "Gad Valley",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Upper Big Emma",
@@ -816,43 +816,43 @@
    "name": "Great Scott",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Upper Cirque",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Middle Cirque",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Lower Cirque",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Glen's",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Tower 3",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Dalton's Draw",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Route 4 Gully",
@@ -864,7 +864,7 @@
    "name": "Upper Mach Schnell",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Lower Mach Schnell",
@@ -912,7 +912,7 @@
    "name": "Upper Silver Fox",
    "sector": "Peruvian Gulch",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Lower Silver Fox",
@@ -1299,5 +1299,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T17:47:15+00:00"
+ "checked": "2027-01-01T18:07:15+00:00"
 }

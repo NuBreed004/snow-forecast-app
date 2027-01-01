@@ -2,7 +2,7 @@
  "resort": "Snow Summit",
  "operator": "Big Bear Mountain Resort",
  "source": "https://www.bigbearmountainresort.com/mountain-information",
- "updated": "2027-01-01T09:38:01-08:00",
+ "updated": "2027-01-01T09:59:23-08:00",
  "station": {
   "open": true
  },
@@ -11,7 +11,7 @@
    "name": "Chair 1",
    "sector": "Snow Summit",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Mc 1",
@@ -53,7 +53,7 @@
    "name": "Chair 7",
    "sector": "Snow Summit",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Chair 8",
@@ -275,5 +275,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T17:47:15+00:00"
+ "checked": "2027-01-01T18:07:15+00:00"
 }
