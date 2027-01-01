@@ -2,26 +2,26 @@
  "resort": "Skigebiet Diedamskopf",
  "operator": "Bergbahnen Diedamskopf",
  "source": "https://www.diedamskopf.at/de/winterbahnen.html",
- "updated": "2027-01-01T08:50:00+01:00",
+ "updated": "2027-01-01T12:05:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "A Diedams I",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "B Diedams II",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "C Breitenalpbahn",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "D Plateaulift",
@@ -33,13 +33,13 @@
    "name": "E Panoramabahn",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "F Krüzlelift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "G Übungslift Ahorn",
@@ -243,5 +243,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T08:07:15+00:00"
+ "checked": "2027-01-01T11:07:15+00:00"
 }

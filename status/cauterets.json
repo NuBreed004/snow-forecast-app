@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2027-01-01T10:40:00+01:00",
+ "updated": "2027-01-01T10:55:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -19,19 +19,19 @@
    "name": "Crêtes",
    "sector": "Cirque du Lys",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Breche",
    "sector": "Cirque du Lys",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Grand-Barbat",
    "sector": "Cirque du Lys",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Touyarolles",
@@ -124,7 +124,7 @@
    "name": "Aconit",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Chardon",
@@ -136,37 +136,37 @@
    "name": "Crêtes",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Dryade",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gentiane",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gentiane Variante",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Nouvelle Piste des Crêtes",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sacca",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ancolie",
@@ -184,7 +184,7 @@
    "name": "Campanule",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Edelweiss",
@@ -208,7 +208,7 @@
    "name": "Stade de Slalom",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Combe du Barbat",
@@ -259,5 +259,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T10:47:15+00:00"
+ "checked": "2027-01-01T11:07:15+00:00"
 }

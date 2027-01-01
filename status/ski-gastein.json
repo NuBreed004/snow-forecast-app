@@ -60,21 +60,21 @@
    "status": "OPEN"
   },
   {
+   "name": "Schlosshochalmlift",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Senderbahn I",
    "sector": "Schlossalm",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Senderbahn II",
    "sector": "Schlossalm",
    "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Schlosshochalmlift",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
    "status": "CLOSED"
   },
   {
@@ -121,5 +121,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T08:27:15+00:00"
+ "checked": "2027-01-01T11:07:15+00:00"
 }

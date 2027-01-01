@@ -30,12 +30,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Naladas",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Radons I",
    "sector": null,
    "kind": "Drag lift",
@@ -66,16 +60,22 @@
    "status": "OPEN"
   },
   {
+   "name": "Kleinskilift La Nars",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Tigignas - Park",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
   },
   {
-   "name": "Kleinskilift La Nars",
+   "name": "Naladas",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Camon",
@@ -351,5 +351,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T09:07:15+00:00"
+ "checked": "2027-01-01T11:07:15+00:00"
 }

@@ -72,12 +72,6 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Tscheyeckbahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Bergkastelseilbahn",
    "sector": null,
    "status": "OPEN",
@@ -87,6 +81,12 @@
    "name": "Mutzkopflift (Sonntag und Mittwoch) ab Mittwoch 23.12.2026 geöffnet",
    "sector": null,
    "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Tscheyeckbahn",
+   "sector": null,
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -123,5 +123,5 @@
    "level": null
   }
  ],
- "checked": "2026-12-31T13:07:18+00:00"
+ "checked": "2027-01-01T11:07:15+00:00"
 }

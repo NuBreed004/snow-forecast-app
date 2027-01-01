@@ -2,14 +2,14 @@
  "resort": "Glenshee Ski Center",
  "operator": "Glenshee Ski Centre",
  "source": "https://www.ski-glenshee.co.uk/Glenshee-Lift-Status",
- "updated": "2026-12-31T15:08:00+00:00",
+ "updated": "2027-01-01T10:54:00+00:00",
  "station": null,
  "lifts": [
   {
    "name": "Cairnwell Chairlift",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Claybokie Poma",
@@ -51,13 +51,13 @@
    "name": "Dink Dink Poma",
    "sector": null,
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Rope Tow",
    "sector": null,
    "kind": "Rope tow",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Baddoch Chairlift",
@@ -139,5 +139,5 @@
   }
  ],
  "tz": "Europe/London",
- "checked": "2026-12-31T15:27:34+00:00"
+ "checked": "2027-01-01T11:07:15+00:00"
 }

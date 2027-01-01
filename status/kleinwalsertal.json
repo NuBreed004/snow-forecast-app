@@ -12,12 +12,6 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Doppelsessellift Zaferna",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Fellhornbahn II",
    "sector": null,
    "status": "OPEN",
@@ -216,6 +210,12 @@
    "kind": "Gondola"
   },
   {
+   "name": "Doppelsessellift Zaferna",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Fellhorn-Gipfelbahn",
    "sector": null,
    "status": "CLOSED",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T10:47:15+00:00"
+ "checked": "2027-01-01T11:07:15+00:00"
 }

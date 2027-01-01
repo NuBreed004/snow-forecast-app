@@ -111,12 +111,6 @@
    "status": "OPEN"
   },
   {
-   "name": "40 Furglerblickabfahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "21 Jägerabfahrt",
    "sector": null,
    "level": "red",
@@ -213,6 +207,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "40 Furglerblickabfahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "35 Hinterkopfroute",
    "sector": null,
    "level": "route",
@@ -225,5 +225,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T10:47:15+00:00"
+ "checked": "2027-01-01T11:07:15+00:00"
 }

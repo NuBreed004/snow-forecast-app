@@ -156,12 +156,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Stätzerhorn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Stätzertäli",
    "sector": null,
    "kind": "Chairlift",
@@ -216,12 +210,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Weisshorn Speed",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Heimberg",
    "sector": null,
    "kind": "Chairlift",
@@ -229,12 +217,6 @@
   },
   {
    "name": "Motta",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Urdenfürggli",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -258,9 +240,27 @@
    "status": "OPEN"
   },
   {
+   "name": "Stätzerhorn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Crappa Grossa",
    "sector": null,
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Weisshorn Speed",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Urdenfürggli",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   }
  ],
@@ -444,7 +444,7 @@
    "name": "20 Urdenfürggli",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "7 Obersässpiste",
@@ -672,7 +672,7 @@
    "name": "65a Lavoz ↦ Stätz",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "68b Val Schameala",
@@ -726,30 +726,6 @@
    "name": "70c Proschieri Abschnitt 2",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "60 Stätzerhorn ↦ Lavoz",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
-   "name": "70 Die Rote",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "71 Zündhölzli",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "72 Black Viper",
-   "sector": null,
-   "level": "black",
    "status": "OPEN"
   },
   {
@@ -891,30 +867,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "21a Lunar Lane",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "21b Caracciola-Weg",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "22a Plams",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "20a Motta",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "25 Heimberg",
    "sector": null,
    "level": "red",
@@ -933,17 +885,65 @@
    "status": "CLOSED"
   },
   {
+   "name": "20a Motta",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "23a Untere Leons",
    "sector": null,
    "level": "red",
    "status": "OPEN"
   },
   {
+   "name": "60 Stätzerhorn ↦ Lavoz",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "70 Die Rote",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "71 Zündhölzli",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "72 Black Viper",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
    "name": "27 Slalomhang Crappa Grossa",
    "sector": null,
    "level": "red",
    "status": "OPEN"
+  },
+  {
+   "name": "21a Lunar Lane",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "21b Caracciola-Weg",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "22a Plams",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T10:07:31+00:00"
+ "checked": "2027-01-01T11:07:15+00:00"
 }
