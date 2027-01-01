@@ -6,12 +6,6 @@
  "station": null,
  "lifts": [
   {
-   "name": "Hochzeiger Gondelbahn",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Hochzeiger 2.5",
    "sector": null,
    "kind": "Chairlift",
@@ -24,7 +18,7 @@
    "status": "CLOSED"
   },
   {
-   "name": "Sechszeigerbahn",
+   "name": "Zirbenbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -48,15 +42,21 @@
    "status": "OPEN"
   },
   {
-   "name": "Zirbenbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Wiesenlift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hochzeiger Gondelbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Sechszeigerbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "CLOSED"
   }
  ],
@@ -207,5 +207,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T14:47:14+00:00"
+ "checked": "2027-01-01T15:07:16+00:00"
 }

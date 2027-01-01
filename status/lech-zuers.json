@@ -36,18 +36,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Schlegelkopfbahn I",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Schlegelkopfbahn II",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Superbabylift",
    "sector": null,
    "kind": "Drag lift",
@@ -69,12 +57,6 @@
    "name": "Übungslift Oberlech",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Weibermahdbahn",
-   "sector": null,
-   "kind": "Lift",
    "status": "OPEN"
   },
   {
@@ -144,6 +126,18 @@
    "status": "CLOSED"
   },
   {
+   "name": "Schlegelkopfbahn I",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Schlegelkopfbahn II",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Schlosskopfbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -183,6 +177,12 @@
    "name": "Trittkopfbahn II",
    "sector": null,
    "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Weibermahdbahn",
+   "sector": null,
+   "kind": "Lift",
    "status": "CLOSED"
   },
   {
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T14:47:14+00:00"
+ "checked": "2027-01-01T15:07:16+00:00"
 }

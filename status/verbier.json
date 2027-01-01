@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2027-01-01T15:39:00+01:00",
+ "updated": "2027-01-01T15:52:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -87,7 +87,7 @@
    "name": "Rouge",
    "sector": "Verbier",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Esserts",
@@ -171,7 +171,7 @@
    "name": "Grand-Tsai",
    "sector": "Bruson",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Alpage",
@@ -1047,5 +1047,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T14:47:14+00:00"
+ "checked": "2027-01-01T15:07:16+00:00"
 }

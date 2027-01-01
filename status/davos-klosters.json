@@ -192,12 +192,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Glaris – Jatzmeder",
-   "sector": "Rinerhorn",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Nülli",
    "sector": "Rinerhorn",
    "kind": "Drag lift",
@@ -208,6 +202,12 @@
    "sector": "Rinerhorn",
    "kind": "Drag lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Glaris – Jatzmeder",
+   "sector": "Rinerhorn",
+   "kind": "Gondola",
+   "status": "CLOSED"
   },
   {
    "name": "Juonli",
@@ -319,5 +319,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2027-01-01T14:47:14+00:00"
+ "checked": "2027-01-01T15:07:16+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Snow Summit",
  "operator": "Big Bear Mountain Resort",
  "source": "https://www.bigbearmountainresort.com/mountain-information",
- "updated": "2026-12-31T17:00:09-08:00",
+ "updated": "2026-12-31T22:58:38-08:00",
  "station": {
   "open": true
  },
@@ -11,31 +11,31 @@
    "name": "Chair 1",
    "sector": "Snow Summit",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Mc 1",
    "sector": "Snow Summit",
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Chair 2",
    "sector": "Snow Summit",
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Chair 3",
    "sector": "Snow Summit",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Chair 4",
    "sector": "Snow Summit",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Chair 5",
@@ -53,25 +53,25 @@
    "name": "Chair 7",
    "sector": "Snow Summit",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Chair 8",
    "sector": "Snow Summit",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Chair 9",
    "sector": "Snow Summit",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Chair 10",
    "sector": "Snow Summit",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   }
  ],
  "tz": "America/Los_Angeles",
@@ -176,7 +176,7 @@
    "name": "Perfect Pitches",
    "sector": "Snow Summit",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Pipe Dream",
@@ -206,7 +206,7 @@
    "name": "Sugarpine",
    "sector": "Snow Summit",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Summit Connection",
@@ -275,5 +275,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T01:07:17+00:00"
+ "checked": "2027-01-01T15:07:16+00:00"
 }

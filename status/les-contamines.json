@@ -62,7 +62,7 @@
   {
    "name": "TK du Signal",
    "sector": "Roselette",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "TK Pierre Blanche",
    "sector": "Roselette",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -92,7 +92,7 @@
   {
    "name": "TS de Jonction",
    "sector": "Tierces",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -110,7 +110,7 @@
   {
    "name": "TK de la Grevettaz",
    "sector": "Tierces",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -209,7 +209,7 @@
   {
    "name": "Jonction",
    "sector": "Montjoie",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -233,13 +233,13 @@
   {
    "name": "Signal",
    "sector": "Roselette",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Boulevard",
    "sector": "Roselette",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -251,7 +251,7 @@
   {
    "name": "Les Chamois",
    "sector": "Roselette",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -269,13 +269,13 @@
   {
    "name": "La Bretelle",
    "sector": "Roselette",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "COL",
    "sector": "Roselette",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -287,7 +287,7 @@
   {
    "name": "Olympique",
    "sector": "Roselette",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -299,13 +299,13 @@
   {
    "name": "Les Coins Bas",
    "sector": "Tierces",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Les Coins Haut",
    "sector": "Tierces",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -317,31 +317,31 @@
   {
    "name": "Les Tierces",
    "sector": "Tierces",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Nant Rouge",
    "sector": "Tierces",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Les Besoens",
    "sector": "Tierces",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Bartavelle",
    "sector": "Tierces",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Les Rhodos",
    "sector": "Tierces",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -395,13 +395,13 @@
   {
    "name": "La Croix",
    "sector": "Hauteluce",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Le Col",
    "sector": "Hauteluce",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -419,19 +419,19 @@
   {
    "name": "Bouquetins",
    "sector": "Hauteluce",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Les Marmottes",
    "sector": "Hauteluce",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Les Plans",
    "sector": "Hauteluce",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -443,9 +443,9 @@
   {
    "name": "Les Pres",
    "sector": "Hauteluce",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   }
  ],
- "checked": "2027-01-01T14:47:14+00:00"
+ "checked": "2027-01-01T15:07:16+00:00"
 }

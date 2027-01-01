@@ -12,18 +12,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Groste' 2",
-   "sector": "Madonna di Campiglio",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Rododendro",
-   "sector": "Madonna di Campiglio",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Spinale",
    "sector": "Madonna di Campiglio",
    "kind": "Gondola",
@@ -126,7 +114,19 @@
    "status": "OPEN"
   },
   {
+   "name": "Groste' 2",
+   "sector": "Madonna di Campiglio",
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
    "name": "Groste'",
+   "sector": "Madonna di Campiglio",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Rododendro",
    "sector": "Madonna di Campiglio",
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -355,5 +355,5 @@
   }
  ],
  "tz": "Europe/Rome",
- "checked": "2027-01-01T14:27:16+00:00"
+ "checked": "2027-01-01T15:07:16+00:00"
 }
