@@ -2,7 +2,7 @@
  "resort": "Deer Valley Resort",
  "operator": "Deer Valley Resort",
  "source": "https://www.deervalley.com/explore-the-mountain/mountain-report",
- "updated": "2026-12-31T15:36:40-07:00",
+ "updated": "2027-01-01T06:36:04-07:00",
  "station": {
   "open": true
  },
@@ -107,7 +107,7 @@
    "name": "East Village Gondola",
    "sector": "Park Peak",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "East Village Gondola Mid Station",
@@ -119,7 +119,7 @@
    "name": "Pinyon Express",
    "sector": "Park Peak",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "Revelator Express",
@@ -560,7 +560,7 @@
    "name": "Lone Tree",
    "sector": "Keetley Point",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Lucky Find",
@@ -878,7 +878,7 @@
    "name": "Carbenite (Lower)",
    "sector": "Park Peak",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Carbenite (Upper)",
@@ -968,19 +968,19 @@
    "name": "Green Monster (Lower)",
    "sector": "Park Peak",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Green Monster (Mid)",
    "sector": "Park Peak",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Green Monster (Upper)",
    "sector": "Park Peak",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Hellcat",
@@ -1340,7 +1340,7 @@
    "name": "Matchless",
    "sector": "Big Dutch Peak",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Mountain Monarch",
@@ -1613,5 +1613,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T01:07:17+00:00"
+ "checked": "2027-01-01T14:07:15+00:00"
 }

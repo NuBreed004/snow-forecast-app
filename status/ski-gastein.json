@@ -24,12 +24,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Hohe Scharte Lift",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Kaserebenbahn",
    "sector": "Schlossalm",
    "kind": "Gondola",
@@ -43,6 +37,12 @@
   },
   {
    "name": "Sendleitenbahn",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Hohe Scharte Lift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
    "status": "CLOSED"
@@ -105,21 +105,21 @@
    "name": "Stubnerkogelbahn I",
    "sector": "Stubnerkogel",
    "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "Buchebenlift",
-   "sector": "Stubnerkogel",
-   "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Stubnerkogelbahn II",
    "sector": "Stubnerkogel",
    "kind": "Gondola",
    "status": "CLOSED"
+  },
+  {
+   "name": "Buchebenlift",
+   "sector": "Stubnerkogel",
+   "kind": "Drag lift",
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T13:27:15+00:00"
+ "checked": "2027-01-01T14:07:15+00:00"
 }

@@ -102,12 +102,6 @@
    "kind": "Chairlift"
   },
   {
-   "name": "See-Eck Bahn",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Seealp-Lift",
    "sector": null,
    "status": "OPEN",
@@ -136,12 +130,6 @@
    "sector": null,
    "status": "OPEN",
    "kind": "Drag lift"
-  },
-  {
-   "name": "Swisscord",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Lift"
   },
   {
    "name": "Doppelsessellift Walmendingerhorn",
@@ -234,10 +222,22 @@
    "kind": "Drag lift"
   },
   {
+   "name": "See-Eck Bahn",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Sonngehren",
    "sector": null,
    "status": "CLOSED",
    "kind": "Chairlift"
+  },
+  {
+   "name": "Swisscord",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Lift"
   },
   {
    "name": "Walmendingerhornbahn",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T13:27:15+00:00"
+ "checked": "2027-01-01T14:07:15+00:00"
 }

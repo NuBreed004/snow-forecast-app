@@ -108,12 +108,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Rendlbahn",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Schöngrabenlift",
    "sector": null,
    "kind": "Drag lift",
@@ -147,12 +141,6 @@
    "name": "Übungslift St. Christoph",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Valfagehrbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
    "status": "OPEN"
   },
   {
@@ -192,6 +180,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Rendlbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "CLOSED"
+  },
+  {
    "name": "Riffelbahn I",
    "sector": null,
    "kind": "Chairlift",
@@ -216,6 +210,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Valfagehrbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Vallugabahn I",
    "sector": null,
    "kind": "Gondola",
@@ -236,30 +236,6 @@
  ],
  "tz": "Europe/Vienna",
  "runs": [
-  {
-   "name": "1 Rendl - Talabfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "2 Tobel",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "3 Wannele",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
-  {
-   "name": "4 Tobelroute",
-   "sector": null,
-   "level": "route",
-   "status": "OPEN"
-  },
   {
    "name": "25 Hinterer Stock",
    "sector": null,
@@ -465,12 +441,6 @@
    "status": "OPEN"
   },
   {
-   "name": "100 Valfagehr",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "102 Rauztobel",
    "sector": null,
    "level": "blue",
@@ -547,6 +517,30 @@
    "sector": null,
    "level": "route",
    "status": "OPEN"
+  },
+  {
+   "name": "1 Rendl - Talabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "2 Tobel",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "3 Wannele",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
+  },
+  {
+   "name": "4 Tobelroute",
+   "sector": null,
+   "level": "route",
+   "status": "CLOSED"
   },
   {
    "name": "5 Gampberg Direkte",
@@ -687,6 +681,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "100 Valfagehr",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "101 Pfannenköpfe",
    "sector": null,
    "level": "route",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T13:47:16+00:00"
+ "checked": "2027-01-01T14:07:15+00:00"
 }

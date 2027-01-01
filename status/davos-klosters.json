@@ -120,24 +120,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Carjöl – Carjöler Rank",
-   "sector": "Jakobshorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Carjöler Rank – Fuxägufer",
-   "sector": "Jakobshorn",
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Jatz Junior",
-   "sector": "Jakobshorn",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Güggel – Jakobshorn",
    "sector": "Jakobshorn",
    "kind": "Cable car",
@@ -165,6 +147,24 @@
    "name": "Bräma Jet",
    "sector": "Jakobshorn",
    "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Carjöl – Carjöler Rank",
+   "sector": "Jakobshorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Carjöler Rank – Fuxägufer",
+   "sector": "Jakobshorn",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Jatz Junior",
+   "sector": "Jakobshorn",
+   "kind": "Drag lift",
    "status": "CLOSED"
   },
   {
@@ -319,5 +319,5 @@
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2027-01-01T13:47:16+00:00"
+ "checked": "2027-01-01T14:07:15+00:00"
 }

@@ -57,7 +57,7 @@
    "name": "Murmele",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Daunjoch",
@@ -117,7 +117,7 @@
    "name": "Kitzlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Zoo-Shuttle",
@@ -129,31 +129,31 @@
    "name": "Übungslift Gamsgarten",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Zauberteppich 1",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Zauberteppich 2, 3, 4",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Zauberteppich Eisgrat",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Schneekarussell",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "OPEN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
@@ -369,5 +369,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T13:47:16+00:00"
+ "checked": "2027-01-01T14:07:15+00:00"
 }

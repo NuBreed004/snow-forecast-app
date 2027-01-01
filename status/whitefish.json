@@ -363,6 +363,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Central Avenue",
+   "sector": "Chair 3 - Tenderfoot",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "Hailey's",
    "sector": "Chair 3 - Tenderfoot",
    "level": "green",
@@ -387,13 +393,13 @@
    "status": "OPEN"
   },
   {
-   "name": "Central Avenue",
-   "sector": "Chair 3 - Tenderfoot",
+   "name": "Expressway",
+   "sector": "Chair 4 - Snow Ghost Express",
    "level": "blue",
    "status": "OPEN"
   },
   {
-   "name": "Expressway",
+   "name": "Hogan's",
    "sector": "Chair 4 - Snow Ghost Express",
    "level": "blue",
    "status": "OPEN"
@@ -408,12 +414,6 @@
    "name": "Friends of Langley",
    "sector": "Chair 4 - Snow Ghost Express",
    "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "Hogan's",
-   "sector": "Chair 4 - Snow Ghost Express",
-   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -681,27 +681,27 @@
    "status": "OPEN"
   },
   {
-   "name": "Hidden Meadow",
-   "sector": "Chair 11 - Flower Point",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "Inside Road",
    "sector": "Chair 11 - Flower Point",
    "level": "blue",
    "status": "OPEN"
   },
   {
-   "name": "North Fork",
+   "name": "One Grand Parade",
+   "sector": "Chair 11 - Flower Point",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hidden Meadow",
    "sector": "Chair 11 - Flower Point",
    "level": "black",
    "status": "OPEN"
   },
   {
-   "name": "One Grand Parade",
+   "name": "North Fork",
    "sector": "Chair 11 - Flower Point",
-   "level": "blue",
+   "level": "black",
    "status": "OPEN"
   },
   {
@@ -735,15 +735,15 @@
    "status": "OPEN"
   },
   {
-   "name": "Stumptown",
-   "sector": "Bigfoot T-Bar 2",
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
    "name": "Whiskey Spring",
    "sector": "Bigfoot T-Bar 2",
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "Stumptown",
+   "sector": "Bigfoot T-Bar 2",
+   "level": "black",
    "status": "OPEN"
   },
   {
@@ -795,5 +795,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T14:07:16+00:00"
+ "checked": "2027-01-01T14:07:15+00:00"
 }

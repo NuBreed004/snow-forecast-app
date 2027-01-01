@@ -80,13 +80,13 @@
   {
    "name": "Annes",
    "sector": "Alpin Maroly",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
    "name": "Duche",
    "sector": "Alpin Maroly",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
@@ -104,7 +104,7 @@
   {
    "name": "Almet",
    "sector": "Alpin Maroly",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
@@ -116,7 +116,7 @@
   {
    "name": "Prarian 2",
    "sector": "Alpin Maroly",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -281,67 +281,67 @@
   {
    "name": "Les Myrtilles",
    "sector": "Alpin Maroly",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Les Primeveres",
    "sector": "Alpin Maroly",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "L Almet",
    "sector": "Alpin Maroly",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "La Duche",
    "sector": "Alpin Maroly",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Le Col des Annes",
    "sector": "Alpin Maroly",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Le Perce-Neige",
    "sector": "Alpin Maroly",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Les Airelles",
    "sector": "Alpin Maroly",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Les Rhodos",
    "sector": "Alpin Maroly",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Les Tarines",
    "sector": "Alpin Maroly",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "La Combe de la Tolar",
    "sector": "Alpin Maroly",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Le Fenil",
    "sector": "Alpin Maroly",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -459,5 +459,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T13:47:16+00:00"
+ "checked": "2027-01-01T14:07:15+00:00"
 }
