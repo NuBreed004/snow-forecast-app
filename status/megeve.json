@@ -50,7 +50,7 @@
   {
    "name": "TSF Cote 2000",
    "sector": "Rochebrune",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -293,7 +293,7 @@
   {
    "name": "Pre Rosset",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -305,7 +305,7 @@
   {
    "name": "Retour Jardin",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -335,7 +335,7 @@
   {
    "name": "Alpette",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -347,7 +347,7 @@
   {
    "name": "Chamois",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -359,7 +359,7 @@
   {
    "name": "Lanchettes",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -389,13 +389,13 @@
   {
    "name": "Rochefort",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Sallanglaz",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -413,7 +413,7 @@
   {
    "name": "Variante Chamois",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -431,7 +431,7 @@
   {
    "name": "Marmotte",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -443,7 +443,7 @@
   {
    "name": "Stade Descente",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -473,7 +473,7 @@
   {
    "name": "Lanches d'Arbois",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -615,5 +615,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T09:07:15+00:00"
+ "checked": "2027-01-01T09:47:16+00:00"
 }
