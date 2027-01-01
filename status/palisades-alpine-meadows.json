@@ -2,7 +2,7 @@
  "resort": "Palisades Tahoe Alpine Meadows",
  "operator": "Palisades Tahoe",
  "source": "https://www.palisadestahoe.com/mountain-information/mountain-report",
- "updated": "2026-12-31T16:39:09-08:00",
+ "updated": "2026-12-31T18:24:48-08:00",
  "station": {
   "open": true
  },
@@ -17,7 +17,7 @@
    "name": "Base to Base Gondola to Palisades",
    "sector": "Summit Peak",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Big Carpet",
@@ -41,13 +41,13 @@
    "name": "Summit Express",
    "sector": "Summit Peak",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Yellow",
    "sector": "Summit Peak",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Lakeview",
@@ -65,7 +65,7 @@
    "name": "Scott",
    "sector": "Scott/Lakeview Peak",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Subway",
@@ -743,5 +743,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T00:47:37+00:00"
+ "checked": "2027-01-01T02:27:15+00:00"
 }

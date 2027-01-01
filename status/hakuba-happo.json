@@ -2,7 +2,7 @@
  "resort": "Hakuba Happo-one",
  "operator": "Happo-one",
  "source": "https://www.happo-one.jp/en/gelande/lift-report/",
- "updated": "2027-01-01T01:54:35+00:00",
+ "updated": "2027-01-01T02:26:25+00:00",
  "station": null,
  "lifts": [
   {
@@ -21,7 +21,7 @@
    "name": "Sakka Kitaone Quad",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Sakka 3",
@@ -57,13 +57,13 @@
    "name": "Kokusai 3",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Kokusai 1",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Panorama",
@@ -133,5 +133,5 @@
   }
  ],
  "tz": "Asia/Tokyo",
- "checked": "2027-01-01T02:07:41+00:00"
+ "checked": "2027-01-01T02:27:15+00:00"
 }
