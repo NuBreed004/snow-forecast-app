@@ -2,7 +2,7 @@
  "resort": "Deer Valley Resort",
  "operator": "Deer Valley Resort",
  "source": "https://www.deervalley.com/explore-the-mountain/mountain-report",
- "updated": "2027-01-01T13:00:48-07:00",
+ "updated": "2027-01-01T13:09:45-07:00",
  "station": {
   "open": true
  },
@@ -41,7 +41,7 @@
    "name": "Galena Express",
    "sector": "Keetley Point",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Hoodoo Express",
@@ -1028,7 +1028,7 @@
    "name": "Pay Rock",
    "sector": "Park Peak",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Persistance",
@@ -1613,5 +1613,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T20:07:21+00:00"
+ "checked": "2027-01-01T20:22:44+00:00"
 }
