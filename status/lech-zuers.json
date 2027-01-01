@@ -12,6 +12,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Balmengratlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Bergbahn Lech-Oberlech",
    "sector": null,
    "kind": "Gondola",
@@ -30,7 +36,19 @@
    "status": "OPEN"
   },
   {
+   "name": "Kriegerhornbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Petersbodenbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Steinmähderbahn",
    "sector": null,
    "kind": "Detachable chairlift",
    "status": "OPEN"
@@ -60,15 +78,15 @@
    "status": "OPEN"
   },
   {
+   "name": "Zugerbergbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Auenfeldjet",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Balmengratlift",
-   "sector": null,
-   "kind": "Drag lift",
    "status": "CLOSED"
   },
   {
@@ -79,12 +97,6 @@
   },
   {
    "name": "Hasensprungbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Kriegerhornbahn",
    "sector": null,
    "kind": "Detachable chairlift",
    "status": "CLOSED"
@@ -156,12 +168,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Steinmähderbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Trittalpbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -183,12 +189,6 @@
    "name": "Weibermahdbahn",
    "sector": null,
    "kind": "Lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Zugerbergbahn",
-   "sector": null,
-   "kind": "Gondola",
    "status": "CLOSED"
   },
   {
@@ -417,6 +417,12 @@
    "status": "OPEN"
   },
   {
+   "name": "220 Furka-Steinmähder",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "221 Liezen",
    "sector": null,
    "level": "route",
@@ -442,6 +448,12 @@
   },
   {
    "name": "227 Speed Sulzen",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "228 Furkamähder",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -627,12 +639,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "220 Furka-Steinmähder",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "223 Steinmähder",
    "sector": null,
    "level": "red",
@@ -640,12 +646,6 @@
   },
   {
    "name": "224 Steinmähder",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "228 Furkamähder",
    "sector": null,
    "level": "red",
    "status": "CLOSED"
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T15:07:16+00:00"
+ "checked": "2027-01-01T16:07:16+00:00"
 }

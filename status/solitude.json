@@ -2,7 +2,7 @@
  "resort": "Solitude Mountain Resort",
  "operator": "Solitude Mountain Resort",
  "source": "https://solitudemountain.com/mountain-and-village/conditions-and-maps",
- "updated": "2027-01-01T08:13:55-07:00",
+ "updated": "2027-01-01T08:57:32-07:00",
  "station": {
   "open": true
  },
@@ -35,7 +35,7 @@
    "name": "Eagle Express",
    "sector": "Eagle Ridge",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Powderhorn II",
@@ -47,13 +47,13 @@
    "name": "Apex Express",
    "sector": "Solitude Canyon",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Sunrise",
    "sector": "Solitude Canyon",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Summit Express",
@@ -122,13 +122,13 @@
    "name": "Abba's Alley",
    "sector": "Eagle Ridge",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Blue Spruce",
    "sector": "Eagle Ridge",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Challenger",
@@ -152,19 +152,19 @@
    "name": "Eagle Ridge",
    "sector": "Eagle Ridge",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Fleet Street",
    "sector": "Eagle Ridge",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Fluid Drive",
    "sector": "Eagle Ridge",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Gary's Glade",
@@ -308,7 +308,7 @@
    "name": "TBD",
    "sector": "Eagle Ridge",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Vertigo",
@@ -320,7 +320,7 @@
    "name": "Wall Street",
    "sector": "Eagle Ridge",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Wanderer",
@@ -641,5 +641,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T15:27:14+00:00"
+ "checked": "2027-01-01T16:07:16+00:00"
 }

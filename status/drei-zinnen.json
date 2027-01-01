@@ -315,6 +315,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Popera",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "",
    "sector": null,
    "level": "blue",
@@ -399,6 +405,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Giro delle Cime",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "Monte Croce",
    "sector": null,
    "level": "red",
@@ -406,6 +418,12 @@
   },
   {
    "name": "Marc Girardelli",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "Giro delle Cime clockwise",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -639,24 +657,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Popera",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Giro delle Cime",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Giro delle Cime clockwise",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "Europa Unita",
    "sector": null,
    "level": "black",
@@ -675,5 +675,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T13:07:18+00:00"
+ "checked": "2027-01-01T16:07:16+00:00"
 }

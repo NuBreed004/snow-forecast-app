@@ -2,7 +2,7 @@
  "resort": "Les Orres",
  "operator": "Les Orres",
  "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes",
- "updated": "2027-01-01T16:33:00+01:00",
+ "updated": "2027-01-01T17:04:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -81,13 +81,13 @@
    "name": "Crêtes",
    "sector": "Cretes",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Portette",
    "sector": "Cretes",
    "kind": "Drag lift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Pousterle",
@@ -99,7 +99,7 @@
    "name": "Génépi",
    "sector": "Pousterle",
    "kind": "Drag lift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Paris",
@@ -209,7 +209,7 @@
   {
    "name": "Cairn",
    "sector": "Cretes",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -221,13 +221,13 @@
   {
    "name": "Crêtes",
    "sector": "Cretes",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Bergerie",
    "sector": "Cretes",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -287,13 +287,13 @@
   {
    "name": "Faucon",
    "sector": "Pousterle",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Génépi",
    "sector": "Pousterle",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -327,5 +327,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T15:47:14+00:00"
+ "checked": "2027-01-01T16:07:16+00:00"
 }

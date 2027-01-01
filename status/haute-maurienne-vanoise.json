@@ -173,7 +173,7 @@
   {
    "name": "TS Le Carrelet",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -185,7 +185,7 @@
   {
    "name": "TK La Combe",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -197,7 +197,7 @@
   {
    "name": "TK Les Avenières",
    "sector": "Pra Pied de pistes",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -221,25 +221,25 @@
   {
    "name": "TK Les Granges",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK Les Mélèzes",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK St Joseph",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TLC Pré Pinet",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Magic carpet"
   }
  ],
@@ -248,25 +248,25 @@
   {
    "name": "L'Eterlou",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "La Charrière",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "La Mulinière",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Le Jeu",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -278,19 +278,19 @@
   {
    "name": "Chamois",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "L'Armoise",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "L'Ortet",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -302,7 +302,7 @@
   {
    "name": "Le Paerot",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -314,19 +314,19 @@
   {
    "name": "Bellecote",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "La Choulliére",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "La Cochette",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -344,13 +344,13 @@
   {
    "name": "Les Sétives",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Plan Sec",
    "sector": "Aussois",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -572,7 +572,7 @@
   {
    "name": "Charmasson",
    "sector": "Plateau d'Arrondaz",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -584,7 +584,7 @@
   {
    "name": "Escargot",
    "sector": "Plateau d'Arrondaz",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -608,7 +608,7 @@
   {
    "name": "Bovenières",
    "sector": "Plateau d'Arrondaz",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -626,7 +626,7 @@
   {
    "name": "Souches",
    "sector": "Plateau d'Arrondaz",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -734,7 +734,7 @@
   {
    "name": "Les Marmottes",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -746,7 +746,7 @@
   {
    "name": "Carrelet",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -776,13 +776,13 @@
   {
    "name": "Les Crêtes",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Les Perdrix",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -854,7 +854,7 @@
   {
    "name": "Les Piniers",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -866,7 +866,7 @@
   {
    "name": "L'Arlette",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -894,5 +894,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T15:47:14+00:00"
+ "checked": "2027-01-01T16:07:16+00:00"
 }

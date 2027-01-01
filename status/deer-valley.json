@@ -2,7 +2,7 @@
  "resort": "Deer Valley Resort",
  "operator": "Deer Valley Resort",
  "source": "https://www.deervalley.com/explore-the-mountain/mountain-report",
- "updated": "2027-01-01T08:45:36-07:00",
+ "updated": "2027-01-01T08:59:36-07:00",
  "station": {
   "open": true
  },
@@ -119,7 +119,7 @@
    "name": "Pinyon Express",
    "sector": "Park Peak",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Revelator Express",
@@ -143,13 +143,13 @@
    "name": "Pioche Express",
    "sector": "Pioche Point",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Empire Express",
    "sector": "Empire",
    "kind": "Detachable chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Jordanelle Express Gondola",
@@ -554,7 +554,7 @@
    "name": "Little Giant",
    "sector": "Keetley Point",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Lone Tree",
@@ -782,7 +782,7 @@
    "name": "Ontario Bowl",
    "sector": "Flagstaff Mountain",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ontario (Lower)",
@@ -1613,5 +1613,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T15:47:14+00:00"
+ "checked": "2027-01-01T16:07:16+00:00"
 }

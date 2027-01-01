@@ -162,6 +162,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Gipfelbahn",
+   "sector": "Hauser Kaibling",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Senderbahn Hauser Kaibling",
    "sector": "Hauser Kaibling",
    "kind": "Gondola",
@@ -208,12 +214,6 @@
    "sector": "Hauser Kaibling",
    "kind": "Rope tow",
    "status": "OPEN"
-  },
-  {
-   "name": "Gipfelbahn",
-   "sector": "Hauser Kaibling",
-   "kind": "Drag lift",
-   "status": "CLOSED"
   },
   {
    "name": "Alm 6er",
@@ -409,5 +409,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-01T14:27:16+00:00"
+ "checked": "2027-01-01T16:07:16+00:00"
 }

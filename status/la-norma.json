@@ -17,7 +17,7 @@
   {
    "name": "TS Le Carrelet",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -29,7 +29,7 @@
   {
    "name": "TK La Combe",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -41,7 +41,7 @@
   {
    "name": "TK Les Avenières",
    "sector": "Pra Pied de pistes",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -65,25 +65,25 @@
   {
    "name": "TK Les Granges",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK Les Mélèzes",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK St Joseph",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TLC Pré Pinet",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Magic carpet"
   }
  ],
@@ -110,7 +110,7 @@
   {
    "name": "Les Marmottes",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -122,7 +122,7 @@
   {
    "name": "Carrelet",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -152,13 +152,13 @@
   {
    "name": "Les Crêtes",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Les Perdrix",
    "sector": "Mélezet",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -230,7 +230,7 @@
   {
    "name": "Les Piniers",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -242,7 +242,7 @@
   {
    "name": "L'Arlette",
    "sector": "Repose",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -270,5 +270,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T15:47:14+00:00"
+ "checked": "2027-01-01T16:07:16+00:00"
 }

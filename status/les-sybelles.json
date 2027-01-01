@@ -50,7 +50,7 @@
   {
    "name": "44-TSF Ourson",
    "sector": "Le Corbier",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -260,19 +260,19 @@
   {
    "name": "70-TSD Choseaux",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
    "name": "71-TSD Rouet",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
    "name": "75-TSD Eau d Olle",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
@@ -284,25 +284,25 @@
   {
    "name": "68-TSF Blanchards",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "69-TSF Balme",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "73-TSF 3 Lacs",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "74-TSF Petit Perron",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -326,7 +326,7 @@
   {
    "name": "72-TK Bancs",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -350,13 +350,13 @@
   {
    "name": "67-Tapis Choseaux",
    "sector": "Saint Sorlin d'Arves",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Magic carpet"
   },
   {
    "name": "4-TS Ormet",
    "sector": "Saint Colomban des Villards",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -374,7 +374,7 @@
   {
    "name": "2-TK Epinette",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -392,7 +392,7 @@
   {
    "name": "1-Tapis Ourson",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Magic carpet"
   }
  ],
@@ -941,7 +941,7 @@
   {
    "name": "Claforay",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -953,7 +953,7 @@
   {
    "name": "Pierre Aigue",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -965,13 +965,13 @@
   {
    "name": "Bellard",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Blanchons",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -989,13 +989,13 @@
   {
    "name": "Chalets",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Col des Lacs",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -1013,13 +1013,13 @@
   {
    "name": "Longe Combe",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Marmottes",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1031,7 +1031,7 @@
   {
    "name": "Panoramique Bas",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -1043,13 +1043,13 @@
   {
    "name": "Vallons",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Aiguille",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -1061,25 +1061,25 @@
   {
    "name": "Edelweiss",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Granges",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Ouillon 1",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Stade Slalom",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1091,7 +1091,7 @@
   {
    "name": "Tufs",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -1103,7 +1103,7 @@
   {
    "name": "Etendard",
    "sector": "Saint Sorlin d'Arves",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -1145,13 +1145,13 @@
   {
    "name": "Ourson",
    "sector": "Saint Colomban des Villards",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Bouyans",
    "sector": "Saint Colomban des Villards",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -1163,7 +1163,7 @@
   {
    "name": "Grand Creux",
    "sector": "Saint Colomban des Villards",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -1181,7 +1181,7 @@
   {
    "name": "Liaison Coin",
    "sector": "Saint Colomban des Villards",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -1193,7 +1193,7 @@
   {
    "name": "Ormet Inferieur B",
    "sector": "Saint Colomban des Villards",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -1211,13 +1211,13 @@
   {
    "name": "Techette",
    "sector": "Saint Colomban des Villards",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Col de Bellard",
    "sector": "Saint Colomban des Villards",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -1245,5 +1245,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T15:47:14+00:00"
+ "checked": "2027-01-01T16:07:16+00:00"
 }

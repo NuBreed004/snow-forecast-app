@@ -9,7 +9,7 @@
    "name": "Broadway",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lookout",
@@ -21,7 +21,7 @@
    "name": "Mayday",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Frenchman's",
@@ -33,49 +33,49 @@
    "name": "Roundhouse Express",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Christmas",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lookout Express",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "River Run",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Kinderspielplatz",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Seattle Ridge",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Challenger",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Flying Squirrel",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
  "tz": "America/Denver",
@@ -549,6 +549,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "College Hike Park",
+   "sector": "Terrain Park",
+   "level": null,
+   "status": "OPEN"
+  },
+  {
    "name": "Saddle Up Park",
    "sector": "Terrain Park",
    "level": null,
@@ -562,12 +568,6 @@
   },
   {
    "name": "Broadway Family Cross Course",
-   "sector": "Terrain Park",
-   "level": null,
-   "status": "CLOSED"
-  },
-  {
-   "name": "College Hike Park",
    "sector": "Terrain Park",
    "level": null,
    "status": "CLOSED"
@@ -801,5 +801,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T15:47:14+00:00"
+ "checked": "2027-01-01T16:07:16+00:00"
 }
