@@ -2,27 +2,9 @@
  "resort": "Saalbach Hinterglemm",
  "operator": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
  "source": "https://www.saalbach.com/de/live-info/lifte-und-pisten",
- "updated": "2027-01-01T07:47:00+01:00",
+ "updated": "2027-01-01T08:07:00+01:00",
  "station": null,
  "lifts": [
-  {
-   "name": "B1 12er KOGEL I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "H1 Kohlmaisbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
-   "name": "A1 Schattberg X-press I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
   {
    "name": "E1 Reckmoos Nord I",
    "sector": null,
@@ -72,7 +54,19 @@
    "status": "OPEN"
   },
   {
-   "name": "F2 Streuböden II",
+   "name": "B1 12er KOGEL I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "H1 Kohlmaisbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "A1 Schattberg X-press I",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -114,6 +108,12 @@
    "status": "OPEN"
   },
   {
+   "name": "F2 Streuböden II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "F3 Doischberg",
    "sector": null,
    "kind": "Gondola",
@@ -138,12 +138,6 @@
    "status": "OPEN"
   },
   {
-   "name": "A4 Westgipfelbahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "L4 Steinbergbahn II",
    "sector": null,
    "kind": "Gondola",
@@ -157,6 +151,12 @@
   },
   {
    "name": "B4 12er NORD",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "A4 Westgipfelbahn II",
    "sector": null,
    "kind": "Gondola",
    "status": "OPEN"
@@ -204,18 +204,6 @@
    "status": "OPEN"
   },
   {
-   "name": "C3 Hochalm 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "I3 Schönleiten 6er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "H3 Turm 6er",
    "sector": null,
    "kind": "Chairlift",
@@ -240,6 +228,18 @@
    "status": "OPEN"
   },
   {
+   "name": "C3 Hochalm 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "I3 Schönleiten 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "I4 Polten 8er",
    "sector": null,
    "kind": "Chairlift",
@@ -253,18 +253,6 @@
   },
   {
    "name": "F4 Lärchfilzen 4er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "D5 Sunliner 4er",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "A5 Limberg 8er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -288,13 +276,25 @@
    "status": "OPEN"
   },
   {
-   "name": "L6 Muldenbahn 8er",
+   "name": "D5 Sunliner 4er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "A5 Limberg 8er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
    "name": "D6 Reiter-Ost 6er",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "L6 Muldenbahn 8er",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -378,13 +378,13 @@
    "status": "OPEN"
   },
   {
-   "name": "A10 Bergfriedlift",
+   "name": "L10 Riederfeldlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
   },
   {
-   "name": "L10 Riederfeldlift",
+   "name": "A10 Bergfriedlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -957,18 +957,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Run 36",
-   "sector": null,
-   "level": "black",
-   "status": "OPEN"
-  },
-  {
-   "name": "Run 36a",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "Run 37",
    "sector": null,
    "level": "blue",
@@ -1209,6 +1197,18 @@
    "status": "CLOSED"
   },
   {
+   "name": "Run 36",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Run 36a",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
    "name": "Run 3a",
    "sector": null,
    "level": "red",
@@ -1257,5 +1257,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T06:47:16+00:00"
+ "checked": "2027-01-01T07:07:15+00:00"
 }

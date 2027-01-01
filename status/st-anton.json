@@ -6,6 +6,12 @@
  "station": null,
  "lifts": [
   {
+   "name": "Albonabahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Angerlift",
    "sector": null,
    "kind": "Drag lift",
@@ -130,12 +136,6 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
-  },
-  {
-   "name": "Albonabahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
   },
   {
    "name": "Albonabahn II",
@@ -378,6 +378,30 @@
    "name": "65 Maiensee",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "102 Rauztobel",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "103 Mittelstation–Rauz-Stuben",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "103 Mittelstation–Rauz-Stuben",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "104 Mittelstation - Passage - Stuben",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -657,30 +681,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "102 Rauztobel",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "103 Mittelstation–Rauz-Stuben",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "103 Mittelstation–Rauz-Stuben",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "104 Mittelstation - Passage - Stuben",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "105 Seelehang",
    "sector": null,
    "level": "red",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T14:07:16+00:00"
+ "checked": "2027-01-01T07:07:15+00:00"
 }

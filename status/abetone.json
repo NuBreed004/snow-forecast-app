@@ -6,6 +6,18 @@
  "station": null,
  "lifts": [
   {
+   "name": "Tapis Roulant Ovovia",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
+   "name": "Telecabina 8 posti Casa cantoniera - M.Gomito",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
    "name": "Seggiovia Quadriposto Passo della Sprella",
    "sector": null,
    "status": "OPEN",
@@ -54,12 +66,6 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Tapis Roulant Ovovia",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Magic carpet"
-  },
-  {
    "name": "Seggiovia biposto Villa Imperatori - Selletta",
    "sector": null,
    "status": "CLOSED",
@@ -70,12 +76,6 @@
    "sector": null,
    "status": "CLOSED",
    "kind": "Drag lift"
-  },
-  {
-   "name": "Telecabina 8 posti Casa cantoniera - M.Gomito",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Gondola"
   },
   {
    "name": "Sciovia Zeno 3",
@@ -273,5 +273,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-31T08:27:19+00:00"
+ "checked": "2027-01-01T07:07:15+00:00"
 }

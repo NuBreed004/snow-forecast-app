@@ -27,7 +27,7 @@
    "name": "GB 8 Flims - Plaun (1.Sektion)",
    "sector": null,
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "GB 8 Scansinas - Nagens (3.Sektion)",
@@ -39,7 +39,7 @@
    "name": "FlemX Foppa - Startgels",
    "sector": null,
    "kind": "Lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "SL Pipelift",
@@ -87,19 +87,19 @@
    "name": "SB 6 Plaun - Crap Sogn Gion",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "SB 4 Falera - Curnius",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "FlemX Startgels - Segnes",
    "sector": null,
    "kind": "Lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "SL Vorab",
@@ -117,7 +117,7 @@
    "name": "SB 4 Curnius - Crap Sogn Gion",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "GB 8 Fuorcla - Vorab",
@@ -159,7 +159,7 @@
    "name": "FlemX Segnes - Nagens Sura",
    "sector": null,
    "kind": "Lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "SL Mughelslift",
@@ -171,13 +171,13 @@
    "name": "LSB 1 Laax Murschetg - Crap Sogn Gion",
    "sector": null,
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "FlemX Segnes - Cassons",
    "sector": null,
    "kind": "Lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "SL Ils Plauns 2",
@@ -189,7 +189,7 @@
    "name": "FlemX Flims - Foppa",
    "sector": null,
    "kind": "Lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Zurich",
@@ -288,7 +288,7 @@
    "name": "Viwalti",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "No Name Park",
@@ -612,7 +612,7 @@
    "name": "Vivorak",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Uno",
@@ -1089,5 +1089,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T06:07:17+00:00"
+ "checked": "2027-01-01T07:07:15+00:00"
 }

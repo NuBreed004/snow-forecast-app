@@ -9,7 +9,7 @@
    "name": "TITLIS Xpress Engelberg – Trübsee",
    "sector": null,
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "TITLIS Xpress Trübsee – Stand",
@@ -45,13 +45,13 @@
    "name": "Älplerseil Untertrübsee – Trübsee",
    "sector": null,
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Engstlenalp – Jochpass",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Jochstock Xpress",
@@ -63,13 +63,13 @@
    "name": "Trübsee – Jochpass",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Trübsee Hopper",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Rindertitlis – Laubersgrat",
@@ -87,31 +87,31 @@
    "name": "Gerschnialplift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Eggenlift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ponylift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Förderband Trübsee",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Schmugglis Winterland",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Engelberg – Ristis",
@@ -258,55 +258,55 @@
    "name": "2 Stand - Rindertitlis (Zubringer)",
    "sector": null,
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "2a Stand - Rindertitlis",
    "sector": null,
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "2b Rindertitlis - Trübsee",
    "sector": null,
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "2c Laubersgrat - Stand",
    "sector": null,
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "2d Stand – Rindertitlis (Skiweg)",
    "sector": null,
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "3a Laubersgrat - Rindertitlis",
    "sector": null,
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "3b Laubersgrat - Rindertitlis",
    "sector": null,
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "4a Erika: Laubersgrat - Rindertitlis",
    "sector": null,
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "4b Erika: Laubersgrat - Rindertitlis",
    "sector": null,
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "7 Jochpass - Trübsee",
@@ -318,7 +318,7 @@
    "name": "8 Jochpass - Trübsee",
    "sector": null,
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "9a Graustock Jochpass - Trübsee",
@@ -330,13 +330,13 @@
    "name": "9b Graustock Jochpass - Trübsee",
    "sector": null,
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "10 Jochstock - Jochpass",
    "sector": null,
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "11 Jochstock - Jochpass",
@@ -348,7 +348,7 @@
    "name": "12 Jochpass - Engstlenalp",
    "sector": null,
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "13 Jochpass - Engstlenalp",
@@ -360,7 +360,7 @@
    "name": "6 Talabfahrt Kanonenrohr Trübsee - Engelberg",
    "sector": null,
    "level": null,
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "5 Talabfahrt Standard Trübsee - Engelberg",
@@ -378,7 +378,7 @@
    "name": "20-23 Gerschnialp",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "24 Untertrübsee",
@@ -441,5 +441,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T06:47:16+00:00"
+ "checked": "2027-01-01T07:07:15+00:00"
 }

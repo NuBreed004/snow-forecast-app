@@ -44,7 +44,7 @@
   {
    "name": "観光第2エクスプレス",
    "sector": null,
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -89,13 +89,13 @@
   {
    "name": "メルヘンコース",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "山頂ゲレンデ",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -107,7 +107,7 @@
   {
    "name": "尾根コース",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -215,7 +215,7 @@
   {
    "name": "中央斜滑降コース",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -233,13 +233,13 @@
   {
    "name": "林間コース",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "クルーザーゲレンデ",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -255,5 +255,5 @@
    "level": "green"
   }
  ],
- "checked": "2027-01-01T03:07:18+00:00"
+ "checked": "2027-01-01T07:07:15+00:00"
 }
