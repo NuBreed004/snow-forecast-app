@@ -2,7 +2,7 @@
  "resort": "Niseko United",
  "operator": "Niseko United",
  "source": "https://www.niseko.ne.jp/en/niseko-lift-status/",
- "updated": "2027-01-01T05:58:21+00:00",
+ "updated": "2027-01-01T06:23:37+00:00",
  "station": null,
  "lifts": [
   {
@@ -27,7 +27,7 @@
    "name": "Ace Quad Lift #3",
    "sector": "Grand Hirafu",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Ace Pair Lift #4",
@@ -39,7 +39,7 @@
    "name": "King Sixpack Lift #3",
    "sector": "Grand Hirafu",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "King Single Lift #4",
@@ -57,13 +57,13 @@
    "name": "Swinging Monkey",
    "sector": "Grand Hirafu",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Hanazono Symphony Gondola",
    "sector": "Hanazono",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Hanazono Lift#1",
@@ -75,13 +75,13 @@
    "name": "Hanazono 2",
    "sector": "Hanazono",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Hanazono 3",
    "sector": "Hanazono",
    "kind": "Lift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Niseko Gondola",
@@ -93,13 +93,13 @@
    "name": "Upper Village Gondola",
    "sector": "Niseko Village",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Village Express",
    "sector": "Niseko Village",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Community Chair",
@@ -169,5 +169,5 @@
   }
  ],
  "tz": "Asia/Tokyo",
- "checked": "2027-01-01T06:07:17+00:00"
+ "checked": "2027-01-01T06:27:35+00:00"
 }

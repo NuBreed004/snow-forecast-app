@@ -69,9 +69,75 @@
  "tz": "Europe/Vienna",
  "runs": [
   {
+   "name": "1 Mardinaabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "4 Talabfahrt",
    "sector": null,
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "5 Almabfahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "5a Alblitt Diasabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Alblittabfahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Alblittkopfabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "7a Panoramaabfahrt",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "8 Kanonenrohrabfahrt",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "10 Almstüberlabfahrt",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Mardinaabfahrt Ost",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "12 Rennstrecke",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "13 Sunny Waveline",
+   "sector": null,
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -79,12 +145,6 @@
    "sector": null,
    "level": "blue",
    "status": "OPEN"
-  },
-  {
-   "name": "1 Mardinaabfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
   },
   {
    "name": "2 Gongallabfahrt",
@@ -105,42 +165,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "5 Almabfahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "5a Alblitt Diasabfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "6 Alblittabfahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "7 Alblittkopfabfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "7a Panoramaabfahrt",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "8 Kanonenrohrabfahrt",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "9 Lattenabfahrt",
    "sector": null,
    "level": "red",
@@ -148,30 +172,6 @@
   },
   {
    "name": "9a Bergwiesen-Skiweg",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "10 Almstüberlabfahrt",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "11 Mardinaabfahrt Ost",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "12 Rennstrecke",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "13 Sunny Waveline",
    "sector": null,
    "level": "blue",
    "status": "CLOSED"
@@ -207,5 +207,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2026-12-31T14:27:15+00:00"
+ "checked": "2027-01-01T06:27:35+00:00"
 }
