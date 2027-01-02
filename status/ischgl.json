@@ -42,12 +42,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Greitspitzlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Sonnenbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -108,43 +102,13 @@
    "status": "OPEN"
   },
   {
-   "name": "Lange Wandbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Palinkopfbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Zeblasbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Paznauner Thayabahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
-   "name": "Höllspitzbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Bodenalpbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Gampenbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -262,6 +226,42 @@
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
+  },
+  {
+   "name": "Greitspitzlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Lange Wandbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Palinkopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Zeblasbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Höllspitzbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Gampenbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
   },
   {
    "name": "Piz Val Grondabahn",
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T06:07:21+00:00"
+ "checked": "2027-01-02T07:07:14+00:00"
 }

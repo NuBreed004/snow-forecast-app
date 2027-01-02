@@ -2,7 +2,7 @@
  "resort": "Formigal",
  "operator": "Aramón",
  "source": "https://www.aramon.com/formigal-panticosa/partes/parteNieve",
- "updated": "2027-01-01T16:08:00+01:00",
+ "updated": "2027-01-02T07:52:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -62,7 +62,7 @@
   {
    "name": "Pico Royo",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "Espelunciecha",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   }
  ],
@@ -227,7 +227,7 @@
   {
    "name": "Pala del Furco",
    "sector": "Sextas-Tres Hombres",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -407,7 +407,7 @@
   {
    "name": "La Canal",
    "sector": "Izas - Sarrios",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -551,7 +551,7 @@
   {
    "name": "Lapazuso",
    "sector": "Anayet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -659,13 +659,13 @@
   {
    "name": "Rinconada",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Rododendros",
    "sector": "Portalet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -677,13 +677,13 @@
   {
    "name": "Espelunciecha",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Vacarizal",
    "sector": "Portalet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -747,6 +747,5 @@
    "level": "black"
   }
  ],
- "plan_for": "2027-01-02",
- "checked": "2027-01-01T15:27:14+00:00"
+ "checked": "2027-01-02T07:07:14+00:00"
 }

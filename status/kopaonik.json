@@ -2,7 +2,7 @@
  "resort": "Kopaonik",
  "operator": "Skijališta Srbije",
  "source": "https://www.skijalistasrbije.rs/en/lifts-and-slopes-kopaonik",
- "updated": "2026-12-30T17:52:00+01:00",
+ "updated": "2027-01-02T08:07:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -27,7 +27,7 @@
    "name": "Pančićev vrh",
    "sector": "Kopaonik",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Treska",
@@ -39,7 +39,7 @@
    "name": "Duboka 1",
    "sector": "Kopaonik",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Karaman greben",
@@ -48,16 +48,16 @@
    "status": "OPEN"
   },
   {
+   "name": "Mali karaman",
+   "sector": "Kopaonik",
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Mali karaman A",
    "sector": "Kopaonik",
    "kind": "Drag lift",
    "status": "CLOSED"
-  },
-  {
-   "name": "Mali karaman",
-   "sector": "Kopaonik",
-   "kind": "Chairlift",
-   "status": "OPEN"
   },
   {
    "name": "Marine vode",
@@ -69,13 +69,13 @@
    "name": "Marine vode A",
    "sector": "Kopaonik",
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Karaman",
    "sector": "Kopaonik",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Jaram",
@@ -105,7 +105,7 @@
    "name": "Brzeće-Mali karaman",
    "sector": "Kopaonik",
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gvozdac",
@@ -135,7 +135,7 @@
    "name": "Vučak 2",
    "sector": "Kopaonik",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Snow park",
@@ -495,5 +495,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T11:44:38+00:00"
+ "checked": "2027-01-02T07:07:14+00:00"
 }

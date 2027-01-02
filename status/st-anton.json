@@ -12,6 +12,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Albonabahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Albonagratbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Angerlift",
    "sector": null,
    "kind": "Drag lift",
@@ -108,22 +120,16 @@
    "status": "OPEN"
   },
   {
+   "name": "Valfagehrbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Walchlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
-  },
-  {
-   "name": "Albonabahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Albonagratbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
   },
   {
    "name": "Arlenmähderbahn",
@@ -199,12 +205,6 @@
   },
   {
    "name": "Tanzbödenbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Valfagehrbahn",
    "sector": null,
    "kind": "Detachable chairlift",
    "status": "CLOSED"
@@ -334,6 +334,18 @@
   },
   {
    "name": "104 Mittelstation - Passage - Stuben",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "106 Albona",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "107 Sonnleiten",
    "sector": null,
    "level": "red",
    "status": "OPEN"
@@ -693,18 +705,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "106 Albona",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "107 Sonnleiten",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "Piste Fun Slope",
    "sector": null,
    "level": "blue",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T14:47:14+00:00"
+ "checked": "2027-01-02T07:07:14+00:00"
 }

@@ -4,20 +4,20 @@
  "source": "https://www.valdezcaray.es/parte-de-nieve/",
  "updated": null,
  "station": {
-  "open": true
+  "open": false
  },
  "lifts": [
   {
    "name": "TSD La Cascada",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TSD Rehoyo",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TSD Colocobia",
@@ -35,7 +35,7 @@
    "name": "TSF Salegares",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TSF Valdezcaray",
@@ -53,7 +53,7 @@
    "name": "TQ Principiantes",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TQ Colocobia Verde",
@@ -80,7 +80,7 @@
    "name": "Principiantes",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "El Camino",
@@ -92,7 +92,7 @@
    "name": "Salegares",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Colocobia verde",
@@ -140,7 +140,7 @@
    "name": "Los Tubos",
    "sector": null,
    "level": null,
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Campos Blancos",
@@ -227,5 +227,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T09:07:15+00:00"
+ "checked": "2027-01-02T07:07:14+00:00"
 }
