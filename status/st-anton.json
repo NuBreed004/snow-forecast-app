@@ -279,6 +279,12 @@
    "status": "OPEN"
   },
   {
+   "name": "40 Mattun",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
    "name": "50 Zammermoos - St. Anton",
    "sector": null,
    "level": "blue",
@@ -375,6 +381,18 @@
    "status": "OPEN"
   },
   {
+   "name": "66 Arlbergpassroute",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "75 Arlbergfilmrinne",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
    "name": "76 Arlenmähder",
    "sector": null,
    "level": "blue",
@@ -390,6 +408,12 @@
    "name": "78 Ulmerhütte",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "79 Schindlerhänge",
+   "sector": null,
+   "level": "route",
    "status": "OPEN"
   },
   {
@@ -597,12 +621,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "40 Mattun",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
    "name": "41 Kapall",
    "sector": null,
    "level": "route",
@@ -624,24 +642,6 @@
    "name": "44 Gstans",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "66 Arlbergpassroute",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "75 Arlbergfilmrinne",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "79 Schindlerhänge",
-   "sector": null,
-   "level": "route",
    "status": "CLOSED"
   },
   {
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T07:27:15+00:00"
+ "checked": "2027-01-02T07:47:14+00:00"
 }

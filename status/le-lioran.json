@@ -143,13 +143,13 @@
   {
    "name": "Bois de Veyriere",
    "sector": "Prairie",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Buron",
    "sector": "Prairie",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "level": "blue"
   },
   {
@@ -173,7 +173,7 @@
   {
    "name": "Gardes",
    "sector": "Prairie",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -369,5 +369,5 @@
    "level": "red"
   }
  ],
- "checked": "2027-01-01T16:27:16+00:00"
+ "checked": "2027-01-02T07:47:14+00:00"
 }

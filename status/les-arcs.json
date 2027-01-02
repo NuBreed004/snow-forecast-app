@@ -62,13 +62,13 @@
   {
    "name": "Vezaille",
    "sector": "Arc 1600",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "Dahu",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Cable car"
   },
   {
@@ -158,7 +158,7 @@
   {
    "name": "Comborciere.",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -170,7 +170,7 @@
   {
    "name": "Plagnettes.",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -188,19 +188,19 @@
   {
    "name": "St Jacques.",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "Lac des Combes",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Rhodos",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -230,13 +230,13 @@
   {
    "name": "Cabriolet",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "Televillage",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -308,7 +308,7 @@
   {
    "name": "Rhonaz.",
    "sector": "Villaroger",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -365,7 +365,7 @@
   {
    "name": "Clapet",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -413,7 +413,7 @@
   {
    "name": "Clair Blanc",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -629,7 +629,7 @@
   {
    "name": "Lac des Combes",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1011,5 +1011,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T07:27:15+00:00"
+ "checked": "2027-01-02T07:47:14+00:00"
 }

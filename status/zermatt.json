@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2027-01-02T08:25:00+01:00",
+ "updated": "2027-01-02T08:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -78,9 +78,27 @@
    "status": "OPEN"
   },
   {
+   "name": "Eisfluh",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Eja - Sunnegga",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Patrullarve",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Leisee-Shuttle",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Train",
    "status": "OPEN"
   },
   {
@@ -108,27 +126,9 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "Eisfluh",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Eja - Sunnegga",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Eja - Breitenboden",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Leisee-Shuttle",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Train",
    "status": "UNKNOWN"
   },
   {
@@ -366,49 +366,49 @@
    "name": "1 Untere National",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "2 Ried",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "2a Riedweg",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "4 Brunnjeschbord",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "5 Eisfluh",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "7 Standard",
    "sector": "Sunnegga – Rothorn",
    "level": "blue",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "8 Obere National",
    "sector": "Sunnegga – Rothorn",
    "level": "black",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "9 Tuftern",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "11 Rotweng oben",
@@ -861,5 +861,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T07:27:15+00:00"
+ "checked": "2027-01-02T07:47:14+00:00"
 }

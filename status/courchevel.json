@@ -56,7 +56,7 @@
   {
    "name": "Chanrossa",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -152,7 +152,7 @@
   {
    "name": "Jardin Alpin",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -242,19 +242,19 @@
   {
    "name": "Pyramides 1",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
    "name": "Pyramides 2",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
    "name": "Roc Merlet",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -449,7 +449,7 @@
   {
    "name": "Bosses",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -479,7 +479,7 @@
   {
    "name": "Chanrossa",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -575,7 +575,7 @@
   {
    "name": "Freeride Lab",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -647,7 +647,7 @@
   {
    "name": "Jean Pachod",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -659,7 +659,7 @@
   {
    "name": "Lac Ariondaz",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -719,7 +719,7 @@
   {
    "name": "Montagnes Russes",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -803,7 +803,7 @@
   {
    "name": "Plan Mugnier",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -863,7 +863,7 @@
   {
    "name": "Pyramides",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -881,7 +881,7 @@
   {
    "name": "Roc Merlet",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -917,7 +917,7 @@
   {
    "name": "Sources",
    "sector": null,
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -1041,5 +1041,5 @@
    "level": "green"
   }
  ],
- "checked": "2027-01-02T06:47:36+00:00"
+ "checked": "2027-01-02T07:47:14+00:00"
 }

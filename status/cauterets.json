@@ -2,7 +2,7 @@
  "resort": "Cauterets",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/cauterets/infos-neige",
- "updated": "2027-01-02T07:15:00+01:00",
+ "updated": "2027-01-02T07:40:00+01:00",
  "station": {
   "open": true,
   "hours": "08:30–17:30"
@@ -43,7 +43,7 @@
    "name": "Baumes",
    "sector": "Cirque du Lys",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Source",
@@ -97,7 +97,7 @@
    "name": "Clot Long",
    "sector": "Pont d'Espagne",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Paris",
@@ -112,7 +112,7 @@
    "name": "Jonction",
    "sector": "Cirque du Lys",
    "level": "green",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Yéti",
@@ -130,7 +130,7 @@
    "name": "Chardon",
    "sector": "Cirque du Lys",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Crêtes",
@@ -232,7 +232,7 @@
    "name": "Jonction Stade",
    "sector": "Cirque du Lys",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Laquet",
@@ -256,8 +256,8 @@
    "name": "Tremplin",
    "sector": "Pont d'Espagne",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T07:27:15+00:00"
+ "checked": "2027-01-02T07:47:14+00:00"
 }
