@@ -2,7 +2,7 @@
  "resort": "La Pierre Saint-Martin",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/pierre-saint-martin/infos-neige",
- "updated": "2027-01-02T08:00:00+01:00",
+ "updated": "2027-01-02T08:15:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -12,7 +12,7 @@
    "name": "Arlas.",
    "sector": "Contrebandiers",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Contrebandier",
@@ -24,19 +24,19 @@
    "name": "Massare 1",
    "sector": "Contrebandiers",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Massare 2",
    "sector": "Contrebandiers",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pluviometre",
    "sector": "Contrebandiers",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Family",
@@ -54,7 +54,7 @@
    "name": "Sapins.",
    "sector": "Découverte",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Les Marmottes",
@@ -81,37 +81,37 @@
    "name": "Arlas",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Coccinelles",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "La Junte",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Réglisse",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Roncal",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Colchiques",
    "sector": "Contrebandiers",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Face Nord",
@@ -123,13 +123,13 @@
    "name": "Gypaete",
    "sector": "Contrebandiers",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Isaba",
    "sector": "Contrebandiers",
    "level": "red",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Bd des Myrtilles",
@@ -165,7 +165,7 @@
    "name": "Les Ifs",
    "sector": "Coté Horizon",
    "level": "red",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Noire",
@@ -201,7 +201,7 @@
    "name": "Sapins",
    "sector": "Découverte",
    "level": "green",
-   "status": "OPEN"
+   "status": "HOLD"
   },
   {
    "name": "Youpiiste",
@@ -234,5 +234,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

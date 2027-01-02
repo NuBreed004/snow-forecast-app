@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2027-01-02T08:52:00+01:00",
+ "updated": "2027-01-02T09:13:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -27,7 +27,7 @@
    "name": "Funispace",
    "sector": "Verbier",
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Mont-Gelé",
@@ -51,7 +51,7 @@
    "name": "Chaux-Express",
    "sector": "Verbier",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chaux 2",
@@ -87,7 +87,7 @@
    "name": "Rouge",
    "sector": "Verbier",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Esserts",
@@ -408,13 +408,13 @@
    "name": "Attelas",
    "sector": "Verbier",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Bleue à Fernand",
    "sector": "Verbier",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chassoure-Tortin",
@@ -426,13 +426,13 @@
    "name": "Chaux",
    "sector": "Verbier",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chaux",
    "sector": "Verbier",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Clambin",
@@ -450,7 +450,7 @@
    "name": "Combe",
    "sector": "Verbier",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Esserts",
@@ -462,7 +462,7 @@
    "name": "Etiértses",
    "sector": "Verbier",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "FIS - inférieure",
@@ -474,25 +474,25 @@
    "name": "FIS - intermédiaire",
    "sector": "Verbier",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "FIS - supérieure",
    "sector": "Verbier",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Fontanet",
    "sector": "Verbier",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Grand Creux",
    "sector": "Verbier",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Hattey",
@@ -552,7 +552,7 @@
    "name": "Rouge",
    "sector": "Verbier",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Route de Médran",
@@ -564,7 +564,7 @@
    "name": "Tsarbonné",
    "sector": "Verbier",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Vallon d'Arbi",
@@ -1047,5 +1047,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

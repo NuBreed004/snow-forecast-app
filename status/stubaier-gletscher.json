@@ -30,6 +30,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Schaufeljoch",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Rotadl",
    "sector": null,
    "kind": "Chairlift",
@@ -43,6 +49,12 @@
   },
   {
    "name": "Fernau SL",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gaiskarferner",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -87,7 +99,7 @@
    "name": "Übungslift Gamsgarten",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Zauberteppich 1",
@@ -327,5 +339,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T07:47:14+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

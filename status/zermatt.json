@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2027-01-02T09:05:00+01:00",
+ "updated": "2027-01-02T09:20:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -159,7 +159,7 @@
    "name": "Gifthittli",
    "sector": "Gornergrat",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Gant - Hohtälli",
@@ -459,6 +459,18 @@
    "status": "UNKNOWN"
   },
   {
+   "name": "35 Gifthittli",
+   "sector": "Gornergrat",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "36 Gornergrat",
+   "sector": "Gornergrat",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "39 Riffelalp",
    "sector": "Gornergrat",
    "level": "red",
@@ -474,6 +486,12 @@
    "name": "42 Schweigmatten",
    "sector": "Gornergrat",
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "45 Iglupiste",
+   "sector": "Gornergrat",
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -507,31 +525,19 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "35 Gifthittli",
-   "sector": "Gornergrat",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "36 Gornergrat",
-   "sector": "Gornergrat",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "44 Hohtälli",
    "sector": "Gornergrat",
    "level": "red",
    "status": "UNKNOWN"
   },
   {
-   "name": "45 Iglupiste",
-   "sector": "Gornergrat",
+   "name": "5a Plan Maison - Plan Torrette",
+   "sector": "Breuil-Cervinia",
    "level": "blue",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
-   "name": "5a Plan Maison - Plan Torrette",
+   "name": "8bis Baby la Vieille 2",
    "sector": "Breuil-Cervinia",
    "level": "blue",
    "status": "OPEN"
@@ -579,6 +585,12 @@
    "status": "OPEN"
   },
   {
+   "name": "8 Baby la Vieille 1",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "14 Baby Cretaz",
    "sector": "Breuil-Cervinia",
    "level": "blue",
@@ -618,12 +630,6 @@
    "name": "6bis Theodulo - Plan Maison",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "8bis Baby la Vieille 2",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
    "status": "UNKNOWN"
   },
   {
@@ -672,12 +678,6 @@
    "name": "7.00 Ventina Bardoney 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "8 Baby la Vieille 1",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
    "status": "UNKNOWN"
   },
   {
@@ -765,6 +765,24 @@
    "status": "OPEN"
   },
   {
+   "name": "2 Campetto",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "4 Motta",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Rientro 1",
+   "sector": "Valtournenche",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "8a Becca d'Aran",
    "sector": "Valtournenche",
    "level": "red",
@@ -807,27 +825,9 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "2 Campetto",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "4 Motta",
-   "sector": "Valtournenche",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "5 S. Canestrini",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "7 Rientro 1",
-   "sector": "Valtournenche",
-   "level": "blue",
    "status": "UNKNOWN"
   },
   {
@@ -861,5 +861,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

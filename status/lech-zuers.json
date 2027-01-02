@@ -36,6 +36,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Hasensprungbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Hexenbodenbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -63,6 +69,18 @@
    "name": "Muggengratbahn",
    "sector": null,
    "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Petersbodenbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rotschrofenbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -172,24 +190,6 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
-  },
-  {
-   "name": "Hasensprungbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Petersbodenbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Rotschrofenbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
   },
   {
    "name": "Schafalplift",
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

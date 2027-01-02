@@ -210,6 +210,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Greitspitzbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Blais Grondalift",
    "sector": null,
    "kind": "Drag lift",
@@ -273,12 +279,6 @@
    "name": "Alp Trider Ecklift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Greitspitzbahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "CLOSED"
   }
  ],
@@ -366,12 +366,6 @@
    "name": "7 Velilltal - Velilleckbahn Tal",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "7a Velilleckbahn Tal - Pardatschgrat Tal",
-   "sector": null,
-   "level": "black",
    "status": "OPEN"
   },
   {
@@ -723,6 +717,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "7a Velilleckbahn Tal - Pardatschgrat Tal",
+   "sector": null,
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
    "name": "7a Velilltal",
    "sector": null,
    "level": "route",
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

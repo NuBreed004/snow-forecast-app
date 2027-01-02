@@ -12,34 +12,34 @@
    "status": "OPEN"
   },
   {
+   "name": "Fellhorn-Gipfelbahn",
+   "sector": "Fellhorn",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
    "name": "See-Eck Bahn",
    "sector": "Fellhorn",
    "kind": "Lift",
    "status": "OPEN"
   },
   {
-   "name": "Fellhorn-Gipfelbahn",
-   "sector": "Fellhorn",
-   "kind": "Lift",
-   "status": "IN_PREVISION"
-  },
-  {
    "name": "Scheidtobel",
    "sector": "Fellhorn",
    "kind": "Lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Möserbahn",
    "sector": "Fellhorn",
    "kind": "Lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Swisscord",
    "sector": "Fellhorn",
    "kind": "Lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Fellhornbahn I",
@@ -117,6 +117,42 @@
    "status": "OPEN"
   },
   {
+   "name": "7 Heubichl-Piste",
+   "sector": "Fellhorn",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "8 Möser-Piste",
+   "sector": "Fellhorn",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "8a Damenabfahrt",
+   "sector": "Fellhorn",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "10 Obere Geren-Piste",
+   "sector": "Fellhorn",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Walsergund-Piste",
+   "sector": "Fellhorn",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "13 Standard-Piste",
+   "sector": "Fellhorn",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "a Buckelpiste Haushang",
    "sector": "Fellhorn",
    "level": "black",
@@ -129,63 +165,27 @@
    "status": "OPEN"
   },
   {
-   "name": "1 Faistenoy-Abfahrt",
-   "sector": "Fellhorn",
-   "level": "red",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "7 Heubichl-Piste",
-   "sector": "Fellhorn",
-   "level": "red",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "8 Möser-Piste",
-   "sector": "Fellhorn",
-   "level": "red",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "8a Damenabfahrt",
-   "sector": "Fellhorn",
-   "level": "red",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "10 Obere Geren-Piste",
-   "sector": "Fellhorn",
-   "level": "blue",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "11 Walsergund-Piste",
-   "sector": "Fellhorn",
-   "level": "blue",
-   "status": "IN_PREVISION"
-  },
-  {
-   "name": "13 Standard-Piste",
-   "sector": "Fellhorn",
-   "level": "red",
-   "status": "IN_PREVISION"
-  },
-  {
    "name": "c Möserroute",
    "sector": "Fellhorn",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "d Route Katzenkopf",
    "sector": "Fellhorn",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "7a Bierenwangpiste",
    "sector": "Fellhorn",
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "1 Faistenoy-Abfahrt",
+   "sector": "Fellhorn",
+   "level": "red",
    "status": "IN_PREVISION"
   },
   {
@@ -255,5 +255,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

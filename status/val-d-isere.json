@@ -233,19 +233,19 @@
   {
    "name": "Borsat",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Fresse",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Genepy",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -263,13 +263,13 @@
   {
    "name": "Verte",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "3J",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -281,7 +281,7 @@
   {
    "name": "Collet",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -299,7 +299,7 @@
   {
    "name": "DIEBOLD Haut",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -329,7 +329,7 @@
   {
    "name": "Joseray",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -341,13 +341,13 @@
   {
    "name": "OK bas",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "OK haut",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -359,7 +359,7 @@
   {
    "name": "ORANGE haut",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -377,7 +377,7 @@
   {
    "name": "Epaule Charvet",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -389,7 +389,7 @@
   {
    "name": "Stade Olympique",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -551,7 +551,7 @@
   {
    "name": "Savonnette",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -623,13 +623,13 @@
   {
    "name": "Traversee du Rogoney",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Aiglon",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -647,7 +647,7 @@
   {
    "name": "Germain Mattis",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -705,5 +705,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

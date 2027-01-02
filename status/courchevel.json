@@ -14,7 +14,7 @@
   {
    "name": "Altiport",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -32,13 +32,13 @@
   {
    "name": "Bellecôte",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Belvédère",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -92,13 +92,13 @@
   {
    "name": "Etoiles",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Ferme",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -128,7 +128,7 @@
   {
    "name": "Granges",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -176,13 +176,13 @@
   {
    "name": "Mickey",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Mine",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -218,19 +218,19 @@
   {
    "name": "Petite Bosse",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
    "name": "Plantrey",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
    "name": "Pralong",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -266,7 +266,7 @@
   {
    "name": "Rocher de l'Ombre",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -284,7 +284,7 @@
   {
    "name": "Sheriff",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -296,7 +296,7 @@
   {
    "name": "Sources",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Lift"
   },
   {
@@ -332,7 +332,7 @@
   {
    "name": "Télécorde du Lac Bleu",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -353,13 +353,13 @@
   {
    "name": "Altiport",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Altipôle",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -389,7 +389,7 @@
   {
    "name": "Arolles",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -407,7 +407,7 @@
   {
    "name": "Bellecôte-Pralong",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -431,13 +431,13 @@
   {
    "name": "Biollay-Verdons",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Biollay M",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -461,7 +461,7 @@
   {
    "name": "Brigues",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -515,7 +515,7 @@
   {
    "name": "Coqs",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -533,7 +533,7 @@
   {
    "name": "Cèpes",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -563,7 +563,7 @@
   {
    "name": "Eclipse",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -611,7 +611,7 @@
   {
    "name": "Gravelles",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -629,7 +629,7 @@
   {
    "name": "Jardin Alpin",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -641,7 +641,7 @@
   {
    "name": "Jean Blanc",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -779,19 +779,19 @@
   {
    "name": "Petit Lac",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Petit Moriond",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Petite Bosse",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -821,7 +821,7 @@
   {
    "name": "Plantrey",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -839,7 +839,7 @@
   {
    "name": "Pralong",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -851,7 +851,7 @@
   {
    "name": "Praméruel",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -869,7 +869,7 @@
   {
    "name": "Rama",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -959,7 +959,7 @@
   {
    "name": "Super Pralong",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -971,7 +971,7 @@
   {
    "name": "Traversée",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -1007,7 +1007,7 @@
   {
    "name": "Zen Ferme",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -1019,13 +1019,13 @@
   {
    "name": "Zen Practice",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Zen Pralong",
    "sector": null,
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
@@ -1041,5 +1041,5 @@
    "level": "green"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

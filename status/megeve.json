@@ -32,7 +32,7 @@
   {
    "name": "TSD Alpette",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -44,7 +44,7 @@
   {
    "name": "TSD Radaz",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -56,7 +56,7 @@
   {
    "name": "TSF Grands Champs",
    "sector": "Rochebrune",
-   "status": "OPEN",
+   "status": "HOLD",
    "kind": "Chairlift"
   },
   {
@@ -68,7 +68,7 @@
   {
    "name": "TSF Petit Rochebrune",
    "sector": "Rochebrune",
-   "status": "OPEN",
+   "status": "HOLD",
    "kind": "Chairlift"
   },
   {
@@ -116,7 +116,7 @@
   {
    "name": "Tp Schuss",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "TSD Ideal",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -146,13 +146,13 @@
   {
    "name": "TK Etudiants",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Grand Vorasset",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -245,7 +245,7 @@
   {
    "name": "Slalom Geant",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -257,7 +257,7 @@
   {
    "name": "Airelles",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -407,7 +407,7 @@
   {
    "name": "Stade Slalom",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -437,7 +437,7 @@
   {
    "name": "Soleil",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -615,5 +615,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

@@ -23,7 +23,7 @@
   {
    "name": "TS Eterlou",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -119,13 +119,13 @@
   {
    "name": "TS Charmasson",
    "sector": "Plateau d'Arrondaz",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
    "name": "TS Petit Vallon",
    "sector": "Plateau d'Arrondaz",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -179,7 +179,7 @@
   {
    "name": "TS Norma 2",
    "sector": "Mélezet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -227,7 +227,7 @@
   {
    "name": "TK Les Mélèzes",
    "sector": "Repose",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -530,67 +530,67 @@
   {
    "name": "Chalets",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Pigniers",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Plateau 1",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Plateau 2",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Arolles",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Challe",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Chardon Bleu",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Charmasson",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Chôme",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Escargot",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Gentiane",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -602,19 +602,19 @@
   {
    "name": "Arrondaz",
    "sector": "Plateau d'Arrondaz",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Bovenières",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Seuil",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -626,7 +626,7 @@
   {
    "name": "Souches",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -794,7 +794,7 @@
   {
    "name": "Norma 2",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -894,5 +894,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

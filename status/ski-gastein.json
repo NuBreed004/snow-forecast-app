@@ -42,6 +42,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Jungeralmbahn",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Burgstalllift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
@@ -58,12 +64,6 @@
    "sector": "Schlossalm",
    "kind": "Gondola",
    "status": "OPEN"
-  },
-  {
-   "name": "Jungeralmbahn",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "UNKNOWN"
   },
   {
    "name": "Hohe Scharte Lift",
@@ -121,5 +121,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

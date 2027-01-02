@@ -17,7 +17,7 @@
   {
    "name": "La Frasse",
    "sector": "Thollon les Mémises",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -47,7 +47,7 @@
   {
    "name": "Choucas 2",
    "sector": "Thollon les Mémises",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -158,13 +158,13 @@
   {
    "name": "La Frasse",
    "sector": "Thollon les Mémises",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Les Campanules",
    "sector": "Thollon les Mémises",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -200,7 +200,7 @@
   {
    "name": "Les Vieilles Cases",
    "sector": "Thollon les Mémises",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -210,5 +210,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

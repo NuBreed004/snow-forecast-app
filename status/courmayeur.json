@@ -14,7 +14,7 @@
   {
    "name": "Val Veny",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "kind": "Cable car"
   },
   {
@@ -50,7 +50,7 @@
   {
    "name": "Zerotta",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "kind": "Chairlift"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "Dzeleuna",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "kind": "Chairlift"
   },
   {
@@ -98,13 +98,13 @@
   {
    "name": "Chiecco",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "kind": "Drag lift"
   },
   {
    "name": "Tzaly",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "kind": "Drag lift"
   },
   {
@@ -116,13 +116,13 @@
   {
    "name": "Tappeto Maison Vieille",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "Tappeto Tzaly",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "kind": "Magic carpet"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "Pavillon - Punta Helbronner",
    "sector": "Skyway Monte Bianco",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Cable car"
   }
  ],
@@ -251,7 +251,7 @@
   {
    "name": "17 - Chiecco",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "level": "blue"
   },
   {
@@ -369,5 +369,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

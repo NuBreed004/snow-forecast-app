@@ -2,7 +2,7 @@
  "resort": "Aletsch Arena",
  "operator": "Aletsch Bahnen",
  "source": "https://www.aletscharena.ch/hier-jetzt/live/statusbericht/statusbericht-winter",
- "updated": "2027-01-02T09:08:00+01:00",
+ "updated": "2027-01-02T09:22:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -570,25 +570,25 @@
    "name": "Kanzel Rot",
    "sector": null,
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Kanzel Blau",
    "sector": null,
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lischa",
    "sector": null,
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lischa",
    "sector": null,
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Verbindung Salzgäb",
@@ -600,13 +600,13 @@
    "name": "Salzgäb-Schönbiel",
    "sector": null,
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Bättmerhitta",
    "sector": null,
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Verbindung Kanzel",
@@ -927,5 +927,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

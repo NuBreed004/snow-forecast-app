@@ -252,12 +252,6 @@
    "kind": "Lift"
   },
   {
-   "name": "Hirschkogelbahn",
-   "sector": "St. Johann",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
    "name": "Obergassalmbahn",
    "sector": "St. Johann",
    "status": "OPEN",
@@ -285,6 +279,12 @@
    "name": "Tellerlift Obergassalm",
    "sector": "St. Johann",
    "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Hirschkogelbahn",
+   "sector": "St. Johann",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2027-01-01T07:27:14+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

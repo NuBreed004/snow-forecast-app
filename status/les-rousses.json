@@ -21,7 +21,7 @@
    "name": "Balancier",
    "sector": null,
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Dappes/Tuffes",
@@ -75,19 +75,19 @@
    "name": "Tapis Jouv",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "UNKNOWN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Serra",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Baby Dahut",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Serra",
@@ -114,7 +114,7 @@
    "name": "Baby Jouvencelles",
    "sector": null,
    "level": "green",
-   "status": "UNKNOWN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Balcons de la Dôle",
@@ -240,19 +240,19 @@
    "name": "Dahut",
    "sector": null,
    "level": "green",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Marmots",
    "sector": null,
    "level": "green",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Auvernes",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Serra (bleue)",
@@ -264,13 +264,13 @@
    "name": "Liaison Muriel Mandrillon – Auvernes bleue",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Muriel Mandrillon",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "Serra (rouge)",
@@ -291,5 +291,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

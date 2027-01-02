@@ -26,7 +26,7 @@
   {
    "name": "TSD Pertuis",
    "sector": "Portes du Mont-Blanc Remontées Mécaniques",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -197,7 +197,7 @@
   {
    "name": "Bel Ava",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "UNKNOWN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -227,13 +227,13 @@
   {
    "name": "Gelinotte",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "UNKNOWN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "La Croix",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -257,7 +257,7 @@
   {
    "name": "Salles",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "UNKNOWN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -269,13 +269,13 @@
   {
    "name": "Ambourzalles",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Bel Ava Bis",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "UNKNOWN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -317,7 +317,7 @@
   {
    "name": "Eterlou",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -347,13 +347,13 @@
   {
    "name": "Gypaete",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "UNKNOWN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Gypaete Bis",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "UNKNOWN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -365,13 +365,13 @@
   {
    "name": "Melezes",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Melezes Bis",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -389,7 +389,7 @@
   {
    "name": "Ravine",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "UNKNOWN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -419,7 +419,7 @@
   {
    "name": "COQ",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "UNKNOWN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -507,5 +507,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }

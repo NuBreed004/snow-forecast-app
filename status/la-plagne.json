@@ -74,13 +74,13 @@
   {
    "name": "Vanoise Express Montchavin",
    "sector": "Montchavin - les Coches",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Cable car"
   },
   {
    "name": "Vanoise Express Peisey",
    "sector": "Montchavin - les Coches",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Cable car"
   },
   {
@@ -92,7 +92,7 @@
   {
    "name": "Lac Noir.",
    "sector": "Montchavin - les Coches",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -116,7 +116,7 @@
   {
    "name": "Montchavin.",
    "sector": "Montchavin - les Coches",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -128,7 +128,7 @@
   {
    "name": "Plan Bois.",
    "sector": "Montchavin - les Coches",
-   "status": "CLOSED",
+   "status": "UNKNOWN",
    "kind": "Detachable chairlift"
   },
   {
@@ -152,13 +152,13 @@
   {
    "name": "Ecureuils",
    "sector": "Montchavin - les Coches",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Petit Sauget",
    "sector": "Montchavin - les Coches",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -170,7 +170,7 @@
   {
    "name": "Petits Loups",
    "sector": "Montchavin - les Coches",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -326,7 +326,7 @@
   {
    "name": "Ourson",
    "sector": "Plagne Bellecote",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -422,7 +422,7 @@
   {
    "name": "Montalbert.",
    "sector": "Plagne Montalbert",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -458,7 +458,7 @@
   {
    "name": "Grenouilles.",
    "sector": "Plagne Montalbert",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -695,7 +695,7 @@
   {
    "name": "Retour Lac Noir",
    "sector": "Montchavin - les Coches",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -929,7 +929,7 @@
   {
    "name": "Ourson",
    "sector": "Plagne Bellecote",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -1241,7 +1241,7 @@
   {
    "name": "Plantes",
    "sector": "Plagne Montalbert",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1259,7 +1259,7 @@
   {
    "name": "Bois Croizelin",
    "sector": "Plagne Montalbert",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1289,7 +1289,7 @@
   {
    "name": "Maignonne",
    "sector": "Plagne Montalbert",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1305,5 +1305,5 @@
    "level": "red"
   }
  ],
- "checked": "2027-01-02T07:47:14+00:00"
+ "checked": "2027-01-02T08:22:53+00:00"
 }
