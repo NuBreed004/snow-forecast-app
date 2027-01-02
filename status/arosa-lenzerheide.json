@@ -36,12 +36,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Plattenhorn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Carmenna",
    "sector": null,
    "kind": "Chairlift",
@@ -90,6 +84,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Plattenhorn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
    "name": "Crestas",
    "sector": null,
    "kind": "Drag lift",
@@ -123,12 +123,6 @@
    "name": "Pedra Grossa",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
-   "name": "Gertrud",
-   "sector": null,
-   "kind": "Drag lift",
    "status": "OPEN"
   },
   {
@@ -256,6 +250,12 @@
    "sector": null,
    "kind": "Gondola",
    "status": "IN_PREVISION"
+  },
+  {
+   "name": "Gertrud",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "CLOSED"
   },
   {
    "name": "Crappa Grossa",
@@ -447,12 +447,6 @@
    "status": "OPEN"
   },
   {
-   "name": "7 Obersässpiste",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "13 Ried Berg-Gondelbahn Kulm Tal",
    "sector": null,
    "level": "blue",
@@ -492,6 +486,12 @@
    "name": "16 Prätschli Pisten",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Obersässpiste",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -613,18 +613,6 @@
    "sector": null,
    "level": "blue",
    "status": "OPEN"
-  },
-  {
-   "name": "51 Danis",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
-   "name": "51a Danis ↦ Lavoz",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
   },
   {
    "name": "55 Sisseala",
@@ -939,11 +927,23 @@
    "status": "OPEN"
   },
   {
+   "name": "51 Danis",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "51a Danis ↦ Lavoz",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "27 Slalomhang Crappa Grossa",
    "sector": null,
    "level": "red",
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-02T07:27:15+00:00"
+ "checked": "2027-01-02T08:07:16+00:00"
 }

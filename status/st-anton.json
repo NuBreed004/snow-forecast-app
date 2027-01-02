@@ -18,6 +18,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Albonagratbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Angerlift",
    "sector": null,
    "kind": "Drag lift",
@@ -42,6 +48,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Gampbergbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Gampenbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -51,6 +63,12 @@
    "name": "Kindlisfeldlift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Maassbahn",
+   "sector": null,
+   "kind": "Chairlift",
    "status": "OPEN"
   },
   {
@@ -108,6 +126,24 @@
    "status": "OPEN"
   },
   {
+   "name": "Rendlbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Riffelbahn I",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Salzbödenlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "St. Christophbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -156,51 +192,15 @@
    "status": "OPEN"
   },
   {
-   "name": "Albonagratbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Gampbergbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Kapallbahn",
    "sector": null,
    "kind": "Detachable chairlift",
    "status": "CLOSED"
   },
   {
-   "name": "Maassbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Rendlbahn",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Riffelbahn I",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Riffelbahn II",
    "sector": null,
    "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Salzbödenlift",
-   "sector": null,
-   "kind": "Drag lift",
    "status": "CLOSED"
   },
   {
@@ -236,6 +236,90 @@
  ],
  "tz": "Europe/Vienna",
  "runs": [
+  {
+   "name": "1 Rendl - Talabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "2 Tobel",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "3 Wannele",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "4 Tobelroute",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "5 Gampberg Direkte",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "6 Gampberg",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "7 Restauranthang",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "8 Gampbergloch",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "9 Übungswiese",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "10 Maass",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
+   "name": "11 Salzböden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "13 Wasserloch",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "14 Riffel 1",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "15 Riffelkar",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
   {
    "name": "25 Hinterer Stock",
    "sector": null,
@@ -459,6 +543,12 @@
    "status": "OPEN"
   },
   {
+   "name": "107 Sonnleiten",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "Piste Angerlift",
    "sector": null,
    "level": "blue",
@@ -507,93 +597,9 @@
    "status": "OPEN"
   },
   {
-   "name": "1 Rendl - Talabfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "2 Tobel",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "3 Wannele",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "4 Tobelroute",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "5 Gampberg Direkte",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "6 Gampberg",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "7 Restauranthang",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "8 Gampbergloch",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "9 Übungswiese",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "10 Maass",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "11 Salzböden",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "12 Stanton Speed",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "13 Wasserloch",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "14 Riffel 1",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "15 Riffelkar",
-   "sector": null,
-   "level": "blue",
    "status": "CLOSED"
   },
   {
@@ -699,12 +705,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "107 Sonnleiten",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "Piste Fun Slope",
    "sector": null,
    "level": "blue",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T07:47:14+00:00"
+ "checked": "2027-01-02T08:07:16+00:00"
 }

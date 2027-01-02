@@ -62,19 +62,19 @@
   {
    "name": "TK Bonjournal",
    "sector": "Portes du Mont-Blanc Remontées Mécaniques",
-   "status": "HOLD",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Brons",
    "sector": "Portes du Mont-Blanc Remontées Mécaniques",
-   "status": "CLOSED",
+   "status": "HOLD",
    "kind": "Drag lift"
   },
   {
    "name": "TK Charmots",
    "sector": "Portes du Mont-Blanc Remontées Mécaniques",
-   "status": "HOLD",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
@@ -86,13 +86,13 @@
   {
    "name": "TK Garettes",
    "sector": "Portes du Mont-Blanc Remontées Mécaniques",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Mowgli",
    "sector": "Portes du Mont-Blanc Remontées Mécaniques",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -104,37 +104,37 @@
   {
    "name": "Tp Pattes",
    "sector": "Portes du Mont-Blanc Remontées Mécaniques",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "Tp Plan",
    "sector": "Portes du Mont-Blanc Remontées Mécaniques",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "TK Darbelin",
    "sector": "Secteur Cordon",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "kind": "Drag lift"
   },
   {
    "name": "TK Frebouge",
    "sector": "Secteur Cordon",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "TK Herney 1 & 2",
    "sector": "Secteur Cordon",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "kind": "Drag lift"
   },
   {
    "name": "Telecorde des Lutins",
    "sector": "Secteur Cordon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Rope tow"
   }
  ],
@@ -149,25 +149,25 @@
   {
    "name": "Baghera",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Covagnet",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Dames",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "UNKNOWN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Ecureuil",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "CLOSED",
+   "status": "HOLD",
    "level": "green"
   },
   {
@@ -179,7 +179,7 @@
   {
    "name": "Jardineige",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "Cuchet",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -287,7 +287,7 @@
   {
    "name": "Bouquetins",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -305,7 +305,7 @@
   {
    "name": "Choucas",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "OPEN",
+   "status": "HOLD",
    "level": "red"
   },
   {
@@ -395,7 +395,7 @@
   {
    "name": "Stade",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -407,7 +407,7 @@
   {
    "name": "Blaireau",
    "sector": "Portes du Mont-Blanc Pistes",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -455,19 +455,19 @@
   {
    "name": "Lutins",
    "sector": "Secteur Cordon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Darbelin",
    "sector": "Secteur Cordon",
-   "status": "CLOSED",
+   "status": "HOLD",
    "level": "blue"
   },
   {
    "name": "Herney",
    "sector": "Secteur Cordon",
-   "status": "CLOSED",
+   "status": "HOLD",
    "level": "blue"
   },
   {
@@ -485,7 +485,7 @@
   {
    "name": "Croix",
    "sector": "Secteur Cordon",
-   "status": "CLOSED",
+   "status": "HOLD",
    "level": "red"
   },
   {
@@ -507,5 +507,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T07:47:14+00:00"
+ "checked": "2027-01-02T08:07:16+00:00"
 }

@@ -17,7 +17,7 @@
   {
    "name": "TSD Grand Jeu",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -35,13 +35,13 @@
   {
    "name": "TK Charrière",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Mulinière",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -59,7 +59,7 @@
   {
    "name": "Andagne",
    "sector": "Bonneval-sur-Arc",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -113,61 +113,61 @@
   {
    "name": "TC Arrondaz",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "TS Charmasson",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "TS Petit Vallon",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "TK Chalets",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Challe",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Pigniers",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Tapis",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "TSD Punta Bagna",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS Envers Col",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "TC Le Mélezet",
    "sector": "Mélezet",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -191,13 +191,13 @@
   {
    "name": "TK Fontaine aux oiseaux",
    "sector": "Pra Pied de pistes",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Les Avenières",
    "sector": "Pra Pied de pistes",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -248,25 +248,25 @@
   {
    "name": "L'Eterlou",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "La Charrière",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "La Mulinière",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Le Jeu",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -278,19 +278,19 @@
   {
    "name": "Chamois",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "L'Armoise",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "L'Ortet",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -302,7 +302,7 @@
   {
    "name": "Le Paerot",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -314,19 +314,19 @@
   {
    "name": "Bellecote",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "La Choulliére",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "La Cochette",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -344,13 +344,13 @@
   {
    "name": "Les Sétives",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Plan Sec",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -452,7 +452,7 @@
   {
    "name": "Lagopède",
    "sector": "Bonneval-sur-Arc",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -518,7 +518,7 @@
   {
    "name": "Pinson",
    "sector": "Bonneval-sur-Arc",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -716,7 +716,7 @@
   {
    "name": "La Combe",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -728,7 +728,7 @@
   {
    "name": "Les Gentianes",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -746,13 +746,13 @@
   {
    "name": "Carrelet",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "La Forêt",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -770,7 +770,7 @@
   {
    "name": "Le Tétras",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -800,19 +800,19 @@
   {
    "name": "Avenières",
    "sector": "Pra Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Fontaine aux oiseaux",
    "sector": "Pra Pied de pistes",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Stade Fontaine",
    "sector": "Pra Pied de pistes",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -894,5 +894,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T07:47:14+00:00"
+ "checked": "2027-01-02T08:07:16+00:00"
 }

@@ -18,6 +18,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Sendleitenbahn",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Weitmoserlift",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Angertalbahn",
    "sector": "Schlossalm",
    "kind": "Drag lift",
@@ -30,28 +42,28 @@
    "status": "OPEN"
   },
   {
-   "name": "Jungeralmbahn",
+   "name": "Burgstalllift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
+  },
+  {
+   "name": "Senderbahn I",
+   "sector": "Schlossalm",
+   "kind": "Gondola",
+   "status": "OPEN"
   },
   {
    "name": "Senderbahn II",
    "sector": "Schlossalm",
    "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Jungeralmbahn",
+   "sector": "Schlossalm",
+   "kind": "Drag lift",
    "status": "UNKNOWN"
-  },
-  {
-   "name": "Sendleitenbahn",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Weitmoserlift",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "CLOSED"
   },
   {
    "name": "Hohe Scharte Lift",
@@ -63,18 +75,6 @@
    "name": "Schlosshochalmlift",
    "sector": "Schlossalm",
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Burgstalllift",
-   "sector": "Schlossalm",
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Senderbahn I",
-   "sector": "Schlossalm",
-   "kind": "Gondola",
    "status": "CLOSED"
   },
   {
@@ -108,18 +108,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Stubnerkogelbahn II",
+   "sector": "Stubnerkogel",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Buchebenlift",
    "sector": "Stubnerkogel",
    "kind": "Drag lift",
    "status": "OPEN"
-  },
-  {
-   "name": "Stubnerkogelbahn II",
-   "sector": "Stubnerkogel",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-02T07:47:14+00:00"
+ "checked": "2027-01-02T08:07:16+00:00"
 }

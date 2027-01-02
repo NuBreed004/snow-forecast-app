@@ -30,6 +30,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Flexenbahn",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Hexenbodenbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -45,6 +51,30 @@
    "name": "Kriegerhornbahn",
    "sector": null,
    "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Madlochbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Muggengratbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rüfikopfbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rüfikopfbahn II",
+   "sector": null,
+   "kind": "Gondola",
    "status": "OPEN"
   },
   {
@@ -66,6 +96,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Schüttbodenlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Seekopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Steinmähderbahn",
    "sector": null,
    "kind": "Detachable chairlift",
@@ -75,6 +117,24 @@
    "name": "Superbabylift",
    "sector": null,
    "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trittalpbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trittkopfbahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Trittkopfbahn II",
+   "sector": null,
+   "kind": "Gondola",
    "status": "OPEN"
   },
   {
@@ -108,25 +168,13 @@
    "status": "OPEN"
   },
   {
-   "name": "Flexenbahn",
+   "name": "Zürserseebahn",
    "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
+   "kind": "Chairlift",
+   "status": "OPEN"
   },
   {
    "name": "Hasensprungbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Madlochbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Muggengratbahn",
    "sector": null,
    "kind": "Detachable chairlift",
    "status": "CLOSED"
@@ -144,57 +192,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "Rüfikopfbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Rüfikopfbahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
    "name": "Schafalplift",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Schüttbodenlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Seekopfbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Trittalpbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Trittkopfbahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Trittkopfbahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Zürserseebahn",
-   "sector": null,
-   "kind": "Chairlift",
    "status": "CLOSED"
   }
  ],
@@ -357,9 +357,27 @@
    "status": "OPEN"
   },
   {
+   "name": "180 Monzabonsee",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "181 Steinmännle",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "183 Kurtschuss",
    "sector": null,
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "185 Schüttboden-Zürs",
+   "sector": null,
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -585,18 +603,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "180 Monzabonsee",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "181 Steinmännle",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "182 Rossgraben",
    "sector": null,
    "level": "route",
@@ -604,12 +610,6 @@
   },
   {
    "name": "184 Schüttboden",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "185 Schüttboden-Zürs",
    "sector": null,
    "level": "blue",
    "status": "CLOSED"
@@ -663,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T07:27:15+00:00"
+ "checked": "2027-01-02T08:07:16+00:00"
 }

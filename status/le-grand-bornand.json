@@ -8,25 +8,25 @@
   {
    "name": "Charmieux",
    "sector": "Alpin Chinaillon",
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "Floria",
    "sector": "Alpin Chinaillon",
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "Chatelet",
    "sector": "Alpin Chinaillon",
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
    "name": "Fil Neige le Castor",
    "sector": "Alpin Chinaillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -44,13 +44,13 @@
   {
    "name": "Outalays",
    "sector": "Alpin Chinaillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "Joyere",
    "sector": "Alpin Joyere",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "Maroly",
    "sector": "Alpin Maroly",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -122,37 +122,37 @@
   {
    "name": "Rosay",
    "sector": "Alpin Rosay/Lachat",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Gondola"
   },
   {
    "name": "Lachat",
    "sector": "Alpin Rosay/Lachat",
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "Chatillon",
    "sector": "Alpin Rosay/Lachat",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "Cote",
    "sector": "Alpin Rosay/Lachat",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Raiches",
    "sector": "Alpin Rosay/Lachat",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Alpage Express",
    "sector": "Alpin Rosay/Lachat",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   }
  ],
@@ -161,13 +161,13 @@
   {
    "name": "Espace Debutants des Outalays",
    "sector": "Alpin Chinaillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Espace Debutants le Castor",
    "sector": "Alpin Chinaillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "Les Ancelles",
    "sector": "Alpin Chinaillon",
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "level": "blue"
   },
   {
@@ -377,31 +377,31 @@
   {
    "name": "Espace Debutants les Raiches",
    "sector": "Alpin Rosay/Lachat",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "L Azalee",
    "sector": "Alpin Rosay/Lachat",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "La Cote",
    "sector": "Alpin Rosay/Lachat",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Les Myosotis",
    "sector": "Alpin Rosay/Lachat",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Les Paquerettes",
    "sector": "Alpin Rosay/Lachat",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -459,5 +459,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T07:47:14+00:00"
+ "checked": "2027-01-02T08:07:16+00:00"
 }

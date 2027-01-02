@@ -42,6 +42,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Greitspitzlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Sonnenbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -97,6 +103,12 @@
   },
   {
    "name": "Nachtweidebahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Lange Wandbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -226,18 +238,6 @@
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
-  },
-  {
-   "name": "Greitspitzlift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Lange Wandbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
   },
   {
    "name": "Palinkopfbahn",
@@ -573,15 +573,15 @@
    "status": "OPEN"
   },
   {
-   "name": "62b Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "62a Viderjoch - Alp Trida",
    "sector": null,
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "62b Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -657,9 +657,27 @@
    "status": "OPEN"
   },
   {
+   "name": "70 Greitspitze - Salaas",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "70a Greitspitze - Salaas",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "71 Viderjochbahn Berg - Salaas",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "72 Greitspitze - 72a",
+   "sector": null,
+   "level": "black",
    "status": "OPEN"
   },
   {
@@ -777,24 +795,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "70 Greitspitze - Salaas",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "70a Greitspitze - Salaas",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "72 Greitspitze - 72a",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "80 Schipiste nach Samnaun Dorf",
    "sector": null,
    "level": "red",
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T07:47:14+00:00"
+ "checked": "2027-01-02T08:07:16+00:00"
 }

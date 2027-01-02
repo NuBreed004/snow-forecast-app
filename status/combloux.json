@@ -62,19 +62,19 @@
   {
    "name": "TK Bonjournal",
    "sector": "Portes du Mont-Blanc",
-   "status": "HOLD",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Brons",
    "sector": "Portes du Mont-Blanc",
-   "status": "CLOSED",
+   "status": "HOLD",
    "kind": "Drag lift"
   },
   {
    "name": "TK Charmots",
    "sector": "Portes du Mont-Blanc",
-   "status": "HOLD",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
@@ -86,13 +86,13 @@
   {
    "name": "TK Garettes",
    "sector": "Portes du Mont-Blanc",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Mowgli",
    "sector": "Portes du Mont-Blanc",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -104,13 +104,13 @@
   {
    "name": "Tp Pattes",
    "sector": "Portes du Mont-Blanc",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "Tp Plan",
    "sector": "Portes du Mont-Blanc",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -122,7 +122,7 @@
   {
    "name": "TK Frebouge",
    "sector": "Portes du Mont-Blanc",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "Telecorde des Lutins",
    "sector": "Portes du Mont-Blanc",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Rope tow"
   }
  ],
@@ -149,25 +149,25 @@
   {
    "name": "Baghera",
    "sector": "Portes du Mont-Blanc",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Covagnet",
    "sector": "Portes du Mont-Blanc",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Dames",
    "sector": "Portes du Mont-Blanc",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Ecureuil",
    "sector": "Portes du Mont-Blanc",
-   "status": "CLOSED",
+   "status": "HOLD",
    "level": "green"
   },
   {
@@ -179,7 +179,7 @@
   {
    "name": "Jardineige",
    "sector": "Portes du Mont-Blanc",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "Cuchet",
    "sector": "Portes du Mont-Blanc",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -287,7 +287,7 @@
   {
    "name": "Bouquetins",
    "sector": "Portes du Mont-Blanc",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -305,7 +305,7 @@
   {
    "name": "Choucas",
    "sector": "Portes du Mont-Blanc",
-   "status": "OPEN",
+   "status": "HOLD",
    "level": "red"
   },
   {
@@ -395,7 +395,7 @@
   {
    "name": "Stade",
    "sector": "Portes du Mont-Blanc",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -407,7 +407,7 @@
   {
    "name": "Blaireau",
    "sector": "Portes du Mont-Blanc",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "black"
   },
   {
@@ -455,19 +455,19 @@
   {
    "name": "Lutins",
    "sector": "Portes du Mont-Blanc",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Darbelin",
    "sector": "Portes du Mont-Blanc",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Herney",
    "sector": "Portes du Mont-Blanc",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -485,7 +485,7 @@
   {
    "name": "Croix",
    "sector": "Portes du Mont-Blanc",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -513,5 +513,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T07:47:14+00:00"
+ "checked": "2027-01-02T08:07:16+00:00"
 }

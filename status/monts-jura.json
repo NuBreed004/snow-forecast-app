@@ -23,13 +23,13 @@
   {
    "name": "TK Gentianes",
    "sector": "La Faucille",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Myrtilles",
    "sector": "La Faucille",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -65,7 +65,7 @@
   {
    "name": "TC Catheline",
    "sector": "Lélex - Crozet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -83,7 +83,7 @@
   {
    "name": "TS Loges",
    "sector": "Lélex - Crozet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -128,13 +128,13 @@
   {
    "name": "Martre",
    "sector": "La Faucille",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Myrtilles",
    "sector": "La Faucille",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -146,31 +146,31 @@
   {
    "name": "Mainaz",
    "sector": "La Faucille",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Tétras",
    "sector": "La Faucille",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Stade",
    "sector": "La Faucille",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Tia-Tia",
    "sector": "La Faucille",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Tiercelet",
    "sector": "La Faucille",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -218,7 +218,7 @@
   {
    "name": "Anemones",
    "sector": "Lélex - Crozet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -296,7 +296,7 @@
   {
    "name": "Ancienne Bleue",
    "sector": "Lélex - Crozet",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -320,7 +320,7 @@
   {
    "name": "Oeillets",
    "sector": "Lélex - Crozet",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -342,5 +342,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T07:47:14+00:00"
+ "checked": "2027-01-02T08:07:16+00:00"
 }

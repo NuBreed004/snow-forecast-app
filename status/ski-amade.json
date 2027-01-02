@@ -438,12 +438,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Hirschkogelbahn",
-   "sector": "St. Johann",
-   "kind": "Drag lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Strassalmbahn",
    "sector": "St. Johann",
    "kind": "Drag lift",
@@ -496,6 +490,12 @@
    "sector": "St. Johann",
    "kind": "Drag lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Hirschkogelbahn",
+   "sector": "St. Johann",
+   "kind": "Drag lift",
+   "status": "CLOSED"
   },
   {
    "name": "32 Stegbachlift",
@@ -583,5 +583,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2026-12-30T10:27:20+00:00"
+ "checked": "2027-01-02T08:07:16+00:00"
 }

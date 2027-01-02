@@ -92,7 +92,7 @@
   {
    "name": "TK du Lavachet",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -104,7 +104,7 @@
   {
    "name": "Tapis du Claret",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -371,37 +371,37 @@
   {
    "name": "Cafo",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Depot",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Digues",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Lavachet",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Piste du Centre",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Bollin",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -431,7 +431,7 @@
   {
    "name": "Rosset",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -771,5 +771,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T16:07:16+00:00"
+ "checked": "2027-01-02T08:07:16+00:00"
 }

@@ -20,7 +20,7 @@
   {
    "name": "Cachette.",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -38,7 +38,7 @@
   {
    "name": "Combettes.",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -56,7 +56,7 @@
   {
    "name": "Tommelet",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -68,13 +68,13 @@
   {
    "name": "Dahu",
    "sector": "Arc 1800",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Cable car"
   },
   {
    "name": "Transarc 1",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "Villards",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -98,7 +98,7 @@
   {
    "name": "Vagere.",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -122,7 +122,7 @@
   {
    "name": "1ers VIRAGES 1800",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Rope tow"
   },
   {
@@ -140,7 +140,7 @@
   {
    "name": "Arcabulle",
    "sector": "Arc 2000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -170,7 +170,7 @@
   {
    "name": "Plagnettes.",
    "sector": "Arc 2000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -194,19 +194,19 @@
   {
    "name": "Lac des Combes",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "Rhodos",
    "sector": "Arc 2000",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "Eldorador.",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -218,7 +218,7 @@
   {
    "name": "Flamme Olympique",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -242,7 +242,7 @@
   {
    "name": "Vallandry",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -260,7 +260,7 @@
   {
    "name": "Peisey",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -272,13 +272,13 @@
   {
    "name": "Parchey",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "1ER Virages",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -290,7 +290,7 @@
   {
    "name": "1ERE Glisse",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -329,19 +329,19 @@
   {
    "name": "Piste des Animaux",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Vezaille",
    "sector": "Arc 1600",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Arpette 1",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -353,7 +353,7 @@
   {
    "name": "Belvedere 4",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -371,19 +371,19 @@
   {
    "name": "Combettes",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Gollet",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Lutins",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -395,19 +395,19 @@
   {
    "name": "Traversee 1",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Arolles",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Cachette",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -419,7 +419,7 @@
   {
    "name": "Clocheret",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -431,7 +431,7 @@
   {
    "name": "Fond Blanc",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -443,7 +443,7 @@
   {
    "name": "Rouelles",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -461,7 +461,7 @@
   {
    "name": "Piste des Minis",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -473,19 +473,19 @@
   {
    "name": "Arpette 3",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Belvedere 2",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Chantel",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -497,31 +497,31 @@
   {
    "name": "L'Alpage",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Maitaz",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Traversee 2",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Carreley",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Col des Frettes",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -539,13 +539,13 @@
   {
    "name": "Grand Renard",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Grands Melezes",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -557,19 +557,19 @@
   {
    "name": "Petit Renard",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Reches 1",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Reches 2",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -581,49 +581,49 @@
   {
    "name": "1ERE Glisse 2000",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "1ERS Virages (bas Kl)",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Chalets",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "St Jacques",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "green"
   },
   {
    "name": "Bosse de la Flamme",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Col de la Chal",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Dents du Peigne",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Edelweiss",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -635,49 +635,49 @@
   {
    "name": "Marais",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Marmottes",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Piste À Stef",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Plan",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Plan des Eaux",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Plan Vert",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Reservoir",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Vallee de l'Arc 1",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -689,7 +689,7 @@
   {
    "name": "Vallee de l'Arc 3",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -719,37 +719,37 @@
   {
    "name": "LAC",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Muguet",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Plagnettes",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Secret",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Teppes",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Tuffes",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -767,13 +767,13 @@
   {
    "name": "Combes",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "Comborciere",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -833,31 +833,31 @@
   {
    "name": "Cabri",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Barmont",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Belvedere 1",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Foret 1",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Foret 2",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -869,25 +869,25 @@
   {
    "name": "Maitaz",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Parchey",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Plan Bois",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Poney",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -911,7 +911,7 @@
   {
    "name": "Aigle",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -923,31 +923,31 @@
   {
    "name": "Combe",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Morey",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Myrtilles",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Ours",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Ourson",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -965,7 +965,7 @@
   {
    "name": "Ecureuils",
    "sector": "Peisey-Vallandry",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -1001,7 +1001,7 @@
   {
    "name": "Sollieres",
    "sector": "Villaroger",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -1011,5 +1011,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T07:47:14+00:00"
+ "checked": "2027-01-02T08:07:16+00:00"
 }

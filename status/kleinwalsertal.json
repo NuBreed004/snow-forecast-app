@@ -6,6 +6,12 @@
  "station": null,
  "lifts": [
   {
+   "name": "Doppelsessellift Walmendingerhorn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Fellhornbahn II",
    "sector": null,
    "status": "OPEN",
@@ -72,6 +78,12 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Koblat",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Mooslift",
    "sector": null,
    "status": "OPEN",
@@ -126,6 +138,18 @@
    "kind": "Chairlift"
   },
   {
+   "name": "See-Eck Bahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Seealp-Lift",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Drag lift"
+  },
+  {
    "name": "Skikuli Parsenn",
    "sector": null,
    "status": "OPEN",
@@ -148,6 +172,12 @@
    "sector": null,
    "status": "OPEN",
    "kind": "Drag lift"
+  },
+  {
+   "name": "Sonngehren",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
   },
   {
    "name": "Walmendingerhornbahn",
@@ -180,12 +210,6 @@
    "kind": "Rope tow"
   },
   {
-   "name": "Koblat",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Möserbahn",
    "sector": null,
    "status": "IN_PREVISION",
@@ -204,34 +228,10 @@
    "kind": "Chairlift"
   },
   {
-   "name": "See-Eck Bahn",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Seealp-Lift",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Drag lift"
-  },
-  {
-   "name": "Sonngehren",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Swisscord",
    "sector": null,
    "status": "IN_PREVISION",
    "kind": "Lift"
-  },
-  {
-   "name": "Doppelsessellift Walmendingerhorn",
-   "sector": null,
-   "status": "CLOSED",
-   "kind": "Chairlift"
   },
   {
    "name": "Doppelsessellift Zaferna",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-02T07:47:14+00:00"
+ "checked": "2027-01-02T08:07:16+00:00"
 }
