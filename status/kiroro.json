@@ -32,7 +32,7 @@
   {
    "name": "Center Express",
    "sector": null,
-   "status": "OPEN",
+   "status": "HOLD",
    "kind": "Lift"
   },
   {
@@ -143,19 +143,19 @@
   {
    "name": "センターａ",
    "sector": null,
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": null
   },
   {
    "name": "センターｂ",
    "sector": null,
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": null
   },
   {
    "name": "センターｃ",
    "sector": null,
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": null
   },
   {
@@ -303,5 +303,5 @@
    "level": null
   }
  ],
- "checked": "2027-01-02T03:07:17+00:00"
+ "checked": "2027-01-02T05:47:15+00:00"
 }
