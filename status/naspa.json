@@ -2,13 +2,13 @@
  "resort": "NASPA Ski Garden",
  "operator": "NASPA New Otani",
  "source": "https://www.naspa.co.jp/ski/gerende/",
- "updated": "2027-01-02T09:11:00+09:00",
+ "updated": "2027-01-02T09:40:00+09:00",
  "station": null,
  "lifts": [
   {
    "name": "第1リフト",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -41,13 +41,13 @@
   {
    "name": "Aコース",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Bコース",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -93,5 +93,5 @@
    "level": "green"
   }
  ],
- "checked": "2027-01-02T00:27:14+00:00"
+ "checked": "2027-01-02T00:47:18+00:00"
 }

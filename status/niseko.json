@@ -2,14 +2,14 @@
  "resort": "Niseko United",
  "operator": "Niseko United",
  "source": "https://www.niseko.ne.jp/en/niseko-lift-status/",
- "updated": "2027-01-01T23:41:35+00:00",
+ "updated": "2027-01-02T00:32:50+00:00",
  "station": null,
  "lifts": [
   {
    "name": "Ace Gondola - 10 Person",
    "sector": "Grand Hirafu",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "King Gondola - 8 Person",
@@ -39,7 +39,7 @@
    "name": "King Sixpack Lift #3",
    "sector": "Grand Hirafu",
    "kind": "Lift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "King Single Lift #4",
@@ -57,7 +57,7 @@
    "name": "Swinging Monkey",
    "sector": "Grand Hirafu",
    "kind": "Lift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Hanazono Symphony Gondola",
@@ -169,5 +169,5 @@
   }
  ],
  "tz": "Asia/Tokyo",
- "checked": "2027-01-02T00:07:15+00:00"
+ "checked": "2027-01-02T00:47:18+00:00"
 }
