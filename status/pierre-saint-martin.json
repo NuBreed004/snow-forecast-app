@@ -2,7 +2,7 @@
  "resort": "La Pierre Saint-Martin",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/pierre-saint-martin/infos-neige",
- "updated": "2027-01-02T08:40:00+01:00",
+ "updated": "2027-01-02T09:00:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -12,13 +12,13 @@
    "name": "Arlas.",
    "sector": "Contrebandiers",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Contrebandier",
    "sector": "Contrebandiers",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Massare 1",
@@ -72,7 +72,7 @@
    "name": "Télécorde La Combe",
    "sector": "Pescamou",
    "kind": "Rope tow",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   }
  ],
  "tz": "Europe/Paris",
@@ -81,7 +81,7 @@
    "name": "Arlas",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Coccinelles",
@@ -99,7 +99,7 @@
    "name": "Réglisse",
    "sector": "Contrebandiers",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Roncal",
@@ -117,7 +117,7 @@
    "name": "Face Nord",
    "sector": "Contrebandiers",
    "level": "red",
-   "status": "CLOSED"
+   "status": "HOLD"
   },
   {
    "name": "Gypaete",
@@ -129,7 +129,7 @@
    "name": "Isaba",
    "sector": "Contrebandiers",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Bd des Myrtilles",
@@ -219,13 +219,13 @@
    "name": "Ibéris",
    "sector": "Pescamou",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pescamou",
    "sector": "Pescamou",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "La Combe",
@@ -234,5 +234,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T08:47:14+00:00"
+ "checked": "2027-01-02T09:07:16+00:00"
 }

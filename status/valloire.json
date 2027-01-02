@@ -8,7 +8,7 @@
   {
    "name": "TC Brive 1",
    "sector": "Crey du Quart - Valloire",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -50,13 +50,13 @@
   {
    "name": "TK Séa",
    "sector": "Crey du Quart - Valloire",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TC Setaz",
    "sector": "Setaz - Valloire",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -68,7 +68,7 @@
   {
    "name": "TSD Verneys",
    "sector": "Setaz - Valloire",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -86,13 +86,13 @@
   {
    "name": "TK Verneys",
    "sector": "Setaz - Valloire",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Tapis Debutant Thimel",
    "sector": "Setaz - Valloire",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Magic carpet"
   }
  ],
@@ -119,7 +119,7 @@
   {
    "name": "SÉA",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -131,7 +131,7 @@
   {
    "name": "Lutins",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -239,7 +239,7 @@
   {
    "name": "Myosotis",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -381,5 +381,5 @@
    "level": null
   }
  ],
- "checked": "2027-01-02T08:47:14+00:00"
+ "checked": "2027-01-02T09:07:16+00:00"
 }

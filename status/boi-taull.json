@@ -8,6 +8,12 @@
  },
  "lifts": [
   {
+   "name": "Cinta Neret",
+   "sector": "Boí Taüll",
+   "status": "OPEN",
+   "kind": "Magic carpet"
+  },
+  {
    "name": "Cinta Viuet",
    "sector": "Boí Taüll",
    "status": "OPEN",
@@ -20,10 +26,10 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "Cinta Neret",
+   "name": "Telecadira Resort Express",
    "sector": "Boí Taüll",
    "status": "OPEN",
-   "kind": "Magic carpet"
+   "kind": "Chairlift"
   },
   {
    "name": "Telecadira Junior",
@@ -50,21 +56,15 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Telecadira Resort Express",
+   "name": "Telesquí Puig Falcó",
    "sector": "Boí Taüll",
-   "status": "OPEN",
-   "kind": "Chairlift"
+   "status": "CLOSED",
+   "kind": "Drag lift"
   },
   {
    "name": "Teleesqui Edelweiss",
    "sector": "Boí Taüll",
    "status": "OPEN",
-   "kind": "Drag lift"
-  },
-  {
-   "name": "Telesquí Puig Falcó",
-   "sector": "Boí Taüll",
-   "status": "CLOSED",
    "kind": "Drag lift"
   }
  ],
@@ -329,5 +329,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:47:14+00:00"
+ "checked": "2027-01-02T09:07:16+00:00"
 }

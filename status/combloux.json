@@ -56,7 +56,7 @@
   {
    "name": "TSF Tete Torraz",
    "sector": "Portes du Mont-Blanc",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -251,7 +251,7 @@
   {
    "name": "Plaine Joux",
    "sector": "Portes du Mont-Blanc",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -299,7 +299,7 @@
   {
    "name": "Chevreuils",
    "sector": "Portes du Mont-Blanc",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -359,7 +359,7 @@
   {
    "name": "Jorace",
    "sector": "Portes du Mont-Blanc",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -377,7 +377,7 @@
   {
    "name": "Porrez",
    "sector": "Portes du Mont-Blanc",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -513,5 +513,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:47:14+00:00"
+ "checked": "2027-01-02T09:07:16+00:00"
 }

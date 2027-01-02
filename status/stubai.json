@@ -186,6 +186,12 @@
    "status": "CLOSED"
   },
   {
+   "name": "Wildspitz",
+   "sector": "Stubaier Gletscher",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Fernau SL",
    "sector": "Stubaier Gletscher",
    "kind": "Drag lift",
@@ -504,13 +510,13 @@
    "name": "10 Windachferner Nord",
    "sector": "Stubaier Gletscher",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "11 Windachferner Süd",
    "sector": "Stubaier Gletscher",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "12 Gaiskarferner",
@@ -606,7 +612,7 @@
    "name": "27 Daunhill",
    "sector": "Stubaier Gletscher",
    "level": "black",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "28 Skiweg Mutterberg",
@@ -663,5 +669,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T08:47:14+00:00"
+ "checked": "2027-01-02T09:07:16+00:00"
 }

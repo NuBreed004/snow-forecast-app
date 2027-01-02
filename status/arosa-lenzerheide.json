@@ -168,6 +168,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Panoramabahn Heidbüel",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Pradafenz",
    "sector": null,
    "kind": "Drag lift",
@@ -244,12 +250,6 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
-  },
-  {
-   "name": "Panoramabahn Heidbüel",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "IN_PREVISION"
   },
   {
    "name": "Gertrud",
@@ -801,6 +801,18 @@
    "status": "OPEN"
   },
   {
+   "name": "78a Farbela ↦ Churwalden",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "79 Proschieri ↦ Churwalden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "83 Talabfahrt",
    "sector": null,
    "level": "red",
@@ -915,18 +927,6 @@
    "status": "OPEN"
   },
   {
-   "name": "78a Farbela ↦ Churwalden",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "79 Proschieri ↦ Churwalden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "51 Danis",
    "sector": null,
    "level": "red",
@@ -945,5 +945,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-02T08:47:14+00:00"
+ "checked": "2027-01-02T09:07:16+00:00"
 }

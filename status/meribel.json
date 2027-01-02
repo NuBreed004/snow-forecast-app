@@ -20,7 +20,7 @@
   {
    "name": "Altiport",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -182,7 +182,7 @@
   {
    "name": "Pas du Lac 1",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -236,7 +236,7 @@
   {
    "name": "Table Verte",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -299,7 +299,7 @@
   {
    "name": "Boulevard Loze",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -671,7 +671,7 @@
   {
    "name": "Renardeau",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -701,7 +701,7 @@
   {
    "name": "Sapins",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "green"
   },
   {
@@ -807,5 +807,5 @@
    "level": "green"
   }
  ],
- "checked": "2027-01-02T08:47:14+00:00"
+ "checked": "2027-01-02T09:07:16+00:00"
 }
