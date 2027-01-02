@@ -44,7 +44,7 @@
   {
    "name": "50-TSD Gaston Express",
    "sector": "Le Corbier",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "51-TK les Nieblais",
    "sector": "Le Corbier",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -176,7 +176,7 @@
   {
    "name": "17-TSD Ravieres",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
@@ -194,7 +194,7 @@
   {
    "name": "25-TSF Soleil",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Chairlift"
   },
   {
@@ -212,25 +212,25 @@
   {
    "name": "14-TK Musique",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "15-TK Petite Verdette",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
    "name": "10-Tapis Grands Lutins",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Magic carpet"
   },
   {
    "name": "11-Tapis Petits Lutins",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Magic carpet"
   },
   {
@@ -467,7 +467,7 @@
   {
    "name": "Ouillon 2",
    "sector": "Le Corbier",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -647,7 +647,7 @@
   {
    "name": "Boardercross la Toussuire",
    "sector": "L'Ouillon",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -659,13 +659,13 @@
   {
    "name": "Combe Abbesse",
    "sector": "L'Ouillon",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "KL",
    "sector": "L'Ouillon",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -683,43 +683,43 @@
   {
    "name": "Grands Lutins",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "La Musique",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "La Petite Verdette",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Petits Lutins",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "green"
   },
   {
    "name": "Comborciere",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Escargot",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "LAC",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -731,13 +731,13 @@
   {
    "name": "Le Petit Coin",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Le Soleil",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -749,19 +749,19 @@
   {
    "name": "Les Ravieres",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Les Retenues",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
    "name": "Marmotte",
    "sector": "La Toussuire",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -803,7 +803,7 @@
   {
    "name": "Le Chaput",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -1245,5 +1245,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T06:07:21+00:00"
+ "checked": "2027-01-02T06:27:15+00:00"
 }
