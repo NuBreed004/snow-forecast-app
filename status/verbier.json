@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2027-01-02T09:52:00+01:00",
+ "updated": "2027-01-02T10:26:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -45,7 +45,7 @@
    "name": "Attelas",
    "sector": "Verbier",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chaux-Express",
@@ -105,7 +105,7 @@
    "name": "Tapis Rouge",
    "sector": "Verbier",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tapis Tzoumaz",
@@ -171,7 +171,7 @@
    "name": "Grand-Tsai",
    "sector": "Bruson",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Alpage",
@@ -273,7 +273,7 @@
    "name": "Novelly",
    "sector": "4 Vallées",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Petit Vallon",
@@ -309,7 +309,7 @@
    "name": "Slow Vallon",
    "sector": "4 Vallées",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tapis de Siviez",
@@ -516,7 +516,7 @@
    "name": "Lacs",
    "sector": "Verbier",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lacs II",
@@ -654,7 +654,7 @@
    "name": "Grand-Tsai",
    "sector": "Bruson",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "La Côt-Bruson",
@@ -702,7 +702,7 @@
    "name": "Sur le Six",
    "sector": "Bruson",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Baby-lift Siviez",
@@ -732,7 +732,7 @@
    "name": "Combatseline",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Ethérolla",
@@ -912,7 +912,7 @@
    "name": "Novelly",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Patiefray",
@@ -1047,5 +1047,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-02T09:07:16+00:00"
+ "checked": "2027-01-02T09:27:14+00:00"
 }

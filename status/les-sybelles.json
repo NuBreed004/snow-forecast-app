@@ -98,7 +98,7 @@
   {
    "name": "55-TSD Charvin Express",
    "sector": "Saint Jean d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -182,19 +182,19 @@
   {
    "name": "18-TSD Tête de Bellard",
    "sector": "La Toussuire",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "24-TSF le Chaput",
    "sector": "La Toussuire",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "25-TSF Soleil",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -593,7 +593,7 @@
   {
    "name": "Escargot",
    "sector": "Saint Jean d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -605,31 +605,31 @@
   {
    "name": "Milouch'",
    "sector": "Saint Jean d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Renard",
    "sector": "Saint Jean d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Bleue",
    "sector": "Saint Jean d'Arves",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Lait",
    "sector": "Saint Jean d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Lievre",
    "sector": "Saint Jean d'Arves",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1245,5 +1245,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T09:07:16+00:00"
+ "checked": "2027-01-02T09:27:14+00:00"
 }

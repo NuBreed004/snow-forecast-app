@@ -126,6 +126,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Gertrud",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Lavoz",
    "sector": null,
    "kind": "Chairlift",
@@ -250,12 +256,6 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
-  },
-  {
-   "name": "Gertrud",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
   },
   {
    "name": "Crappa Grossa",
@@ -615,6 +615,18 @@
    "status": "OPEN"
   },
   {
+   "name": "51 Danis",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "51a Danis ↦ Lavoz",
+   "sector": null,
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
    "name": "55 Sisseala",
    "sector": null,
    "level": "blue",
@@ -927,23 +939,11 @@
    "status": "OPEN"
   },
   {
-   "name": "51 Danis",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "51a Danis ↦ Lavoz",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "27 Slalomhang Crappa Grossa",
    "sector": null,
    "level": "red",
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-02T09:07:16+00:00"
+ "checked": "2027-01-02T09:27:14+00:00"
 }

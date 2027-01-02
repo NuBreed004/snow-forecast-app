@@ -8,27 +8,27 @@
  },
  "lifts": [
   {
-   "name": "Cinta de la Font I",
-   "sector": "Port Ainé",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
    "name": "Cinta de la Font II",
    "sector": "Port Ainé",
    "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
-   "name": "TSD Jet Cim",
+   "name": "Cinta de la Font I",
    "sector": "Port Ainé",
-   "status": "CLOSED",
-   "kind": "Chairlift"
+   "status": "OPEN",
+   "kind": "Magic carpet"
   },
   {
    "name": "TC Roní",
    "sector": "Port Ainé",
    "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSD Jet Cim",
+   "sector": "Port Ainé",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -203,5 +203,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T09:07:16+00:00"
+ "checked": "2027-01-02T09:27:14+00:00"
 }

@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2027-01-02T10:06:00+01:00",
+ "updated": "2027-01-02T10:26:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -33,7 +33,7 @@
    "name": "TSF4 Montquitaine",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "TK Durance",
@@ -240,7 +240,7 @@
    "name": "Vallon",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Chenaillet",
@@ -264,7 +264,7 @@
    "name": "Montquitaine",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Alpet",
@@ -288,7 +288,7 @@
    "name": "Pharo rouge",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Sources",
@@ -390,7 +390,7 @@
    "name": "Tremplin",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Rhodos",
@@ -435,5 +435,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T09:07:16+00:00"
+ "checked": "2027-01-02T09:27:14+00:00"
 }

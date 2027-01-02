@@ -114,6 +114,12 @@
    "kind": "Chairlift"
   },
   {
+   "name": "Nebelhorn Gipfelbahn",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Gondola"
+  },
+  {
    "name": "Nebelhornbahn I",
    "sector": null,
    "status": "OPEN",
@@ -234,12 +240,6 @@
    "kind": "Rope tow"
   },
   {
-   "name": "Nebelhorn Gipfelbahn",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Gondola"
-  },
-  {
    "name": "Fellhornbahn I",
    "sector": null,
    "status": "CLOSED",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-02T08:47:14+00:00"
+ "checked": "2027-01-02T09:27:14+00:00"
 }

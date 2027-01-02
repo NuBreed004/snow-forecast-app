@@ -90,12 +90,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Höllkarbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "OPEN"
-  },
-  {
    "name": "Sassgalunbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -114,6 +108,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Palinkopfbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zeblasbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Paznauner Thayabahn",
    "sector": null,
    "kind": "Chairlift",
@@ -127,6 +133,12 @@
   },
   {
    "name": "Bodenalpbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Gampenbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
@@ -252,19 +264,7 @@
    "status": "OPEN"
   },
   {
-   "name": "Palinkopfbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Zeblasbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Gampenbahn",
+   "name": "Höllkarbahn",
    "sector": null,
    "kind": "Chairlift",
    "status": "CLOSED"
@@ -567,15 +567,15 @@
    "status": "OPEN"
   },
   {
-   "name": "62b Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "62a Viderjoch - Alp Trida",
    "sector": null,
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "62b Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T09:07:16+00:00"
+ "checked": "2027-01-02T09:27:14+00:00"
 }

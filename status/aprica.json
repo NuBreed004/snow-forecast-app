@@ -135,12 +135,6 @@
    "level": "blue"
   },
   {
-   "name": "Benedetti Superiore",
-   "sector": null,
-   "status": "OPEN",
-   "level": "black"
-  },
-  {
    "name": "Lago Palabione",
    "sector": null,
    "status": "OPEN",
@@ -261,6 +255,12 @@
    "level": "blue"
   },
   {
+   "name": "Benedetti Superiore",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "black"
+  },
+  {
    "name": "Benedetti Inferiore",
    "sector": null,
    "status": "CLOSED",
@@ -273,5 +273,5 @@
    "level": "red"
   }
  ],
- "checked": "2026-12-28T20:07:19+00:00"
+ "checked": "2027-01-02T09:27:14+00:00"
 }

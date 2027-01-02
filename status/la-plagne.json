@@ -128,7 +128,7 @@
   {
    "name": "Plan Bois.",
    "sector": "Montchavin - les Coches",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -218,7 +218,7 @@
   {
    "name": "Aime la Plagne",
    "sector": "Plagne Aime 2000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -236,13 +236,13 @@
   {
    "name": "Praconduit.",
    "sector": "Plagne Aime 2000",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Stade",
    "sector": "Plagne Aime 2000",
-   "status": "CLOSED",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
@@ -254,7 +254,7 @@
   {
    "name": "Roche de Mio 1",
    "sector": "Plagne Bellecote",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -284,7 +284,7 @@
   {
    "name": "Colosses",
    "sector": "Plagne Bellecote",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -296,7 +296,7 @@
   {
    "name": "Quillis.",
    "sector": "Plagne Bellecote",
-   "status": "CLOSED",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
@@ -350,7 +350,7 @@
   {
    "name": "Bergerie.",
    "sector": "Plagne Centre",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -362,7 +362,7 @@
   {
    "name": "Lovatière",
    "sector": "Plagne Centre",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -392,13 +392,13 @@
   {
    "name": "Chevrette.",
    "sector": "Plagne Centre",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Dou du Praz.",
    "sector": "Plagne Centre",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -683,7 +683,7 @@
   {
    "name": "Plan Bois",
    "sector": "Montchavin - les Coches",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -995,7 +995,7 @@
   {
    "name": "Quillis",
    "sector": "Plagne Bellecote",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1085,13 +1085,13 @@
   {
    "name": "Chevrette",
    "sector": "Plagne Centre",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Dou du Praz",
    "sector": "Plagne Centre",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1305,5 +1305,5 @@
    "level": "red"
   }
  ],
- "checked": "2027-01-02T09:07:16+00:00"
+ "checked": "2027-01-02T09:27:14+00:00"
 }

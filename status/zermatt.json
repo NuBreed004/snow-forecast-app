@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2027-01-02T10:05:00+01:00",
+ "updated": "2027-01-02T10:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -42,6 +42,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Furggsattel",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Matterhorn Glacier Ride I",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Cable car",
@@ -51,13 +57,7 @@
    "name": "Matterhorn Glacier Ride II",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Cable car",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Furggsattel",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Hirli",
@@ -75,6 +75,12 @@
    "name": "Sunnegga - Blauherd",
    "sector": "Sunnegga – Rothorn",
    "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Blauherd - Rothorn",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Cable car",
    "status": "OPEN"
   },
   {
@@ -112,12 +118,6 @@
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
    "status": "OPEN"
-  },
-  {
-   "name": "Blauherd - Rothorn",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Cable car",
-   "status": "UNKNOWN"
   },
   {
    "name": "Tuftern - Tufternkumme",
@@ -267,70 +267,40 @@
    "status": "OPEN"
   },
   {
-   "name": "85.2 Matterhorn Glacier Paradise",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "70 Schusspiste",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "71 Theodulgletscher",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "72 Furggsattel",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "73 Gandegg",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "80 Testa Grigia",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "81 Fiererpiste",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "85.1 Matterhorn Glacier Paradise",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "88 Testa II",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "80.1 Testa Grigia",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "75 Verbindung Theodulsee",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
+  },
+  {
+   "name": "85.2 Matterhorn Glacier Paradise",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
   },
   {
    "name": "53 Oberer Tiefbach",
@@ -360,6 +330,36 @@
    "name": "62 Furgg - Furi",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "80 Testa Grigia",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "81 Fiererpiste",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "85.1 Matterhorn Glacier Paradise",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "88 Testa II",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "blue",
+   "status": "CLOSED"
+  },
+  {
+   "name": "80.1 Testa Grigia",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -432,31 +432,31 @@
    "name": "11 Rotweng oben",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "11 Rotweng unten",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "14 Kumme",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "15 Tufternkumme",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "19 Fluhalp",
    "sector": "Sunnegga – Rothorn",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "25 Berter",
@@ -759,6 +759,30 @@
    "status": "UNKNOWN"
   },
   {
+   "name": "1m Raine Blanche Media",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "1 Raine Blanche - Pistone",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "1 Reine Blanche",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "1a Chateau",
+   "sector": "Valtournenche",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "2 Campetto",
    "sector": "Valtournenche",
    "level": "blue",
@@ -768,6 +792,12 @@
    "name": "4 Motta",
    "sector": "Valtournenche",
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "5 S. Canestrini",
+   "sector": "Valtournenche",
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -801,28 +831,16 @@
    "status": "OPEN"
   },
   {
-   "name": "1m Raine Blanche Media",
+   "name": "15 E. Noussan",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
-   "name": "1 Reine Blanche",
+   "name": "6 Canalino",
    "sector": "Valtournenche",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "1a Chateau",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "5 S. Canestrini",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "10 Du Col",
@@ -841,25 +859,7 @@
    "sector": "Valtournenche",
    "level": "red",
    "status": "UNKNOWN"
-  },
-  {
-   "name": "15 E. Noussan",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "6 Canalino",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "1 Raine Blanche - Pistone",
-   "sector": "Valtournenche",
-   "level": "red",
-   "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T09:07:16+00:00"
+ "checked": "2027-01-02T09:27:14+00:00"
 }
