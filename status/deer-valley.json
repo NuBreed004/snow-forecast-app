@@ -2,7 +2,7 @@
  "resort": "Deer Valley Resort",
  "operator": "Deer Valley Resort",
  "source": "https://www.deervalley.com/explore-the-mountain/mountain-report",
- "updated": "2027-01-01T15:18:02-07:00",
+ "updated": "2027-01-01T17:22:52-07:00",
  "station": {
   "open": true
  },
@@ -23,7 +23,7 @@
    "name": "Sultan Express",
    "sector": "Bald Mountain",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Wasatch Express",
@@ -53,7 +53,7 @@
    "name": "Keetley Express",
    "sector": "Keetley Point",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Lady Morgan Express",
@@ -107,31 +107,31 @@
    "name": "East Village Gondola",
    "sector": "Park Peak",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "East Village Gondola Mid Station",
    "sector": "Park Peak",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Pinyon Express",
    "sector": "Park Peak",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Revelator Express",
    "sector": "Park Peak",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Vulcan Express",
    "sector": "Park Peak",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Neptune Express",
@@ -143,19 +143,19 @@
    "name": "Pioche Express",
    "sector": "Pioche Point",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Empire Express",
    "sector": "Empire",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Jordanelle Express Gondola",
    "sector": "Little Baldy Peak",
    "kind": "Detachable chairlift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Mountaineer Express",
@@ -380,7 +380,7 @@
    "name": "Northern Light (Upper)",
    "sector": "Bald Mountain",
    "level": "green",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "North Star",
@@ -1613,5 +1613,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T23:47:14+00:00"
+ "checked": "2027-01-02T00:27:14+00:00"
 }
