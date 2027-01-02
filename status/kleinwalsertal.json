@@ -138,6 +138,12 @@
    "kind": "Cable car"
   },
   {
+   "name": "Scheidtobel",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
    "name": "Schöntallift",
    "sector": null,
    "status": "OPEN",
@@ -228,12 +234,6 @@
    "kind": "Gondola"
   },
   {
-   "name": "Scheidtobel",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Doppelsessellift Zaferna",
    "sector": null,
    "status": "CLOSED",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-02T08:22:53+00:00"
+ "checked": "2027-01-02T08:27:34+00:00"
 }

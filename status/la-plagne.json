@@ -248,7 +248,7 @@
   {
    "name": "Belle Plagne.",
    "sector": "Plagne Bellecote",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -266,7 +266,7 @@
   {
    "name": "Arpette.",
    "sector": "Plagne Bellecote",
-   "status": "CLOSED",
+   "status": "UNKNOWN",
    "kind": "Detachable chairlift"
   },
   {
@@ -320,7 +320,7 @@
   {
    "name": "Belle Plagne",
    "sector": "Plagne Bellecote",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -386,7 +386,7 @@
   {
    "name": "Biquet.",
    "sector": "Plagne Centre",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -404,13 +404,13 @@
   {
    "name": "France",
    "sector": "Plagne Centre",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "Indiens",
    "sector": "Plagne Centre",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -923,7 +923,7 @@
   {
    "name": "Belle Plagne Débutant",
    "sector": "Plagne Bellecote",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -947,7 +947,7 @@
   {
    "name": "Belle Plagne",
    "sector": "Plagne Bellecote",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1055,7 +1055,7 @@
   {
    "name": "Biquet",
    "sector": "Plagne Centre",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -1305,5 +1305,5 @@
    "level": "red"
   }
  ],
- "checked": "2027-01-02T08:22:53+00:00"
+ "checked": "2027-01-02T08:27:34+00:00"
 }

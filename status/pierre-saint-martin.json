@@ -2,7 +2,7 @@
  "resort": "La Pierre Saint-Martin",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/pierre-saint-martin/infos-neige",
- "updated": "2027-01-02T08:15:00+01:00",
+ "updated": "2027-01-02T08:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -18,25 +18,25 @@
    "name": "Contrebandier",
    "sector": "Contrebandiers",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Massare 1",
    "sector": "Contrebandiers",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Massare 2",
    "sector": "Contrebandiers",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Pluviometre",
    "sector": "Contrebandiers",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Family",
@@ -54,7 +54,7 @@
    "name": "Sapins.",
    "sector": "Découverte",
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Les Marmottes",
@@ -111,7 +111,7 @@
    "name": "Colchiques",
    "sector": "Contrebandiers",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Face Nord",
@@ -201,7 +201,7 @@
    "name": "Sapins",
    "sector": "Découverte",
    "level": "green",
-   "status": "HOLD"
+   "status": "OPEN"
   },
   {
    "name": "Youpiiste",
@@ -234,5 +234,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T08:22:53+00:00"
+ "checked": "2027-01-02T08:27:34+00:00"
 }

@@ -234,12 +234,6 @@
    "kind": "Lift"
   },
   {
-   "name": "Strassalmbahn",
-   "sector": "St. Johann",
-   "status": "OPEN",
-   "kind": "Lift"
-  },
-  {
    "name": "Alpendorf Gondelbahn",
    "sector": "St. Johann",
    "status": "OPEN",
@@ -279,6 +273,12 @@
    "name": "Tellerlift Obergassalm",
    "sector": "St. Johann",
    "status": "OPEN",
+   "kind": "Lift"
+  },
+  {
+   "name": "Strassalmbahn",
+   "sector": "St. Johann",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -1347,5 +1347,5 @@
    "level": null
   }
  ],
- "checked": "2027-01-02T08:22:53+00:00"
+ "checked": "2027-01-02T08:27:34+00:00"
 }

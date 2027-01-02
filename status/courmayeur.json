@@ -56,7 +56,7 @@
   {
    "name": "Peindeint",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "kind": "Chairlift"
   },
   {
@@ -104,7 +104,7 @@
   {
    "name": "Tzaly",
    "sector": "Courmayeur",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -143,25 +143,25 @@
   {
    "name": "1 - Gigante",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "level": "red"
   },
   {
    "name": "2 - Val Veny",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "level": "blue"
   },
   {
    "name": "3 - Chetif",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "level": "blue"
   },
   {
    "name": "4 - Campetto Prato",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "level": "blue"
   },
   {
@@ -173,7 +173,7 @@
   {
    "name": "6 - Pra Neyron",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "level": "blue"
   },
   {
@@ -197,7 +197,7 @@
   {
    "name": "10 - Tzaly",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -233,19 +233,19 @@
   {
    "name": "15 - Maison Vieille",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "16 - Stadio Slalom",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "level": "red"
   },
   {
    "name": "16B - Stadio Slalom",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "level": "red"
   },
   {
@@ -335,19 +335,19 @@
   {
    "name": "28 - Variante Verde",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "level": "blue"
   },
   {
    "name": "29 - Pista del Cervo",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "30 - Racc. piste Plan Checrouit",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -369,5 +369,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:22:53+00:00"
+ "checked": "2027-01-02T08:27:34+00:00"
 }

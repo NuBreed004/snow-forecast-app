@@ -47,7 +47,7 @@
   {
    "name": "TK Plan Sec",
    "sector": "Aussois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -179,13 +179,13 @@
   {
    "name": "TS Norma 2",
    "sector": "Mélezet",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "TK La Combe",
    "sector": "Mélezet",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -596,7 +596,7 @@
   {
    "name": "Lagopède",
    "sector": "Plateau d'Arrondaz",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -632,19 +632,19 @@
   {
    "name": "Col",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Combe",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Crête",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -656,19 +656,19 @@
   {
    "name": "Jeu",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Argentier",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Banked Slalom",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -680,37 +680,37 @@
   {
    "name": "Lac",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Modanaise",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Pas du Roc",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Stade du Col",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Corniche",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "Punta Bagna",
    "sector": "Punta Bagna",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -894,5 +894,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:22:53+00:00"
+ "checked": "2027-01-02T08:27:34+00:00"
 }

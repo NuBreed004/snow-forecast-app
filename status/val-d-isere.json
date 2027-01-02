@@ -8,19 +8,19 @@
   {
    "name": "Funival",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Train"
   },
   {
    "name": "TPH Olympique",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Cable car"
   },
   {
    "name": "TC Daille",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -92,7 +92,7 @@
   {
    "name": "TPH Fornet",
    "sector": "Fornet/Iseran",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Cable car"
   },
   {
@@ -116,7 +116,7 @@
   {
    "name": "TSD Cascade",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -128,7 +128,7 @@
   {
    "name": "TK Montets",
    "sector": "Pisaillas",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -140,7 +140,7 @@
   {
    "name": "TC Solaise",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -158,7 +158,7 @@
   {
    "name": "TSD Leissieres",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -194,19 +194,19 @@
   {
    "name": "TS Village",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "TK 3000",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Legettaz",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -659,19 +659,19 @@
   {
    "name": "M",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Plan",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Route du Col",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -683,7 +683,7 @@
   {
    "name": "Combe Martin",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -705,5 +705,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:22:53+00:00"
+ "checked": "2027-01-02T08:27:34+00:00"
 }
