@@ -8,7 +8,7 @@
   {
    "name": "Funiculaire",
    "sector": "Grande Motte",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Train"
   },
   {
@@ -44,7 +44,7 @@
   {
    "name": "TC de Toviere",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -62,7 +62,7 @@
   {
    "name": "TSD du Paquis",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -254,7 +254,7 @@
   {
    "name": "TC Tovière",
    "sector": "Remontees Pietons",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -473,7 +473,7 @@
   {
    "name": "Crocus",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -485,7 +485,7 @@
   {
    "name": "Johan Clarey",
    "sector": "Toviere",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -771,5 +771,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T10:27:14+00:00"
+ "checked": "2027-01-02T10:47:15+00:00"
 }
