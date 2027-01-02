@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2027-01-02T08:05:00+01:00",
+ "updated": "2027-01-02T08:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -75,7 +75,13 @@
    "name": "Sunnegga - Blauherd",
    "sector": "Sunnegga – Rothorn",
    "kind": "Gondola",
-   "status": "UNKNOWN"
+   "status": "OPEN"
+  },
+  {
+   "name": "Patrullarve",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Chairlift",
+   "status": "OPEN"
   },
   {
    "name": "Blauherd - Rothorn",
@@ -120,12 +126,6 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "Patrullarve",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "Leisee-Shuttle",
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
@@ -133,6 +133,24 @@
   },
   {
    "name": "Zermatt - Riffelalp",
+   "sector": "Gornergrat",
+   "kind": "Train",
+   "status": "OPEN"
+  },
+  {
+   "name": "Riffelalp - Riffelberg",
+   "sector": "Gornergrat",
+   "kind": "Train",
+   "status": "OPEN"
+  },
+  {
+   "name": "Riffelberg - Rotenboden",
+   "sector": "Gornergrat",
+   "kind": "Train",
+   "status": "OPEN"
+  },
+  {
+   "name": "Rotenboden - Gornergrat",
    "sector": "Gornergrat",
    "kind": "Train",
    "status": "OPEN"
@@ -148,24 +166,6 @@
    "sector": "Gornergrat",
    "kind": "Cable car",
    "status": "UNKNOWN"
-  },
-  {
-   "name": "Riffelalp - Riffelberg",
-   "sector": "Gornergrat",
-   "kind": "Train",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Riffelberg - Rotenboden",
-   "sector": "Gornergrat",
-   "kind": "Train",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Rotenboden - Gornergrat",
-   "sector": "Gornergrat",
-   "kind": "Train",
-   "status": "CLOSED"
   },
   {
    "name": "Plan Maison",
@@ -861,5 +861,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T07:07:14+00:00"
+ "checked": "2027-01-02T07:27:15+00:00"
 }

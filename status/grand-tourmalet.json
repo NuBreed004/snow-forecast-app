@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2027-01-02T07:00:00+01:00",
+ "updated": "2027-01-02T07:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -120,7 +120,7 @@
    "name": "TS Panoramic",
    "sector": "Mongie",
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "TS Sapins",
@@ -213,7 +213,7 @@
    "name": "Col",
    "sector": "Barèges",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Colonque",
@@ -393,7 +393,7 @@
    "name": "Panoramic Bleue",
    "sector": "Mongie",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Pourteilh Bleue",
@@ -423,13 +423,13 @@
    "name": "Coume",
    "sector": "Mongie",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Coume Lounque",
    "sector": "Mongie",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Gentianes",
@@ -480,5 +480,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T07:07:14+00:00"
+ "checked": "2027-01-02T07:27:15+00:00"
 }

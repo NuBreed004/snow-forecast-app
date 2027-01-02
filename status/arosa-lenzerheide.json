@@ -174,12 +174,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Panoramabahn Heidbüel",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Pradafenz",
    "sector": null,
    "kind": "Drag lift",
@@ -256,6 +250,12 @@
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
+  },
+  {
+   "name": "Panoramabahn Heidbüel",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "IN_PREVISION"
   },
   {
    "name": "Crappa Grossa",
@@ -813,18 +813,6 @@
    "status": "OPEN"
   },
   {
-   "name": "78a Farbela ↦ Churwalden",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "79 Proschieri ↦ Churwalden",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "83 Talabfahrt",
    "sector": null,
    "level": "red",
@@ -939,11 +927,23 @@
    "status": "OPEN"
   },
   {
+   "name": "78a Farbela ↦ Churwalden",
+   "sector": null,
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "79 Proschieri ↦ Churwalden",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "27 Slalomhang Crappa Grossa",
    "sector": null,
    "level": "red",
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T17:47:15+00:00"
+ "checked": "2027-01-02T07:27:15+00:00"
 }

@@ -8,7 +8,7 @@
   {
    "name": "TC Charamillon",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -32,7 +32,7 @@
   {
    "name": "TK Aiguillette",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -113,7 +113,7 @@
   {
    "name": "Caisets",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -155,7 +155,7 @@
   {
    "name": "Solonges Bas",
    "sector": "Domaine de Balme",
-   "status": "CLOSED",
+   "status": "HOLD",
    "level": "red"
   },
   {
@@ -185,7 +185,7 @@
   {
    "name": "Aiguillette",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -203,7 +203,7 @@
   {
    "name": "Esserts Haut",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "Variante Esserts",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -245,7 +245,7 @@
   {
    "name": "Foret Verte",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -303,5 +303,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T15:47:14+00:00"
+ "checked": "2027-01-02T07:27:15+00:00"
 }

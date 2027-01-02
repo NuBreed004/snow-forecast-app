@@ -27,13 +27,13 @@
    "name": "Sakka 3",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Sakka 2",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Skyline 2",
@@ -81,7 +81,7 @@
    "name": "Shirakaba 1",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Adam Gondola",
@@ -93,7 +93,7 @@
    "name": "Nakiyama 3",
    "sector": null,
    "kind": "Lift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Nakiyama 2",
@@ -133,5 +133,5 @@
   }
  ],
  "tz": "Asia/Tokyo",
- "checked": "2027-01-02T06:47:36+00:00"
+ "checked": "2027-01-02T07:27:15+00:00"
 }

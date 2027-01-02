@@ -8,6 +8,18 @@
  },
  "lifts": [
   {
+   "name": "TSC Pista Llarga",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSC Trampolí",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
    "name": "TSC Torrent Negre",
    "sector": "La Molina",
    "status": "OPEN",
@@ -32,16 +44,10 @@
    "kind": "Chairlift"
   },
   {
-   "name": "TSC Pista Llarga",
+   "name": "CT Pista Llarga - Jardí de Neu",
    "sector": "La Molina",
    "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "TSC Trampolí",
-   "sector": "La Molina",
-   "status": "OPEN",
-   "kind": "Chairlift"
+   "kind": "Magic carpet"
   },
   {
    "name": "CT Johan Cruyff",
@@ -62,12 +68,6 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "CT Pista Llarga - Jardí de Neu",
-   "sector": "La Molina",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
    "name": "TSD Alabau",
    "sector": "La Molina",
    "status": "CLOSED",
@@ -78,6 +78,12 @@
    "sector": "La Molina",
    "status": "OPEN",
    "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TQ Pedró",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Drag lift"
   },
   {
    "name": "TQ Sant Jordi",
@@ -92,15 +98,9 @@
    "kind": "Drag lift"
   },
   {
-   "name": "TQ Pedró",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Drag lift"
-  },
-  {
    "name": "TCB Cadí-Moixeró - Tram I + TCB Cadí-Moixeró - Tram II",
    "sector": "La Molina",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Gondola"
   }
  ],
@@ -259,13 +259,13 @@
   {
    "name": "Dues Estacions",
    "sector": "La Molina",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "La Connexió",
    "sector": "La Molina",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -433,7 +433,7 @@
   {
    "name": "Olímpica",
    "sector": "La Molina",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T07:07:14+00:00"
+ "checked": "2027-01-02T07:27:15+00:00"
 }

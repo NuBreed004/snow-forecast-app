@@ -12,6 +12,30 @@
    "status": "OPEN"
   },
   {
+   "name": "10er GB Tigignas - Somtgant",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "6er SB Martegnas",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Laritg",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Naladas",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Radons I",
    "sector": null,
    "kind": "Drag lift",
@@ -24,15 +48,21 @@
    "status": "OPEN"
   },
   {
-   "name": "Zauberteppich La Nars",
+   "name": "Piz Cartas I",
    "sector": null,
-   "kind": "Magic carpet",
+   "kind": "Drag lift",
    "status": "OPEN"
   },
   {
-   "name": "Kleinskilift La Nars",
+   "name": "Piz Cartas II",
    "sector": null,
    "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Zauberteppich La Nars",
+   "sector": null,
+   "kind": "Magic carpet",
    "status": "OPEN"
   },
   {
@@ -42,40 +72,10 @@
    "status": "OPEN"
   },
   {
-   "name": "10er GB Tigignas - Somtgant",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "6er SB Martegnas",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Laritg",
+   "name": "Kleinskilift La Nars",
    "sector": null,
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Naladas",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Piz Cartas I",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Piz Cartas II",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Camon",
@@ -351,5 +351,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T13:27:15+00:00"
+ "checked": "2027-01-02T07:27:15+00:00"
 }

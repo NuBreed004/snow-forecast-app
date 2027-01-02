@@ -2,7 +2,7 @@
  "resort": "Cerler",
  "operator": "Aramón",
  "source": "https://www.aramon.com/cerler/partes/parteNieve",
- "updated": "2027-01-01T16:52:00+01:00",
+ "updated": "2027-01-02T08:12:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -74,7 +74,7 @@
   {
    "name": "Pico Gallinero",
    "sector": "Sector Ampriu",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Detachable chairlift"
   },
   {
@@ -245,7 +245,7 @@
   {
    "name": "Ardillas",
    "sector": "Sector Cerler",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -407,7 +407,7 @@
   {
    "name": "Perdiz Blanca",
    "sector": "Sector Ampriu",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -419,7 +419,7 @@
   {
    "name": "Canal de Gallinero",
    "sector": "Sector Ampriu",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -573,6 +573,5 @@
    "level": "black"
   }
  ],
- "plan_for": "2027-01-02",
- "checked": "2027-01-01T16:07:16+00:00"
+ "checked": "2027-01-02T07:27:15+00:00"
 }

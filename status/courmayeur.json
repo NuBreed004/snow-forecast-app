@@ -8,7 +8,7 @@
   {
    "name": "Courmayeur",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Cable car"
   },
   {
@@ -20,7 +20,7 @@
   {
    "name": "Dolonne",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -32,7 +32,7 @@
   {
    "name": "Pra Neyron",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "HOLD",
    "kind": "Chairlift"
   },
   {
@@ -369,5 +369,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T06:47:36+00:00"
+ "checked": "2027-01-02T07:27:15+00:00"
 }

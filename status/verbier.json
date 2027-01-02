@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2027-01-02T07:52:00+01:00",
+ "updated": "2027-01-02T08:26:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -171,7 +171,7 @@
    "name": "Grand-Tsai",
    "sector": "Bruson",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Alpage",
@@ -213,7 +213,7 @@
    "name": "Ethérolla",
    "sector": "4 Vallées",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Greppon Blanc 1",
@@ -237,7 +237,7 @@
    "name": "JOC",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La Dent",
@@ -255,19 +255,19 @@
    "name": "Les Masses",
    "sector": "4 Vallées",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Matze",
    "sector": "4 Vallées",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Muraz",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Novelly",
@@ -279,13 +279,13 @@
    "name": "Petit Vallon",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Piccolo",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Prarion - Plan du Fou",
@@ -327,7 +327,7 @@
    "name": "Theytaz 2",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Thyon 2000",
@@ -345,7 +345,7 @@
    "name": "Trabanta",
    "sector": "4 Vallées",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tracouet",
@@ -654,7 +654,7 @@
    "name": "Grand-Tsai",
    "sector": "Bruson",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "La Côt-Bruson",
@@ -678,7 +678,7 @@
    "name": "Moay",
    "sector": "Bruson",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Monneyeux",
@@ -702,7 +702,7 @@
    "name": "Sur le Six",
    "sector": "Bruson",
    "level": "red",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Baby-lift Siviez",
@@ -738,7 +738,7 @@
    "name": "Ethérolla",
    "sector": "4 Vallées",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Fontaines - Prarion",
@@ -804,7 +804,7 @@
    "name": "JOC",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "L'Alpage",
@@ -858,7 +858,7 @@
    "name": "Les Crêtes",
    "sector": "4 Vallées",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Drus",
@@ -870,7 +870,7 @@
    "name": "Les Masses",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Les Mayens",
@@ -882,7 +882,7 @@
    "name": "Matze",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Mont-Fort",
@@ -894,7 +894,7 @@
    "name": "Muraz",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Nendaz-Siviez (par bus navette)",
@@ -924,13 +924,13 @@
    "name": "Petit Vallon",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Piccolo",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Piste de l'Ours",
@@ -990,13 +990,13 @@
    "name": "Theytaz 1 ( Slow zone)",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Theytaz 2",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Thyon 2000 - Siviez",
@@ -1014,7 +1014,7 @@
    "name": "Trabanta",
    "sector": "4 Vallées",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tracouet - bas de piste",
@@ -1047,5 +1047,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2027-01-02T07:07:14+00:00"
+ "checked": "2027-01-02T07:27:15+00:00"
 }
