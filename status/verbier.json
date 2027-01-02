@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2027-01-02T11:52:00+01:00",
+ "updated": "2027-01-02T12:26:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -87,7 +87,7 @@
    "name": "Rouge",
    "sector": "Verbier",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Esserts",
@@ -1038,7 +1038,7 @@
    "name": "Tsa",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Variante Pracondu",
@@ -1047,5 +1047,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-02T11:07:14+00:00"
+ "checked": "2027-01-02T11:27:14+00:00"
 }

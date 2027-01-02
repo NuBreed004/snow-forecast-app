@@ -2,7 +2,7 @@
  "resort": "Grand Tourmalet",
  "operator": "N'PY",
  "source": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
- "updated": "2027-01-02T10:55:00+01:00",
+ "updated": "2027-01-02T11:20:00+01:00",
  "station": {
   "open": true,
   "hours": "09:00–17:30"
@@ -54,7 +54,7 @@
    "name": "TK Toue",
    "sector": "Barèges",
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Tapis Granges",
@@ -84,7 +84,7 @@
    "name": "TSD Espade",
    "sector": "Mongie",
    "kind": "Detachable chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "TSD Pourteilh",
@@ -267,7 +267,7 @@
    "name": "Campana",
    "sector": "Barèges",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Caoubère Rouge",
@@ -375,7 +375,7 @@
    "name": "Espade Bleue",
    "sector": "Mongie",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Grenouilles",
@@ -480,5 +480,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T11:07:14+00:00"
+ "checked": "2027-01-02T11:27:14+00:00"
 }
