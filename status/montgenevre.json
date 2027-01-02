@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2027-01-02T11:42:00+01:00",
+ "updated": "2027-01-02T12:03:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -15,7 +15,7 @@
    "name": "TSF4 Brousset",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "UNKNOWN"
   },
   {
    "name": "TSD4 Gondrans",
@@ -111,7 +111,7 @@
    "name": "TK Obelisque",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Tp la Butte",
@@ -435,5 +435,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T10:47:15+00:00"
+ "checked": "2027-01-02T11:07:14+00:00"
 }

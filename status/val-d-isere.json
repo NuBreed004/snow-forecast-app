@@ -26,7 +26,7 @@
   {
    "name": "TSD Bellevarde",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -56,7 +56,7 @@
   {
    "name": "TS Grand Pre",
    "sector": "Bellevarde",
-   "status": "CLOSED",
+   "status": "HOLD",
    "kind": "Chairlift"
   },
   {
@@ -74,13 +74,13 @@
   {
    "name": "TK Slalom",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
    "name": "TK Snowpark",
    "sector": "Bellevarde",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
@@ -705,5 +705,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T10:47:15+00:00"
+ "checked": "2027-01-02T11:07:14+00:00"
 }
