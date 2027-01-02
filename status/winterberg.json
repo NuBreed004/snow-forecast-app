@@ -72,12 +72,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Förderband Käppchen",
-   "sector": "Winterberg",
-   "kind": "Lift",
-   "status": "OPEN"
-  },
-  {
    "name": "Übungslifte Herrloh I",
    "sector": "Winterberg",
    "kind": "Lift",
@@ -135,6 +129,12 @@
    "name": "Panoramabahn",
    "sector": "Winterberg",
    "kind": "Chairlift",
+   "status": "CLOSED"
+  },
+  {
+   "name": "Förderband Käppchen",
+   "sector": "Winterberg",
+   "kind": "Lift",
    "status": "CLOSED"
   },
   {
@@ -295,5 +295,5 @@
   }
  ],
  "tz": "Europe/Berlin",
- "checked": "2027-01-02T08:22:53+00:00"
+ "checked": "2027-01-02T09:47:32+00:00"
 }

@@ -233,7 +233,7 @@
   {
    "name": "Bd Goitschel",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -311,7 +311,7 @@
   {
    "name": "Chardons",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -335,19 +335,19 @@
   {
    "name": "Cime",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Col de l'Audzin",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Combe de Caron",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -383,7 +383,7 @@
   {
    "name": "Cristaux",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -395,7 +395,7 @@
   {
    "name": "Croix d'Antide",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -521,7 +521,7 @@
   {
    "name": "Marielle Goitschel",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -563,7 +563,7 @@
   {
    "name": "Peyron",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -593,7 +593,7 @@
   {
    "name": "Pluviomètre",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -641,13 +641,13 @@
   {
    "name": "Tourbière",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Traversée Montaulever VT",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -689,7 +689,7 @@
   {
    "name": "Vires",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -705,5 +705,5 @@
    "level": "blue"
   }
  ],
- "checked": "2027-01-02T09:27:14+00:00"
+ "checked": "2027-01-02T09:47:32+00:00"
 }

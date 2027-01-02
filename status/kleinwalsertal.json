@@ -30,6 +30,12 @@
    "kind": "Cable car"
   },
   {
+   "name": "Förderband Rodelpark",
+   "sector": null,
+   "status": "OPEN",
+   "kind": "Rope tow"
+  },
+  {
    "name": "Förderband Schützabühl",
    "sector": null,
    "status": "OPEN",
@@ -234,12 +240,6 @@
    "kind": "Chairlift"
   },
   {
-   "name": "Förderband Rodelpark",
-   "sector": null,
-   "status": "IN_PREVISION",
-   "kind": "Rope tow"
-  },
-  {
    "name": "Fellhornbahn I",
    "sector": null,
    "status": "CLOSED",
@@ -265,5 +265,5 @@
   }
  ],
  "tz": "Europe/Vienna",
- "checked": "2027-01-02T09:27:14+00:00"
+ "checked": "2027-01-02T09:47:32+00:00"
 }

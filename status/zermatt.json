@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2027-01-02T10:25:00+01:00",
+ "updated": "2027-01-02T10:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -84,6 +84,18 @@
    "status": "OPEN"
   },
   {
+   "name": "Tuftern - Tufternkumme",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tufternkumme - Rothorn",
+   "sector": "Sunnegga – Rothorn",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Hublot-Express: Gant - Blauherd",
    "sector": "Sunnegga – Rothorn",
    "kind": "Chairlift",
@@ -118,18 +130,6 @@
    "sector": "Sunnegga – Rothorn",
    "kind": "Train",
    "status": "OPEN"
-  },
-  {
-   "name": "Tuftern - Tufternkumme",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Tufternkumme - Rothorn",
-   "sector": "Sunnegga – Rothorn",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
   },
   {
    "name": "Zermatt - Riffelalp",
@@ -168,6 +168,12 @@
    "status": "UNKNOWN"
   },
   {
+   "name": "Plan Maison",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Breuil-Cervinia - Plan Maison",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -186,16 +192,10 @@
    "status": "OPEN"
   },
   {
-   "name": "Plan Maison",
+   "name": "Pancheron",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Cime Bianche Laghi - Plateau Rosa",
-   "sector": "Breuil-Cervinia",
-   "kind": "Cable car",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "Fornet",
@@ -210,10 +210,10 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "Pancheron",
+   "name": "Cime Bianche Laghi - Plateau Rosa",
    "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
+   "kind": "Cable car",
+   "status": "CLOSED"
   },
   {
    "name": "Gran Sometta",
@@ -531,6 +531,12 @@
    "status": "UNKNOWN"
   },
   {
+   "name": "27 Snowpark",
+   "sector": "Breuil-Cervinia",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "34 Raccordo Cielalto-Bardoney",
    "sector": "Breuil-Cervinia",
    "level": "red",
@@ -543,13 +549,31 @@
    "status": "OPEN"
   },
   {
+   "name": "4 Plan Torrette",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "8bis Baby la Vieille 2",
    "sector": "Breuil-Cervinia",
    "level": "blue",
    "status": "OPEN"
   },
   {
+   "name": "10 Alpe Giomein 2",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "11 Gran Roc - Pre de Veau",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "29bis Alpe Giomein 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "OPEN"
@@ -586,6 +610,12 @@
   },
   {
    "name": "5 Plan Maison - Cervinia",
+   "sector": "Breuil-Cervinia",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "6.00 Plan Maison 1",
    "sector": "Breuil-Cervinia",
    "level": "blue",
    "status": "OPEN"
@@ -633,43 +663,25 @@
    "status": "OPEN"
   },
   {
-   "name": "6a Testa-Bontadini",
+   "name": "24 Pancheron",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
-   "name": "27 Snowpark",
-   "sector": "Breuil-Cervinia",
-   "level": "black",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "7a Ventina Alto",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "4 Plan Torrette",
+   "name": "26 Rocce Nere 1",
    "sector": "Breuil-Cervinia",
    "level": "blue",
-   "status": "UNKNOWN"
+   "status": "OPEN"
+  },
+  {
+   "name": "29 Rocce Bianche",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
   },
   {
    "name": "6bis Theodulo - Plan Maison",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "10 Alpe Giomein 2",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "29bis Alpe Giomein 1",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "UNKNOWN"
@@ -687,31 +699,7 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "6.00 Plan Maison 1",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "7 Ventina Ghiacciaio",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "24 Pancheron",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "26 Rocce Nere 1",
-   "sector": "Breuil-Cervinia",
-   "level": "blue",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "29 Rocce Bianche",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "UNKNOWN"
@@ -757,6 +745,18 @@
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "UNKNOWN"
+  },
+  {
+   "name": "6a Testa-Bontadini",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "7a Ventina Alto",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "CLOSED"
   },
   {
    "name": "1m Raine Blanche Media",
@@ -861,5 +861,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2027-01-02T09:27:14+00:00"
+ "checked": "2027-01-02T09:47:32+00:00"
 }

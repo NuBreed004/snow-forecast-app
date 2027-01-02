@@ -10,7 +10,7 @@
   {
    "name": "TSC Torrent Negre",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -44,12 +44,6 @@
    "kind": "Chairlift"
   },
   {
-   "name": "CT Johan Cruyff",
-   "sector": "La Molina",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
    "name": "CT Debutants",
    "sector": "La Molina",
    "status": "OPEN",
@@ -68,15 +62,21 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "TSD Alabau",
+   "name": "CT Johan Cruyff",
    "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Detachable chairlift"
+   "status": "OPEN",
+   "kind": "Magic carpet"
   },
   {
    "name": "TSD Cap de Comella",
    "sector": "La Molina",
    "status": "OPEN",
+   "kind": "Detachable chairlift"
+  },
+  {
+   "name": "TSD Alabau",
+   "sector": "La Molina",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -325,7 +325,7 @@
   {
    "name": "Torrent Negre",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -403,7 +403,7 @@
   {
    "name": "Els Plans",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -463,7 +463,7 @@
   {
    "name": "Solell",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T09:27:14+00:00"
+ "checked": "2027-01-02T09:47:32+00:00"
 }

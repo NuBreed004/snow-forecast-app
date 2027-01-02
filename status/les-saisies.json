@@ -41,7 +41,7 @@
   {
    "name": "TSD Douce",
    "sector": "Remontées Mécaniques",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -83,7 +83,7 @@
   {
    "name": "TSF Grattary",
    "sector": "Remontées Mécaniques",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -149,7 +149,7 @@
   {
    "name": "TK Trolliers",
    "sector": "Remontées Mécaniques",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -302,7 +302,7 @@
   {
    "name": "Bellevue",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -320,13 +320,13 @@
   {
    "name": "Bolchu",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Borlat",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -374,13 +374,13 @@
   {
    "name": "Coudray",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Coudray Variante Facile",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -410,19 +410,19 @@
   {
    "name": "Fretes Partie Basse",
    "sector": "Domaine Alpin",
-   "status": "DELAYED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Fretes Partie Haute",
    "sector": "Domaine Alpin",
-   "status": "DELAYED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Fretes Variante Facile",
    "sector": "Domaine Alpin",
-   "status": "DELAYED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -464,7 +464,7 @@
   {
    "name": "Liaison Crest Voland le Cernix",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -530,7 +530,7 @@
   {
    "name": "Ruine",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -578,7 +578,7 @@
   {
    "name": "Alpages",
    "sector": "Domaine Alpin",
-   "status": "DELAYED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -614,7 +614,7 @@
   {
    "name": "Daoust",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -644,13 +644,13 @@
   {
    "name": "Lanches Partie Basse",
    "sector": "Domaine Alpin",
-   "status": "DELAYED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Lanches Partie Haute",
    "sector": "Domaine Alpin",
-   "status": "DELAYED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -662,7 +662,7 @@
   {
    "name": "Pechette",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -698,7 +698,7 @@
   {
    "name": "Belier",
    "sector": "Domaine Alpin",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -726,5 +726,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T09:27:14+00:00"
+ "checked": "2027-01-02T09:47:32+00:00"
 }

@@ -90,6 +90,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Höllkarbahn",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Sassgalunbahn",
    "sector": null,
    "kind": "Chairlift",
@@ -262,12 +268,6 @@
    "sector": null,
    "kind": "Magic carpet",
    "status": "OPEN"
-  },
-  {
-   "name": "Höllkarbahn",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
   },
   {
    "name": "Piz Val Grondabahn",
@@ -567,15 +567,15 @@
    "status": "OPEN"
   },
   {
-   "name": "62a Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "red",
-   "status": "OPEN"
-  },
-  {
    "name": "62b Viderjoch - Alp Trida",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "62a Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -687,6 +687,12 @@
    "status": "OPEN"
   },
   {
+   "name": "80 Schipiste nach Samnaun Dorf",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "80a Samnaun Dorf – Talstation Ravaisch",
    "sector": null,
    "level": "blue",
@@ -696,6 +702,12 @@
    "name": "80b Samnaun Dorf – Talstation Ravaisch",
    "sector": null,
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "80c Zeblasbahn Bergstation - Samnaun",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -795,23 +807,11 @@
    "status": "CLOSED"
   },
   {
-   "name": "80 Schipiste nach Samnaun Dorf",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "80c Zeblasbahn Bergstation - Samnaun",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
    "name": "81 Zeblasbahn Berg - Samnaun",
    "sector": null,
    "level": "black",
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T09:27:14+00:00"
+ "checked": "2027-01-02T09:47:32+00:00"
 }
