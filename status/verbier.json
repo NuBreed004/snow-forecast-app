@@ -2,7 +2,7 @@
  "resort": "Verbier 4 Vallées",
  "operator": "Téléverbier",
  "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
- "updated": "2027-01-02T07:26:00+01:00",
+ "updated": "2027-01-02T07:39:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -111,67 +111,67 @@
    "name": "Tapis Tzoumaz",
    "sector": "La Tzoumaz",
    "kind": "Magic carpet",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La Tzoumaz-Savoleyres",
    "sector": "La Tzoumaz",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Etablons",
    "sector": "La Tzoumaz",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Taillay",
    "sector": "La Tzoumaz",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Nord",
    "sector": "La Tzoumaz",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tournelle",
    "sector": "La Tzoumaz",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Piguet Galland (Télémixte Planards-Savoleyres)",
    "sector": "La Tzoumaz",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Châble-Mayens de Bruson",
    "sector": "Bruson",
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Moay",
    "sector": "Bruson",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Pasay",
    "sector": "Bruson",
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Grand-Tsai",
    "sector": "Bruson",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Alpage",
@@ -369,25 +369,25 @@
    "name": "Tortin-Gentianes",
    "sector": "4 Vallées",
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Mont-Fort",
    "sector": "4 Vallées",
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Jumbo",
    "sector": "4 Vallées",
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Gentianes",
    "sector": "4 Vallées",
    "kind": "Drag lift",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Tapis du lac",
@@ -408,13 +408,13 @@
    "name": "Attelas",
    "sector": "Verbier",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Bleue à Fernand",
    "sector": "Verbier",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chassoure-Tortin",
@@ -426,13 +426,13 @@
    "name": "Chaux",
    "sector": "Verbier",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chaux",
    "sector": "Verbier",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Clambin",
@@ -444,55 +444,55 @@
    "name": "Col des Mines",
    "sector": "Verbier",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Combe",
    "sector": "Verbier",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Esserts",
    "sector": "Verbier",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Etiértses",
    "sector": "Verbier",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "FIS - inférieure",
    "sector": "Verbier",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "FIS - intermédiaire",
    "sector": "Verbier",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "FIS - supérieure",
    "sector": "Verbier",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Fontanet",
    "sector": "Verbier",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Grand Creux",
    "sector": "Verbier",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Hattey",
@@ -504,19 +504,19 @@
    "name": "Lacs",
    "sector": "Verbier",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lacs",
    "sector": "Verbier",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lacs",
    "sector": "Verbier",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Lacs II",
@@ -552,61 +552,61 @@
    "name": "Rouge",
    "sector": "Verbier",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Route de Médran",
    "sector": "Verbier",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tsarbonné",
    "sector": "Verbier",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Vallon d'Arbi",
    "sector": "Verbier",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Combe du Nord",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Croix de coeur - Planards",
    "sector": "La Tzoumaz",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Cœur inférieur",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Cœur supérieur",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Etablons",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Planards",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Planards-Carrefour",
@@ -618,13 +618,13 @@
    "name": "Planards-Esserts",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Route du Marteau",
    "sector": "La Tzoumaz",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Saxon",
@@ -636,25 +636,25 @@
    "name": "Sud",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Taillay",
    "sector": "La Tzoumaz",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Tournelle",
    "sector": "La Tzoumaz",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Grand-Tsai",
    "sector": "Bruson",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "La Côt-Bruson",
@@ -672,37 +672,37 @@
    "name": "Les Otanes",
    "sector": "Bruson",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Moay",
    "sector": "Bruson",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Monneyeux",
    "sector": "Bruson",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Pasay",
    "sector": "Bruson",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Pissevache",
    "sector": "Bruson",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Sur le Six",
    "sector": "Bruson",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Baby-lift Siviez",
@@ -720,7 +720,7 @@
    "name": "Cabane",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Cheminée",
@@ -750,19 +750,19 @@
    "name": "Gentianes",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Gentianes téléski",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Gentianes-Tortin",
    "sector": "4 Vallées",
    "level": "route",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Greppon Blanc piste de liaison",
@@ -888,7 +888,7 @@
    "name": "Mont-Fort",
    "sector": "4 Vallées",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Muraz",
@@ -918,7 +918,7 @@
    "name": "Patiefray",
    "sector": "4 Vallées",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Petit Vallon",
@@ -1047,5 +1047,5 @@
    "status": "IN_PREVISION"
   }
  ],
- "checked": "2027-01-02T06:27:15+00:00"
+ "checked": "2027-01-02T06:47:36+00:00"
 }

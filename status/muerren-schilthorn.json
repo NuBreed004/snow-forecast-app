@@ -2,7 +2,7 @@
  "resort": "Mürren/Schilthorn",
  "operator": "Jungfraubahnen / Schilthornbahn",
  "source": "https://www.jungfrau.ch/de-ch/jungfrau-ski-region/pistenbericht/",
- "updated": "2027-01-02T05:40:04+00:00",
+ "updated": "2027-01-02T06:40:05+00:00",
  "station": null,
  "lifts": [
   {
@@ -63,7 +63,7 @@
    "name": "Gimmeln",
    "sector": null,
    "kind": "Drag lift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Mürren – Allmendhubel",
@@ -75,7 +75,7 @@
    "name": "Schiltgrat",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "Mürren – Birg",
@@ -126,13 +126,13 @@
    "name": "24 Gimmeln",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "22 Suppen / Rad",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "25 Finel",
@@ -168,7 +168,7 @@
    "name": "20 Hindenburg",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "2 Dreistern",
@@ -192,7 +192,7 @@
    "name": "23 Gimmeln",
    "sector": null,
    "level": "blue",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "26 Wintertal",
@@ -240,7 +240,7 @@
    "name": "21 Kandahar",
    "sector": null,
    "level": "black",
-   "status": "OPEN"
+   "status": "UNKNOWN"
   },
   {
    "name": "9 Direttissima",
@@ -273,5 +273,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T06:27:15+00:00"
+ "checked": "2027-01-02T06:47:36+00:00"
 }

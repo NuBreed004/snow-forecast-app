@@ -171,13 +171,13 @@
    "name": "Dorfbahn Königsleiten 1",
    "sector": "Königsleiten",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Dorfbahn Königsleiten 2",
    "sector": "Königsleiten",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Mitterlegerbahn",
@@ -189,7 +189,7 @@
    "name": "Gipfelbahn",
    "sector": "Königsleiten",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Mühlachalm",
@@ -201,7 +201,7 @@
    "name": "Larmachbahn",
    "sector": "Königsleiten",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Märchenwaldlift",
@@ -654,13 +654,13 @@
    "name": "53a Königsleiten - Abfahrt Gipfelbahn",
    "sector": "Königsleiten",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "53a Königsleiten Hochalmkar",
    "sector": "Königsleiten",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "54 Königsleiten Mitterleger",
@@ -837,5 +837,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-02T06:07:21+00:00"
+ "checked": "2027-01-02T06:47:36+00:00"
 }

@@ -24,24 +24,6 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "Telecabina 8 posti Casa cantoniera - M.Gomito",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Gondola"
-  },
-  {
-   "name": "Seggiovia Quadriposto Val di Luce - M.Gomito",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "Seggiovia Triposto Passo d'Annibale",
-   "sector": null,
-   "status": "OPEN",
-   "kind": "Chairlift"
-  },
-  {
    "name": "Seggiovia Quadriposto Passo della Sprella",
    "sector": null,
    "status": "OPEN",
@@ -90,6 +72,12 @@
    "kind": "Drag lift"
   },
   {
+   "name": "Telecabina 8 posti Casa cantoniera - M.Gomito",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Gondola"
+  },
+  {
    "name": "Sciovia Zeno 3",
    "sector": null,
    "status": "CLOSED",
@@ -103,6 +91,18 @@
   },
   {
    "name": "Seggiovia Quadriposto Tre potenze",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Seggiovia Quadriposto Val di Luce - M.Gomito",
+   "sector": null,
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "Seggiovia Triposto Passo d'Annibale",
    "sector": null,
    "status": "CLOSED",
    "kind": "Chairlift"
@@ -123,28 +123,10 @@
    "level": "blue"
   },
   {
-   "name": "Zeno 3",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
    "name": "Campo scuola Ovovia",
    "sector": null,
    "status": "OPEN",
    "level": "blue"
-  },
-  {
-   "name": "Stadio da Slalom",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
-  },
-  {
-   "name": "Passo d'Annibale",
-   "sector": null,
-   "status": "OPEN",
-   "level": "red"
   },
   {
    "name": "Abetina",
@@ -225,6 +207,18 @@
    "level": "red"
   },
   {
+   "name": "Zeno 3",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
+   "name": "Stadio da Slalom",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
    "name": "Raccordo Pulicchio / Zeno3",
    "sector": null,
    "status": "CLOSED",
@@ -261,6 +255,12 @@
    "level": "red"
   },
   {
+   "name": "Passo d'Annibale",
+   "sector": null,
+   "status": "CLOSED",
+   "level": "red"
+  },
+  {
    "name": "Tre Potenze",
    "sector": null,
    "status": "CLOSED",
@@ -273,5 +273,5 @@
    "level": "red"
   }
  ],
- "checked": "2027-01-01T07:27:14+00:00"
+ "checked": "2027-01-02T06:47:36+00:00"
 }

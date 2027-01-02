@@ -6,6 +6,12 @@
  "station": null,
  "lifts": [
   {
+   "name": "Familienglück",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Förderband Almwiese mit Galerie - 150m",
    "sector": null,
    "kind": "Magic carpet",
@@ -30,6 +36,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Furglerblick (8er Gondelbahn)",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Medrigjochbahn (6er Gondelbahn)",
    "sector": null,
    "kind": "Gondola",
@@ -42,28 +54,16 @@
    "status": "OPEN"
   },
   {
+   "name": "Versingbahn (8er Gondelbahn)",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Zeinisbahn (Nachtskilauf)",
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
-  },
-  {
-   "name": "Familienglück",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Furglerblick (8er Gondelbahn)",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Versingbahn (8er Gondelbahn)",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
@@ -81,6 +81,12 @@
    "status": "OPEN"
   },
   {
+   "name": "31 Ascherhüttenabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "3 Brückenschuss",
    "sector": null,
    "level": "black",
@@ -93,7 +99,19 @@
    "status": "OPEN"
   },
   {
+   "name": "24 Familienabfahrt",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "15 Familienglückpiste",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "40 Furglerblickabfahrt",
    "sector": null,
    "level": "blue",
    "status": "OPEN"
@@ -105,9 +123,27 @@
    "status": "OPEN"
   },
   {
+   "name": "23 Kanonenrohr",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "20 Medrigalmabfahrt",
+   "sector": null,
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "10 Panoramaabfahrt",
    "sector": null,
    "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "22 Rossmoosabfahrt",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -159,10 +195,10 @@
    "status": "OPEN"
   },
   {
-   "name": "31 Ascherhüttenabfahrt",
+   "name": "34 Zwischenbachroute",
    "sector": null,
-   "level": "red",
-   "status": "CLOSED"
+   "level": "route",
+   "status": "OPEN"
   },
   {
    "name": "36 Bodenroute",
@@ -177,39 +213,9 @@
    "status": "CLOSED"
   },
   {
-   "name": "24 Familienabfahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "40 Furglerblickabfahrt",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
    "name": "35 Hinterkopfroute",
    "sector": null,
    "level": "route",
-   "status": "CLOSED"
-  },
-  {
-   "name": "23 Kanonenrohr",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "20 Medrigalmabfahrt",
-   "sector": null,
-   "level": "red",
-   "status": "CLOSED"
-  },
-  {
-   "name": "22 Rossmoosabfahrt",
-   "sector": null,
-   "level": "red",
    "status": "CLOSED"
   },
   {
@@ -217,13 +223,7 @@
    "sector": null,
    "level": "route",
    "status": "CLOSED"
-  },
-  {
-   "name": "34 Zwischenbachroute",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T13:07:14+00:00"
+ "checked": "2027-01-02T06:47:36+00:00"
 }

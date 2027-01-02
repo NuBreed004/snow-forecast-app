@@ -36,12 +36,6 @@
    "status": "OPEN"
   },
   {
-   "name": "Nube d'Argento",
-   "sector": "Madonna di Campiglio",
-   "kind": "Gondola",
-   "status": "OPEN"
-  },
-  {
    "name": "Nube d'Oro",
    "sector": "Madonna di Campiglio",
    "kind": "Chairlift",
@@ -130,6 +124,12 @@
    "sector": "Madonna di Campiglio",
    "kind": "Chairlift",
    "status": "OPEN"
+  },
+  {
+   "name": "Nube d'Argento",
+   "sector": "Madonna di Campiglio",
+   "kind": "Gondola",
+   "status": "CLOSED"
   },
   {
    "name": "Pinzolo - Pra Rodont",
@@ -355,5 +355,5 @@
   }
  ],
  "tz": "Europe/Rome",
- "checked": "2027-01-01T15:47:14+00:00"
+ "checked": "2027-01-02T06:47:36+00:00"
 }

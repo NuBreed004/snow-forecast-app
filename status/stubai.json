@@ -141,7 +141,7 @@
    "name": "Gamsgarten I",
    "sector": "Stubaier Gletscher",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Gamsgarten II",
@@ -153,49 +153,43 @@
    "name": "Schaufeljoch",
    "sector": "Stubaier Gletscher",
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Rotadl",
    "sector": "Stubaier Gletscher",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Eisjoch",
    "sector": "Stubaier Gletscher",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Fernau",
    "sector": "Stubaier Gletscher",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Murmele",
    "sector": "Stubaier Gletscher",
    "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Daunjoch",
-   "sector": "Stubaier Gletscher",
-   "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Pfaffengrat",
    "sector": "Stubaier Gletscher",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Wildspitz",
    "sector": "Stubaier Gletscher",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Fernau SL",
@@ -207,7 +201,7 @@
    "name": "Gaiskarferner",
    "sector": "Stubaier Gletscher",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Windachferner",
@@ -237,7 +231,7 @@
    "name": "Kitzlift",
    "sector": "Stubaier Gletscher",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Zoo-Shuttle",
@@ -255,25 +249,25 @@
    "name": "Zauberteppich 1",
    "sector": "Stubaier Gletscher",
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Zauberteppich 2, 3, 4",
    "sector": "Stubaier Gletscher",
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Zauberteppich Eisgrat",
    "sector": "Stubaier Gletscher",
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Schneekarussell",
    "sector": "Stubaier Gletscher",
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "OPEN"
   }
  ],
  "tz": "Europe/Vienna",
@@ -480,13 +474,13 @@
    "name": "4 Schaufelschuss",
    "sector": "Stubaier Gletscher",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "5 Eisjoch",
    "sector": "Stubaier Gletscher",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "6 Skiweg Eisgrat",
@@ -528,25 +522,25 @@
    "name": "12 Gaiskarferner",
    "sector": "Stubaier Gletscher",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "13 Sonnenhang",
    "sector": "Stubaier Gletscher",
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "14 Fernauferner",
    "sector": "Stubaier Gletscher",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "15 Fernauschuss",
    "sector": "Stubaier Gletscher",
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "16 Pfaffenschneid",
@@ -565,12 +559,6 @@
    "sector": "Stubaier Gletscher",
    "level": "blue",
    "status": "OPEN"
-  },
-  {
-   "name": "19 Obere Silberschneid",
-   "sector": "Stubaier Gletscher",
-   "level": "red",
-   "status": "CLOSED"
   },
   {
    "name": "20 Untere Silberschneid",
@@ -603,6 +591,12 @@
    "status": "OPEN"
   },
   {
+   "name": "25 Süd-Ost Tangente",
+   "sector": "Stubaier Gletscher",
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
    "name": "26 Daunfernerschuss",
    "sector": "Stubaier Gletscher",
    "level": "blue",
@@ -612,7 +606,7 @@
    "name": "27 Daunhill",
    "sector": "Stubaier Gletscher",
    "level": "black",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "28 Skiweg Mutterberg",
@@ -630,19 +624,19 @@
    "name": "Fernau",
    "sector": "Stubaier Gletscher",
    "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Wilde Grube",
    "sector": "Stubaier Gletscher",
    "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Schartenschuss",
    "sector": "Stubaier Gletscher",
    "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Steile Zunge",
@@ -654,7 +648,7 @@
    "name": "Bildstöckljoch",
    "sector": "Stubaier Gletscher",
    "level": "route",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Kanonenrohr",
@@ -669,5 +663,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T15:47:14+00:00"
+ "checked": "2027-01-02T06:47:36+00:00"
 }
