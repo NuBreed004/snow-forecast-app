@@ -204,6 +204,24 @@
    "status": "OPEN"
   },
   {
+   "name": "Vallugabahn I",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vallugabahn II",
+   "sector": null,
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Vallugalift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Walchlift",
    "sector": null,
    "kind": "Drag lift",
@@ -214,24 +232,6 @@
    "sector": null,
    "kind": "Chairlift",
    "status": "OPEN"
-  },
-  {
-   "name": "Vallugabahn I",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Vallugabahn II",
-   "sector": null,
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Vallugalift",
-   "sector": null,
-   "kind": "Drag lift",
-   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Vienna",
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T09:47:32+00:00"
+ "checked": "2027-01-02T10:07:33+00:00"
 }

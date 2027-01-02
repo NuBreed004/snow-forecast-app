@@ -38,7 +38,7 @@
   {
    "name": "TSD Fontaine Froide",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -146,7 +146,7 @@
   {
    "name": "TSD Glacier",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -164,25 +164,25 @@
   {
    "name": "TSD Madeleine",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TSD Manchet",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
    "name": "TS Cugnai",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
    "name": "TS Datcha",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -218,13 +218,13 @@
   {
    "name": "Tapis Pim Pam",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "Tapis Poum",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Magic carpet"
   }
  ],
@@ -281,7 +281,7 @@
   {
    "name": "Collet",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -317,7 +317,7 @@
   {
    "name": "Fontaine Froide",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -329,7 +329,7 @@
   {
    "name": "Joseray",
    "sector": "Bellevarde",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -383,13 +383,13 @@
   {
    "name": "Face",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "Stade Olympique",
    "sector": "Bellevarde",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -539,13 +539,13 @@
   {
    "name": "Lac Ouillette",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Madeleine",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -569,7 +569,7 @@
   {
    "name": "Col Madeleine",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -581,7 +581,7 @@
   {
    "name": "La Fourche",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -599,7 +599,7 @@
   {
    "name": "Marais",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -611,7 +611,7 @@
   {
    "name": "St Jacques",
    "sector": "Solaise",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -705,5 +705,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T09:47:32+00:00"
+ "checked": "2027-01-02T10:07:33+00:00"
 }

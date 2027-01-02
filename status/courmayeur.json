@@ -26,7 +26,7 @@
   {
    "name": "Checrouit",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -44,7 +44,7 @@
   {
    "name": "Aretu",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -68,7 +68,7 @@
   {
    "name": "Bertolini",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -185,7 +185,7 @@
   {
    "name": "8 - Diretta",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -209,25 +209,25 @@
   {
    "name": "12 - Lavechon",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "13 - Checrouit",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "14 - F. Brignone",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "14A - F. Brignone",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -257,7 +257,7 @@
   {
    "name": "18 - Internazionale",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -299,13 +299,13 @@
   {
    "name": "22 - Courba",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "23 - Des Eves",
    "sector": "Courmayeur",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -335,7 +335,7 @@
   {
    "name": "28 - Variante Verde",
    "sector": "Courmayeur",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -369,5 +369,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T09:47:32+00:00"
+ "checked": "2027-01-02T10:07:33+00:00"
 }
