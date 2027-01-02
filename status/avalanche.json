@@ -1,6 +1,6 @@
 {
- "checked": "2027-01-02T03:47:45+00:00",
- "read": "2027-01-02T03:47:45+00:00",
+ "checked": "2027-01-02T04:47:44+00:00",
+ "read": "2027-01-02T04:47:44+00:00",
  "regions": {
   "FR:\"FR-03\"": {
    "level": 4,
@@ -3674,19 +3674,19 @@
    "region": null
   },
   "AVORG:3060": {
-   "level": 0,
+   "level": 2,
    "ratings": [
     {
-     "level": 0,
+     "level": 2,
      "above": null,
      "below": null,
      "period": "all_day"
     }
    ],
    "problems": [],
-   "published": null,
-   "from": null,
-   "until": null,
+   "published": "2027-01-02T04:00:00-08:00",
+   "from": "2027-01-02T04:00:00-08:00",
+   "until": "2027-01-03T04:00:00-08:00",
    "provider": "Central Oregon Avalanche Center",
    "link": "https://coavalanche.org/pages/forecasts/#/central-cascades",
    "kind": "forecast",
