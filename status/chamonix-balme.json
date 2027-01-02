@@ -14,13 +14,13 @@
   {
    "name": "TC Vallorcine",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "TSD Autannes",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "UNKNOWN",
    "kind": "Detachable chairlift"
   },
   {
@@ -38,7 +38,7 @@
   {
    "name": "TK Arve",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "UNKNOWN",
    "kind": "Drag lift"
   },
   {
@@ -56,7 +56,7 @@
   {
    "name": "TK des Posettes",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -131,37 +131,37 @@
   {
    "name": "COL",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Stade",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Arve",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Liaison Balme",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Solonges Bas",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Retour Charamillon",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -191,13 +191,13 @@
   {
    "name": "Posettes",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Les Creches",
    "sector": "Domaine de Balme",
-   "status": "HOLD",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -303,5 +303,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:47:14+00:00"
 }

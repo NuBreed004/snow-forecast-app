@@ -1,6 +1,6 @@
 {
- "checked": "2027-01-02T07:49:06+00:00",
- "read": "2027-01-02T07:49:06+00:00",
+ "checked": "2027-01-02T08:52:00+00:00",
+ "read": "2027-01-02T08:52:00+00:00",
  "regions": {
   "FR:\"FR-03\"": {
    "level": 4,
@@ -197,13 +197,19 @@
    "region": "FR-15"
   },
   "FR:\"FR-16\"": {
-   "level": 4,
+   "level": 5,
    "ratings": [
+    {
+     "level": 5,
+     "above": null,
+     "below": null,
+     "period": "earlier"
+    },
     {
      "level": 4,
      "above": null,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [
@@ -214,8 +220,8 @@
      "aspects": null
     }
    ],
-   "published": "2027-01-01T16:00:00+01:00",
-   "from": "2027-01-01T16:00:00+01:00",
+   "published": "2027-01-02T09:00:00+01:00",
+   "from": "2027-01-02T09:00:00+01:00",
    "until": "2027-01-02T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
@@ -223,13 +229,19 @@
    "region": "FR-16"
   },
   "FR:\"FR-13\"": {
-   "level": 4,
+   "level": 5,
    "ratings": [
+    {
+     "level": 5,
+     "above": null,
+     "below": null,
+     "period": "earlier"
+    },
     {
      "level": 4,
      "above": null,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [
@@ -240,8 +252,8 @@
      "aspects": null
     }
    ],
-   "published": "2027-01-01T16:00:00+01:00",
-   "from": "2027-01-01T16:00:00+01:00",
+   "published": "2027-01-02T09:00:00+01:00",
+   "from": "2027-01-02T09:00:00+01:00",
    "until": "2027-01-02T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
@@ -249,13 +261,19 @@
    "region": "FR-13"
   },
   "FR:\"FR-20\"": {
-   "level": 4,
+   "level": 5,
    "ratings": [
+    {
+     "level": 5,
+     "above": null,
+     "below": null,
+     "period": "earlier"
+    },
     {
      "level": 4,
      "above": null,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [
@@ -266,8 +284,8 @@
      "aspects": null
     }
    ],
-   "published": "2027-01-01T16:00:00+01:00",
-   "from": "2027-01-01T16:00:00+01:00",
+   "published": "2027-01-02T09:00:00+01:00",
+   "from": "2027-01-02T09:00:00+01:00",
    "until": "2027-01-02T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
@@ -1596,13 +1614,19 @@
    "region": null
   },
   "FR:\"FR-19\"": {
-   "level": 4,
+   "level": 5,
    "ratings": [
+    {
+     "level": 5,
+     "above": null,
+     "below": null,
+     "period": "earlier"
+    },
     {
      "level": 4,
      "above": null,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [
@@ -1613,8 +1637,8 @@
      "aspects": null
     }
    ],
-   "published": "2027-01-01T16:00:00+01:00",
-   "from": "2027-01-01T16:00:00+01:00",
+   "published": "2027-01-02T09:00:00+01:00",
+   "from": "2027-01-02T09:00:00+01:00",
    "until": "2027-01-02T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",
@@ -4084,13 +4108,19 @@
    "region": null
   },
   "FR:\"FR-17\"": {
-   "level": 4,
+   "level": 5,
    "ratings": [
+    {
+     "level": 5,
+     "above": null,
+     "below": null,
+     "period": "earlier"
+    },
     {
      "level": 4,
      "above": null,
      "below": null,
-     "period": "all_day"
+     "period": "later"
     }
    ],
    "problems": [
@@ -4101,8 +4131,8 @@
      "aspects": null
     }
    ],
-   "published": "2027-01-01T16:00:00+01:00",
-   "from": "2027-01-01T16:00:00+01:00",
+   "published": "2027-01-02T09:00:00+01:00",
+   "from": "2027-01-02T09:00:00+01:00",
    "until": "2027-01-02T18:00:00+01:00",
    "provider": "Meteo France",
    "link": "https://meteofrance.com/meteo-montagne",

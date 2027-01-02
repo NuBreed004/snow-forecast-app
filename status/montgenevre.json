@@ -2,7 +2,7 @@
  "resort": "Montgenèvre",
  "operator": "Montgenèvre",
  "source": "https://montgenevre.com/hiver/en-direct/infos-neige",
- "updated": "2027-01-02T09:25:00+01:00",
+ "updated": "2027-01-02T09:45:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -39,7 +39,7 @@
    "name": "TK Durance",
    "sector": "Montgenèvre",
    "kind": "Drag lift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "TK Querelay",
@@ -105,7 +105,7 @@
    "name": "TSF4 Col Boeuf",
    "sector": "Montgenèvre",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "TK Obelisque",
@@ -162,7 +162,7 @@
    "name": "La Crete",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Suffin",
@@ -174,7 +174,7 @@
    "name": "Sagnes",
    "sector": "Montgenèvre",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Bois",
@@ -216,13 +216,13 @@
    "name": "Poussins",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Pre Chare",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Pharo bleue",
@@ -240,7 +240,7 @@
    "name": "Vallon",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Chenaillet",
@@ -270,7 +270,7 @@
    "name": "Alpet",
    "sector": "Montgenèvre",
    "level": "blue",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "Reservoir",
@@ -282,7 +282,7 @@
    "name": "Querelay",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Pharo rouge",
@@ -342,7 +342,7 @@
    "name": "Office",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Barral",
@@ -372,7 +372,7 @@
    "name": "Pres",
    "sector": "Montgenèvre",
    "level": "red",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Soureou",
@@ -402,7 +402,7 @@
    "name": "Observatoire",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Chauvet noire (réservée compétition)",
@@ -414,7 +414,7 @@
    "name": "Trois Scies",
    "sector": "Montgenèvre",
    "level": "black",
-   "status": "IN_PREVISION"
+   "status": "CLOSED"
   },
   {
    "name": "Tetras",
@@ -435,5 +435,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T08:27:34+00:00"
+ "checked": "2027-01-02T08:47:14+00:00"
 }

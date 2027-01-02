@@ -56,19 +56,19 @@
   {
    "name": "TSF Grands Champs",
    "sector": "Rochebrune",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "TSF Jardin",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "HOLD",
    "kind": "Chairlift"
   },
   {
    "name": "TSF Petit Rochebrune",
    "sector": "Rochebrune",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -80,7 +80,7 @@
   {
    "name": "TK Lanchettes",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -140,7 +140,7 @@
   {
    "name": "TK Debutants",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -239,7 +239,7 @@
   {
    "name": "Rosiere",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -263,7 +263,7 @@
   {
    "name": "Chalet Forestier",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -347,7 +347,7 @@
   {
    "name": "Chamois",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -401,7 +401,7 @@
   {
    "name": "Scion",
    "sector": "Rochebrune",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -545,13 +545,13 @@
   {
    "name": "Belle d'Arbois",
    "sector": "Mont d'Arbois",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
    "name": "Bruyere",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -563,13 +563,13 @@
   {
    "name": "Etudiants",
    "sector": "Mont d'Arbois",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "La Combe",
    "sector": "Mont d'Arbois",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -615,5 +615,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:27:34+00:00"
+ "checked": "2027-01-02T08:47:14+00:00"
 }

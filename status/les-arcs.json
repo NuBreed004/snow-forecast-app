@@ -26,7 +26,7 @@
   {
    "name": "Mont Blanc.",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -56,7 +56,7 @@
   {
    "name": "Tommelet",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -98,7 +98,7 @@
   {
    "name": "Vagere.",
    "sector": "Arc 1800",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -146,7 +146,7 @@
   {
    "name": "Pre St Esprit",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -200,7 +200,7 @@
   {
    "name": "Rhodos",
    "sector": "Arc 2000",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -314,7 +314,7 @@
   {
    "name": "Azure",
    "sector": "Villaroger",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Rope tow"
   }
  ],
@@ -347,7 +347,7 @@
   {
    "name": "Belvedere 3",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -389,7 +389,7 @@
   {
    "name": "Mont Blanc",
    "sector": "Arc 1600",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -449,7 +449,7 @@
   {
    "name": "1ERE Glisse 1800",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -467,7 +467,7 @@
   {
    "name": "Arpette 2",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -527,13 +527,13 @@
   {
    "name": "Froide Fontaine",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Golf",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -551,7 +551,7 @@
   {
    "name": "Les Coqs",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -575,7 +575,7 @@
   {
    "name": "Vagere",
    "sector": "Arc 1800",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1011,5 +1011,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:27:34+00:00"
+ "checked": "2027-01-02T08:47:14+00:00"
 }

@@ -2,11 +2,29 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2027-01-02T09:25:00+01:00",
+ "updated": "2027-01-02T09:45:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Zermatt - Furi (Matterhorn-Express)",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Furi - Schwarzsee",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schwarzsee - Furgg",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Furgg - Trockener Steg",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Gondola",
    "status": "OPEN"
@@ -18,22 +36,10 @@
    "status": "OPEN"
   },
   {
-   "name": "Furi - Schwarzsee",
+   "name": "Furgg - Sandiger Boden",
    "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Schwarzsee - Furgg",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Furgg - Trockener Steg",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
+   "kind": "Chairlift",
+   "status": "OPEN"
   },
   {
    "name": "Matterhorn Glacier Ride I",
@@ -48,7 +54,7 @@
    "status": "UNKNOWN"
   },
   {
-   "name": "Furgg - Sandiger Boden",
+   "name": "Furggsattel",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
    "status": "UNKNOWN"
@@ -57,13 +63,7 @@
    "name": "Hirli",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Furggsattel",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Chairlift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Zermatt - Sunnegga",
@@ -174,6 +174,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Plan Maison - Cime Bianche Laghi",
+   "sector": "Breuil-Cervinia",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
    "name": "Cretaz",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
@@ -181,12 +187,6 @@
   },
   {
    "name": "Plan Maison",
-   "sector": "Breuil-Cervinia",
-   "kind": "Gondola",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "Plan Maison - Cime Bianche Laghi",
    "sector": "Breuil-Cervinia",
    "kind": "Gondola",
    "status": "UNKNOWN"
@@ -231,73 +231,43 @@
    "status": "OPEN"
   },
   {
-   "name": "85.2 Matterhorn Glacier Paradise",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
    "name": "51 Weisse Perle",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "52 Stafelalp",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "53 Oberer Tiefbach",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "54 Hörnli",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "black",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "57 Aroleid",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "61 Skiweg",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "62 Furgg - Furi",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "level": "black",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "63 Sandiger Boden",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "64 Garten",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "65 Rennstrecke/Skimovie",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
-   "status": "UNKNOWN"
+   "status": "OPEN"
   },
   {
    "name": "66 Theodulsee",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "85.2 Matterhorn Glacier Paradise",
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
    "status": "UNKNOWN"
@@ -361,6 +331,36 @@
    "sector": "Glacier Paradise – Schwarzsee",
    "level": "red",
    "status": "UNKNOWN"
+  },
+  {
+   "name": "53 Oberer Tiefbach",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "54 Hörnli",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "black",
+   "status": "CLOSED"
+  },
+  {
+   "name": "57 Aroleid",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "61 Skiweg",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "red",
+   "status": "CLOSED"
+  },
+  {
+   "name": "62 Furgg - Furi",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "level": "black",
+   "status": "CLOSED"
   },
   {
    "name": "6a Adlerpiste",
@@ -531,6 +531,12 @@
    "status": "UNKNOWN"
   },
   {
+   "name": "34 Raccordo Cielalto-Bardoney",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "5a Plan Maison - Plan Torrette",
    "sector": "Breuil-Cervinia",
    "level": "blue",
@@ -585,15 +591,45 @@
    "status": "OPEN"
   },
   {
+   "name": "7.0 Ventina Goillet",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "7.00 Ventina Bardoney 1",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "8 Baby la Vieille 1",
    "sector": "Breuil-Cervinia",
    "level": "blue",
    "status": "OPEN"
   },
   {
+   "name": "13 Ventina - Cieloalto",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "14 Baby Cretaz",
    "sector": "Breuil-Cervinia",
    "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "16 Cieloalto - Cervinia",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "21 Cieloalto 1",
+   "sector": "Breuil-Cervinia",
+   "level": "black",
    "status": "OPEN"
   },
   {
@@ -610,12 +646,6 @@
   },
   {
    "name": "7a Ventina Alto",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "34 Raccordo Cielalto-Bardoney",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "UNKNOWN"
@@ -666,36 +696,6 @@
    "name": "7 Ventina Ghiacciaio",
    "sector": "Breuil-Cervinia",
    "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "7.0 Ventina Goillet",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "7.00 Ventina Bardoney 1",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "13 Ventina - Cieloalto",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "16 Cieloalto - Cervinia",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "21 Cieloalto 1",
-   "sector": "Breuil-Cervinia",
-   "level": "black",
    "status": "UNKNOWN"
   },
   {
@@ -861,5 +861,5 @@
    "status": "UNKNOWN"
   }
  ],
- "checked": "2027-01-02T08:27:34+00:00"
+ "checked": "2027-01-02T08:47:14+00:00"
 }

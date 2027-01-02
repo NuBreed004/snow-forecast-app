@@ -14,7 +14,7 @@
   {
    "name": "Floria",
    "sector": "Alpin Chinaillon",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "Duche",
    "sector": "Alpin Maroly",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -98,13 +98,13 @@
   {
    "name": "Tolar",
    "sector": "Alpin Maroly",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "Almet",
    "sector": "Alpin Maroly",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
@@ -122,7 +122,7 @@
   {
    "name": "Rosay",
    "sector": "Alpin Rosay/Lachat",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
@@ -134,13 +134,13 @@
   {
    "name": "Chatillon",
    "sector": "Alpin Rosay/Lachat",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Drag lift"
   },
   {
    "name": "Cote",
    "sector": "Alpin Rosay/Lachat",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -203,7 +203,7 @@
   {
    "name": "L ABONDANCE Haut",
    "sector": "Alpin Chinaillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -239,7 +239,7 @@
   {
    "name": "Les Gentianes",
    "sector": "Alpin Chinaillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -251,13 +251,13 @@
   {
    "name": "La Noire des Pylones",
    "sector": "Alpin Chinaillon",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "La Sapiniere",
    "sector": "Alpin Joyere",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -299,7 +299,7 @@
   {
    "name": "La Duche",
    "sector": "Alpin Maroly",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -335,7 +335,7 @@
   {
    "name": "La Combe de la Tolar",
    "sector": "Alpin Maroly",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -371,7 +371,7 @@
   {
    "name": "La Piste des Dames",
    "sector": "Alpin Maroly",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "black"
   },
   {
@@ -459,5 +459,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:27:34+00:00"
+ "checked": "2027-01-02T08:47:14+00:00"
 }

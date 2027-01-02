@@ -60,6 +60,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Kapallbahn",
+   "sector": null,
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Kindlisfeldlift",
    "sector": null,
    "kind": "Drag lift",
@@ -138,7 +144,19 @@
    "status": "OPEN"
   },
   {
+   "name": "Riffelbahn II",
+   "sector": null,
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Salzbödenlift",
+   "sector": null,
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schöngrabenlift",
    "sector": null,
    "kind": "Drag lift",
    "status": "OPEN"
@@ -192,27 +210,9 @@
    "status": "OPEN"
   },
   {
-   "name": "Kapallbahn",
-   "sector": null,
-   "kind": "Detachable chairlift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Riffelbahn II",
-   "sector": null,
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Schindlergratbahn",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Schöngrabenlift",
-   "sector": null,
-   "kind": "Drag lift",
    "status": "CLOSED"
   },
   {
@@ -321,6 +321,12 @@
    "status": "OPEN"
   },
   {
+   "name": "16 Riffelscharte",
+   "sector": null,
+   "level": "route",
+   "status": "OPEN"
+  },
+  {
    "name": "25 Hinterer Stock",
    "sector": null,
    "level": "red",
@@ -363,9 +369,21 @@
    "status": "OPEN"
   },
   {
-   "name": "40 Mattun",
+   "name": "42 Kandahar - Kapall",
    "sector": null,
-   "level": "route",
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
+   "name": "43 Fasch",
+   "sector": null,
+   "level": "blue",
+   "status": "OPEN"
+  },
+  {
+   "name": "44 Gstans",
+   "sector": null,
+   "level": "red",
    "status": "OPEN"
   },
   {
@@ -603,12 +621,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "16 Riffelscharte",
-   "sector": null,
-   "level": "route",
-   "status": "CLOSED"
-  },
-  {
    "name": "30 Platti Standard",
    "sector": null,
    "level": "black",
@@ -627,27 +639,15 @@
    "status": "CLOSED"
   },
   {
-   "name": "41 Kapall",
+   "name": "40 Mattun",
    "sector": null,
    "level": "route",
    "status": "CLOSED"
   },
   {
-   "name": "42 Kandahar - Kapall",
+   "name": "41 Kapall",
    "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
-   "name": "43 Fasch",
-   "sector": null,
-   "level": "blue",
-   "status": "CLOSED"
-  },
-  {
-   "name": "44 Gstans",
-   "sector": null,
-   "level": "red",
+   "level": "route",
    "status": "CLOSED"
   },
   {
@@ -723,5 +723,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T08:07:16+00:00"
+ "checked": "2027-01-02T08:47:14+00:00"
 }

@@ -38,7 +38,7 @@
   {
    "name": "48-TSD Mont Corbier",
    "sector": "Le Corbier",
-   "status": "OPEN",
+   "status": "HOLD",
    "kind": "Detachable chairlift"
   },
   {
@@ -56,13 +56,13 @@
   {
    "name": "47-TSF Envers",
    "sector": "Le Corbier",
-   "status": "OPEN",
+   "status": "HOLD",
    "kind": "Chairlift"
   },
   {
    "name": "46-TK Baiko",
    "sector": "Le Corbier",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -116,7 +116,7 @@
   {
    "name": "56-TK Alpages",
    "sector": "Saint Jean d'Arves",
-   "status": "CLOSED",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -164,19 +164,19 @@
   {
    "name": "12-TC Côte du Bois",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Gondola"
   },
   {
    "name": "16-TSD Medaille d'Or",
    "sector": "La Toussuire",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
    "name": "17-TSD Ravieres",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -206,31 +206,31 @@
   {
    "name": "30-TSF Liaison",
    "sector": "La Toussuire",
-   "status": "UNKNOWN",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
    "name": "14-TK Musique",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "15-TK Petite Verdette",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
    "name": "10-Tapis Grands Lutins",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
    "name": "11-Tapis Petits Lutins",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
@@ -368,7 +368,7 @@
   {
    "name": "8-TS Bellard",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -386,7 +386,7 @@
   {
    "name": "7-TK Cuinat",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -401,7 +401,7 @@
   {
    "name": "Baiko",
    "sector": "Le Corbier",
-   "status": "OPEN",
+   "status": "HOLD",
    "level": "green"
   },
   {
@@ -563,7 +563,7 @@
   {
    "name": "Va Doucement",
    "sector": "Le Corbier",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -683,61 +683,61 @@
   {
    "name": "Grands Lutins",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "La Musique",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "La Petite Verdette",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Petits Lutins",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Comborciere",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Escargot",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "LAC",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Le Marolay",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Le Petit Coin",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Le Soleil",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -749,7 +749,7 @@
   {
    "name": "Les Ravieres",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -761,7 +761,7 @@
   {
    "name": "Marmotte",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -773,7 +773,7 @@
   {
    "name": "Bellard",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -785,19 +785,19 @@
   {
    "name": "La Cote du Bois",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "La Fleche",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "La Grande Verdette",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -809,13 +809,13 @@
   {
    "name": "Le Coq",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Les Gorges",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -833,19 +833,19 @@
   {
    "name": "Piste A Pat",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Renard",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Stade du Coq",
    "sector": "La Toussuire",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -857,7 +857,7 @@
   {
    "name": "Stephane Laurence",
    "sector": "La Toussuire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1025,7 +1025,7 @@
   {
    "name": "Myrtilles",
    "sector": "Saint Sorlin d'Arves",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1139,13 +1139,13 @@
   {
    "name": "Epinette",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Ourson",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -1175,7 +1175,7 @@
   {
    "name": "Liaison Bellard",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1187,7 +1187,7 @@
   {
    "name": "Liaison Techette",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1211,13 +1211,13 @@
   {
    "name": "Techette",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Col de Bellard",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1229,7 +1229,7 @@
   {
    "name": "La Culaz",
    "sector": "Saint Colomban des Villards",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -1245,5 +1245,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:27:34+00:00"
+ "checked": "2027-01-02T08:47:14+00:00"
 }

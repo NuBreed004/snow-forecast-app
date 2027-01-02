@@ -8,22 +8,16 @@
  },
  "lifts": [
   {
-   "name": "Cinta de la Font II",
-   "sector": "Port Ainé",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
    "name": "Cinta de la Font I",
    "sector": "Port Ainé",
    "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
-   "name": "TSD Jet Cim",
+   "name": "Cinta de la Font II",
    "sector": "Port Ainé",
-   "status": "CLOSED",
-   "kind": "Chairlift"
+   "status": "OPEN",
+   "kind": "Magic carpet"
   },
   {
    "name": "TC Roní",
@@ -32,15 +26,21 @@
    "kind": "Chairlift"
   },
   {
-   "name": "TK Pla de l'Olla",
+   "name": "TSD Jet Cim",
    "sector": "Port Ainé",
-   "status": "OPEN",
-   "kind": "Drag lift"
+   "status": "CLOSED",
+   "kind": "Chairlift"
   },
   {
    "name": "TK L'Olla",
    "sector": "Port Ainé",
    "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TK Pla de l'Olla",
+   "sector": "Port Ainé",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -203,5 +203,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:27:34+00:00"
+ "checked": "2027-01-02T08:47:14+00:00"
 }
