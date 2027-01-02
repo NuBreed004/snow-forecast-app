@@ -2,7 +2,7 @@
  "resort": "Rusutsu Resort Ski Area",
  "operator": "Rusutsu Resort",
  "source": "https://rusutsu.com/lift-and-trail-status/",
- "updated": "2027-01-02T07:55:46+09:00",
+ "updated": "2027-01-02T09:07:05+09:00",
  "station": null,
  "lifts": [
   {
@@ -15,61 +15,61 @@
    "name": "ウエスト第1クワッド",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "ウエスト第2クワッド",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "ウエストタイガーペアリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "イーストゴンドラ1号線",
    "sector": null,
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "イーストゴンドラ2号線",
    "sector": null,
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "イーストクワッド",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "イースト第1ペアリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "イースト第2ペアリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "タワーペアリフト",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "イゾラゴンドラ",
    "sector": null,
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "HOLD"
   },
   {
    "name": "アクロス第1ペアリフト",
@@ -93,7 +93,7 @@
    "name": "イゾラ第2クワッド",
    "sector": null,
    "kind": "Chairlift",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "イゾラ第3クワッド",
@@ -282,7 +282,7 @@
    "name": "フリコ沢コース - 下部",
    "sector": "Mt. Isola",
    "level": "green",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "イゾラグランコース - 上部",
@@ -300,7 +300,7 @@
    "name": "イゾラグランコース - 下部",
    "sector": "Mt. Isola",
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "イゾラaコース",
@@ -477,5 +477,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T23:07:15+00:00"
+ "checked": "2027-01-02T00:07:15+00:00"
 }

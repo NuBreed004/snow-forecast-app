@@ -26,13 +26,13 @@
   {
    "name": "中央高速トリプルリフト",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
    "name": "山頂高速リフト",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
@@ -44,19 +44,19 @@
   {
    "name": "観光第2エクスプレス",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Lift"
   },
   {
    "name": "北丸山ファミリーペアリフト",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   },
   {
    "name": "観光第3エクスプレス",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Lift"
   },
   {
@@ -80,7 +80,7 @@
   {
    "name": "ハツカ石スーパーリフト",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "UNKNOWN",
    "kind": "Chairlift"
   }
  ],
@@ -89,43 +89,43 @@
   {
    "name": "メルヘンコース",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "山頂ゲレンデ",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "black"
   },
   {
    "name": "パラダイスコース",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "尾根コース",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "大丸山ゲレンデ",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "北丸山ファミリーゲレンデ",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "大丸山バイパス",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -215,7 +215,7 @@
   {
    "name": "中央斜滑降コース",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -233,13 +233,13 @@
   {
    "name": "林間コース",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "クルーザーゲレンデ",
    "sector": null,
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -255,5 +255,5 @@
    "level": "green"
   }
  ],
- "checked": "2027-01-01T23:47:14+00:00"
+ "checked": "2027-01-02T00:07:15+00:00"
 }

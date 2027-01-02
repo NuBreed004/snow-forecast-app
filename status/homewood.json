@@ -15,19 +15,19 @@
    "name": "Homewood Gondola",
    "sector": null,
    "kind": "Gondola",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Old Homewood Express",
    "sector": null,
    "kind": "Detachable chairlift",
-   "status": "OPEN"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Quail Chair",
    "sector": null,
    "kind": "Chairlift",
-   "status": "HOLD"
+   "status": "IN_PREVISION"
   },
   {
    "name": "South Carpet",
@@ -45,7 +45,7 @@
    "name": "Bear Cub",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "HOLD"
+   "status": "IN_PREVISION"
   }
  ],
  "tz": "America/Los_Angeles",
@@ -453,5 +453,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-01T19:27:37+00:00"
+ "checked": "2027-01-02T00:07:15+00:00"
 }
