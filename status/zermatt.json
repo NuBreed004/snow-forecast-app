@@ -2,7 +2,7 @@
  "resort": "Zermatt",
  "operator": "Zermatt Bergbahnen",
  "source": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
- "updated": "2027-01-02T11:05:00+01:00",
+ "updated": "2027-01-02T11:25:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -36,6 +36,12 @@
    "status": "OPEN"
   },
   {
+   "name": "Matterhorn Glacier Ride I",
+   "sector": "Glacier Paradise – Schwarzsee",
+   "kind": "Cable car",
+   "status": "OPEN"
+  },
+  {
    "name": "Furgg - Sandiger Boden",
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
@@ -46,12 +52,6 @@
    "sector": "Glacier Paradise – Schwarzsee",
    "kind": "Chairlift",
    "status": "OPEN"
-  },
-  {
-   "name": "Matterhorn Glacier Ride I",
-   "sector": "Glacier Paradise – Schwarzsee",
-   "kind": "Cable car",
-   "status": "UNKNOWN"
   },
   {
    "name": "Matterhorn Glacier Ride II",
@@ -633,6 +633,12 @@
    "status": "OPEN"
   },
   {
+   "name": "7 Ventina Ghiacciaio",
+   "sector": "Breuil-Cervinia",
+   "level": "red",
+   "status": "OPEN"
+  },
+  {
    "name": "7.0 Ventina Goillet",
    "sector": "Breuil-Cervinia",
    "level": "red",
@@ -730,12 +736,6 @@
   },
   {
    "name": "6 Plateau Rosa - Bontadini",
-   "sector": "Breuil-Cervinia",
-   "level": "red",
-   "status": "UNKNOWN"
-  },
-  {
-   "name": "7 Ventina Ghiacciaio",
    "sector": "Breuil-Cervinia",
    "level": "red",
    "status": "UNKNOWN"
@@ -861,5 +861,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-02T10:07:33+00:00"
+ "checked": "2027-01-02T10:27:14+00:00"
 }

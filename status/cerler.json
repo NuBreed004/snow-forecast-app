@@ -2,7 +2,7 @@
  "resort": "Cerler",
  "operator": "Aramón",
  "source": "https://www.aramon.com/cerler/partes/parteNieve",
- "updated": "2027-01-02T10:53:00+01:00",
+ "updated": "2027-01-02T11:15:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -26,7 +26,7 @@
   {
    "name": "Rincón del Cielo",
    "sector": "Sector Cerler",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -245,7 +245,7 @@
   {
    "name": "Ardillas",
    "sector": "Sector Cerler",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -311,7 +311,7 @@
   {
    "name": "Pinar",
    "sector": "Sector Cerler",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -573,5 +573,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-02T10:07:33+00:00"
+ "checked": "2027-01-02T10:27:14+00:00"
 }

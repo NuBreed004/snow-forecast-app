@@ -9,7 +9,7 @@
    "name": "A Solisko Expres",
    "sector": null,
    "kind": "Chairlift",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "C Furkota",
@@ -45,7 +45,7 @@
    "name": "A Tatranská Lomnica - Štart",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "F Tatranská Lomnica - Štart",
@@ -63,7 +63,7 @@
    "name": "B Štart - Skalnaté pleso",
    "sector": null,
    "kind": "Gondola",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "C Skalnaté pleso - Lomnické sedlo",
@@ -132,7 +132,7 @@
    "name": "1 Solisko",
    "sector": null,
    "level": "red",
-   "status": "OPEN"
+   "status": "CLOSED"
   },
   {
    "name": "1a Spojka Solisko - Medvedia kopa",
@@ -240,13 +240,13 @@
    "name": "5a Generál traverz",
    "sector": null,
    "level": "blue",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "6 Esíčka",
    "sector": null,
    "level": "red",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "7 Lomnické sedlo",
@@ -321,5 +321,5 @@
    "status": "OPEN"
   }
  ],
- "checked": "2027-01-02T10:07:33+00:00"
+ "checked": "2027-01-02T10:27:14+00:00"
 }

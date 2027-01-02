@@ -62,7 +62,7 @@
   {
    "name": "TSD Cornafond",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Detachable chairlift"
   },
   {
@@ -74,7 +74,7 @@
   {
    "name": "TSF Moulin Benjamin",
    "sector": "Setaz - Valloire",
-   "status": "HOLD",
+   "status": "OPEN",
    "kind": "Chairlift"
   },
   {
@@ -101,7 +101,7 @@
   {
    "name": "Ancolie",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -113,7 +113,7 @@
   {
    "name": "Primevere",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -137,7 +137,7 @@
   {
    "name": "Selles",
    "sector": "Crey du Quart - Valloire",
-   "status": "HOLD",
+   "status": "IN_PREVISION",
    "level": "blue"
   },
   {
@@ -155,13 +155,13 @@
   {
    "name": "Belette",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Blanchon",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -179,13 +179,13 @@
   {
    "name": "Eterlou",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Gentianes",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -215,13 +215,13 @@
   {
    "name": "Stade",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Meregers",
    "sector": "Crey du Quart - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -275,13 +275,13 @@
   {
    "name": "Setaz Bleue",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Stade Thimel",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -299,7 +299,7 @@
   {
    "name": "Bouquetin",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -323,7 +323,7 @@
   {
    "name": "Jb Grange",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -335,13 +335,13 @@
   {
    "name": "Tetras",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Cascade",
    "sector": "Setaz - Valloire",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -381,5 +381,5 @@
    "level": null
   }
  ],
- "checked": "2027-01-02T10:07:33+00:00"
+ "checked": "2027-01-02T10:27:14+00:00"
 }

@@ -347,7 +347,7 @@
   {
    "name": "La Marmire",
    "sector": "Saint-Gervais",
-   "status": "OUT_OF_PERIOD",
+   "status": "IN_PREVISION",
    "level": "red"
   },
   {
@@ -467,7 +467,7 @@
   {
    "name": "Chevreuil",
    "sector": "Saint-Nicolas",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -533,9 +533,9 @@
   {
    "name": "Pt Chamois",
    "sector": "Saint-Nicolas",
-   "status": "OUT_OF_PERIOD",
+   "status": "CLOSED",
    "level": "black"
   }
  ],
- "checked": "2027-01-02T08:47:14+00:00"
+ "checked": "2027-01-02T10:27:14+00:00"
 }

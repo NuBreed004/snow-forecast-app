@@ -2,13 +2,13 @@
  "resort": "Javalambre",
  "operator": "Aramón",
  "source": "https://www.aramon.com/javalambre/partes/parteNieve",
- "updated": "2027-01-01T15:55:00+01:00",
+ "updated": "2027-01-02T11:20:00+01:00",
  "station": null,
  "lifts": [
   {
    "name": "Ventisquero",
    "sector": "Sector Sabina",
-   "status": "OPEN",
+   "status": "CLOSED",
    "kind": "Chairlift"
   },
   {
@@ -113,13 +113,13 @@
   {
    "name": "Ventisquero I",
    "sector": "Sector Sabina",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Ventisquero II",
    "sector": "Sector Sabina",
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -165,6 +165,5 @@
    "level": "route"
   }
  ],
- "plan_for": "2027-01-02",
- "checked": "2027-01-01T15:07:16+00:00"
+ "checked": "2027-01-02T10:27:14+00:00"
 }

@@ -429,6 +429,12 @@
    "status": "OPEN"
   },
   {
+   "name": "15 Greitspitze - Höllkar",
+   "sector": null,
+   "level": "black",
+   "status": "OPEN"
+  },
+  {
    "name": "20 Palinkopf - Palinkopfbahn Tal",
    "sector": null,
    "level": "black",
@@ -567,15 +573,15 @@
    "status": "OPEN"
   },
   {
-   "name": "62b Viderjoch - Alp Trida",
-   "sector": null,
-   "level": "blue",
-   "status": "OPEN"
-  },
-  {
    "name": "62a Viderjoch - Alp Trida",
    "sector": null,
    "level": "red",
+   "status": "OPEN"
+  },
+  {
+   "name": "62b Viderjoch - Alp Trida",
+   "sector": null,
+   "level": "blue",
    "status": "OPEN"
   },
   {
@@ -753,12 +759,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "15 Greitspitze - Höllkar",
-   "sector": null,
-   "level": "black",
-   "status": "CLOSED"
-  },
-  {
    "name": "26 Höllkar",
    "sector": null,
    "level": "route",
@@ -813,5 +813,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-02T09:47:32+00:00"
+ "checked": "2027-01-02T10:27:14+00:00"
 }

@@ -380,7 +380,7 @@
   {
    "name": "Aollets",
    "sector": "Plagne Centre",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -1067,13 +1067,13 @@
   {
    "name": "Boulevard",
    "sector": "Plagne Centre",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Bridge",
    "sector": "Plagne Centre",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1103,7 +1103,7 @@
   {
    "name": "Les Croes",
    "sector": "Plagne Centre",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1139,7 +1139,7 @@
   {
    "name": "Ramy",
    "sector": "Plagne Centre",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -1305,5 +1305,5 @@
    "level": "red"
   }
  ],
- "checked": "2027-01-02T10:07:33+00:00"
+ "checked": "2027-01-02T10:27:14+00:00"
 }

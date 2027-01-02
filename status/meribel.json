@@ -62,7 +62,7 @@
   {
    "name": "Cherferie",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -212,7 +212,7 @@
   {
    "name": "Roc de Tougne",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "kind": "Lift"
   },
   {
@@ -248,7 +248,7 @@
   {
    "name": "Tougnète 2",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   }
  ],
@@ -269,7 +269,7 @@
   {
    "name": "Bartavelle",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -281,7 +281,7 @@
   {
    "name": "Blaireau",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -329,7 +329,7 @@
   {
    "name": "Buse",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -371,13 +371,13 @@
   {
    "name": "Choucas",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Combe Tougnète",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -407,7 +407,7 @@
   {
    "name": "Crêtes",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -431,7 +431,7 @@
   {
    "name": "Ecureuil",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -449,13 +449,13 @@
   {
    "name": "Face",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "Faon",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -503,7 +503,7 @@
   {
    "name": "Gypaète",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -527,19 +527,19 @@
   {
    "name": "Julie",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Lac de la Chambre Bleue",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
    "name": "Lac de la Chambre Rouge",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -653,7 +653,7 @@
   {
    "name": "Pouillard",
    "sector": null,
-   "status": "OPEN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -761,7 +761,7 @@
   {
    "name": "Stade Corbey",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -791,7 +791,7 @@
   {
    "name": "Venturon",
    "sector": null,
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -807,5 +807,5 @@
    "level": "green"
   }
  ],
- "checked": "2027-01-02T09:47:32+00:00"
+ "checked": "2027-01-02T10:27:14+00:00"
 }

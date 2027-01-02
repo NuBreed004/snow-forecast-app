@@ -38,7 +38,7 @@
   {
    "name": "TK Lac",
    "sector": "Prapoutel",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -68,7 +68,7 @@
   {
    "name": "TSDC Grand Cerf",
    "sector": "Pipay",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Lift"
   },
   {
@@ -80,7 +80,7 @@
   {
    "name": "TK Blanchons",
    "sector": "Pipay",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -92,7 +92,7 @@
   {
    "name": "TSD Aigle",
    "sector": "Pleynet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
   },
   {
@@ -110,7 +110,7 @@
   {
    "name": "TK Ecureuil",
    "sector": "Pleynet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "kind": "Drag lift"
   },
   {
@@ -128,7 +128,7 @@
   {
    "name": "TK Tétras",
    "sector": "Pleynet",
-   "status": "OPEN",
+   "status": "IN_PREVISION",
    "kind": "Drag lift"
   },
   {
@@ -155,13 +155,13 @@
   {
    "name": "Plan",
    "sector": "Prapoutel",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
    "name": "Souchette inférieure",
    "sector": "Prapoutel",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -203,13 +203,13 @@
   {
    "name": "Armillaire inférieure",
    "sector": "Prapoutel",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Armillaire supérieure",
    "sector": "Prapoutel",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -257,7 +257,7 @@
   {
    "name": "Lac",
    "sector": "Prapoutel",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -275,13 +275,13 @@
   {
    "name": "Jasse",
    "sector": "Prapoutel",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
    "name": "Pouta supérieure",
    "sector": "Prapoutel",
-   "status": "IN_PREVISION",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -311,7 +311,7 @@
   {
    "name": "Charbonnière",
    "sector": "Pipay",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -323,13 +323,13 @@
   {
    "name": "Mataru inférieure",
    "sector": "Pipay",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Mataru supérieure",
    "sector": "Pipay",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -353,13 +353,13 @@
   {
    "name": "Coulemelle inférieure",
    "sector": "Pleynet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Coulemelle supérieure",
    "sector": "Pleynet",
-   "status": "IN_PREVISION",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -447,5 +447,5 @@
    "level": "blue"
   }
  ],
- "checked": "2027-01-02T10:07:33+00:00"
+ "checked": "2027-01-02T10:27:14+00:00"
 }
