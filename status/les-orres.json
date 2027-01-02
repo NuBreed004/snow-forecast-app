@@ -2,7 +2,7 @@
  "resort": "Les Orres",
  "operator": "Les Orres",
  "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes",
- "updated": "2027-01-01T17:04:00+01:00",
+ "updated": "2027-01-02T07:06:00+01:00",
  "station": null,
  "lifts": [
   {
@@ -75,7 +75,7 @@
    "name": "Fontaines",
    "sector": "Cretes",
    "kind": "Detachable chairlift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Crêtes",
@@ -93,7 +93,7 @@
    "name": "Pousterle",
    "sector": "Pousterle",
    "kind": "Detachable chairlift",
-   "status": "UNKNOWN"
+   "status": "CLOSED"
   },
   {
    "name": "Génépi",
@@ -167,7 +167,7 @@
   {
    "name": "Edelweiss 2",
    "sector": "Pic Vert",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "green"
   },
   {
@@ -191,7 +191,7 @@
   {
    "name": "Myrtilles",
    "sector": "Pic Vert",
-   "status": "OPEN",
+   "status": "UNKNOWN",
    "level": "red"
   },
   {
@@ -215,7 +215,7 @@
   {
    "name": "Coqs",
    "sector": "Cretes",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "blue"
   },
   {
@@ -233,31 +233,31 @@
   {
    "name": "Cembros",
    "sector": "Cretes",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Gentianes",
    "sector": "Cretes",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Le Guet",
    "sector": "Cretes",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Portette",
    "sector": "Cretes",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Soldanelle",
    "sector": "Cretes",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -281,7 +281,7 @@
   {
    "name": "Clos Sereis",
    "sector": "Pousterle",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
@@ -305,19 +305,19 @@
   {
    "name": "Homme de Pierre",
    "sector": "Pousterle",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Vallon des Fontaines",
    "sector": "Pousterle",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "red"
   },
   {
    "name": "Perdrix",
    "sector": "Pousterle",
-   "status": "UNKNOWN",
+   "status": "CLOSED",
    "level": "black"
   },
   {
@@ -327,5 +327,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T16:07:16+00:00"
+ "checked": "2027-01-02T06:07:21+00:00"
 }

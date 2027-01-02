@@ -6,6 +6,24 @@
  "station": null,
  "lifts": [
   {
+   "name": "Glaris – Jatzmeder",
+   "sector": "Rinerhorn",
+   "kind": "Gondola",
+   "status": "OPEN"
+  },
+  {
+   "name": "Juonli",
+   "sector": "Rinerhorn",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Hubel",
+   "sector": "Rinerhorn",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Nülli",
    "sector": "Rinerhorn",
    "kind": "Drag lift",
@@ -16,26 +34,8 @@
    "sector": "Rinerhorn",
    "kind": "Drag lift",
    "status": "OPEN"
-  },
-  {
-   "name": "Glaris – Jatzmeder",
-   "sector": "Rinerhorn",
-   "kind": "Gondola",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Juonli",
-   "sector": "Rinerhorn",
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Hubel",
-   "sector": "Rinerhorn",
-   "kind": "Drag lift",
-   "status": "CLOSED"
   }
  ],
  "tz": "Europe/Zurich",
- "checked": "2027-01-01T15:07:16+00:00"
+ "checked": "2027-01-02T06:07:21+00:00"
 }

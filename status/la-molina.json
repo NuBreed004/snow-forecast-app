@@ -2,11 +2,29 @@
  "resort": "La Molina",
  "operator": "FGC",
  "source": "https://pirineu365.cat/lamolina/en-directe/infoneu/",
- "updated": "2027-01-01T08:00:00+01:00",
+ "updated": "2027-01-02T08:00:00+01:00",
  "station": {
   "open": true
  },
  "lifts": [
+  {
+   "name": "TSC Torrent Negre",
+   "sector": "La Molina",
+   "status": "OPEN",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TSC El Llac",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
+  {
+   "name": "TS Roc Blanc",
+   "sector": "La Molina",
+   "status": "CLOSED",
+   "kind": "Chairlift"
+  },
   {
    "name": "TSC Fontcanaleta",
    "sector": "La Molina",
@@ -26,22 +44,16 @@
    "kind": "Chairlift"
   },
   {
-   "name": "TSC Torrent Negre",
+   "name": "CT Johan Cruyff",
    "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Chairlift"
+   "status": "OPEN",
+   "kind": "Magic carpet"
   },
   {
-   "name": "TSC El Llac",
+   "name": "CT Debutants",
    "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Chairlift"
-  },
-  {
-   "name": "TS Roc Blanc",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Chairlift"
+   "status": "OPEN",
+   "kind": "Magic carpet"
   },
   {
    "name": "CT Comabella",
@@ -56,18 +68,6 @@
    "kind": "Magic carpet"
   },
   {
-   "name": "CT Johan Cruyff",
-   "sector": "La Molina",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
-   "name": "CT Debutants",
-   "sector": "La Molina",
-   "status": "OPEN",
-   "kind": "Magic carpet"
-  },
-  {
    "name": "TSD Alabau",
    "sector": "La Molina",
    "status": "CLOSED",
@@ -76,14 +76,8 @@
   {
    "name": "TSD Cap de Comella",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "kind": "Detachable chairlift"
-  },
-  {
-   "name": "TQ Pedró",
-   "sector": "La Molina",
-   "status": "CLOSED",
-   "kind": "Drag lift"
   },
   {
    "name": "TQ Sant Jordi",
@@ -98,9 +92,15 @@
    "kind": "Drag lift"
   },
   {
-   "name": "TCB Cadí-Moixeró - Tram I + TCB Cadí-Moixeró - Tram II",
+   "name": "TQ Pedró",
    "sector": "La Molina",
    "status": "CLOSED",
+   "kind": "Drag lift"
+  },
+  {
+   "name": "TCB Cadí-Moixeró - Tram I + TCB Cadí-Moixeró - Tram II",
+   "sector": "La Molina",
+   "status": "OPEN",
    "kind": "Gondola"
   }
  ],
@@ -109,7 +109,7 @@
   {
    "name": "Bosquet",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "green"
   },
   {
@@ -253,19 +253,19 @@
   {
    "name": "Diagonal",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Dues Estacions",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "La Connexió",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -325,13 +325,13 @@
   {
    "name": "Torrent Negre",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
    "name": "Volta Muntanya Sagrada",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -373,19 +373,19 @@
   {
    "name": "Comella I",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Comella II",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
    "name": "Costa Rasa",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -403,7 +403,7 @@
   {
    "name": "Els Plans",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -433,7 +433,7 @@
   {
    "name": "Olímpica",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -463,7 +463,7 @@
   {
    "name": "Solell",
    "sector": "La Molina",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "red"
   },
   {
@@ -509,5 +509,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T18:07:15+00:00"
+ "checked": "2027-01-02T06:07:21+00:00"
 }

@@ -2,19 +2,19 @@
  "resort": "Espot",
  "operator": "FGC",
  "source": "https://pirineu365.cat/espotesqui/en-directe/infoneu/",
- "updated": "2027-01-01T08:35:00+01:00",
+ "updated": "2027-01-02T08:35:00+01:00",
  "station": {
   "open": true
  },
  "lifts": [
   {
-   "name": "Debutants II",
+   "name": "Debutants I",
    "sector": "Espot",
    "status": "OPEN",
    "kind": "Magic carpet"
   },
   {
-   "name": "Debutants I",
+   "name": "Debutants II",
    "sector": "Espot",
    "status": "OPEN",
    "kind": "Magic carpet"
@@ -103,7 +103,7 @@
   {
    "name": "La Pista",
    "sector": "Espot",
-   "status": "CLOSED",
+   "status": "OPEN",
    "level": "blue"
   },
   {
@@ -173,5 +173,5 @@
    "level": "black"
   }
  ],
- "checked": "2027-01-01T18:27:15+00:00"
+ "checked": "2027-01-02T06:07:21+00:00"
 }

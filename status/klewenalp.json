@@ -9,13 +9,13 @@
    "name": "Beckenried-Klewenalp",
    "sector": null,
    "kind": "Cable car",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Emmetten-Stockhütte",
    "sector": null,
    "kind": "Gondola",
-   "status": "IN_PREVISION"
+   "status": "OPEN"
   },
   {
    "name": "Klewenboden",
@@ -27,7 +27,7 @@
    "name": "Theo's Zauberteppich Klewenboden",
    "sector": null,
    "kind": "Magic carpet",
-   "status": "CLOSED"
+   "status": "IN_PREVISION"
   },
   {
    "name": "Ergglen",
@@ -183,5 +183,5 @@
    "status": "CLOSED"
   }
  ],
- "checked": "2027-01-01T15:27:14+00:00"
+ "checked": "2027-01-02T06:07:21+00:00"
 }

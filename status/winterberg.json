@@ -12,6 +12,12 @@
    "status": "OPEN"
   },
   {
+   "name": "St. Georg Schanze",
+   "sector": "Winterberg",
+   "kind": "Chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Quick Jet",
    "sector": "Winterberg",
    "kind": "Detachable chairlift",
@@ -54,13 +60,37 @@
    "status": "OPEN"
   },
   {
+   "name": "Brembergkopf II",
+   "sector": "Winterberg",
+   "kind": "Detachable chairlift",
+   "status": "OPEN"
+  },
+  {
    "name": "Rauher Busch",
    "sector": "Winterberg",
    "kind": "Chairlift",
    "status": "OPEN"
   },
   {
+   "name": "Förderband Käppchen",
+   "sector": "Winterberg",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
    "name": "Übungslifte Herrloh I",
+   "sector": "Winterberg",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Übungslifte Herrloh III",
+   "sector": "Winterberg",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Förderband Kinderland",
    "sector": "Winterberg",
    "kind": "Lift",
    "status": "OPEN"
@@ -84,21 +114,9 @@
    "status": "OPEN"
   },
   {
-   "name": "St. Georg Schanze",
-   "sector": "Winterberg",
-   "kind": "Chairlift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Bremberglift",
    "sector": "Winterberg",
    "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Brembergkopf II",
-   "sector": "Winterberg",
-   "kind": "Detachable chairlift",
    "status": "CLOSED"
   },
   {
@@ -120,31 +138,13 @@
    "status": "CLOSED"
   },
   {
-   "name": "Förderband Käppchen",
-   "sector": "Winterberg",
-   "kind": "Lift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Übungslifte Herrloh II",
    "sector": "Winterberg",
    "kind": "Drag lift",
    "status": "CLOSED"
   },
   {
-   "name": "Übungslifte Herrloh III",
-   "sector": "Winterberg",
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Rodellift Bremberg",
-   "sector": "Winterberg",
-   "kind": "Lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Förderband Kinderland",
    "sector": "Winterberg",
    "kind": "Lift",
    "status": "CLOSED"
@@ -180,19 +180,43 @@
    "status": "OPEN"
   },
   {
-   "name": "Schanzenhang",
-   "sector": "Neuastenberg",
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Osthang Sesselbahn",
    "sector": "Neuastenberg",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Obere Postwiese",
+   "sector": "Neuastenberg",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Westhang",
+   "sector": "Neuastenberg",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tenne I",
+   "sector": "Neuastenberg",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Tenne II",
+   "sector": "Neuastenberg",
+   "kind": "Drag lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Förderband Tenne",
+   "sector": "Neuastenberg",
+   "kind": "Lift",
+   "status": "OPEN"
+  },
+  {
+   "name": "Schanzenhang",
    "sector": "Neuastenberg",
    "kind": "Drag lift",
    "status": "CLOSED"
@@ -204,34 +228,16 @@
    "status": "CLOSED"
   },
   {
-   "name": "Westhang",
-   "sector": "Neuastenberg",
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Tenne I",
-   "sector": "Neuastenberg",
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Tenne II",
-   "sector": "Neuastenberg",
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
-   "name": "Förderband Tenne",
-   "sector": "Neuastenberg",
-   "kind": "Lift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Kapellenhang",
    "sector": "Altastenberg",
    "kind": "Chairlift",
-   "status": "CLOSED"
+   "status": "OPEN"
+  },
+  {
+   "name": "Steilhang",
+   "sector": "Altastenberg",
+   "kind": "Drag lift",
+   "status": "OPEN"
   },
   {
    "name": "Brüchetalhang",
@@ -252,12 +258,6 @@
    "status": "CLOSED"
   },
   {
-   "name": "Steilhang",
-   "sector": "Altastenberg",
-   "kind": "Drag lift",
-   "status": "CLOSED"
-  },
-  {
    "name": "Schwedenhang",
    "sector": "Altastenberg",
    "kind": "Drag lift",
@@ -267,19 +267,19 @@
    "name": "Sahnehang",
    "sector": "Sahnehang",
    "kind": "Drag lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Rodellift Sahnehang",
    "sector": "Sahnehang",
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Zauberteppich Sahnehang",
    "sector": "Sahnehang",
    "kind": "Lift",
-   "status": "CLOSED"
+   "status": "OPEN"
   },
   {
    "name": "Zauberteppich",
@@ -295,5 +295,5 @@
   }
  ],
  "tz": "Europe/Berlin",
- "checked": "2026-12-29T15:47:25+00:00"
+ "checked": "2027-01-02T06:07:21+00:00"
 }
